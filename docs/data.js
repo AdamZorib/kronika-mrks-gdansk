@@ -101,7 +101,8 @@ window.MRKS = {
         "W styczniu 2013 roku EUROSTYL MRKS Gdańsk przegrał półfinał Drużynowego Pucharu Polski kobiet z późniejszymi zdobywczyniami trofeum z Częstochowy 1:4. W meczu o trzecie miejsce gdańszczanki pokonały Brzostowiankę Brzostek 4:2.[28]",
         "Rok później na młodzieżowych mistrzostwach Polski w Ostródzie Agnieszka Kaczmarek zdobyła brąz w singlu i srebro w deblu. W 2015 roku z kolejnej edycji mistrzostw Marta Krajewska przywiozła dwa złote medale. W mikście na podium znalazło się troje zawodników MRKS. Krajewska zdobyła złoto, Honorata Olczak srebro, a Damian Kreft brąz.[29]",
         "W 2016 roku na Ogólnopolskiej Olimpiadzie Młodzieży w Ostródzie brązowe medale drużynowe zdobyły kadetki i kadeci MRKS. Wśród dziewcząt grały Maja Miklaszewska, Oliwia Weber i Nina Alot. W drużynie chłopców wystąpili Bartosz Czerwiński i Adam Dudzicz.[29]",
-        "Miklaszewska w 2017 roku dotarła do ćwierćfinału singla mistrzostw Polski seniorek. W marcu 2018 roku w Raszkowie razem z Aleksandrą Michalak stanęła na podium debla. Obie były jeszcze juniorkami, a zdobyły brąz mistrzostw Polski seniorek. W tym samym sezonie drużyna kobiet wywalczyła awans do ekstraklasy.[29,30] W sezonie 2018/19 gdańszczanki zajęły w niej dziewiąte miejsce wśród dziesięciu zespołów. Wygrały cztery z osiemnastu meczów.[77]"
+        "21 maja 2017 roku w Częstochowie tenisistki MRKS zajęły trzecie miejsce w Drużynowym Pucharze Polski kobiet. W półfinale przegrały z gospodyniami 1:4, a jedyny punkt zdobyła Maja Miklaszewska. Grały w nim też Honorata Olczak i Daria Kędzior. W meczu o trzecie miejsce Marta Krajewska, Miklaszewska i Olczak pokonały UKS ATS Białystok 4:1.[82]",
+        "W tym samym roku Miklaszewska dotarła do ćwierćfinału singla mistrzostw Polski seniorek. W marcu 2018 roku w Raszkowie razem z Aleksandrą Michalak stanęła na podium debla. Obie były jeszcze juniorkami, a zdobyły brąz mistrzostw Polski seniorek. W tym samym sezonie drużyna kobiet wywalczyła awans do ekstraklasy.[29,30] W sezonie 2018/19 gdańszczanki zajęły w niej dziewiąte miejsce wśród dziesięciu zespołów. Wygrały cztery z osiemnastu meczów.[77]"
       ]
     },
     {
@@ -142,7 +143,7 @@ window.MRKS = {
         "Przez dwa następne sezony gdańszczanki zajmowały czwarte miejsce. Od sezonu 2023/24 trzykrotnie kończyły rozgrywki na trzeciej pozycji. W sezonie 2025/26 w osiemnastu meczach odniosły dwanaście zwycięstw, dwukrotnie zremisowały i poniosły cztery porażki.[29,41]",
         "Mężczyźni w sezonie 2023/24 zajęli czwarte miejsce w II lidze. Rok później klub odnotował spadek do III ligi.[29]",
         "19 września 2026 roku przy dwóch stołach stanęły naprzeciwko siebie pierwsza i druga drużyna kobiet MRKS. W pierwszej kolejce I ligi Julia Czaja pokonała Agnieszkę Kaczmarek 3:1. Drugi punkt dla rezerw zdobyła Karolina Białk, wygrywając z Sylwią Rajkowską piątego seta 13:11. Pierwszy zespół wygrał cały mecz 8:2.[42]",
-        "Druga drużyna weszła do I ligi po awansie w poprzednim sezonie. Kapitanką została Julia Witkowska, a do składu dołączyła na stałe Martyna Stosio z GKTS Gdańsk. Dzień po derbach pierwszy zespół wygrał w Olsztynie z rezerwami AZS UWM 7:3. Drugi przegrał z AZS AWFiS Gdańsk 2:8.[80]"
+        "Druga drużyna weszła do I ligi po awansie w poprzednim sezonie. Kapitanką została Julia Witkowska, a do składu dołączyła na stałe Martyna Stosio z GKTS Gdańsk. Dzień po derbach pierwszy zespół wygrał w Olsztynie z rezerwami AZS UWM 7:3. Drugi przegrał z AZS AWFiS Gdańsk 2:8.[80,83]"
       ]
     },
     {
@@ -293,7 +294,7 @@ window.MRKS = {
         ],
         [
           "Walne zebranie w „Akwenie”",
-          "21 lutego 1965 roku na godz. 10 zaproszono członków Victorii do „Akwenu” przy Wałach Piastowskich 24. Uchwała o zmianie nazwy weszła w życie 1 maja. Wszyscy zawodnicy Victorii przeszli do Motławy.[1,73,2]",
+          "21 lutego 1965 roku na godz. 10 zaproszono członków Victorii do „Akwenu” przy Wałach Piastowskich 24. Uchwała o zmianie nazwy weszła w życie 1 maja. Wszyscy zawodnicy Victorii przeszli do Motławy.[1,73,2] Jesienią kajakarze Motławy startowali w Wałczu w ogólnopolskich zawodach o Puchar PKOl. Razem z zawodnikami Olimpii i Polonii tworzyli większość reprezentacji województwa, która zajęła trzecie miejsce.[74]",
           [
             [
               "akwen.png",
@@ -870,6 +871,14 @@ window.MRKS = {
     [
       "MRKS Gdańsk, Sportowe Podsumowanie Roku 2025, 23 XII 2025.",
       "https://www.mrks.pl/2025/12/23/jeden-srebrny-i-trzy-brazowe-medale-naszych-kajakarzy-w-poznaniu-2/"
+    ],
+    [
+      "wCzestochowie.pl, finałowy turniej Drużynowego Pucharu Polski kobiet, 21 V 2017.",
+      "https://wczestochowie.pl/czestochowskie-tenisistki-z-pucharem-polski/"
+    ],
+    [
+      "PZTS, I liga kobiet 2026/27, terminarz i wyniki.",
+      "https://www.pzts.pl/rozgrywki-ligowe/liga/?id=83"
     ]
   ],
   "extra39": [
@@ -2432,6 +2441,21 @@ window.MRKS = {
       "29"
     ],
     [
+      "2017",
+      "Drużynowy Puchar Polski kobiet",
+      "s",
+      "drużyna",
+      3,
+      [
+        "Marta Krajewska",
+        "Maja Miklaszewska",
+        "Honorata Olczak",
+        "Daria Kędzior"
+      ],
+      "",
+      "82"
+    ],
+    [
       "2018",
       "mistrzostwa Polski seniorek, Raszków",
       "s",
@@ -3351,6 +3375,11 @@ window.MRKS = {
       "kronika/10"
     ],
     [
+      "21 V 2017",
+      "Drużyna kobiet zajmuje w Częstochowie trzecie miejsce w Drużynowym Pucharze Polski.[82]",
+      "kronika/10"
+    ],
+    [
       "2017/18",
       "Drużyna kobiet awansuje do ekstraklasy.[29,30]",
       "kronika/10"
@@ -3646,7 +3675,9 @@ window.MRKS = {
     ],
     [
       "Kędzior Daria",
-      []
+      [
+        "kronika/10"
+      ]
     ],
     [
       "Klimkowski Tadeusz",
