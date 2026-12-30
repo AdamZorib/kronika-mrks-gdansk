@@ -1861,5 +1861,2159 @@ window.MRKS = {
       "3."
     ]
   ],
-  "intro": "W protokole z 19 września 2026 roku nazwa MRKS Gdańsk widnieje dwukrotnie. W pierwszej kolejce I ligi kobiet spotkały się dwie drużyny tego samego klubu. Ponad sześćdziesiąt lat wcześniej, w lidze okręgowej juniorów, gdańszczanie grali jeszcze jako Motława.[3,42]"
+  "intro": "W protokole z 19 września 2026 roku nazwa MRKS Gdańsk widnieje dwukrotnie. W pierwszej kolejce I ligi kobiet spotkały się dwie drużyny tego samego klubu. Ponad sześćdziesiąt lat wcześniej, w lidze okręgowej juniorów, gdańszczanie grali jeszcze jako Motława.[3,42]",
+  "medals": [
+    [
+      "1979",
+      "mistrzostwa Polski juniorek młodszych, Strzelin",
+      "j",
+      "drużyna",
+      1,
+      [
+        "Marlena Kolbusz",
+        "Małgorzata Kattan"
+      ],
+      "",
+      "10"
+    ],
+    [
+      "2002",
+      "mistrzostwa Polski juniorów",
+      "j",
+      "singiel",
+      1,
+      [
+        "Alan Woś"
+      ],
+      "",
+      "22"
+    ],
+    [
+      "2002",
+      "mistrzostwa Polski juniorów",
+      "j",
+      "mikst",
+      1,
+      [
+        "Alan Woś"
+      ],
+      "",
+      "22"
+    ],
+    [
+      "2002",
+      "mistrzostwa Polski młodziczek",
+      "j",
+      "singiel",
+      1,
+      [
+        "Natalia Partyka"
+      ],
+      "",
+      "22"
+    ],
+    [
+      "2002",
+      "mistrzostwa Polski młodziczek",
+      "j",
+      "debel",
+      1,
+      [
+        "Natalia Partyka"
+      ],
+      "",
+      "22"
+    ],
+    [
+      "2002",
+      "mistrzostwa Polski młodziczek",
+      "j",
+      "drużyna",
+      1,
+      [
+        "MRKS Gdańsk"
+      ],
+      "",
+      "22"
+    ],
+    [
+      "2003",
+      "Ogólnopolska Olimpiada Młodzieży",
+      "j",
+      "debel",
+      1,
+      [
+        "Natalia Partyka"
+      ],
+      "",
+      "22"
+    ],
+    [
+      "2004",
+      "igrzyska paralimpijskie, Ateny",
+      "m",
+      "singiel",
+      1,
+      [
+        "Natalia Partyka"
+      ],
+      "klasa 10, także w barwach Startu Wejherowo",
+      "21,22"
+    ],
+    [
+      "2004",
+      "mistrzostwa Europy kadetów, Budapeszt",
+      "m",
+      "singiel",
+      1,
+      [
+        "Natalia Partyka"
+      ],
+      "",
+      "22"
+    ],
+    [
+      "2004",
+      "mistrzostwa Europy kadetów, Budapeszt",
+      "m",
+      "mikst",
+      1,
+      [
+        "Natalia Partyka"
+      ],
+      "",
+      "22"
+    ],
+    [
+      "2004",
+      "mistrzostwa Europy kadetów, Budapeszt",
+      "m",
+      "drużyna",
+      2,
+      [
+        "Natalia Partyka"
+      ],
+      "",
+      "22"
+    ],
+    [
+      "2004",
+      "mistrzostwa Europy kadetów, Budapeszt",
+      "m",
+      "debel",
+      3,
+      [
+        "Natalia Partyka"
+      ],
+      "",
+      "22"
+    ],
+    [
+      "2005",
+      "mistrzostwa Polski młodzików",
+      "j",
+      "singiel",
+      1,
+      [
+        "Tomasz Wiśniewski"
+      ],
+      "",
+      "22"
+    ],
+    [
+      "2005",
+      "mistrzostwa Polski młodziczek",
+      "j",
+      "singiel",
+      1,
+      [
+        "Klaudia Kusińska"
+      ],
+      "",
+      "22"
+    ],
+    [
+      "2005",
+      "mistrzostwa Polski kadetek",
+      "j",
+      "drużyna",
+      1,
+      [
+        "MRKS Gdańsk"
+      ],
+      "",
+      "22"
+    ],
+    [
+      "2005",
+      "Ogólnopolska Olimpiada Młodzieży",
+      "j",
+      "singiel",
+      1,
+      [
+        "Klaudia Kusińska"
+      ],
+      "",
+      "22"
+    ],
+    [
+      "2005",
+      "Ogólnopolska Olimpiada Młodzieży",
+      "j",
+      "debel",
+      1,
+      [
+        "Klaudia Kusińska"
+      ],
+      "",
+      "22"
+    ],
+    [
+      "2005",
+      "Ogólnopolska Olimpiada Młodzieży",
+      "j",
+      "mikst",
+      1,
+      [
+        "Klaudia Kusińska"
+      ],
+      "",
+      "22"
+    ],
+    [
+      "2006",
+      "mistrzostwa Polski kadetek",
+      "j",
+      "drużyna",
+      1,
+      [
+        "MRKS Gdańsk"
+      ],
+      "",
+      "22"
+    ],
+    [
+      "2006",
+      "mistrzostwa Polski młodzików",
+      "j",
+      "drużyna",
+      1,
+      [
+        "Tomasz Wiśniewski",
+        "Marcin Ściblak"
+      ],
+      "",
+      "22"
+    ],
+    [
+      "2007",
+      "Ogólnopolska Olimpiada Młodzieży",
+      "j",
+      "debel",
+      1,
+      [
+        "Tomasz Wiśniewski"
+      ],
+      "",
+      "22"
+    ],
+    [
+      "2008",
+      "mistrzostwa Polski młodziczek",
+      "j",
+      "debel",
+      1,
+      [
+        "Agnieszka Kaczmarek"
+      ],
+      "z Martą Krajewską",
+      "22"
+    ],
+    [
+      "2008",
+      "mistrzostwa Polski młodzików",
+      "j",
+      "debel",
+      1,
+      [
+        "Filip Gajewski"
+      ],
+      "",
+      "22"
+    ],
+    [
+      "2008",
+      "Ogólnopolska Olimpiada Młodzieży",
+      "j",
+      "singiel",
+      1,
+      [
+        "Tomasz Wiśniewski"
+      ],
+      "",
+      "22"
+    ],
+    [
+      "2008",
+      "Ogólnopolska Olimpiada Młodzieży",
+      "j",
+      "drużyna",
+      1,
+      [
+        "Tomasz Wiśniewski",
+        "Marcin Ściblak"
+      ],
+      "",
+      "22"
+    ],
+    [
+      "2009",
+      "mistrzostwa Polski młodzików",
+      "j",
+      "debel",
+      1,
+      [
+        "Damian Kreft"
+      ],
+      "",
+      "22"
+    ],
+    [
+      "2010",
+      "mistrzostwa Polski juniorów",
+      "j",
+      "debel",
+      1,
+      [
+        "Tomasz Wiśniewski"
+      ],
+      "",
+      "22"
+    ],
+    [
+      "2010",
+      "mistrzostwa Polski juniorów",
+      "j",
+      "drużyna",
+      1,
+      [
+        "Tomasz Wiśniewski",
+        "Marcin Ściblak",
+        "Mateusz Dykowski"
+      ],
+      "",
+      "22"
+    ],
+    [
+      "2013",
+      "Drużynowy Puchar Polski kobiet",
+      "s",
+      "drużyna",
+      3,
+      [
+        "MRKS Gdańsk"
+      ],
+      "",
+      "28"
+    ],
+    [
+      "2014",
+      "młodzieżowe mistrzostwa Polski, Ostróda",
+      "j",
+      "debel",
+      2,
+      [
+        "Agnieszka Kaczmarek"
+      ],
+      "z K. Nowocin z Częstochowy",
+      "29"
+    ],
+    [
+      "2014",
+      "młodzieżowe mistrzostwa Polski, Ostróda",
+      "j",
+      "singiel",
+      3,
+      [
+        "Agnieszka Kaczmarek"
+      ],
+      "",
+      "29"
+    ],
+    [
+      "2014",
+      "mistrzostwa Polski juniorów, Lidzbark Warmiński",
+      "j",
+      "debel",
+      2,
+      [
+        "Damian Kreft"
+      ],
+      "z P. Zatówką z Grudziądza",
+      "29"
+    ],
+    [
+      "2014",
+      "mistrzostwa Polski juniorów, Lidzbark Warmiński",
+      "j",
+      "singiel",
+      3,
+      [
+        "Damian Kreft"
+      ],
+      "",
+      "29"
+    ],
+    [
+      "2014",
+      "mistrzostwa Polski juniorów, Lidzbark Warmiński",
+      "j",
+      "mikst",
+      3,
+      [
+        "Damian Kreft"
+      ],
+      "z P. Knyszewską z Krakowa",
+      "29"
+    ],
+    [
+      "2014",
+      "mistrzostwa Polski juniorów, Lidzbark Warmiński",
+      "j",
+      "debel",
+      3,
+      [
+        "Daria Kędzior"
+      ],
+      "z M. Kamińską ze Straszyna",
+      "29"
+    ],
+    [
+      "2015",
+      "młodzieżowe mistrzostwa Polski, Ostróda",
+      "j",
+      "debel",
+      1,
+      [
+        "Marta Krajewska"
+      ],
+      "",
+      "29"
+    ],
+    [
+      "2015",
+      "młodzieżowe mistrzostwa Polski, Ostróda",
+      "j",
+      "mikst",
+      1,
+      [
+        "Marta Krajewska"
+      ],
+      "",
+      "29"
+    ],
+    [
+      "2015",
+      "młodzieżowe mistrzostwa Polski, Ostróda",
+      "j",
+      "mikst",
+      2,
+      [
+        "Honorata Olczak"
+      ],
+      "",
+      "29"
+    ],
+    [
+      "2015",
+      "młodzieżowe mistrzostwa Polski, Ostróda",
+      "j",
+      "singiel",
+      3,
+      [
+        "Damian Kreft"
+      ],
+      "",
+      "29"
+    ],
+    [
+      "2015",
+      "młodzieżowe mistrzostwa Polski, Ostróda",
+      "j",
+      "mikst",
+      3,
+      [
+        "Damian Kreft"
+      ],
+      "",
+      "29"
+    ],
+    [
+      "2015",
+      "Ogólnopolska Olimpiada Młodzieży, Krosno",
+      "j",
+      "mikst",
+      3,
+      [
+        "Maja Miklaszewska"
+      ],
+      "",
+      "29"
+    ],
+    [
+      "2016",
+      "Ogólnopolska Olimpiada Młodzieży, Ostróda",
+      "j",
+      "debel",
+      2,
+      [
+        "Maja Miklaszewska"
+      ],
+      "",
+      "29"
+    ],
+    [
+      "2016",
+      "Ogólnopolska Olimpiada Młodzieży, Ostróda",
+      "j",
+      "mikst",
+      3,
+      [
+        "Maja Miklaszewska"
+      ],
+      "",
+      "29"
+    ],
+    [
+      "2016",
+      "Ogólnopolska Olimpiada Młodzieży, Ostróda",
+      "j",
+      "drużyna",
+      3,
+      [
+        "Maja Miklaszewska",
+        "Oliwia Weber",
+        "Nina Alot"
+      ],
+      "",
+      "29"
+    ],
+    [
+      "2016",
+      "Ogólnopolska Olimpiada Młodzieży, Ostróda",
+      "j",
+      "drużyna",
+      3,
+      [
+        "Bartosz Czerwiński",
+        "Adam Dudzicz"
+      ],
+      "",
+      "29"
+    ],
+    [
+      "2018",
+      "mistrzostwa Polski seniorek, Raszków",
+      "s",
+      "debel",
+      3,
+      [
+        "Maja Miklaszewska",
+        "Aleksandra Michalak"
+      ],
+      "",
+      "30"
+    ],
+    [
+      "2018",
+      "mistrzostwa Polski juniorów, Krosno",
+      "j",
+      "mikst",
+      1,
+      [
+        "Aleksandra Michalak"
+      ],
+      "",
+      "30"
+    ],
+    [
+      "2018",
+      "mistrzostwa Polski juniorów, Krosno",
+      "j",
+      "debel",
+      2,
+      [
+        "Maja Miklaszewska",
+        "Aleksandra Michalak"
+      ],
+      "",
+      "30"
+    ],
+    [
+      "2018",
+      "mistrzostwa Polski juniorów, Krosno",
+      "j",
+      "singiel",
+      3,
+      [
+        "Aleksandra Michalak"
+      ],
+      "",
+      "30"
+    ],
+    [
+      "2018",
+      "mistrzostwa Polski juniorów, Krosno",
+      "j",
+      "drużyna",
+      3,
+      [
+        "Maja Miklaszewska",
+        "Aleksandra Michalak"
+      ],
+      "",
+      "30"
+    ],
+    [
+      "2018",
+      "mistrzostwa Polski żaków, Kraśnik",
+      "j",
+      "singiel",
+      3,
+      [
+        "Rafał Formela"
+      ],
+      "",
+      "30"
+    ],
+    [
+      "2019",
+      "Drużynowy Puchar Polski kobiet",
+      "s",
+      "drużyna",
+      1,
+      [
+        "Agnieszka Kaczmarek",
+        "Aleksandra Michalak",
+        "Maja Miklaszewska"
+      ],
+      "",
+      "31"
+    ],
+    [
+      "2019",
+      "mistrzostwa Europy juniorów i kadetów, Ostrawa",
+      "m",
+      "debel",
+      3,
+      [
+        "Wiktoria Wróbel"
+      ],
+      "",
+      "32"
+    ],
+    [
+      "2019",
+      "mistrzostwa Polski juniorów, Mława",
+      "j",
+      "mikst",
+      1,
+      [
+        "Maja Miklaszewska"
+      ],
+      "",
+      "32"
+    ],
+    [
+      "2019",
+      "mistrzostwa Polski juniorów, Mława",
+      "j",
+      "mikst",
+      2,
+      [
+        "Aleksandra Michalak"
+      ],
+      "",
+      "32"
+    ],
+    [
+      "2019",
+      "mistrzostwa Polski juniorów, Mława",
+      "j",
+      "debel",
+      2,
+      [
+        "Maja Miklaszewska",
+        "Aleksandra Michalak"
+      ],
+      "",
+      "32"
+    ],
+    [
+      "2019",
+      "mistrzostwa Polski juniorów, Mława",
+      "j",
+      "drużyna",
+      2,
+      [
+        "Maja Miklaszewska",
+        "Aleksandra Michalak",
+        "Paulina Oleksik"
+      ],
+      "",
+      "32"
+    ],
+    [
+      "2019",
+      "mistrzostwa Polski juniorów, Mława",
+      "j",
+      "singiel",
+      3,
+      [
+        "Maja Miklaszewska"
+      ],
+      "",
+      "32"
+    ],
+    [
+      "2019",
+      "mistrzostwa Polski juniorów, Mława",
+      "j",
+      "singiel",
+      3,
+      [
+        "Aleksandra Michalak"
+      ],
+      "",
+      "32"
+    ],
+    [
+      "2019",
+      "mistrzostwa Polski kadetów, Bilcza",
+      "j",
+      "singiel",
+      1,
+      [
+        "Wiktoria Wróbel"
+      ],
+      "",
+      "32"
+    ],
+    [
+      "2019",
+      "mistrzostwa Polski kadetów, Bilcza",
+      "j",
+      "debel",
+      1,
+      [
+        "Wiktoria Wróbel"
+      ],
+      "",
+      "32"
+    ],
+    [
+      "2020",
+      "mistrzostwa Polski seniorek, Białystok",
+      "s",
+      "singiel",
+      3,
+      [
+        "Wiktoria Wróbel"
+      ],
+      "",
+      "33"
+    ],
+    [
+      "2020",
+      "mistrzostwa Polski kadetów, Kraśnik",
+      "j",
+      "singiel",
+      1,
+      [
+        "Wiktoria Wróbel"
+      ],
+      "",
+      "33"
+    ],
+    [
+      "2020",
+      "mistrzostwa Polski kadetów, Kraśnik",
+      "j",
+      "drużyna",
+      1,
+      [
+        "Wiktoria Wróbel",
+        "Zuzanna Czaja"
+      ],
+      "",
+      "33"
+    ],
+    [
+      "2020",
+      "mistrzostwa Polski kadetów, Kraśnik",
+      "j",
+      "debel",
+      2,
+      [
+        "Wiktoria Wróbel"
+      ],
+      "",
+      "33"
+    ],
+    [
+      "2020",
+      "mistrzostwa Polski kadetów, Kraśnik",
+      "j",
+      "mikst",
+      2,
+      [
+        "Wiktoria Wróbel"
+      ],
+      "",
+      "33"
+    ],
+    [
+      "2020",
+      "mistrzostwa Polski żaczek, Grodzisk Mazowiecki",
+      "j",
+      "debel",
+      3,
+      [
+        "Julia Czaja"
+      ],
+      "",
+      "33"
+    ],
+    [
+      "2021",
+      "mistrzostwa Europy juniorów i kadetów, Varaždin",
+      "m",
+      "mikst",
+      1,
+      [
+        "Wiktoria Wróbel"
+      ],
+      "z Miłoszem Redzimskim, w kategorii kadetów",
+      "34"
+    ],
+    [
+      "2021",
+      "mistrzostwa Europy juniorów i kadetów, Varaždin",
+      "m",
+      "drużyna",
+      3,
+      [
+        "Wiktoria Wróbel"
+      ],
+      "",
+      "34"
+    ],
+    [
+      "2021",
+      "mistrzostwa Polski seniorek, Arłamów",
+      "s",
+      "debel",
+      3,
+      [
+        "Wiktoria Wróbel"
+      ],
+      "",
+      "34"
+    ],
+    [
+      "2021",
+      "mistrzostwa Polski juniorów, Ustrzyki Dolne",
+      "j",
+      "singiel",
+      1,
+      [
+        "Wiktoria Wróbel"
+      ],
+      "",
+      "34"
+    ],
+    [
+      "2021",
+      "mistrzostwa Polski juniorów, Ustrzyki Dolne",
+      "j",
+      "debel",
+      2,
+      [
+        "Wiktoria Wróbel"
+      ],
+      "",
+      "34"
+    ],
+    [
+      "2021",
+      "mistrzostwa Polski juniorów, Ustrzyki Dolne",
+      "j",
+      "drużyna",
+      2,
+      [
+        "Wiktoria Wróbel",
+        "Adrianna Licbarska"
+      ],
+      "",
+      "34"
+    ],
+    [
+      "2021",
+      "mistrzostwa Polski kadetów, Rawa Mazowiecka",
+      "j",
+      "singiel",
+      3,
+      [
+        "Rafał Formela"
+      ],
+      "",
+      "34"
+    ],
+    [
+      "2021",
+      "mistrzostwa Polski kadetów, Rawa Mazowiecka",
+      "j",
+      "debel",
+      3,
+      [
+        "Rafał Formela"
+      ],
+      "",
+      "34"
+    ],
+    [
+      "2021",
+      "mistrzostwa Polski kadetów, Rawa Mazowiecka",
+      "j",
+      "drużyna",
+      3,
+      [
+        "Rafał Formela",
+        "Jan Sękowski"
+      ],
+      "",
+      "34"
+    ],
+    [
+      "2021",
+      "mistrzostwa Polski żaczek, Ostróda",
+      "j",
+      "debel",
+      2,
+      [
+        "Julia Czaja"
+      ],
+      "",
+      "34"
+    ],
+    [
+      "2022",
+      "mistrzostwa Europy juniorów i kadetów, Belgrad",
+      "m",
+      "drużyna",
+      1,
+      [
+        "Wiktoria Wróbel"
+      ],
+      "",
+      "35"
+    ],
+    [
+      "2022",
+      "mistrzostwa Europy juniorów i kadetów, Belgrad",
+      "m",
+      "mikst",
+      2,
+      [
+        "Wiktoria Wróbel"
+      ],
+      "",
+      "35"
+    ],
+    [
+      "2022",
+      "mistrzostwa Europy juniorów i kadetów, Belgrad",
+      "m",
+      "singiel",
+      3,
+      [
+        "Wiktoria Wróbel"
+      ],
+      "",
+      "35"
+    ],
+    [
+      "2022",
+      "mistrzostwa Europy juniorów i kadetów, Belgrad",
+      "m",
+      "debel",
+      3,
+      [
+        "Wiktoria Wróbel"
+      ],
+      "",
+      "35"
+    ],
+    [
+      "2022",
+      "mistrzostwa Polski juniorów, Gliwice",
+      "j",
+      "debel",
+      1,
+      [
+        "Wiktoria Wróbel"
+      ],
+      "z I. Sztwiertnią z Sochaczewa",
+      "35"
+    ],
+    [
+      "2022",
+      "mistrzostwa Polski juniorów, Gliwice",
+      "j",
+      "mikst",
+      1,
+      [
+        "Wiktoria Wróbel"
+      ],
+      "z Dawidem Michną z Torunia",
+      "35"
+    ],
+    [
+      "2022",
+      "mistrzostwa Polski juniorów, Gliwice",
+      "j",
+      "drużyna",
+      1,
+      [
+        "Wiktoria Wróbel",
+        "Adrianna Licbarska"
+      ],
+      "",
+      "35"
+    ],
+    [
+      "2022",
+      "mistrzostwa Polski juniorów, Gliwice",
+      "j",
+      "singiel",
+      2,
+      [
+        "Wiktoria Wróbel"
+      ],
+      "",
+      "35"
+    ],
+    [
+      "2022",
+      "mistrzostwa Polski kadetów, Białystok",
+      "j",
+      "singiel",
+      2,
+      [
+        "Rafał Formela"
+      ],
+      "",
+      "35"
+    ],
+    [
+      "2022",
+      "mistrzostwa Polski kadetów, Białystok",
+      "j",
+      "debel",
+      2,
+      [
+        "Rafał Formela"
+      ],
+      "",
+      "35"
+    ],
+    [
+      "2022",
+      "mistrzostwa Polski kadetów, Białystok",
+      "j",
+      "mikst",
+      2,
+      [
+        "Rafał Formela"
+      ],
+      "",
+      "35"
+    ],
+    [
+      "2022",
+      "mistrzostwa Polski młodziczek, Dębica",
+      "j",
+      "singiel",
+      3,
+      [
+        "Julia Czaja"
+      ],
+      "",
+      "35"
+    ],
+    [
+      "2023",
+      "mistrzostwa Europy juniorów i kadetów, Gliwice",
+      "m",
+      "drużyna",
+      3,
+      [
+        "Wiktoria Wróbel"
+      ],
+      "",
+      "36"
+    ],
+    [
+      "2023",
+      "mistrzostwa Polski seniorek, Płock",
+      "s",
+      "singiel",
+      2,
+      [
+        "Wiktoria Wróbel"
+      ],
+      "",
+      "36"
+    ],
+    [
+      "2023",
+      "mistrzostwa Polski seniorek, Płock",
+      "s",
+      "debel",
+      3,
+      [
+        "Wiktoria Wróbel"
+      ],
+      "z I. Sztwiertnią z Sochaczewa",
+      "36"
+    ],
+    [
+      "2023",
+      "mistrzostwa Polski juniorów, Zielona Góra",
+      "j",
+      "singiel",
+      1,
+      [
+        "Wiktoria Wróbel"
+      ],
+      "",
+      "36"
+    ],
+    [
+      "2023",
+      "mistrzostwa Polski juniorów, Zielona Góra",
+      "j",
+      "mikst",
+      1,
+      [
+        "Wiktoria Wróbel"
+      ],
+      "z Dawidem Michną z Torunia",
+      "36"
+    ],
+    [
+      "2023",
+      "mistrzostwa Polski juniorów, Zielona Góra",
+      "j",
+      "drużyna",
+      1,
+      [
+        "Wiktoria Wróbel",
+        "Adrianna Licbarska",
+        "Beata Traczyk-Kępa"
+      ],
+      "",
+      "36"
+    ],
+    [
+      "2023",
+      "mistrzostwa Polski juniorów, Zielona Góra",
+      "j",
+      "debel",
+      2,
+      [
+        "Wiktoria Wróbel"
+      ],
+      "z I. Sztwiertnią z Sochaczewa",
+      "36"
+    ],
+    [
+      "2023",
+      "mistrzostwa Polski juniorów, Zielona Góra",
+      "j",
+      "mikst",
+      3,
+      [
+        "Adrianna Licbarska"
+      ],
+      "z Marcelem Błaszczykiem z Kielc",
+      "36"
+    ],
+    [
+      "2023",
+      "mistrzostwa Polski juniorów, Zielona Góra",
+      "j",
+      "debel",
+      3,
+      [
+        "Adrianna Licbarska"
+      ],
+      "z Zuzanną Brzyską z Jarosławia",
+      "36"
+    ],
+    [
+      "2024",
+      "mistrzostwa świata juniorów, Helsingborg",
+      "m",
+      "drużyna",
+      2,
+      [
+        "Rafał Formela"
+      ],
+      "",
+      "38,39"
+    ],
+    [
+      "2024",
+      "mistrzostwa Polski seniorek",
+      "s",
+      "debel",
+      3,
+      [
+        "Wiktoria Wróbel"
+      ],
+      "",
+      "37"
+    ],
+    [
+      "2024",
+      "młodzieżowe mistrzostwa Polski",
+      "j",
+      "mikst",
+      3,
+      [
+        "Adrianna Licbarska"
+      ],
+      "",
+      "37"
+    ],
+    [
+      "2024",
+      "mistrzostwa Polski juniorów",
+      "j",
+      "singiel",
+      3,
+      [
+        "Rafał Formela"
+      ],
+      "",
+      "37"
+    ],
+    [
+      "2024",
+      "mistrzostwa Polski juniorów",
+      "j",
+      "debel",
+      3,
+      [
+        "Rafał Formela"
+      ],
+      "",
+      "37"
+    ],
+    [
+      "2024",
+      "mistrzostwa Polski juniorów",
+      "j",
+      "drużyna",
+      3,
+      [
+        "Rafał Formela",
+        "Mikołaj Łukaszewski",
+        "Jan Sękowski"
+      ],
+      "",
+      "37"
+    ],
+    [
+      "2025",
+      "mistrzostwa Europy juniorów, Ostrawa",
+      "m",
+      "debel",
+      3,
+      [
+        "Rafał Formela"
+      ],
+      "",
+      "38"
+    ],
+    [
+      "2025",
+      "mistrzostwa Polski juniorów",
+      "j",
+      "debel",
+      1,
+      [
+        "Sylwia Rajkowska"
+      ],
+      "",
+      "38"
+    ],
+    [
+      "2025",
+      "mistrzostwa Polski juniorów",
+      "j",
+      "singiel",
+      2,
+      [
+        "Rafał Formela"
+      ],
+      "",
+      "38"
+    ],
+    [
+      "2025",
+      "mistrzostwa Polski juniorów",
+      "j",
+      "debel",
+      2,
+      [
+        "Rafał Formela"
+      ],
+      "",
+      "38"
+    ],
+    [
+      "2025",
+      "Ogólnopolska Olimpiada Młodzieży",
+      "j",
+      "mikst",
+      3,
+      [
+        "Julia Czaja"
+      ],
+      "",
+      "38"
+    ]
+  ],
+  "medalLead": "Zebraliśmy miejsca na podium mistrzostw świata, Europy i Polski, igrzysk paralimpijskich oraz Pucharu Polski. Numer źródła stoi przy nazwie zawodów.",
+  "medalNotes": [
+    "Za lata 2002–2010 dysponujemy zestawieniem najważniejszych osiągnięć, które z mistrzostw krajowych podaje tylko złote medale. Medali z lat 2011 i 2012 nie udało się ustalić, a sprzed 2002 roku mamy tylko tytuł ze Strzelina. Ostatnie sprawozdanie w archiwum klubu dotyczy sezonu 2024/25.[10,22,29]",
+    "Dwa sprawozdania podają sprzeczne wyniki. Rafał Formela w deblu żaków w 2018 roku był drugi albo trzeci. Adrianna Licbarska w 2019 roku raz figuruje z medalami debla i miksta kadetów, a raz z miejscem 5–8 w deblu. Tych medali nie wpisaliśmy.[30,32]",
+    "Medale Natalii Partyki obejmują lata, w których według zestawienia reprezentowała MRKS. Późniejsze złoto i srebro z Pekinu przypisano Startowi Wejherowo.[22]"
+  ],
+  "calendar": [
+    [
+      "1953",
+      "Przy stoczni powstaje Koło Sportowe „Kolejarz-Ostrów”.[1]",
+      "kronika/1"
+    ],
+    [
+      "25 II 1957",
+      "21 członków koła przyjmuje statut Klubu Sportowego „Victoria”.[1]",
+      "kronika/1"
+    ],
+    [
+      "21 II 1965",
+      "Walne zebranie Victorii w „Akwenie” wybiera nazwę Motława.[1,73]",
+      "kronika/1"
+    ],
+    [
+      "1 V 1965",
+      "Nazwa Motława wchodzi w życie.[2]",
+      "kronika/1"
+    ],
+    [
+      "1965/66",
+      "Juniorzy Motławy przegrywają ze Startem Elbląg 1:5. To najwcześniejszy odnaleziony wynik drużyny.[3]",
+      "kronika/2"
+    ],
+    [
+      "20 X 1966",
+      "„Dziennik Bałtycki” wymienia Z. Grzegorzewską. To pierwsza zawodniczka Motławy znana nam z nazwiska.[52]",
+      "prasa/4"
+    ],
+    [
+      "X 1967",
+      "Motława wygrywa w Koszalinie z Budowlanymi 6:5.[4,54]",
+      "kronika/2"
+    ],
+    [
+      "1968/69",
+      "Mistrzostwo ligi międzywojewódzkiej i awans do II ligi.[1,3]",
+      "kronika/3"
+    ],
+    [
+      "4 VII 1969",
+      "Członkowie Motławy i Portowca powołują Morski Robotniczy Klub Sportowy „Gdańsk”.[1]",
+      "kronika/3"
+    ],
+    [
+      "XI 1969",
+      "Magdalena Skuratowicz-Kucharska i Ryszard Weisbrodt wygrywają turniej w Malborku.[47]",
+      "kronika/4"
+    ],
+    [
+      "I 1974",
+      "W Gdyni czworo juniorów MRKS gra w reprezentacji Polski przeciwko NRD.[6]",
+      "kronika/4"
+    ],
+    [
+      "V 1979",
+      "Marlena Kolbusz i Małgorzata Kattan zdobywają drużynowe mistrzostwo Polski juniorek młodszych.[10]",
+      "kronika/4"
+    ],
+    [
+      "1982",
+      "Zawodniczki wygrywają grupę północną II ligi. Jesienią grają już w I lidze.[11,12]",
+      "kronika/5"
+    ],
+    [
+      "1984",
+      "Hala przy Meissnera 1 na Zaspie zostaje przystosowana do gry z pomocą Gdańskiej Stoczni Remontowej.[14]",
+      "kronika/5"
+    ],
+    [
+      "1993/94",
+      "MRKS i okręgowy związek organizują jedenaście turniejów dla uczniów. W każdym gra średnio około 120 dzieci.[50]",
+      "kronika/6"
+    ],
+    [
+      "III 1995",
+      "Tenisistki pokonują rywalki z Chełmna 8:2. Po tym meczu i wygranej Konfeksu Legnica zostają w I lidze.[16]",
+      "kronika/6"
+    ],
+    [
+      "V 1998",
+      "Pierwszy mecz barażu z Naprzodem Rydułtowy zostaje przełożony na niedzielę, bo Piotr Chmielak i Karol Skolimowski zdają maturę.[17]",
+      "kronika/6"
+    ],
+    [
+      "2000",
+      "Natalia Partyka w wieku jedenastu lat gra na igrzyskach paralimpijskich w Sydney.[21]",
+      "kronika/7"
+    ],
+    [
+      "IX 2001",
+      "Mężczyźni debiutują w ekstraklasie. Przegrywają z Odrą 2:4.[23]",
+      "kronika/8"
+    ],
+    [
+      "2004",
+      "Natalia Partyka zdobywa złoto igrzysk paralimpijskich w Atenach i dwa tytuły mistrzyni Europy kadetek w Budapeszcie.[21,22]",
+      "kronika/7"
+    ],
+    [
+      "2004/05",
+      "Mężczyźni kończą sezon na szóstym miejscu w kraju. Kobiety przegrywają baraż i spadają z ekstraklasy.[26,27]",
+      "kronika/8"
+    ],
+    [
+      "2010",
+      "Tomasz Wiśniewski, Marcin Ściblak i Mateusz Dykowski zostają drużynowymi mistrzami Polski juniorów.[22]",
+      "kronika/9"
+    ],
+    [
+      "I 2013",
+      "Trzecie miejsce kobiet w Drużynowym Pucharze Polski.[28]",
+      "kronika/10"
+    ],
+    [
+      "2017/18",
+      "Drużyna kobiet awansuje do ekstraklasy.[29,30]",
+      "kronika/10"
+    ],
+    [
+      "III 2018",
+      "Maja Miklaszewska i Aleksandra Michalak zdobywają brąz w deblu na mistrzostwach Polski seniorek w Raszkowie.[30]",
+      "kronika/10"
+    ],
+    [
+      "21 V 2019",
+      "Kobiety wygrywają finał Pucharu Polski z KU AZS UE Wrocław 4:3.[31]",
+      "kronika/11"
+    ],
+    [
+      "2021",
+      "Wiktoria Wróbel i Miłosz Redzimski zwyciężają w mikście na mistrzostwach Europy kadetów w Varaždinie.[34]",
+      "kronika/12"
+    ],
+    [
+      "VII 2022",
+      "Wiktoria Wróbel zdobywa w Belgradzie cztery medale mistrzostw Europy juniorek.[35]",
+      "kronika/12"
+    ],
+    [
+      "III 2023",
+      "Wiktoria Wróbel zostaje w Płocku wicemistrzynią Polski seniorek w singlu.[36]",
+      "kronika/12"
+    ],
+    [
+      "IV 2023",
+      "Juniorki bronią w Zielonej Górze drużynowego mistrzostwa Polski.[36]",
+      "kronika/12"
+    ],
+    [
+      "XI 2024",
+      "Rafał Formela zdobywa z reprezentacją Polski srebro mistrzostw świata do lat 19 w Helsingborgu.[38,39]",
+      "kronika/13"
+    ],
+    [
+      "19 IX 2026",
+      "Pierwsza drużyna kobiet MRKS wygrywa z drugą 8:2 w meczu I ligi.[42]",
+      "kronika/14"
+    ],
+    [
+      "21 XI 2026",
+      "W turnieju OMIDA OPEN na Zaspie grają 53 osoby.[45]",
+      "kronika/15"
+    ]
+  ],
+  "questions": [
+    [
+      "Kiedy powstała sekcja?",
+      "Nie odnaleźliśmy uchwały o jej powołaniu ani wzmianki o pierwszym treningu. Najwcześniejszy ślad to wynik juniorów Motławy z sezonu 1965/66.[3]",
+      "poczatki"
+    ],
+    [
+      "Kto grał dla Motławy w sezonie 1965/66?",
+      "Kronika Startu Elbląg podaje wynik meczu juniorów i nazwiska elblążan. Składu gdańszczan ani daty spotkania w niej nie ma.[3]",
+      "kronika/2"
+    ],
+    [
+      "Jak naprawdę nazywał się Wan-Te?",
+      "Wietnamski inżynier na praktyce w Stoczni Gdańskiej zdobył w Koszalinie trzy punkty. Jego nazwisko znamy tylko z zapisu w gazecie.[4]",
+      "kronika/2"
+    ],
+    [
+      "Kim był Biuk?",
+      "Tak „Głos Słupski” zapisał nazwisko zawodnika Motławy, który zdobył w Koszalinie jeden punkt. Prawdopodobnie chodziło o Janusza Bilika.[4,47]",
+      "kronika/2"
+    ],
+    [
+      "Jak skończył się baraż z Rydułtowami?",
+      "Pierwszy mecz przesunięto z powodu matur, rewanż w Gdańsku wyznaczono na 30 maja 1998 roku. Wyników obu spotkań nie znaleźliśmy.[17]",
+      "kronika/6"
+    ],
+    [
+      "Jakie medale zdobyto w latach 2011 i 2012?",
+      "Archiwum na stronie klubu zaczyna się od sezonu 2013/14. Wcześniejsze zestawienie kończy się na 2010 roku.[22,29]",
+      "medale"
+    ],
+    [
+      "Jak wyglądały treningi przed 1984 rokiem?",
+      "Sekcja korzystała ze szkolnych sal. Nie mamy żadnego zdjęcia drużyny Motławy ani treningów MRKS z tamtych lat.[11,13]",
+      "kronika/5"
+    ]
+  ],
+  "people": [
+    [
+      "Alot Nina",
+      [
+        "kronika/10"
+      ]
+    ],
+    [
+      "Arasimowicz Stanisław",
+      [
+        "kronika/1"
+      ]
+    ],
+    [
+      "Białk Karolina",
+      [
+        "kronika/14"
+      ]
+    ],
+    [
+      "Bilik Janusz",
+      [
+        "kronika/2",
+        "prasa/6"
+      ]
+    ],
+    [
+      "Błaszczyk Marcel",
+      [
+        "kronika/13"
+      ]
+    ],
+    [
+      "Bykowski",
+      [
+        "kronika/2"
+      ]
+    ],
+    [
+      "Chełstowski Stanisław",
+      [
+        "kronika/3"
+      ]
+    ],
+    [
+      "Chmielak Piotr",
+      [
+        "kronika/6"
+      ]
+    ],
+    [
+      "Czaja Julia",
+      [
+        "kronika/13",
+        "kronika/14"
+      ]
+    ],
+    [
+      "Czaja Zuzanna",
+      [
+        "kronika/12"
+      ]
+    ],
+    [
+      "Czarnowski Antoni",
+      [
+        "kronika/1"
+      ]
+    ],
+    [
+      "Czerwiński Bartosz",
+      [
+        "kronika/10"
+      ]
+    ],
+    [
+      "Dąbrowski Henryk",
+      [
+        "kronika/1"
+      ]
+    ],
+    [
+      "Dobrowolski Włodzimierz",
+      [
+        "ludzie/3"
+      ]
+    ],
+    [
+      "Dudzicz Adam",
+      [
+        "kronika/10"
+      ]
+    ],
+    [
+      "Dykowski Mateusz",
+      [
+        "kronika/9"
+      ]
+    ],
+    [
+      "Dzierzbicka Daria",
+      [
+        "kronika/6"
+      ]
+    ],
+    [
+      "Florek L.",
+      [
+        "prasa/4"
+      ]
+    ],
+    [
+      "Formela Rafał",
+      [
+        "kronika/13",
+        "kronika/15"
+      ]
+    ],
+    [
+      "Gajewski Filip",
+      [
+        "kronika/9"
+      ]
+    ],
+    [
+      "Gaworska Zuzanna",
+      [
+        "kronika/11",
+        "ludzie/5"
+      ]
+    ],
+    [
+      "Gąsiorowski Jacek",
+      [
+        "kronika/6"
+      ]
+    ],
+    [
+      "Giersz Adam",
+      [
+        "kronika/2",
+        "kronika/3",
+        "ludzie/1"
+      ]
+    ],
+    [
+      "Grubba Andrzej",
+      [
+        "kronika/4",
+        "ludzie/1",
+        "ludzie/2"
+      ]
+    ],
+    [
+      "Grzegorzewska Z.",
+      [
+        "prasa/4",
+        "poczatki"
+      ]
+    ],
+    [
+      "Homa Zygmunt",
+      [
+        "prasa/1"
+      ]
+    ],
+    [
+      "Jakubowicz Andrzej",
+      [
+        "ludzie/1"
+      ]
+    ],
+    [
+      "Jarosz Tomasz",
+      [
+        "kronika/6"
+      ]
+    ],
+    [
+      "Kaczmarek Agnieszka",
+      [
+        "kronika/10",
+        "kronika/11",
+        "kronika/14",
+        "kronika/15",
+        "ludzie/5"
+      ]
+    ],
+    [
+      "Kaczyński J.",
+      [
+        "prasa/6"
+      ]
+    ],
+    [
+      "Kattan Małgorzata",
+      [
+        "kronika/4",
+        "kronika/5"
+      ]
+    ],
+    [
+      "Kędzior Daria",
+      []
+    ],
+    [
+      "Klimkowski Tadeusz",
+      [
+        "kronika/4",
+        "ludzie/2"
+      ]
+    ],
+    [
+      "Kolbusz Małgorzata",
+      [
+        "kronika/4",
+        "kronika/5"
+      ]
+    ],
+    [
+      "Kolbusz Marlena",
+      [
+        "kronika/4",
+        "kronika/5"
+      ]
+    ],
+    [
+      "Kołaciński Piotr",
+      [
+        "kronika/8"
+      ]
+    ],
+    [
+      "Kołodziejczyk Wojciech",
+      [
+        "kronika/8"
+      ]
+    ],
+    [
+      "Krajewska Marta",
+      [
+        "kronika/10",
+        "kronika/15"
+      ]
+    ],
+    [
+      "Kreft Damian",
+      [
+        "kronika/9",
+        "kronika/10"
+      ]
+    ],
+    [
+      "Kreft Krystian",
+      [
+        "kronika/15"
+      ]
+    ],
+    [
+      "Krzewski Grzegorz",
+      [
+        "kronika/15"
+      ]
+    ],
+    [
+      "Kucharska Małgorzata",
+      [
+        "kronika/5"
+      ]
+    ],
+    [
+      "Kucharski Leszek",
+      [
+        "kronika/4",
+        "ludzie/1"
+      ]
+    ],
+    [
+      "Kucharski Zbigniew",
+      [
+        "kronika/4"
+      ]
+    ],
+    [
+      "Kusińska Klaudia",
+      [
+        "kronika/9"
+      ]
+    ],
+    [
+      "Kwidziński Bogdan",
+      [
+        "kronika/15"
+      ]
+    ],
+    [
+      "Landowski",
+      [
+        "kronika/2"
+      ]
+    ],
+    [
+      "Licbarska Adrianna",
+      [
+        "kronika/12",
+        "kronika/15"
+      ]
+    ],
+    [
+      "Lindner Małgorzata",
+      [
+        "kronika/6"
+      ]
+    ],
+    [
+      "Liszewski Zbigniew",
+      [
+        "ludzie/1"
+      ]
+    ],
+    [
+      "Łukaszewski Mikołaj",
+      [
+        "kronika/13"
+      ]
+    ],
+    [
+      "Mekelburg J.",
+      [
+        "prasa/6"
+      ]
+    ],
+    [
+      "Michalak Aleksandra",
+      [
+        "kronika/10",
+        "kronika/11",
+        "kronika/12",
+        "ludzie/5"
+      ]
+    ],
+    [
+      "Michna Paweł",
+      [
+        "kronika/8"
+      ]
+    ],
+    [
+      "Mielewczyk Aleksander",
+      [
+        "kronika/6",
+        "kronika/7",
+        "kronika/15",
+        "ludzie/6"
+      ]
+    ],
+    [
+      "Mielewczyk Jacek",
+      [
+        "kronika/4",
+        "kronika/5",
+        "ludzie/2"
+      ]
+    ],
+    [
+      "Miklaszewska Maja",
+      [
+        "kronika/10",
+        "kronika/11",
+        "kronika/12",
+        "ludzie/5"
+      ]
+    ],
+    [
+      "Mioduszewska Grażyna",
+      [
+        "kronika/4"
+      ]
+    ],
+    [
+      "Mucha Zofia",
+      [
+        "prasa/6"
+      ]
+    ],
+    [
+      "Niedziałkowski",
+      [
+        "prasa/6"
+      ]
+    ],
+    [
+      "Olczak Honorata",
+      [
+        "kronika/10"
+      ]
+    ],
+    [
+      "Oleksik Paulina",
+      []
+    ],
+    [
+      "Partyka Natalia",
+      [
+        "kronika/7",
+        "kronika/8",
+        "kronika/9",
+        "ludzie/3"
+      ]
+    ],
+    [
+      "Partyka Sandra",
+      [
+        "kronika/7"
+      ]
+    ],
+    [
+      "Perko Jerzy",
+      [
+        "kronika/1"
+      ]
+    ],
+    [
+      "Rajkowska Sylwia",
+      [
+        "kronika/13",
+        "kronika/14"
+      ]
+    ],
+    [
+      "Redzimski Miłosz",
+      [
+        "kronika/12",
+        "kronika/13"
+      ]
+    ],
+    [
+      "Rybak Adrian",
+      [
+        "kronika/6"
+      ]
+    ],
+    [
+      "Sawicki Albin",
+      [
+        "prasa/1"
+      ]
+    ],
+    [
+      "Sękowski Jan",
+      [
+        "kronika/13"
+      ]
+    ],
+    [
+      "Skolimowski Karol",
+      [
+        "kronika/6",
+        "kronika/8",
+        "kronika/15",
+        "ludzie/4"
+      ]
+    ],
+    [
+      "Skuratowicz-Kucharska Magdalena",
+      [
+        "kronika/4"
+      ]
+    ],
+    [
+      "Skwierczyński Z.",
+      [
+        "prasa/4"
+      ]
+    ],
+    [
+      "Smykowska Anna",
+      [
+        "kronika/6"
+      ]
+    ],
+    [
+      "Szymański Filip",
+      [
+        "kronika/8"
+      ]
+    ],
+    [
+      "Ściblak Marcin",
+      [
+        "kronika/9"
+      ]
+    ],
+    [
+      "Tabędzki Paweł",
+      [
+        "kronika/7"
+      ]
+    ],
+    [
+      "Traczyk-Kępa Beata",
+      [
+        "kronika/12"
+      ]
+    ],
+    [
+      "Wan-Te",
+      [
+        "kronika/2",
+        "prasa/5"
+      ]
+    ],
+    [
+      "Wańkowicz Jakub",
+      [
+        "kronika/6"
+      ]
+    ],
+    [
+      "Weber Oliwia",
+      [
+        "kronika/10"
+      ]
+    ],
+    [
+      "Weisbrodt Ryszard",
+      [
+        "kronika/2",
+        "kronika/4",
+        "kronika/15",
+        "ludzie/6",
+        "prasa/5",
+        "prasa/6"
+      ]
+    ],
+    [
+      "Węgrzyn Anna",
+      [
+        "kronika/11"
+      ]
+    ],
+    [
+      "Węgrzyn Katarzyna",
+      [
+        "kronika/11"
+      ]
+    ],
+    [
+      "Widman",
+      [
+        "kronika/2"
+      ]
+    ],
+    [
+      "Wiśniewski Tomasz",
+      [
+        "kronika/9"
+      ]
+    ],
+    [
+      "Woś Alan",
+      [
+        "kronika/7",
+        "kronika/8",
+        "kronika/9"
+      ]
+    ],
+    [
+      "Wróbel Wiktoria",
+      [
+        "kronika/12",
+        "kronika/14",
+        "kronika/15"
+      ]
+    ],
+    [
+      "Zalewski Mateusz",
+      [
+        "kronika/13"
+      ]
+    ],
+    [
+      "Zamiela Teresa",
+      [
+        "kronika/4"
+      ]
+    ],
+    [
+      "Zawadzki Feliks",
+      [
+        "kronika/3"
+      ]
+    ],
+    [
+      "Zieliński Henryk",
+      [
+        "prasa/1"
+      ]
+    ],
+    [
+      "Zygmanowski Bronisław",
+      [
+        "kronika/6",
+        "kronika/7",
+        "kronika/8",
+        "kronika/15",
+        "ludzie/4"
+      ]
+    ]
+  ]
 };

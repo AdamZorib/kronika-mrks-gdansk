@@ -1,7 +1,7 @@
-@font-face{font-family:Barlow;src:url(fonts/BarlowCondensed-ExtraBold.ttf);font-weight:800;font-display:swap}
-@font-face{font-family:Barlow;src:url(fonts/BarlowCondensed-Bold.ttf);font-weight:700;font-display:swap}
-@font-face{font-family:Plex;src:url(fonts/IBMPlexMono-Medium.ttf);font-weight:500;font-display:swap}
-@font-face{font-family:'Source Serif 4';src:url(fonts/SourceSerif4.ttf);font-weight:200 900;font-display:swap}
+@font-face{font-family:Barlow;src:url(fonts/BarlowCondensed-ExtraBold.woff2) format('woff2');font-weight:800;font-display:swap}
+@font-face{font-family:Barlow;src:url(fonts/BarlowCondensed-Bold.woff2) format('woff2');font-weight:700;font-display:swap}
+@font-face{font-family:Plex;src:url(fonts/IBMPlexMono-Medium.woff2) format('woff2');font-weight:500;font-display:swap}
+@font-face{font-family:'Source Serif 4';src:url(fonts/SourceSerif4.woff2) format('woff2');font-weight:200 900;font-display:swap}
 :root{--ink:#092e3d;--paper:#f8f3e7;--red:#d63e27;--brick:#a9331e;--sea:#0d6264;--gold:#edb954;--line:#b4bbaf;--muted:#405d61;--mono:Plex,monospace;--title:Barlow,'Arial Narrow',sans-serif;--font:'Source Serif 4',Georgia,serif;--wrap:1280px;--gutter:6.25vw}
 *{box-sizing:border-box}
 body,h1,h2,h3,p,figure,button{margin:0}
@@ -312,3 +312,53 @@ dialog::backdrop{background:#031a24ca}
 .steps [aria-pressed=true]{background:var(--gold);color:var(--ink);border-color:var(--gold)}
 @media(max-width:455px){.rally{min-height:105px}.steps{gap:3px}}
 @media print{.board{display:none}}
+.lists{padding-bottom:42px}
+.lists .shelf{padding-bottom:18px}
+.lists .list{border-top:1px solid var(--line)}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.filters button{border:1px solid var(--ink);padding:0 16px;min-height:44px;font:700 19px/1 var(--title)}
+.filters button:not([aria-pressed=true]):hover{background:#efe8d6}
+.filters [aria-pressed=true]{background:var(--ink);color:var(--paper)}
+.medals,.people{border-top:2px solid var(--ink);margin-top:14px}
+.year{display:grid;grid-template-columns:130px 1fr;padding:26px 0 24px;border-bottom:1px solid var(--line)}
+.year>h2{font-size:clamp(34px,3.4vw,46px)}
+.year h3{font-size:25px;letter-spacing:-.01em;margin:26px 0 8px}
+.year h3:first-child{margin-top:5px}
+.year ul,.calendar{list-style:none;margin:0;padding:0}
+.medals li{display:grid;grid-template-columns:104px 1fr;gap:12px;align-items:baseline;padding:5px 0}
+.medal{font:500 13px/1 var(--mono);padding:6px 8px;text-align:center;border:1px solid transparent}
+.m1{background:var(--gold)}
+.m2{background:#cbd3d1}
+.m3{background:#e3b796}
+.medals i{font-style:normal;color:var(--muted);display:inline-block;min-width:82px}
+.medals li a,.more,.calendar p a{text-decoration:underline;text-decoration-color:#9aa79f;text-underline-offset:3px}
+.medals li a:hover,.more:hover{color:var(--brick);text-decoration-color:currentColor}
+.medals small{display:block;font-size:16px;color:var(--muted);margin-left:82px}
+.gap{margin:64px 0 0}
+.gap~.note{margin:20px 0}
+.mentions{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.mentions a{font:500 13px/1.2 var(--mono);padding:8px 9px;border:1px solid #aeb8af;background:#fffcf6}
+.mentions a:hover{background:var(--ink);color:white}
+.mentions .won{background:#f6dfae;border-color:#d9b566}
+.medals+.mentions{margin-top:36px}
+.medals+.mentions .meta{margin-right:10px}
+.people li{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:12px;align-items:center;padding:7px 0}
+.people strong{font:700 23px/1.15 var(--title)}
+.calendar{border-top:2px solid var(--ink)}
+.calendar li{display:grid;grid-template-columns:130px 1fr auto;gap:18px;padding:18px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.calendar b{font:700 25px/1.1 var(--title);color:var(--brick)}
+.calendar>li>a{font:700 19px/1.1 var(--title);white-space:nowrap}
+.calendar>li>a:hover{color:var(--brick)}
+.more{font:700 21px/1.2 var(--title)}
+.prose .more{letter-spacing:0}
+@media(max-width:740px){
+ .year{grid-template-columns:1fr;padding:22px 0 18px;gap:8px}
+ .year h3{font-size:22px}
+ .medals li{grid-template-columns:92px 1fr;font-size:17px}
+ .medals i{display:block;font-size:15px}
+ .medals small{margin-left:0;font-size:15px}
+ .people li{grid-template-columns:1fr;gap:7px;padding:10px 0}
+ .calendar li{grid-template-columns:1fr;gap:5px;font-size:17px}
+ .calendar>li>a{padding:6px 0}
+ .filters button{font-size:18px;padding:0 13px}
+}
