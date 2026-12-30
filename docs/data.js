@@ -124,13 +124,14 @@ window.MRKS = {
       ]
     },
     {
-      "date": "2022–2025",
+      "date": "2022–2026",
       "title": "Srebro w Helsingborgu",
       "body": [
         "Z Białegostoku w 2022 roku Rafał Formela wrócił z trzema srebrnymi medalami mistrzostw Polski kadetów. Zagrał w finałach singla, debla i miksta. Dwa lata później na mistrzostwach Polski juniorów zdobył trzy brązowe medale. W turnieju drużynowym towarzyszyli mu Mikołaj Łukaszewski i Jan Sękowski.[35,37]",
         "W listopadzie 2024 roku w szwedzkim Helsingborgu Formela znalazł się w czwórce polskich juniorów obok Miłosza Redzimskiego, Mateusza Zalewskiego i Marcela Błaszczyka. Polacy po zwycięstwach nad Tunezją i Koreą Południową wygrali półfinał z Japonią 3:2. W finale ulegli Chinom. Zostali drużynowymi wicemistrzami świata do lat 19.[38,39]",
         "W sezonie 2024/25 klub odnotował też brąz Formeli w deblu mistrzostw Europy juniorów w Ostrawie. Na mistrzostwach Polski juniorów w 2025 roku zdobył srebrne medale w singlu i deblu.[38]",
-        "Wśród juniorek mistrzynią Polski w deblu została Sylwia Rajkowska. Julia Czaja, trzy lata wcześniej brązowa medalistka mistrzostw Polski młodziczek w singlu, zdobyła brąz w mikście na Ogólnopolskiej Olimpiadzie Młodzieży.[35,38]"
+        "Wśród juniorek mistrzynią Polski w deblu została Sylwia Rajkowska. Julia Czaja, trzy lata wcześniej brązowa medalistka mistrzostw Polski młodziczek w singlu, zdobyła brąz w mikście na Ogólnopolskiej Olimpiadzie Młodzieży.[35,38]",
+        "17 grudnia 2025 roku klub ogłosił Formelę swoim Sportowcem Roku. Trzy miesiące później Formela zagrał w Szczecinie na mistrzostwach Polski seniorów. W mikście z Natalią Bogdanowicz dotarł do finału, w którym lepsi byli Marcel Błaszczyk i Paulina Krzysiek. Klub napisał o pierwszym w swojej historii medalu mistrzostw Polski seniorów. Zawodniczki MRKS zdobywały medale seniorek już wcześniej, ostatnio Wiktoria Wróbel w 2024 roku.[37,78,79,81]"
       ]
     },
     {
@@ -140,7 +141,8 @@ window.MRKS = {
         "W sezonie 2020/21 MRKS wygrał grupę północną I ligi kobiet. Klub zrezygnował jednak z baraży o ekstraklasę. W sprawozdaniu wyjaśnił, że Wiktoria Wróbel planowała występy w innej drużynie w najwyższej klasie rozgrywkowej.[40]",
         "Przez dwa następne sezony gdańszczanki zajmowały czwarte miejsce. Od sezonu 2023/24 trzykrotnie kończyły rozgrywki na trzeciej pozycji. W sezonie 2025/26 w osiemnastu meczach odniosły dwanaście zwycięstw, dwukrotnie zremisowały i poniosły cztery porażki.[29,41]",
         "Mężczyźni w sezonie 2023/24 zajęli czwarte miejsce w II lidze. Rok później klub odnotował spadek do III ligi.[29]",
-        "19 września 2026 roku przy dwóch stołach stanęły naprzeciwko siebie pierwsza i druga drużyna kobiet MRKS. W pierwszej kolejce I ligi Julia Czaja pokonała Agnieszkę Kaczmarek 3:1. Drugi punkt dla rezerw zdobyła Karolina Białk, wygrywając z Sylwią Rajkowską piątego seta 13:11. Pierwszy zespół wygrał cały mecz 8:2.[42]"
+        "19 września 2026 roku przy dwóch stołach stanęły naprzeciwko siebie pierwsza i druga drużyna kobiet MRKS. W pierwszej kolejce I ligi Julia Czaja pokonała Agnieszkę Kaczmarek 3:1. Drugi punkt dla rezerw zdobyła Karolina Białk, wygrywając z Sylwią Rajkowską piątego seta 13:11. Pierwszy zespół wygrał cały mecz 8:2.[42]",
+        "Druga drużyna weszła do I ligi po awansie w poprzednim sezonie. Kapitanką została Julia Witkowska, a do składu dołączyła na stałe Martyna Stosio z GKTS Gdańsk. Dzień po derbach pierwszy zespół wygrał w Olsztynie z rezerwami AZS UWM 7:3. Drugi przegrał z AZS AWFiS Gdańsk 2:8.[80]"
       ]
     },
     {
@@ -449,7 +451,8 @@ window.MRKS = {
           "https://pbc.gda.pl/Content/15864/panorama-49.pdf#page=8"
         ]
       ],
-      "chapter": 5
+      "chapter": 5,
+      "free": 5
     },
     {
       "pic": "klim.jpg",
@@ -483,7 +486,8 @@ window.MRKS = {
           "https://sbc.org.pl/Content/106372/PDF/Nasze_Sprawy_1999_07_8.pdf#page=38"
         ]
       ],
-      "chapter": 9
+      "chapter": 9,
+      "free": 7
     },
     {
       "pic": "trenerzy.jpg",
@@ -850,6 +854,22 @@ window.MRKS = {
     [
       "PZTS, Ekstraklasa kobiet, tabela końcowa sezonu 2018/19.",
       "https://www.pzts.pl/rozgrywki-ligowe/liga/?id=32"
+    ],
+    [
+      "MRKS Gdańsk, srebro Rafała Formeli na mistrzostwach Polski seniorów, 23 III 2026.",
+      "https://www.mrks.pl/2026/03/23/rafal-formela-zdobyl-pierwszy-w-historii-naszego-klubu-medal-mistrzostw-polski-seniorow/"
+    ],
+    [
+      "ETTU, mistrzostwa Polski w Szczecinie, wyniki finałów, 23 III 2026.",
+      "https://www.ettu.org/?p=48446"
+    ],
+    [
+      "MRKS Gdańsk, inauguracja I ligi kobiet z dwiema drużynami klubu, 24 IX 2026.",
+      "https://www.mrks.pl/2026/09/24/inauguracja-sezonu-ligowego-historyczny-start-naszych-dwoch-druzyn-i-ligowych/"
+    ],
+    [
+      "MRKS Gdańsk, Sportowe Podsumowanie Roku 2025, 23 XII 2025.",
+      "https://www.mrks.pl/2025/12/23/jeden-srebrny-i-trzy-brazowe-medale-naszych-kajakarzy-w-poznaniu-2/"
     ]
   ],
   "extra39": [
@@ -3194,11 +3214,23 @@ window.MRKS = {
       ],
       "",
       "38"
+    ],
+    [
+      "2026",
+      "mistrzostwa Polski seniorów, Szczecin",
+      "s",
+      "mikst",
+      2,
+      [
+        "Rafał Formela"
+      ],
+      "z Natalią Bogdanowicz",
+      "78"
     ]
   ],
   "medalLead": "Zebraliśmy miejsca na podium mistrzostw świata, Europy i Polski, igrzysk paralimpijskich oraz Pucharu Polski. Numer źródła stoi przy nazwie zawodów.",
   "medalNotes": [
-    "Za lata 2002–2010 dysponujemy zestawieniem najważniejszych osiągnięć, które z mistrzostw krajowych podaje tylko złote medale. Medali z lat 2011 i 2012 nie udało się ustalić, a sprzed 2002 roku mamy tylko tytuł ze Strzelina. Ostatnie sprawozdanie w archiwum klubu dotyczy sezonu 2024/25.[10,22,29]",
+    "Za lata 2002–2010 dysponujemy zestawieniem najważniejszych osiągnięć, które z mistrzostw krajowych podaje tylko złote medale. Medali z lat 2011 i 2012 nie udało się ustalić, a sprzed 2002 roku mamy tylko tytuł ze Strzelina. Ostatnie sprawozdanie w archiwum klubu dotyczy sezonu 2024/25. Srebro Rafała Formeli z 2026 roku znamy z wiadomości na stronie klubu.[10,22,29,78]",
     "Dwa sprawozdania podają sprzeczne wyniki. Rafał Formela w deblu żaków w 2018 roku był drugi albo trzeci. Adrianna Licbarska w 2019 roku raz figuruje z medalami debla i miksta kadetów, a raz z miejscem 5–8 w deblu. Tych medali nie wpisaliśmy.[30,32]",
     "Medale Natalii Partyki obejmują lata, w których według zestawienia reprezentowała MRKS. Późniejsze złoto i srebro z Pekinu przypisano Startowi Wejherowo.[22]"
   ],
@@ -3356,6 +3388,11 @@ window.MRKS = {
     [
       "XI 2024",
       "Rafał Formela zdobywa z reprezentacją Polski srebro mistrzostw świata do lat 19 w Helsingborgu.[38,39]",
+      "kronika/13"
+    ],
+    [
+      "III 2026",
+      "Rafał Formela i Natalia Bogdanowicz zdobywają w Szczecinie srebro mistrzostw Polski seniorów w mikście.[78,79]",
       "kronika/13"
     ],
     [
@@ -3680,7 +3717,8 @@ window.MRKS = {
       "Kucharski Leszek",
       [
         "kronika/4",
-        "ludzie/1"
+        "ludzie/1",
+        "zdjecia/5"
       ]
     ],
     [
@@ -3813,7 +3851,10 @@ window.MRKS = {
         "kronika/7",
         "kronika/8",
         "kronika/9",
-        "ludzie/3"
+        "ludzie/3",
+        "zdjecia/7",
+        "zdjecia/8",
+        "zdjecia/9"
       ]
     ],
     [
@@ -3977,6 +4018,7 @@ window.MRKS = {
       "Wróbel Wiktoria",
       [
         "kronika/12",
+        "kronika/13",
         "kronika/14",
         "kronika/15"
       ]
@@ -4014,6 +4056,241 @@ window.MRKS = {
         "kronika/15",
         "ludzie/4"
       ]
+    ],
+    [
+      "Bogdanowicz Natalia",
+      [
+        "kronika/13"
+      ]
+    ],
+    [
+      "Krzysiek Paulina",
+      [
+        "kronika/13"
+      ]
+    ],
+    [
+      "Witkowska Julia",
+      [
+        "kronika/14"
+      ]
+    ],
+    [
+      "Stosio Martyna",
+      [
+        "kronika/14"
+      ]
     ]
+  ],
+  "gallery": [
+    {
+      "file": "ostrow-2019.jpg",
+      "stamp": "5 VII 2019",
+      "title": "Wyspa Ostrów",
+      "alt": "Widok z lotu ptaka na wyspę Ostrów, stocznie i ujście Martwej Wisły. W tle zatoka.",
+      "caption": "Wyspa Ostrów i stocznie nad Martwą Wisłą. Motława miała siedzibę przy ulicy Na Ostrowiu 1.[2]",
+      "author": "Andrzej Otrębski",
+      "license": [
+        "CC BY-SA 4.0",
+        "https://creativecommons.org/licenses/by-sa/4.0"
+      ],
+      "page": "https://commons.wikimedia.org/wiki/File:Gdansk_Ostrow_aerial_3.jpg",
+      "at": [
+        1,
+        1
+      ],
+      "edit": ""
+    },
+    {
+      "file": "doki-2006.jpg",
+      "stamp": "III 2006",
+      "title": "Doki stoczni remontowej",
+      "alt": "Statki w pływających dokach pod żółtymi żurawiami. Na burcie doku napis DOK-2.",
+      "caption": "Pływające doki Gdańskiej Stoczni Remontowej. Koło „Kolejarz-Ostrów” powstało przy tej stoczni w 1953 roku.[1]",
+      "author": "Brosen",
+      "license": [
+        "CC BY 2.5",
+        "https://creativecommons.org/licenses/by/2.5"
+      ],
+      "page": "https://commons.wikimedia.org/wiki/File:Brosen_remontowa_floating_docks.jpg",
+      "at": [
+        1,
+        0
+      ],
+      "edit": ""
+    },
+    {
+      "file": "waly-1990.jpg",
+      "stamp": "1990",
+      "title": "Wały Piastowskie, 1990",
+      "alt": "Czarno-białe zdjęcie. Dwie osoby schodzą po stopniach pod szyldem „Solidarności”, trzecia idzie chodnikiem.",
+      "caption": "Wały Piastowskie 24 w 1990 roku. Dwadzieścia pięć lat wcześniej w klubie „Akwen” pod tym adresem Victoria przyjęła nazwę Motława.[73]",
+      "author": "FORTEPAN / Erdei Katalin",
+      "license": [
+        "CC BY-SA 3.0",
+        "https://creativecommons.org/licenses/by-sa/3.0"
+      ],
+      "page": "https://commons.wikimedia.org/wiki/File:Ulica_Wa%C5%82y_Piastowskie_24.,_a_Szolidarit%C3%A1s_szakszervezet_irod%C3%A1ja._Fortepan_76157.jpg",
+      "at": [
+        1,
+        3
+      ],
+      "edit": ""
+    },
+    {
+      "file": "waly-2014.jpg",
+      "stamp": "14 VI 2014",
+      "title": "Wały Piastowskie, 2014",
+      "alt": "Narożny gmach z rzędami okien i ciemnymi filarami na parterze.",
+      "caption": "Ten sam budynek w czerwcu 2014 roku.",
+      "author": "Artur Andrzej",
+      "license": [
+        "CC BY-SA 3.0",
+        "https://creativecommons.org/licenses/by-sa/3.0"
+      ],
+      "page": "https://commons.wikimedia.org/wiki/File:Gda%C5%84sk_ulica_Wa%C5%82y_Piastowskie_24.JPG",
+      "at": [
+        1,
+        0
+      ],
+      "edit": ""
+    },
+    {
+      "file": "kucharski-2016.jpg",
+      "top": true,
+      "stamp": "21 VII 2016",
+      "title": "Leszek Kucharski",
+      "alt": "Leszek Kucharski w błękitnej koszulce polo uśmiecha się do obiektywu.",
+      "caption": "Leszek Kucharski w lipcu 2016 roku, 43 lata po odejściu z MRKS.[48]",
+      "author": "Ja Fryta",
+      "license": [
+        "CC BY-SA 2.0",
+        "https://creativecommons.org/licenses/by-sa/2.0"
+      ],
+      "page": "https://commons.wikimedia.org/wiki/File:Leszek_Kucharski.JPG",
+      "at": [
+        4,
+        1
+      ],
+      "edit": "przycięte"
+    },
+    {
+      "file": "zaspa-2011.jpg",
+      "stamp": "20 IV 2011",
+      "title": "Zaspa",
+      "alt": "Rząd wysokich bloków Zaspy ponad czerwonymi dachami Wrzeszcza. Na horyzoncie zatoka.",
+      "caption": "Bloki Zaspy widziane od strony Wrzeszcza. Sekcja ma halę w tej dzielnicy od 1984 roku.[14]",
+      "author": "Artur Andrzej",
+      "license": [
+        "CC0",
+        "https://creativecommons.org/publicdomain/zero/1.0/"
+      ],
+      "page": "https://commons.wikimedia.org/wiki/File:Gda%C5%84sk_Zaspa_-_panorama.JPG",
+      "at": [
+        5,
+        4
+      ],
+      "edit": "przycięte"
+    },
+    {
+      "file": "partyka-2005.jpg",
+      "stamp": "18 IX 2005",
+      "title": "Natalia Partyka w Jesolo",
+      "alt": "Natalia Partyka w niebieskiej koszulce odbija piłkę forhendem. Za nią trybuna z widzami.",
+      "caption": "Mistrzostwa Europy osób z niepełnosprawnościami w Jesolo we Włoszech. Rok wcześniej Natalia Partyka zdobyła złoto w Atenach.[21]",
+      "author": "Gaël Marziou",
+      "license": [
+        "CC BY 2.0",
+        "https://creativecommons.org/licenses/by/2.0"
+      ],
+      "page": "https://commons.wikimedia.org/wiki/File:Natalia_Partyka_(Poland)_(47181213).jpg",
+      "at": [
+        7,
+        4
+      ],
+      "edit": ""
+    },
+    {
+      "file": "partyka-2006.jpg",
+      "stamp": "1 X 2006",
+      "title": "Mistrzostwa świata 2006",
+      "alt": "Natalia Partyka pochylona nad stołem, widziana z boku.",
+      "caption": "Natalia Partyka na mistrzostwach świata osób z niepełnosprawnościami.",
+      "author": "Gaël Marziou",
+      "license": [
+        "CC BY 2.0",
+        "https://creativecommons.org/licenses/by/2.0"
+      ],
+      "page": "https://commons.wikimedia.org/wiki/File:Natalia_Partyka_WPTTC2006_2.jpeg",
+      "at": [
+        7,
+        0
+      ],
+      "edit": ""
+    },
+    {
+      "file": "partyka-2016.jpg",
+      "top": true,
+      "stamp": "13 IX 2016",
+      "title": "Natalia Partyka w Rio",
+      "alt": "Natalia Partyka w białej bluzie reprezentacji Polski ze złotym medalem na szyi.",
+      "caption": "Natalia Partyka na podium igrzysk paralimpijskich. W Rio zdobyła złoto w singlu w klasie 10.[21]",
+      "author": "Agência Brasil Fotografias",
+      "license": [
+        "CC BY 2.0",
+        "https://creativecommons.org/licenses/by/2.0"
+      ],
+      "page": "https://commons.wikimedia.org/wiki/File:Natalia_Partyka_Rio_2016.jpg",
+      "at": [
+        7,
+        0
+      ],
+      "edit": ""
+    },
+    {
+      "file": "szczecin-podium.jpg",
+      "stamp": "III 2026",
+      "title": "Podium miksta w Szczecinie",
+      "alt": "Medaliści miksta z nagrodami. Na drugim stopniu Rafał Formela i Natalia Bogdanowicz.",
+      "caption": "Dekoracja mistrzostw Polski. Rafał Formela i Natalia Bogdanowicz stoją na drugim stopniu podium.[78]",
+      "author": "Autor zdjęcia niepodany.",
+      "license": null,
+      "page": "https://www.mrks.pl/2026/03/23/rafal-formela-zdobyl-pierwszy-w-historii-naszego-klubu-medal-mistrzostw-polski-seniorow/",
+      "at": [
+        13,
+        5
+      ],
+      "edit": ""
+    },
+    {
+      "file": "szczecin-mikst.jpg",
+      "stamp": "III 2026",
+      "title": "Formela i Bogdanowicz przy stole",
+      "alt": "Natalia Bogdanowicz odbija piłkę bekhendem, za nią stoi Rafał Formela.",
+      "caption": "Mikst na mistrzostwach Polski w Szczecinie.[78]",
+      "author": "Autor zdjęcia niepodany.",
+      "license": null,
+      "page": "https://www.mrks.pl/2026/03/23/rafal-formela-zdobyl-pierwszy-w-historii-naszego-klubu-medal-mistrzostw-polski-seniorow/",
+      "at": [
+        13,
+        0
+      ],
+      "edit": ""
+    },
+    {
+      "file": "liga-2026.jpg",
+      "stamp": "IX 2026",
+      "title": "Zawodniczki MRKS przed sezonem",
+      "alt": "Osiem zawodniczek w czarnych bluzach stoi za stołem w hali MRKS.",
+      "caption": "Zdjęcie z relacji po pierwszej kolejce I ligi. Klub nie podpisał osób.[80]",
+      "author": "Autor zdjęcia niepodany.",
+      "license": null,
+      "page": "https://www.mrks.pl/2026/09/24/inauguracja-sezonu-ligowego-historyczny-start-naszych-dwoch-druzyn-i-ligowych/",
+      "at": [
+        14,
+        5
+      ],
+      "edit": ""
+    }
   ]
 };

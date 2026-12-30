@@ -4,6 +4,9 @@ const local = window.LOCAL_MEDIA;
 const open = new Set(window.PUBLIC_PRESS || []);
 const shown = pic => local || open.has(pic);
 const file = pic => (local ? 'zbiory/' : 'wycinki/') + pic;
+// Zdjęcia na wolnych licencjach leżą w zdjecia/, klubowe tylko w podglądzie.
+const views = D.gallery.map((v,i)=>({...v,n:i+1,src:(v.license?'zdjecia/':'zbiory/')+v.file})).filter(v=>v.license||local);
+const view = n => views.find(v=>v.n===n);
 const $ = s => document.querySelector(s);
 const main = $('#tresc');
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
@@ -16,6 +19,9 @@ const cite = s => esc(s).replace(/(^|\s)([aiouwzAIOUWZ]) /g,'$1$2\u00a0').replac
   `<a href="#zrodla/${n}" title="${esc(D.sources[n][0])}" aria-label="Źródło ${n}">${n}</a>`).join(', ')+'</sup>');
 const num = (collection, n) => collection[n-1];
 const para = s => `<p>${cite(s)}</p>`;
+const plate = (src,alt,credit) => `<button class="plate" type="button" data-credit="${esc(credit)}" aria-label="Powiększ. ${esc(alt)}"><img src="${esc(src)}" alt="${esc(alt)}" loading="lazy"><span aria-hidden="true">⤢</span></button>`;
+const credit = v => v.license?`Fot. ${esc(v.author)}, <a href="${esc(v.license[1])}" target="_blank" rel="noopener noreferrer">${esc(v.license[0])}</a>${v.edit?', '+v.edit:''}. <a href="${esc(v.page)}" target="_blank" rel="noopener noreferrer">Oryginał w Wikimedia Commons</a>`:`${esc(v.author)} <a href="${esc(v.page)}" target="_blank" rel="noopener noreferrer">Relacja klubu</a>`;
+const figure = v => `<figure class="view${v.top?' top':''}">${plate(v.src,v.alt,v.author)}<figcaption>${cite(v.caption)}<span class="by">${credit(v)}</span></figcaption></figure>`;
 const section = (small, big, intro='') => `<div class="pagehead"><span class="meta flag">${small}</span><h1>${esc(big)}</h1>${intro?para(intro):''}</div>`;
 function pager(key,n,coll,label) {
   const title = i => num(coll,i).title || num(coll,i).head;
@@ -45,18 +51,23 @@ function home(){
  <section class="wrap picks"><div class="shelf"><h2>Z archiwum</h2><a href="#prasa">Wszystkie wycinki ${arrow}</a></div>
  <div class="cards">
   ${feature('poczatki','Początki sekcji','Co wiadomo o pierwszej drużynie Motławy?','1965/66','akwen.png','Wycinek z zapowiedzią walnego zebrania Victorii')}
-  ${feature('ludzie/3','Ludzie sekcji','Natalia Partyka przy stole w Grudziądzu','1999','nat99.png',D.photos[2].alt)}
+  ${feature('kronika/7','Ludzie sekcji','Natalia Partyka zaczęła trenować jako siedmiolatka','1999','nat99.png',D.photos[2].alt,D.photos[2].free)}
   ${feature('kronika/11','Finał Pucharu Polski','Przy stanie 3:3 do stołu podeszła Maja Miklaszewska','4:3','puch.jpg',D.photos[4].alt)}
  </div></section>
+ <section class="wrap places"><div class="shelf"><h2>Miejsca i ludzie</h2><a href="#zdjecia">Wszystkie zdjęcia ${arrow}</a></div>
+ <div class="cards">${[1,3,5].map(n=>viewCard(view(n))).join('')}</div></section>
  <section class="wrap lists"><div class="shelf"><h2>Sprawdź wynik lub nazwisko</h2></div>
  <div class="list">
-  ${[['medale',D.medals.length,'1979–2025','Medale i tytuły'],['kalendarium',D.calendar.length,'1953–2026','Kalendarium'],['osoby',D.people.length,'od A do Z','Indeks osób'],['pytania',D.questions.length,'Pomóż w kwerendzie','Czego jeszcze nie wiemy']]
+  ${[['medale',D.medals.length,'1979–2026','Medale i tytuły'],['kalendarium',D.calendar.length,'1953–2026','Kalendarium'],['osoby',D.people.length,'od A do Z','Indeks osób'],['pytania',D.questions.length,'Pomóż w kwerendzie','Czego jeszcze nie wiemy']]
    .map(([k,n,t,h])=>`<a href="#${k}"><b>${n}</b><span>${t}</span><h2>${h}</h2>${arrow}</a>`).join('')}
  </div></section>
  <aside class="call"><div class="wrap"><div><div class="meta">Kwerenda prasowa &nbsp; / &nbsp; 1953–1965</div><h2>137 numerów gazet i biuletynów</h2></div><a class="btn" href="#roczniki">Zobacz wykaz numerów ${arrow}</a></div></aside>`;
 }
-function feature(path,cat,title,date,pic,alt){
- return `<a href="#${path}" class="feature">${tile(pic,alt,date)}<span class="meta">${cat}</span><h3>${title} ${arrow}</h3></a>`;
+const key=path=>path.split('/')[0];
+const viewCard=v=>`<a href="#zdjecia/${v.n}" class="feature"><div class="tile${v.top?' top':''}"><img loading="lazy" src="${esc(v.src)}" alt="${esc(v.alt)}"></div><span class="meta">${esc(v.stamp)}</span><h3>${esc(v.title)} ${arrow}</h3></a>`;
+function feature(path,cat,title,date,pic,alt,free){
+ const v=!shown(pic)&&free&&view(free);
+ return `<a href="#${path}" class="feature">${v?`<div class="tile${v.top?' top':''}"><img loading="lazy" src="${esc(v.src)}" alt="${esc(v.alt)}"></div>`:tile(pic,alt,date)}<span class="meta">${v&&key(path)==='ludzie'?'Fotografia / '+v.stamp:cat}</span><h3>${title} ${arrow}</h3></a>`;
 }
 function tile(pic,alt,date){
  return shown(pic) ? `<div class="tile"><img loading="lazy" src="${esc(file(pic))}" alt="${esc(alt)}"></div>`:
@@ -76,13 +87,16 @@ function chapter(n){
  const paths={1:['poczatki','Kiedy powstała sekcja?'],2:['prasa/5','Koszalin, potem Gdańsk'],3:['prasa/6','Weisbrodt w wynikach'],6:['pytania','Czego jeszcze nie wiemy'],9:['medale','Medale i tytuły'],12:['medale','Medale i tytuły'],13:['medale','Medale i tytuły']};
  return `<article class="reader"><div class="crumb">${part('kronika',n,D.chapters.length,'Kronika')}</div>
  ${section(c.date,c.title)}
- <div class="prose initial">${c.body.map(para).join('')}</div>
+ <div class="prose initial">${c.body.map((t,i)=>para(t)+views.filter(v=>v.at[0]===n&&v.at[1]===i+1).map(figure).join('')).join('')}</div>
+ ${clubLinks(n)}
  ${n===9?table(D.rank,'Młodzieżowa klasyfikacja klubów PZTS w Polsce','[22]'):''}
  ${n===11?scoreboard()+table(D.final,'Finał Pucharu Polski kobiet • maj 2019','[31]'):''}
  ${n===14?table(D.league,'MRKS Gdańsk • I liga kobiet, grupa północna','[29,40,41]'):''}
  ${paths[n]?`<a class="related" href="#${paths[n][0]}"><span class="meta">Zobacz też</span>${paths[n][1]} ${arrow}</a>`:''}
  ${related}${pager('kronika',n,D.chapters,'Rozdziały')}</article>`;
 }
+// W wydaniu publicznym zamiast klubowych fotografii podajemy odnośnik do relacji.
+const clubLinks=n=>local?'':[...new Set(D.gallery.filter(v=>!v.license&&v.at[0]===n).map(v=>v.page))].map(u=>`<p class="club">${link(u,'Obejrzyj zdjęcia w relacji klubu','more')}</p>`).join('');
 function origins(){
  return `<article class="reader"><div class="crumb"><a href="#kronika">← Kronika</a></div>
  ${section('Początki • stan badań','Kiedy powstała sekcja?',D.originLead)}
@@ -94,14 +108,14 @@ function origins(){
 }
 function imageButton(pic,alt,credit){
  if(!shown(pic)) return '';
- return `<button class="plate" type="button" data-credit="${esc(credit)}" aria-label="Powiększ. ${esc(alt)}"><img src="${esc(file(pic))}" alt="${esc(alt)}" loading="lazy"><span aria-hidden="true">⤢</span></button>`;
+ return plate(file(pic),alt,credit);
 }
 const names=['Adam Giersz i Leszek Kucharski','Tadeusz Klimkowski','Natalia Partyka','Karol Skolimowski i Bronisław Zygmanowski','Zdobywczynie Pucharu Polski','Ryszard Weisbrodt'];
 const initials=['AG / LK','TK','NP','KS / BZ','4:3','RW'];
 function people(){
- return `<section class="wrap content">${section('Album • 06 opowieści','Ludzie sekcji','Adam Giersz z Klubowym Pucharem Europy, Natalia Partyka w Grudziądzu, drużyna MRKS po finale z 2019 roku. Do każdego z sześciu zdjęć podajemy opis i źródło.')}
- <div class="cards album">${D.photos.map((ph,i)=>feature('ludzie/'+(i+1),ph.stamp,names[i],initials[i],ph.pic,ph.alt)).join('')}</div>
- <div class="cta"><a class="btn" href="#osoby">Otwórz indeks osób ${arrow}</a><a class="dl" href="#kronika/15">Od zawodnika do trenera</a></div></section>`;
+ return `<section class="wrap content">${section('Album • 06 opowieści','Ludzie sekcji','Adam Giersz z Klubowym Pucharem Europy, Natalia Partyka w Grudziądzu, drużyna MRKS po finale z 2019 roku. Do każdej z sześciu opowieści podajemy źródło.')}
+ <div class="cards album">${D.photos.map((ph,i)=>feature('ludzie/'+(i+1),ph.stamp,names[i],initials[i],ph.pic,ph.alt,ph.free)).join('')}</div>
+ <div class="cta"><a class="btn" href="#osoby">Otwórz indeks osób ${arrow}</a><a class="dl" href="#zdjecia">Zobacz album</a><a class="dl" href="#kronika/15">Od zawodnika do trenera</a></div></section>`;
 }
 function person(n){
  const p=num(D.photos,n);
@@ -109,10 +123,19 @@ function person(n){
  ${section(p.stamp,names[n-1])}
  <figure class="photo">${imageButton(p.pic,p.alt,p.credit)}
  <figcaption>${local?'':'<div class="meta">Na fotografii</div>'}${esc(p.caption)} <span class="by">${esc(p.credit)}</span></figcaption></figure>
- <div class="prose">${para(p.story)}</div>
+ <div class="prose">${para(p.story)}${p.free?figure(view(p.free)):''}</div>
  <div class="refs"><span class="meta">Źródła fotografii</span>${p.refs.map(([l,u])=>link(u,l)).join('')}</div>
  <a class="related" href="#kronika/${p.chapter-2}"><span class="meta">Kronika</span>${D.chapters[p.chapter-3].title} ${arrow}</a>
  ${pager('ludzie',n,D.photos,'Portrety')}</article>`;
+}
+function gallery(n){
+ const club=[...new Map(D.gallery.filter(v=>!v.license).map(v=>[v.page,v])).values()];
+ return `<section class="wrap content">${section('Album • '+views.length+' zdjęć','Miejsca i ludzie','Wyspa Ostrów, budynek z klubem „Akwen”, Zaspa oraz dwoje wychowanków sekcji. Autorzy udostępnili te fotografie na wolnych licencjach.')}
+ <div class="views">${views.map(v=>`<article id="f${v.n}" tabindex="-1" class="${v.n===n?'selected':''}"><span class="meta">${esc(v.stamp)}</span><h2>${esc(v.title)}</h2>${figure(v)}<a class="more" href="#kronika/${v.at[0]}">Przeczytaj rozdział ${v.at[0]} ${arrow}</a></article>`).join('')}</div>
+ <h2 class="gap">Zdjęcia na stronie klubu</h2><p class="note">Relacje MRKS z 2026 roku mają własne fotografie.</p>
+ <div class="refs">${club.map(v=>link(v.page,D.sources.find(s=>s&&s[1]===v.page)[0])).join('')}</div>
+ <p class="note">Wszystkie zdjęcia z Wikimedia Commons zmniejszyliśmy. Przy dwóch zaznaczyliśmy, że są przycięte.</p>
+ <div class="cta"><a class="btn" href="#ludzie">Zobacz ludzi sekcji ${arrow}</a><a class="dl" href="#pytania">Masz własne zdjęcia?</a></div></section>`;
 }
 function press(){
  return `<section class="wrap content">${section('24 wycinki • 1955–1969','Wycinki prasowe','Który Kolejarz grał w klasie B? Gdzie Motława wygrała z Budowlanymi? Sprawdziliśmy to w terminarzach, tabelach i krótkich relacjach z meczów.')}
@@ -127,7 +150,7 @@ function paper(n){
  <a class="related" href="#roczniki">Sprawdź roczniki 1953–1965 ${arrow}</a>${pager('prasa',n,D.papers,'Wycinki')}</article>`;
 }
 function sources(n){
- return `<section class="wrap content sources">${section('Bibliografia • 77 pozycji','Źródła','Artykuły, kroniki, protokoły i inwentarze archiwalne. Numeracja odpowiada przypisom w portalu. Linki do materiałów zewnętrznych otwierają się w nowej karcie.')}
+ return `<section class="wrap content sources">${section('Bibliografia • '+(D.sources.length-1)+' pozycji','Źródła','Artykuły, kroniki, protokoły i inwentarze archiwalne. Numeracja odpowiada przypisom w portalu. Linki do materiałów zewnętrznych otwierają się w nowej karcie.')}
  <a class="related" href="#roczniki">Prasa z lat 1953–1965 • wykaz 137 numerów ${arrow}</a>
  <div class="sourceList">${D.sources.slice(1).map(([label,url],i)=>`<div tabindex="-1" id="s${i+1}" class="${i+1===n?'selected':''}"><b>${pad(i+1)}</b><div>${link(url,label)}${i===38?link(D.extra39[1],D.extra39[0]):''}</div></div>`).join('')}</div></section>`;
 }
@@ -167,7 +190,7 @@ function medals(n){
   <div class="medals">${medalList(rows,n)}</div>
   <div class="mentions"><span class="meta">Występuje też w tekstach</span>${mentions(D.people[n-1][1])||'brak'}</div></section>`;
  }
- return `<section class="wrap content sources">${section('1979–2025','Medale i tytuły',D.medalLead)}
+ return `<section class="wrap content sources">${section('1979–2026','Medale i tytuły',D.medalLead)}
  <div class="filters" role="group" aria-label="Rodzaj zawodów">${levels.map(([k,t])=>`<button type="button" data-level="${k}" aria-pressed="${!k}">${t}</button>`).join('')}</div>
  <p class="meta" id="count" role="status">Miejsca na podium • ${D.medals.length}</p>
  <div class="medals">${medalList(D.medals)}</div>
@@ -180,8 +203,8 @@ main.addEventListener('click',e=>{
  main.querySelector('.medals').innerHTML=medalList(rows);
  $('#count').textContent='Miejsca na podium • '+rows.length;
 });
-const kinds={kronika:'Rozdział',ludzie:'Zdjęcie',prasa:'Wycinki',poczatki:'Początki'};
-const titleOf=path=>{const [k,n]=path.split('/');return k==='kronika'?D.chapters[n-1].title:k==='ludzie'?names[n-1]:k==='prasa'?D.papers[n-1].title:'Kiedy powstała sekcja?';};
+const kinds={kronika:'Rozdział',ludzie:'Portret',zdjecia:'Fotografia',prasa:'Wycinki',poczatki:'Początki'};
+const titleOf=path=>{const [k,n]=path.split('/');return k==='kronika'?D.chapters[n-1].title:k==='ludzie'?names[n-1]:k==='zdjecia'?D.gallery[n-1].title:k==='prasa'?D.papers[n-1].title:'Kiedy powstała sekcja?';};
 const mentions=paths=>paths.map(p=>{const [k,n]=p.split('/');return `<a href="#${p}" title="${esc(titleOf(p))}">${kinds[k]}${n?' '+n:''}</a>`;}).join('');
 function calendar(){
  return `<section class="wrap content sources"><a class="back" href="#kronika">← Kronika</a>${section('1953–2026','Kalendarium')}
@@ -205,7 +228,7 @@ function questions(){
 const routes = {
  medale:[medals,medals,D.people.length],kalendarium:[calendar],osoby:[persons],pytania:[questions],
  start:[home],kronika:[chapters,chapter,D.chapters.length],ludzie:[people,person,D.photos.length],
- prasa:[press,paper,D.papers.length],zrodla:[sources,sources,D.sources.length-1],
+ zdjecia:[gallery,gallery,views.length],prasa:[press,paper,D.papers.length],zrodla:[sources,sources,D.sources.length-1],
  roczniki:[issues],poczatki:[origins]
 };
 const menu=$('.menu'), nav=$('#nav');
@@ -228,8 +251,8 @@ function route(){
   if(a.hash==='#'+active) a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');
  });
  window.scrollTo(0,history.state?.y||0);
- const ref=k==='zrodla'&&n?$('#s'+n):null;
- if(ref) {ref.focus({preventScroll:true});ref.scrollIntoView({block:'center'});}
+ const ref=n?k==='zrodla'?$('#s'+n):k==='zdjecia'?$('#f'+n):null:null;
+ if(ref) {ref.focus({preventScroll:true});ref.scrollIntoView({block:k==='zdjecia'?'start':'center'});}
  else main.focus({preventScroll:true});
 }
 menu.addEventListener('click',()=>menu.setAttribute('aria-expanded',String(nav.classList.toggle('open'))));
@@ -273,6 +296,7 @@ function entry(path,tag,title,items){
 entry('poczatki','Początki','Kiedy powstała sekcja?',[D.originLead,...D.origins.flat(),...D.notes]);
 D.chapters.forEach((c,i)=>entry('kronika/'+(i+1),'Kronika • '+c.date,c.title,[...c.body,...(i===10?D.final.map(r=>r.join(' ')):[])]));
 D.photos.forEach((p,i)=>entry('ludzie/'+(i+1),'Ludzie • '+p.stamp,names[i],[p.story,p.caption,p.credit,p.head]));
+views.forEach(v=>entry('zdjecia/'+v.n,'Fotografia • '+v.stamp,v.title,[v.caption,v.alt,v.author]));
 D.papers.forEach((p,i)=>entry('prasa/'+(i+1),'Prasa • '+p.date,p.title,[p.lead,...p.parts.flatMap(([t,b,pics])=>[t,b,...pics.flatMap(([,a,n])=>[a,D.pressCap[n]])]),...(p.foot||[])]));
 D.people.forEach(([n],i)=>{const own=medalsOf(i+1);if(own.length)entry('medale/'+(i+1),'Medale • '+own.length,fullName(n),own.map(m=>`${m[0]}, ${m[1]}, ${m[3]}, ${place(m)}`));});
 entry('kalendarium','Kronika','Kalendarium',D.calendar.map(([a,b])=>a+' '+b));
@@ -286,7 +310,7 @@ function find(){
  let found=words.length?hits():[];
  // Bez trafień szukamy jeszcze raz po temacie słowa, np. Zaspa → Zaspie.
  if(words.length&&!found.length){words=words.map(w=>w.length>4?w.replace(/[aeiouy]+$/,''):w);found=hits();}
- const result=words.length?found:[index[0],index[11],index[18],index[26]];
+ const result=words.length?found:['poczatki','kronika/11','ludzie/3','zdjecia/1','prasa/5'].map(p=>index.find(r=>r.path===p));
  $('#status').textContent=words.length?'Liczba wyników • '+result.length:'Polecamy na początek';
  matches.innerHTML=result.map(r=>{
   const line=r.lines.find(l=>words.length&&words.every(w=>norm(l).includes(w)))||r.lines.find(l=>words.length&&words.some(w=>norm(l).includes(w)));

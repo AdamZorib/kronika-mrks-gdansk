@@ -320,6 +320,22 @@ dialog::backdrop{background:#031a24ca}
 .filters button:not([aria-pressed=true]):hover{background:#efe8d6}
 .filters [aria-pressed=true]{background:var(--ink);color:var(--paper)}
 .medals,.people{border-top:2px solid var(--ink);margin-top:14px}
+.places{padding-bottom:78px}
+.places h3{font-size:clamp(24px,2.3vw,36px)}
+.tile.top img{object-position:50% 12%}
+.views .top .plate img{object-position:50% 20%}
+.brand{white-space:nowrap;flex-shrink:0}
+.view figcaption a{text-decoration:underline;text-decoration-color:#9aa79f;text-underline-offset:3px}
+.view figcaption a:hover{color:var(--brick)}
+.view figcaption sup a{padding:4px 2px}
+.prose .view{margin:34px 0 38px}
+.views{display:grid;grid-template-columns:repeat(3,1fr);gap:60px clamp(24px,3vw,40px);align-items:start}
+.views article{scroll-margin-top:20px}
+.views h2{font-size:clamp(28px,2.7vw,38px);margin:6px 0 16px}
+.views .plate img{aspect-ratio:1.5;object-fit:cover}
+.views figure{margin-bottom:16px}
+.views .selected h2{color:var(--brick)}
+.club{margin:-8px 0 30px}
 .year{display:grid;grid-template-columns:130px 1fr;padding:26px 0 24px;border-bottom:1px solid var(--line)}
 .year>h2{font-size:clamp(34px,3.4vw,46px)}
 .year h3{font-size:25px;letter-spacing:-.01em;margin:26px 0 8px}
@@ -361,4 +377,18 @@ dialog::backdrop{background:#031a24ca}
  .calendar li{grid-template-columns:1fr;gap:5px;font-size:17px}
  .calendar>li>a{padding:6px 0}
  .filters button{font-size:18px;padding:0 13px}
+ .views{grid-template-columns:1fr;gap:46px}
+ .places{padding-bottom:18px}
 }
+@media(max-width:1100px){
+ .views{grid-template-columns:repeat(2,1fr)}
+ .views article:last-child:nth-child(odd){grid-column:span 2}
+}
+@media(min-width:741px) and (max-width:1100px){
+ .head{gap:20px}
+ #nav{gap:clamp(15px,2.3vw,30px)}
+ #nav a{font-size:20px}
+ .find{padding-left:20px}
+ .places .cards{grid-template-columns:repeat(3,1fr)}
+}
+@media(max-width:740px){.views{grid-template-columns:1fr}.views article:last-child:nth-child(odd){grid-column:auto}}
