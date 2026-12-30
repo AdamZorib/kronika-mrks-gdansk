@@ -4,8 +4,9 @@ const local = window.LOCAL_MEDIA;
 const open = new Set(window.PUBLIC_PRESS || []);
 const shown = pic => local || open.has(pic);
 const file = pic => (local ? 'zbiory/' : 'wycinki/') + pic;
-// Zdjęcia na wolnych licencjach leżą w zdjecia/, klubowe tylko w podglądzie.
-const views = D.gallery.map((v,i)=>({...v,n:i+1,src:(v.license?'zdjecia/':'zbiory/')+v.file})).filter(v=>v.license||local);
+// W zdjecia/ leżą pliki na wolnych licencjach i klubowe dopuszczone do publikacji (club). Reszta jest tylko w podglądzie.
+const published = v => v.license||v.club;
+const views = D.gallery.map((v,i)=>({...v,n:i+1,src:(published(v)?'zdjecia/':'zbiory/')+v.file})).filter(v=>published(v)||local);
 const view = n => views.find(v=>v.n===n);
 const $ = s => document.querySelector(s);
 const main = $('#tresc');
@@ -96,7 +97,7 @@ function chapter(n){
  ${related}${pager('kronika',n,D.chapters,'Rozdziały')}</article>`;
 }
 // W wydaniu publicznym zamiast klubowych fotografii podajemy odnośnik do relacji.
-const clubLinks=n=>local?'':[...new Set(D.gallery.filter(v=>!v.license&&v.at[0]===n).map(v=>v.page))].map(u=>`<p class="club">${link(u,'Obejrzyj zdjęcia w relacji klubu','more')}</p>`).join('');
+const clubLinks=n=>local?'':[...new Set(D.gallery.filter(v=>!published(v)&&v.at[0]===n).map(v=>v.page))].map(u=>`<p class="club">${link(u,'Obejrzyj zdjęcia w relacji klubu','more')}</p>`).join('');
 function origins(){
  return `<article class="reader"><div class="crumb"><a href="#kronika">← Kronika</a></div>
  ${section('Początki • stan badań','Kiedy powstała sekcja?',D.originLead)}
@@ -130,9 +131,9 @@ function person(n){
 }
 function gallery(n){
  const club=[...new Map(D.gallery.filter(v=>!v.license).map(v=>[v.page,v])).values()];
- return `<section class="wrap content">${section('Album • '+views.length+' zdjęć','Miejsca i ludzie','Wyspa Ostrów, budynek z klubem „Akwen”, Zaspa oraz dwoje wychowanków sekcji. Autorzy udostępnili te fotografie na wolnych licencjach.')}
+ return `<section class="wrap content">${section('Album • '+views.length+' zdjęć','Miejsca i ludzie','Wyspa Ostrów, budynek z klubem „Akwen”, Zaspa, Leszek Kucharski, Natalia Partyka i Rafał Formela. Przy każdym zdjęciu podajemy źródło i autora, jeśli jest znany.')}
  <div class="views">${views.map(v=>`<article id="f${v.n}" tabindex="-1" class="${v.n===n?'selected':''}"><span class="meta">${esc(v.stamp)}</span><h2>${esc(v.title)}</h2>${figure(v)}<a class="more" href="#kronika/${v.at[0]}">Przeczytaj rozdział ${v.at[0]} ${arrow}</a></article>`).join('')}</div>
- <h2 class="gap">Zdjęcia na stronie klubu</h2><p class="note">Relacje MRKS z 2026 roku mają własne fotografie.</p>
+ <h2 class="gap">Zdjęcia na stronie klubu</h2><p class="note">Więcej fotografii z 2026 roku znajdziesz w relacjach MRKS.</p>
  <div class="refs">${club.map(v=>link(v.page,D.sources.find(s=>s&&s[1]===v.page)[0])).join('')}</div>
  <p class="note">Wszystkie zdjęcia z Wikimedia Commons zmniejszyliśmy. Przy dwóch zaznaczyliśmy, że są przycięte.</p>
  <div class="cta"><a class="btn" href="#ludzie">Zobacz ludzi sekcji ${arrow}</a><a class="dl" href="#pytania">Masz własne zdjęcia?</a></div></section>`;

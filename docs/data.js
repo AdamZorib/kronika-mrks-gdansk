@@ -4249,6 +4249,7 @@ window.MRKS = {
     },
     {
       "file": "szczecin-podium.jpg",
+      "club": true,
       "stamp": "III 2026",
       "title": "Podium miksta w Szczecinie",
       "alt": "Medaliści miksta z nagrodami. Na drugim stopniu Rafał Formela i Natalia Bogdanowicz.",
@@ -4264,6 +4265,7 @@ window.MRKS = {
     },
     {
       "file": "szczecin-mikst.jpg",
+      "club": true,
       "stamp": "III 2026",
       "title": "Formela i Bogdanowicz przy stole",
       "alt": "Natalia Bogdanowicz odbija piłkę bekhendem, za nią stoi Rafał Formela.",
