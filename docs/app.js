@@ -1,6 +1,9 @@
 'use strict';
 const D = window.MRKS;
 const local = window.LOCAL_MEDIA;
+const open = new Set(window.PUBLIC_PRESS || []);
+const shown = pic => local || open.has(pic);
+const file = pic => (local ? 'zbiory/' : 'wycinki/') + pic;
 const $ = s => document.querySelector(s);
 const main = $('#tresc');
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
@@ -51,7 +54,7 @@ function feature(path,cat,title,date,pic,alt){
  return `<a href="#${path}" class="feature">${tile(pic,alt,date)}<span class="meta">${cat}</span><h3>${title} ${arrow}</h3></a>`;
 }
 function tile(pic,alt,date){
- return local ? `<div class="tile"><img loading="lazy" src="zbiory/${esc(pic)}" alt="${esc(alt)}"></div>`:
+ return shown(pic) ? `<div class="tile"><img loading="lazy" src="${esc(file(pic))}" alt="${esc(alt)}"></div>`:
   `<div class="tile print" aria-hidden="true"><span>${date}</span></div>`;
 }
 function chapters(){
@@ -84,8 +87,8 @@ function origins(){
  <a class="related" href="#roczniki">Wykaz przejrzanych numerów ${arrow}</a></article>`;
 }
 function imageButton(pic,alt,credit){
- if(!local) return '';
- return `<button class="plate" type="button" data-credit="${esc(credit)}" aria-label="Powiększ. ${esc(alt)}"><img src="zbiory/${esc(pic)}" alt="${esc(alt)}" loading="lazy"><span aria-hidden="true">⤢</span></button>`;
+ if(!shown(pic)) return '';
+ return `<button class="plate" type="button" data-credit="${esc(credit)}" aria-label="Powiększ. ${esc(alt)}"><img src="${esc(file(pic))}" alt="${esc(alt)}" loading="lazy"><span aria-hidden="true">⤢</span></button>`;
 }
 const names=['Adam Giersz i Leszek Kucharski','Tadeusz Klimkowski','Natalia Partyka','Karol Skolimowski i Bronisław Zygmanowski','Zdobywczynie Pucharu Polski','Ryszard Weisbrodt'];
 const initials=['AG / LK','TK','NP','KS / BZ','4:3','RW'];
