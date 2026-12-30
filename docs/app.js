@@ -121,7 +121,7 @@ function paper(n){
  <a class="related" href="#roczniki">Sprawdź roczniki 1953–1965 ${arrow}</a>${pager('prasa',n,D.papers,'Wycinki')}</article>`;
 }
 function sources(n){
- return `<section class="wrap content sources">${section('Bibliografia • 76 pozycji','Źródła','Artykuły, kroniki, protokoły i inwentarze archiwalne. Numeracja odpowiada przypisom w portalu. Linki do materiałów zewnętrznych otwierają się w nowej karcie.')}
+ return `<section class="wrap content sources">${section('Bibliografia • 77 pozycji','Źródła','Artykuły, kroniki, protokoły i inwentarze archiwalne. Numeracja odpowiada przypisom w portalu. Linki do materiałów zewnętrznych otwierają się w nowej karcie.')}
  <a class="related" href="#roczniki">Prasa z lat 1953–1965 • wykaz 137 numerów ${arrow}</a>
  <div class="sourceList">${D.sources.slice(1).map(([label,url],i)=>`<div tabindex="-1" id="s${i+1}" class="${i+1===n?'selected':''}"><b>${pad(i+1)}</b><div>${link(url,label)}${i===38?link(D.extra39[1],D.extra39[0]):''}</div></div>`).join('')}</div></section>`;
 }

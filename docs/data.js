@@ -95,13 +95,13 @@ window.MRKS = {
       ]
     },
     {
-      "date": "2013–2018",
+      "date": "2013–2019",
       "title": "Z Ostródy do Raszkowa",
       "body": [
         "W styczniu 2013 roku EUROSTYL MRKS Gdańsk przegrał półfinał Drużynowego Pucharu Polski kobiet z późniejszymi zdobywczyniami trofeum z Częstochowy 1:4. W meczu o trzecie miejsce gdańszczanki pokonały Brzostowiankę Brzostek 4:2.[28]",
         "Rok później na młodzieżowych mistrzostwach Polski w Ostródzie Agnieszka Kaczmarek zdobyła brąz w singlu i srebro w deblu. W 2015 roku z kolejnej edycji mistrzostw Marta Krajewska przywiozła dwa złote medale. W mikście na podium znalazło się troje zawodników MRKS. Krajewska zdobyła złoto, Honorata Olczak srebro, a Damian Kreft brąz.[29]",
         "W 2016 roku na Ogólnopolskiej Olimpiadzie Młodzieży w Ostródzie brązowe medale drużynowe zdobyły kadetki i kadeci MRKS. Wśród dziewcząt grały Maja Miklaszewska, Oliwia Weber i Nina Alot. W drużynie chłopców wystąpili Bartosz Czerwiński i Adam Dudzicz.[29]",
-        "Miklaszewska w 2017 roku dotarła do ćwierćfinału singla mistrzostw Polski seniorek. W marcu 2018 roku w Raszkowie razem z Aleksandrą Michalak stanęła na podium debla. Obie były jeszcze juniorkami, a zdobyły brąz mistrzostw Polski seniorek. W tym samym sezonie drużyna kobiet wywalczyła awans do ekstraklasy.[29,30]"
+        "Miklaszewska w 2017 roku dotarła do ćwierćfinału singla mistrzostw Polski seniorek. W marcu 2018 roku w Raszkowie razem z Aleksandrą Michalak stanęła na podium debla. Obie były jeszcze juniorkami, a zdobyły brąz mistrzostw Polski seniorek. W tym samym sezonie drużyna kobiet wywalczyła awans do ekstraklasy.[29,30] W sezonie 2018/19 gdańszczanki zajęły w niej dziewiąte miejsce wśród dziesięciu zespołów. Wygrały cztery z osiemnastu meczów.[77]"
       ]
     },
     {
@@ -846,6 +846,10 @@ window.MRKS = {
     [
       "AP w Gdańsku, 10/1280/0/16.18/4118. Imprezy sportowe i turystyczne, 1956–1965.",
       "https://www.szukajwarchiwach.gov.pl/seria?_Seria_cur=7&_Seria_delta=40&_Seria_id_serii=676435&_Seria_nameofjsp=jednostki&_Seria_resetCur=false&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal"
+    ],
+    [
+      "PZTS, Ekstraklasa kobiet, tabela końcowa sezonu 2018/19.",
+      "https://www.pzts.pl/rozgrywki-ligowe/liga/?id=32"
     ]
   ],
   "extra39": [
