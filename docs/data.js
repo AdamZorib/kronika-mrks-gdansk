@@ -43,25 +43,34 @@ window.MRKS = {
       ]
     },
     {
-      "date": "1982–1985",
+      "date": "1982–1989",
       "title": "Zanim otwarto halę",
       "body": [
         "W maju 1982 roku „Wieczór Wybrzeża” podliczył, że w sekcji grało 87 osób. O dostępności sal decydowali dyrektorzy szkół, gospodarze obiektów, a czasem nawet woźni. W tych warunkach zawodniczki MRKS wygrały grupę północną II ligi i szykowały się do walki o awans.[11]",
         "Jesienią grały już w I lidze. W dwóch meczach z Pogonią Siedlce zremisowały 5:5 i zwyciężyły 7:3. Marlena Kolbusz zdobyła w tych spotkaniach pięć punktów w singlu. Małgorzata Kolbusz dołożyła trzy punkty, Małgorzata Kucharska dwa, a Małgorzata Kattan jeden. Jeden punkt przyniosła też wygrana Kucharskiej i Marleny Kolbusz w deblu.[12]",
         "Jedną z sal tamtego czasu zapamiętał dziennikarz Radia Gdańsk. Na mecze Jacka Mielewczyka, syna trenera Aleksandra i podstawowego zawodnika trzecioligowej drużyny, chodził do szkoły przy ówczesnej ulicy Karola Marksa.[13,24]",
         "W prasie pojawiał się pomysł wybudowania pawilonu przy Załogowej. Ostatecznie sekcja trafiła na Zaspę. W 1984 roku dzięki pomocy Gdańskiej Stoczni Remontowej przystosowano do gry halę przy Meissnera. Jesienią tego roku mężczyźni rozpoczęli walkę o II ligę od wyjazdowego zwycięstwa 10:5 nad Gwiazdą Bydgoszcz.[11,14,15]",
-        "W lutym 1985 roku stoczniowe ognisko TKKF „Wyspa” zaprosiło amatorów na Grand Prix Gdańska. Zapowiedź w „Dzienniku Bałtyckim” wymieniała już dwanaście stołów w hali na Zaspie.[49]"
+        "W Bydgoszczy Jacek Mielewczyk wygrał cztery single, a Jacek Maksoń i Kazimierz Piński po dwa. Po trzech kolejkach tylko MRKS miał w strefie pomorskiej komplet punktów.[15,217] Kobiety zaczęły sezon w II lidze od dwóch derbów z AZS AWF. Oba mecze przegrały 1:9, a punkty dla MRKS zdobyła Małgorzata Kattan.[216]",
+        "We wrześniu 1984 roku Katarzyna Mielewczyk wygrała wojewódzki turniej klasyfikacyjny juniorek młodszych, a Izabela Kotarba była druga. Te same miejsca zajęły potem w turnieju makroregionu „Pomorze”, w którym grało 128 zawodniczek i zawodników.[214,215] W mistrzostwach województwa seniorów na 1985 rok debla wygrali Jacek Mielewczyk i Maksoń.[218] W marcu MRKS miał trzech juniorów w pierwszej czwórce turnieju klasyfikacyjnego. Zwyciężył Andrzej Truszczyński, trzeci był Grzegorz Rutkowski, a czwarty Piński. Juniorki młodsze wygrały drużynowo wojewódzką spartakiadę.[219,220]",
+        "W lutym 1985 roku stoczniowe ognisko TKKF „Wyspa” zaprosiło amatorów na Grand Prix Gdańska. Zapowiedź w „Dzienniku Bałtyckim” wymieniała już dwanaście stołów w hali na Zaspie.[49]",
+        "W maju tenisistki pojechały do Płocka na turniej trzech drużyn II ligi, ale Spółdzielca z Koszalina nie przyjechała. W sobotę po pierwszym secie meczu z WLKS Płock kierownik gdańszczanek przerwał grę. Nie zgadzał się na zmianę kolejności spotkań i powiedział, że zespół zagra dopiero w niedzielę. Sędzia przekonywał go przez pół godziny, a potem przyznał gospodyniom walkower. „Dziennik Bałtycki” przedrukował ostrą depeszę PAP „bez naszego komentarza”.[211] Jesienią drużyna przegrała dwa ligowe mecze z AZS AWF, 4:6 i 3:7. Kattan zdobyła w nich cztery punkty, a Ewa Kobylarz trzy.[221]",
+        "W maju 1987 roku Katarzyna Mielewczyk i Piotr Sikora z MRKS wygrali turniej o puchar przewodniczącego zakładowego ZSMP w Gdańskiej Stoczni Remontowej.[212] Amatorzy nadal spotykali się na Zaspie. Pod koniec maja 1989 roku „Wyspa” zapraszała tam na szósty turniej Grand Prix, ostatni przed wakacjami.[213]"
       ]
     },
     {
-      "date": "1993–1998",
+      "date": "1993–2000",
       "title": "Najpierw matura",
       "body": [
         "W roku szkolnym 1993/94 MRKS i okręgowy związek zorganizowały w hali jedenaście turniejów dla dzieci. Średnio w każdym grało około 120 uczniów. Ostatni turniej, w Dniu Dziecka, wyłonił mistrzów gdańskich szkół podstawowych.[50]",
         "W marcu 1995 roku tenisistki MRKS mogły wygrać ostatni mecz sezonu i mimo to spaść z I ligi. Potrzebowały jeszcze zwycięstwa Konfeksu Legnica we Wrocławiu.[16]",
         "Na Zaspie zespół Bronisława Zygmanowskiego pokonał rywalki z Chełmna 8:2. Daria Dzierzbicka, Anna Smykowska i Małgorzata Lindner wygrały po dwa single. Gdańszczanki zdobyły też oba punkty w deblach. Z Wrocławia nadeszła wiadomość o wygranej Konfeksu 8:6. MRKS utrzymał się w lidze.[16]",
-        "W maju 1998 roku mężczyzn czekał baraż o utrzymanie w I lidze z Naprzodem Rydułtowy. Pierwszy mecz, na wyjeździe, trzeba było przesunąć ze środy na niedzielę, bo Piotr Chmielak i Karol Skolimowski zdawali maturę. Wyjazd zaplanowano na sobotę na godzinę szesnastą. W składzie znaleźli się także Adrian Rybak, Tomasz Jarosz i Jakub Wańkowicz. Rewanż zaplanowano na 30 maja w Gdańsku. Wyniku dwumeczu nie udało się ustalić.[17]",
-        "Dwa dni przed zapowiedzią barażu „Dziennik Bałtycki” przedstawił innego bywalca hali. Jacek Gąsiorowski z Elbląga przyjechał na piętnaście z szesnastu turniejów dla amatorów o puchar gazety. Cztery wygrał, cztery razy był drugi. Te zawody przez lata prowadził Aleksander Mielewczyk.[18,19]"
+        "W sezonie 1995/96 mężczyźni zajęli czwarte miejsce w II lidze. Rok wcześniej mieli kłopoty z utrzymaniem. W zespole grali Kacper Kubisiak i Tomasz Jarosz.[227] W maju 1996 roku Anna Smykowska wygrała w Olkuszu singla Ogólnopolskiej Olimpiady Młodzieży. W deblu z Patrycją Molik z Mysłowic zdobyła srebro.[228]",
+        "W maju 1997 roku w odnowionej hali MRKS odbył się turniej Ogólnopolskiej Olimpiady Młodzieży. Adrian Rybak, Karol Skolimowski, Jakub Wańkowicz i Andrzej Lasota pokonali w meczu o brąz Jedynkę Łódź 4:3.[224] Kilka dni wcześniej z mistrzostw Polski młodzików w Brennej wrócili z medalami Marta Bastrzyk, Bartosz Jachimowicz i Maciej Ludwiczak. Seniorzy walczyli w tym czasie o I ligę. W ćwierćfinale baraży w Ożarowie zajęli drugie miejsce.[223]",
+        "W maju 1998 roku mężczyzn czekał baraż o utrzymanie w I lidze z Naprzodem Rydułtowy. Pierwszy mecz, na wyjeździe, trzeba było przesunąć ze środy na niedzielę, bo Piotr Chmielak i Karol Skolimowski zdawali maturę. Wyjazd zaplanowano na sobotę na godzinę szesnastą. W składzie znaleźli się także Adrian Rybak, Tomasz Jarosz i Jakub Wańkowicz. W Rydułtowach gdańszczanie zremisowali 5:5. Rewanż w Gdańsku zaplanowano na 30 maja, ale jego wyniku nie znamy.[17,201] W tym samym roku Skolimowski zdobył w Częstochowie srebro młodzieżowych mistrzostw Polski w mikście, a rok później w deblu.[84]",
+        "Dwa dni przed zapowiedzią barażu „Dziennik Bałtycki” przedstawił innego bywalca hali. Jacek Gąsiorowski z Elbląga przyjechał na piętnaście z szesnastu turniejów dla amatorów o puchar gazety. Cztery wygrał, cztery razy był drugi. Te zawody przez lata prowadził Aleksander Mielewczyk.[18,19]",
+        "W sezonie 1994/95 wpisowe wynosiło 4 zł, a z turnieju odpadało się dopiero po czwartej porażce. Razem z Mielewczykiem zawody prowadzili Maria i Bronisław Zygmanowscy, Małgorzata i Aleksander Kichowie oraz Iwona Jarosz.[229] Dwa lata później na każdy z szesnastu turniejów przychodziło około 70 osób. W sezonie 1999/2000 sklasyfikowano 245 zawodników. W maju 2005 roku skończyła się dwunasta edycja. Ostatni turniej w grupie do 40 lat wygrała Agnieszka Chrząszcz.[222,225,226]",
+        "Wiosną 2000 roku Skolimowski, Wańkowicz i Alan Woś doszli do finału Pucharu Polski jako drużyna z I ligi. Najpierw wyeliminowali AZS AWF Gdańsk, Pabianice i Wysokie Mazowieckie. Przed półfinałem z mistrzem Polski, Warriorem Ostróda, Zygmanowski mówił, że wygrana graniczyłaby z cudem. Wyniku tego meczu nie znamy, ale to gdańszczanie zagrali o puchar. W czerwcu przegrali na wyjeździe z Odrą Księginice 1:4. Woś był chory, a jedyny punkt zdobył Skolimowski.[208,209,210]",
+        "W maju tego samego roku Woś, Filip Szymański i Paweł Lemański zostali drużynowymi wicemistrzami Polski juniorów. Tenisistki MRKS po dwóch latach wróciły do I ligi. W barażu w Wierzbięcinie Agnieszka Chrząszcz, Marta Bastrzyk, Marta Smętek i Katarzyna Piastowska wygrały 8:3.[208,209]"
       ]
     },
     {
@@ -71,38 +80,51 @@ window.MRKS = {
         "„Sala MRKS-u Gdańsk to miejsce, gdzie stawiałam pierwsze sportowe kroki” – wspominała Natalia Partyka w rozmowie z Pawłem Tabędzkim. Spotkali się w hali po przeciwnej stronie ulicy.[20]",
         "Na początku Natalia z boku przyglądała się grze starszej o cztery lata Sandry. Sama zaczęła trenować jako siedmiolatka. Jej pierwszym trenerem był Aleksander Mielewczyk. Po jego śmierci zajęcia przejął Bronisław Zygmanowski. Kiedy Natalia miała lekcje po południu, trener specjalnie przyjeżdżał rano. Do hali przywoził ją dziadek.[20]",
         "W listopadzie 1998 roku w hali MRKS zapowiedziano pierwszy ogólnopolski memoriał Mielewczyka dla kadetów i juniorów. W czwartej edycji w 2001 roku najlepszym juniorem został siedemnastoletni Alan Woś z MRKS. Wśród juniorek startowała Sandra Partyka.[19,24]",
-        "Natalia miała jedenaście lat, gdy w 2000 roku zagrała w Sydney. W Atenach w 2004 roku zdobyła dla Polski złoto paralimpijskie w singlu w klasie 10. W Budapeszcie wygrała też mistrzostwa Europy kadetek w singlu i mikście. W Atenach reprezentowała MRKS i Start Wejherowo. Została najmłodszą mistrzynią paralimpijską w historii tenisa stołowego. Do 2024 roku zdobyła dwanaście medali igrzysk paralimpijskich.[20,21,22]"
+        "W sezonie 2001/02 siostry grały w jednej drużynie I ligi. Trener Kacper Kubisiak miał tylko cztery zawodniczki. Obok Sandry i dwunastoletniej Natalii były to Agnieszka Chrząszcz i Marzena Świniarska. W listopadzie w Inowrocławiu przegrywały 0:2, a potem wygrały sześć gier z rzędu.[181,183] W marcu zajęły pierwsze miejsce w grupie północnej i zagrały o ekstraklasę z AZS Kielce. Pierwszy mecz przegrały 0:10, więc rewanż w Gdańsku był już formalnością.[187,189]",
+        "Natalia miała jedenaście lat, gdy w 2000 roku zagrała w Sydney.[21] W lipcu 2004 roku przywiozła z Budapesztu cztery medale mistrzostw Europy kadetek. Wygrała singiel i mikst, w którym po raz pierwszy grała z Czechem Františkiem Plackiem.[22,194] We wrześniu w Atenach reprezentowała MRKS i Start Wejherowo. Turniej singlowy igrzysk paralimpijskich w klasie 10 wygrała bez straty seta. Została najmłodszą mistrzynią paralimpijską w historii tenisa stołowego. Drugi medal, srebrny, zdobyła w drużynie.[21,22,195] Do 2024 roku zdobyła na igrzyskach dwanaście medali.[20,21]"
       ]
     },
     {
-      "date": "2001–2005",
+      "date": "2001–2009",
       "title": "Dwie drużyny w elicie",
       "body": [
-        "Pierwszy mecz męskiej drużyny MRKS w ekstraklasie trwał ponad trzy godziny. We wrześniu 2001 roku przeciwko wicemistrzom Polski z Odry zagrali Piotr Kołaciński, Alan Woś i Karol Skolimowski. Trener Bronisław Zygmanowski postawił na zawodników, którzy wywalczyli awans.[23]",
-        "Gdańszczanie przegrali 2:4. Oba punkty zdobyli w pięciosetowych pojedynkach z Wojciechem Kołodziejczykiem. Woś prowadził już 2:0, zanim przeciwnik wyrównał. Kołaciński musiał odrabiać straty po dwóch przegranych setach. Trzy następne wygrał na przewagi.[23]",
-        "Po sezonie w I lidze MRKS DGT wrócił do ekstraklasy. We wrześniu 2003 roku Woś, Paweł Michna, Filip Szymański i występujący w deblu Skolimowski pokonali zespoły z Oławy i Gliwic. W sezonie 2004/05 mężczyźni zajęli szóste miejsce w kraju.[25,26]",
-        "W tym samym sezonie w ekstraklasie grały również tenisistki MRKS. W rewanżowym barażu z Górnikiem Polkowice Natalia Partyka zdobyła dwa punkty. Gdańszczanki wygrały 3:2, ale w pierwszym spotkaniu przegrały 1:3. O pozostaniu w elicie zdecydował bilans obu meczów. Drużyna wróciła do I ligi.[22,27]"
+        "Pierwszy mecz męskiej drużyny MRKS w ekstraklasie trwał ponad trzy godziny. We wrześniu 2001 roku przeciwko wicemistrzom Polski z Odry zagrali Piotr Kołaciński, Alan Woś i Karol Skolimowski. Trener Bronisław Zygmanowski postawił na zawodników, którzy w maju wywalczyli awans. Zajęli pierwsze miejsce w grupie północnej I ligi. W barażu z AZS WSP Częstochowa zremisowali na wyjeździe 5:5, a u siebie wygrali 9:1. Najstarsi, Skolimowski i Kołaciński, mieli po 21 lat.[23,202,203]",
+        "Z Odrą gdańszczanie przegrali 2:4. Oba punkty zdobyli w pięciosetowych pojedynkach z Wojciechem Kołodziejczykiem. Woś prowadził już 2:0, zanim przeciwnik wyrównał. Kołaciński musiał odrabiać straty po dwóch przegranych setach. Trzy następne wygrał na przewagi.[23]",
+        "Pierwsze punkty przyszły w szóstym meczu. Pod koniec października MRKS pokonał u siebie Alumn Płock 4:3. W grudniu wygrał w Siedlcach z Pogonią 4:2. Woś zdobył tam punkty w obu singlach i w deblu ze Skolimowskim, a ten po pięciu setach zakończył mecz. Pierwszą rundę beniaminek zakończył na ósmym miejscu.[182,184]",
+        "W rewanżach nie wygrał ani razu. W Płocku Woś miał dwie piłki meczowe w grze z Jackiem Wandachowiczem i przegrał piątego seta 13:15. Po marcowej porażce 2:4 u siebie z tą samą Pogonią gdańszczanie stracili szansę na utrzymanie. Skończyli sezon na ostatnim, dziesiątym miejscu.[186,188,190]",
+        "Sezon 2002/03 gdańszczanie grali w I lidze we czterech. Byli to Woś, Skolimowski, Paweł Michna i Filip Szymański. W barażu o ekstraklasę wygrali u siebie z Bolesławcem 7:3 i zremisowali na wyjeździe 5:5.[204] We wrześniu 2003 roku pokonali zespoły z Oławy i Gliwic. Oba mecze skończyły się wynikiem 4:3, a decydującą grę za każdym razem wygrywał Michna. W Gliwicach Woś wcześniej obronił dwie piłki meczowe.[25,192,193]",
+        "W październiku na wyjazdowy mecz z Odrą Księginice mieli kilka metrów. Zawodnicy Odry trenowali w hali PZTS przy Meissnera, tam przyjęli gdańszczan i wygrali 4:0.[198,199] Rozgrywki MRKS zakończył na siódmym miejscu.[206] W sezonie 2004/05 mężczyźni zajęli szóste miejsce w kraju.[26]",
+        "Jesienią 2003 roku do kobiecej drużyny przyszła Anna Januszyk, wielokrotna mistrzyni Polski i wychowanka gdańskiego AZS AWF. Wróciła do miasta po jedenastu latach i grała obok Natalii i Sandry Partyk oraz Agnieszki Chrząszcz. Pierwszy mecz w I lidze gdańszczanki przegrały w Warszawie 4:6. Sześć następnych wygrały.[197,198,200] W kwietniu pokonały Spójnię u siebie 6:4 i zajęły pierwsze miejsce w grupie. W barażu o ekstraklasę zremisowały w Łodzi z Eltą 5:5.[205,206] 2 maja 2004 roku przy Meissnera prowadziły 5:3, gdy Natalia Partyka wygrała z Turalską i dała drużynie awans. Skończyło się wynikiem 6:4. Dla Januszyk był to ostatni mecz w karierze.[206,207]",
+        "W sezonie 2004/05 w ekstraklasie grały również tenisistki MRKS. W rewanżowym barażu z Górnikiem Polkowice Natalia Partyka zdobyła dwa punkty. Gdańszczanki wygrały 3:2, ale w pierwszym spotkaniu przegrały 1:3. O pozostaniu w elicie zdecydował bilans obu meczów. Drużyna wróciła do I ligi.[22,27]",
+        "Zawodnicy z ligowego składu stawali też na podium młodzieżowych mistrzostw Polski. W 2004 roku w Brzegu Dolnym Woś i Szymański zdobyli razem brąz w deblu. Szymański był trzeci również w mikście. Dwa lata później w Czarnkowie Zbigniew Grześlak zajął drugie miejsce w deblu i trzecie w mikście. Brąz w mikście zdobył też Maciej Pietkiewicz.[84]",
+        "W czerwcu 2006 roku MRKS wycofał męską drużynę z ekstraklasy. Jesienią grała już w I lidze. Później spadła i w 2009 roku walczyła o powrót. W barażu dwa razy pokonała rezerwy Trasko Ostrzeszów, 8:2 i 7:3. W obu meczach wystąpili Skolimowski, Tomasz Wiśniewski, Paweł Lemański i Przemysław Perzyński.[93,94,106,140]"
       ]
     },
     {
-      "date": "2002–2010",
+      "date": "2002–2012",
       "title": "Od młodzika do juniora",
       "body": [
-        "W 2002 roku Alan Woś został mistrzem Polski juniorów w singlu i mikście. Wśród młodziczek Natalia Partyka zdobyła tytuły w singlu i deblu, a MRKS w turnieju drużynowym.[22]",
-        "W 2005 roku Klaudia Kusińska i Tomasz Wiśniewski zostali indywidualnymi mistrzami Polski młodziczek i młodzików. Kusińska na Ogólnopolskiej Olimpiadzie Młodzieży wygrała singiel, debel i mikst. Kadetki MRKS zdobyły drużynowe mistrzostwo Polski i rok później obroniły tytuł.[22]",
-        "Wiśniewski i Marcin Ściblak wygrywali razem w kolejnych kategoriach wieku. W 2006 roku zdobyli drużynowe złoto młodzików, a w 2008 roku zwyciężyli na Ogólnopolskiej Olimpiadzie Młodzieży. W 2010 roku, już z Mateuszem Dykowskim, zostali drużynowymi mistrzami Polski juniorów.[22,29]",
-        "W tym czasie tytuły w deblu młodzików zdobyli dwaj młodsi gracze, Filip Gajewski w 2008 roku i Damian Kreft w 2009 roku.[22]"
+        "W styczniu 2002 roku siedemnastoletni Alan Woś zajął ósme miejsce w Nowym Sadzie, gdzie grało dwunastu najlepszych juniorów Europy. W tym samym roku został mistrzem Polski juniorów w singlu i mikście. W czerwcu na międzynarodowym turnieju we Władysławowie był trzeci w singlu i w deblu.[22,185,191] Wśród młodziczek Natalia Partyka zdobyła tytuły w singlu i deblu, a MRKS w turnieju drużynowym.[22]",
+        "W maju 2005 roku w finale mistrzostw Polski juniorek Partyka przegrała trzy pierwsze sety z Martą Gołotą z Krakowa. Cztery następne wygrała i zdobyła tytuł. Z tych samych zawodów przywiozła srebro w deblu i mikście. Latem przeszła do beniaminka ekstraklasy z Ornety.[85,89]",
+        "Rok później trzynastoletnia Klaudia Kusińska wygrała na Ogólnopolskiej Olimpiadzie Młodzieży w Ostródzie singiel, debel i mikst. W finale singla pokonała 4:1 Magdalenę Szczerkowską z Nadarzyna, swoją partnerkę z debla. W turnieju drużynowym MRKS uległ w finale Nadarzynowi 1:3. Jedyny punkt zdobyła Kusińska.[90,91]",
+        "Tydzień po tych finałach Tomasz Wiśniewski i Marcin Ściblak zdobyli drużynowy Puchar Polski młodzików. Ostatni punkt dał Wiśniewski po pięciu setach z Jędrzejem Małolepszym. Wygrał też turniej singlowy. W 2008 roku obaj zostali drużynowymi mistrzami Polski kadetów, a Wiśniewski ponownie spotkał się z Małolepszym, tym razem w finale singla. Zwyciężył 4:2.[92,98,101]",
+        "Dwa tygodnie później Filip Gajewski i Damian Kreft doszli do drużynowego finału Pucharu Polski młodzików. Przegrali 1:3 z Bogorią Grodzisk Mazowiecki. Punkt zdobył Kreft, wygrywając 3:2 z Marcinem Sankowskim. Gajewski razem z Michałem Bańkoszem wygrał debla. Rok później to samo zrobili Kreft i Patryk Zatówka.[102,103,105]",
+        "W finale drużynowych mistrzostw Polski juniorów w 2010 roku grały dwa kluby z Gdańska. Ściblak, Wiśniewski i Mateusz Dykowski po trzech grach przegrywali z AZS-AWFiS 1:2. Wiśniewski pokonał Łukasza Nadolskiego, w piątym secie 11:2. Ściblak wygrał z Mateuszem Troką 3:0 i MRKS zdobył tytuł.[108]",
+        "13 maja 2011 roku ta sama trójka broniła mistrzostwa przeciwko Elektrykowi Toruń. Przegrywała już 0:2. Dykowski wygrał swoją grę bez straty seta, a Wiśniewski pokonał Jakuba Dyjasa 11:8 w piątym secie. O złocie rozstrzygnął pojedynek Konrada Kulpy ze Ściblakiem. Po dwóch setach było 1:1. Trzeci Kulpa wygrał 13:11, czwarty 11:6 i tytuł zdobyli torunianie.[111]",
+        "Agnieszka Kaczmarek zagrała w 2012 roku w Toruniu w dwóch finałach mistrzostw Polski juniorek. W singlu uległa Katarzynie Nowocin. W deblu z Sandrą Wabik przegrała z Kingą Jabłońską i Pauliną Nowacką. Tydzień później w Rzeszowie Weronika Richert, Julia Witkowska i Julia Jedlikowska zajęły dla MRKS drugie miejsce w drużynowym Pucharze Polski młodziczek.[113,114,115,116]"
       ]
     },
     {
       "date": "2013–2019",
       "title": "Z Ostródy do Raszkowa",
       "body": [
-        "W styczniu 2013 roku EUROSTYL MRKS Gdańsk przegrał półfinał Drużynowego Pucharu Polski kobiet z późniejszymi zdobywczyniami trofeum z Częstochowy 1:4. W meczu o trzecie miejsce gdańszczanki pokonały Brzostowiankę Brzostek 4:2.[28]",
-        "Rok później na młodzieżowych mistrzostwach Polski w Ostródzie Agnieszka Kaczmarek zdobyła brąz w singlu i srebro w deblu. W 2015 roku z kolejnej edycji mistrzostw Marta Krajewska przywiozła dwa złote medale. W mikście na podium znalazło się troje zawodników MRKS. Krajewska zdobyła złoto, Honorata Olczak srebro, a Damian Kreft brąz.[29]",
+        "W styczniu 2013 roku EUROSTYL MRKS Gdańsk przegrał 1:4 półfinał Drużynowego Pucharu Polski kobiet z zespołem z Częstochowy, który potem zdobył trofeum. W meczu o trzecie miejsce gdańszczanki pokonały Brzostowiankę Brzostek 4:2.[28] W marcu w Częstochowie Marcin Ściblak i Konrad Kulpa z Torunia zdobyli srebro młodzieżowych mistrzostw Polski w deblu. Dwa lata wcześniej grali przeciwko sobie w ostatniej grze finału juniorów.[111,84,118] W maju Agnieszka Kaczmarek doszła do finału singla mistrzostw Polski juniorek. Uległa w nim Natalii Bajor 1:4.[119]",
+        "W sezonie 2013/14 Kaczmarek wygrała 29 z 33 ligowych pojedynków i prowadziła w rankingu grupy północnej I ligi. Drużyna zajęła w tabeli drugie miejsce i zagrała o ekstraklasę z zespołem z Gdowa. Pierwszy mecz skończył się remisem 5:5, rewanż w Gdańsku wynikiem 10:0. Punkty w rewanżu zdobyły Kaczmarek, Agata Duda, Aleksandra Rzeszutek i Honorata Olczak. Mężczyźni zajęli w tym samym sezonie ostatnie miejsce w swojej grupie I ligi i spadli do II ligi.[141,154,153,120,152]",
+        "W 2014 roku na młodzieżowych mistrzostwach Polski w Ostródzie Kaczmarek zdobyła brąz w singlu i srebro w deblu.[29] W 2015 roku z kolejnej edycji mistrzostw Marta Krajewska przywiozła dwa złote medale. W mikście na podium znalazło się troje zawodników MRKS. Krajewska zdobyła złoto, Honorata Olczak srebro, a Damian Kreft brąz.[29]",
+        "W sezonie 2014/15 gdańszczanki przegrały w ekstraklasie wszystkie osiemnaście meczów. Najbliżej wygranej były w listopadzie 2014 roku z Polkowicami i w kwietniu 2015 roku w Częstochowie. Oba spotkania skończyły się wynikiem 2:3. Po spadku od razu wygrały grupę północną I ligi, z jedną porażką w całym sezonie. W następnym nadal grały w I lidze i zajęły trzecie miejsce.[142,143,144]",
         "W 2016 roku na Ogólnopolskiej Olimpiadzie Młodzieży w Ostródzie brązowe medale drużynowe zdobyły kadetki i kadeci MRKS. Wśród dziewcząt grały Maja Miklaszewska, Oliwia Weber i Nina Alot. W drużynie chłopców wystąpili Bartosz Czerwiński i Adam Dudzicz.[29]",
         "21 maja 2017 roku w Częstochowie tenisistki MRKS zajęły trzecie miejsce w Drużynowym Pucharze Polski kobiet. W półfinale przegrały z gospodyniami 1:4, a jedyny punkt zdobyła Maja Miklaszewska. Grały w nim też Honorata Olczak i Daria Kędzior. W meczu o trzecie miejsce Marta Krajewska, Miklaszewska i Olczak pokonały UKS ATS Białystok 4:1.[82]",
-        "W tym samym roku Miklaszewska dotarła do ćwierćfinału singla mistrzostw Polski seniorek. W marcu 2018 roku w Raszkowie razem z Aleksandrą Michalak stanęła na podium debla. Obie były jeszcze juniorkami, a zdobyły brąz mistrzostw Polski seniorek. W tym samym sezonie drużyna kobiet wywalczyła awans do ekstraklasy.[29,30] W sezonie 2018/19 gdańszczanki zajęły w niej dziewiąte miejsce wśród dziesięciu zespołów. Wygrały cztery z osiemnastu meczów.[77]"
+        "W tym samym roku Miklaszewska dotarła do ćwierćfinału singla mistrzostw Polski seniorek. W marcu 2018 roku w Raszkowie razem z Aleksandrą Michalak stanęła na podium debla. Obie były jeszcze juniorkami, a zdobyły brąz mistrzostw Polski seniorek. W tym samym sezonie drużyna kobiet przegrała w I lidze tylko jeden mecz i wywalczyła awans do ekstraklasy.[29,30,145] W sezonie 2018/19 gdańszczanki zajęły w niej dziewiąte miejsce wśród dziesięciu zespołów. Wygrały cztery z osiemnastu meczów.[77]"
       ]
     },
     {
@@ -118,29 +140,30 @@ window.MRKS = {
       "date": "2019–2023",
       "title": "Cztery medale w Belgradzie",
       "body": [
-        "Latem 2019 roku na mistrzostwa Europy juniorów i kadetów do Ostrawy pojechały trzy zawodniczki MRKS. Obok Aleksandry Michalak i Mai Miklaszewskiej wystąpiła młodsza Wiktoria Wróbel. Z turnieju deblowego wróciła z brązem.[32]",
-        "W 2020 roku w Białymstoku Wróbel stanęła na podium singla mistrzostw Polski seniorek. W swojej kategorii wiekowej w Kraśniku zdobyła złoto w singlu i w drużynie kadetek z Zuzanną Czają. W 2021 roku w chorwackim Varaždinie razem z Miłoszem Redzimskim wygrała mikst mistrzostw Europy kadetów.[33,34]",
-        "W lipcu 2022 roku w Belgradzie Wróbel wywalczyła medal w każdej konkurencji mistrzostw Europy juniorek. Z reprezentacją Polski zdobyła złoto. W mikście była druga, w singlu i deblu trzecia. Kilka miesięcy wcześniej w Gliwicach z Adrianną Licbarską zdobyła dla MRKS drużynowe mistrzostwo Polski juniorek.[35]",
-        "W 2023 roku w Zielonej Górze MRKS obronił ten tytuł. Obok Wróbel i Licbarskiej w składzie znalazła się Beata Traczyk-Kępa. Wróbel wygrała także singiel juniorek. Miesiąc wcześniej w Płocku dotarła do finału gry pojedynczej seniorek i została wicemistrzynią Polski.[36]"
+        "W maju 2019 roku Wiktoria Wróbel i Ilona Sztwiertnia z Krakowa zdobyły w Bilczy mistrzostwo Polski kadetek w deblu. W singlu spotkały się w finale. Po pięciu setach Wróbel przegrywała 2:3. Wyrównała, a siódmego seta wygrała 14:12.[160] Latem na mistrzostwa Europy juniorów i kadetów do Ostrawy pojechały trzy zawodniczki MRKS. Obok Aleksandry Michalak i Mai Miklaszewskiej wystąpiła młodsza Wróbel. Z turnieju deblowego kadetek razem z Iloną Sztwiertnią wróciła z brązem.[32,122]",
+        "W 2020 roku w Białymstoku Wróbel stanęła na podium singla mistrzostw Polski seniorek. W swojej kategorii wiekowej w Kraśniku zdobyła złoto w singlu i w drużynie kadetek z Zuzanną Czają. W maju 2021 roku w Ustrzykach Dolnych została mistrzynią Polski juniorek. Finał z Anną Brzyską wygrała 4:1.[165] Latem w chorwackim Varaždinie razem z Miłoszem Redzimskim wygrała mikst mistrzostw Europy kadetów.[33,34]",
+        "W lipcu 2022 roku w Belgradzie Wróbel wywalczyła medal w każdej konkurencji mistrzostw Europy juniorek. Z reprezentacją Polski zdobyła złoto. W mikście była druga, w singlu i deblu trzecia. Kilka miesięcy wcześniej w Gliwicach z Adrianną Licbarską zdobyła dla MRKS drużynowe mistrzostwo Polski juniorek.[35] W finale z Politechniką Rzeszów po deblu przegrywały 1:2. Wróbel pokonała Zuzannę Wielgos 3:1, a Licbarska Oliwię Wątor 3:0.[127]",
+        "W 2023 roku w Zielonej Górze MRKS obronił ten tytuł. Obok Wróbel i Licbarskiej w składzie znalazła się Beata Traczyk-Kępa. Drużynowy finał z Dojlidami Białystok skończył się wynikiem 3:0. Wróbel wygrała także singiel. W półfinale potrzebowała siedmiu setów, w finale pokonała Sztwiertnię 4:1.[36,172] Miesiąc wcześniej w Płocku doszła do finału singla seniorek. Uległa w nim Katarzynie Węgrzyn 2:4 i została wicemistrzynią Polski.[36,171]"
       ]
     },
     {
-      "date": "2022–2026",
+      "date": "2018–2026",
       "title": "Srebro w Helsingborgu",
       "body": [
-        "Z Białegostoku w 2022 roku Rafał Formela wrócił z trzema srebrnymi medalami mistrzostw Polski kadetów. Zagrał w finałach singla, debla i miksta. Dwa lata później na mistrzostwach Polski juniorów zdobył trzy brązowe medale. W turnieju drużynowym towarzyszyli mu Mikołaj Łukaszewski i Jan Sękowski.[35,37]",
+        "Rafał Formela miał osiem lat, gdy rodzice zapisali go na letni obóz tenisa stołowego w Gdańsku. Pierwszą profesjonalną rakietkę dostał tam od trenera Andrzeja Makowskiego. Po wakacjach zaczął trenować w MRKS.[196] W 2018 roku w Kraśniku był drugi w deblu i trzeci w singlu mistrzostw Polski żaków.[158] Cztery lata później wrócił z Białegostoku z trzema srebrnymi medalami mistrzostw Polski kadetów. Zagrał w finałach singla, debla i miksta. Dwa lata później na mistrzostwach Polski juniorów zdobył trzy brązowe medale. W turnieju drużynowym towarzyszyli mu Mikołaj Łukaszewski i Jan Sękowski.[35,37]",
         "W listopadzie 2024 roku w szwedzkim Helsingborgu Formela znalazł się w czwórce polskich juniorów obok Miłosza Redzimskiego, Mateusza Zalewskiego i Marcela Błaszczyka. Polacy po zwycięstwach nad Tunezją i Koreą Południową wygrali półfinał z Japonią 3:2. W finale ulegli Chinom. Zostali drużynowymi wicemistrzami świata do lat 19.[38,39]",
-        "W sezonie 2024/25 klub odnotował też brąz Formeli w deblu mistrzostw Europy juniorów w Ostrawie. Na mistrzostwach Polski juniorów w 2025 roku zdobył srebrne medale w singlu i deblu.[38]",
-        "Wśród juniorek mistrzynią Polski w deblu została Sylwia Rajkowska. Julia Czaja, trzy lata wcześniej brązowa medalistka mistrzostw Polski młodziczek w singlu, zdobyła brąz w mikście na Ogólnopolskiej Olimpiadzie Młodzieży.[35,38]",
-        "17 grudnia 2025 roku klub ogłosił Formelę swoim Sportowcem Roku. Trzy miesiące później Formela zagrał w Szczecinie na mistrzostwach Polski seniorów. W mikście z Natalią Bogdanowicz dotarł do finału, w którym lepsi byli Marcel Błaszczyk i Paulina Krzysiek. Klub napisał o pierwszym w swojej historii medalu mistrzostw Polski seniorów. Zawodniczki MRKS zdobywały medale seniorek już wcześniej, ostatnio Wiktoria Wróbel w 2024 roku.[37,78,79,81]"
+        "W sezonie 2024/25 klub odnotował też brąz Formeli w deblu mistrzostw Europy juniorów w Ostrawie. Grał w parze z Alanem Kulczyckim. Na mistrzostwach Polski juniorów w 2025 roku zdobył srebrne medale w singlu i deblu.[38,137]",
+        "Wśród juniorek mistrzynią Polski w deblu została Sylwia Rajkowska, która grała z Katarzyną Rajkowską z Jeżewa. Julia Czaja, trzy lata wcześniej brązowa medalistka mistrzostw Polski młodziczek w singlu, zdobyła brąz w mikście na Ogólnopolskiej Olimpiadzie Młodzieży.[35,38,134]",
+        "17 grudnia 2025 roku klub ogłosił Formelę swoim Sportowcem Roku. Trzy miesiące później Formela zagrał w Szczecinie na mistrzostwach Polski seniorów. W mikście z Natalią Bogdanowicz dotarł do finału, w którym lepsi byli Marcel Błaszczyk i Paulina Krzysiek. Klub napisał o pierwszym w swojej historii medalu mistrzostw Polski seniorów. Zawodniczki MRKS zdobywały medale seniorek już wcześniej, ostatnio Wiktoria Wróbel w 2024 roku.[37,78,79,81]",
+        "W kwietniu 2026 roku w Krakowie Formela i Artur Gromek zdobyli brąz w deblu juniorów. W maju młodzieżowe mistrzostwa Polski rozegrano w Gdańsku. MRKS wystawił Adriannę Licbarską, Wiktorię Wróbel, Beatę Traczyk-Kępę i Sylwię Rajkowską. W ćwierćfinale z pierwszą drużyną AZS Wrocław Wróbel wygrała pierwszego seta z Julią Furman 23:21, a cały mecz skończył się wynikiem 3:0. W półfinale Bronowianka Kraków prowadziła 2:1. Wróbel pokonała Annę Brzyską, a Licbarska Kamilę Kiliszek. Obie wygrały po 3:0. W finale lepszy był pierwszy zespół Politechniki Rzeszów, także 3:0.[179,180]"
       ]
     },
     {
       "date": "2019–2026",
       "title": "Dwa zespoły w jednej lidze",
       "body": [
-        "W sezonie 2020/21 MRKS wygrał grupę północną I ligi kobiet. Klub zrezygnował jednak z baraży o ekstraklasę. W sprawozdaniu wyjaśnił, że Wiktoria Wróbel planowała występy w innej drużynie w najwyższej klasie rozgrywkowej.[40]",
-        "Przez dwa następne sezony gdańszczanki zajmowały czwarte miejsce. Od sezonu 2023/24 trzykrotnie kończyły rozgrywki na trzeciej pozycji. W sezonie 2025/26 w osiemnastu meczach odniosły dwanaście zwycięstw, dwukrotnie zremisowały i poniosły cztery porażki.[29,41]",
+        "Sezon 2019/20 przerwała pandemia. PZTS ułożył końcową tabelę według stosunku punktów do rozegranych meczów i MRKS zajął w grupie północnej I ligi kobiet drugie miejsce.[146] Rok później tę grupę wygrał. Wiktoria Wróbel zwyciężyła w 34 z 36 pojedynków.[147,155] Klub zrezygnował jednak z baraży o ekstraklasę. W sprawozdaniu wyjaśnił, że Wróbel planowała występy w innej drużynie w najwyższej klasie rozgrywkowej.[40]",
+        "Przez dwa następne sezony gdańszczanki zajmowały czwarte miejsce, a w sezonie 2023/24 trzecie.[148,149,150] Rok później były piąte. Klubowe sprawozdanie podaje za ten sezon trzecie miejsce, ale przyjęliśmy końcową tabelę PZTS.[29,151] W sezonie 2025/26 wróciły na trzecią pozycję. Z osiemnastu meczów wygrały dwanaście, zremisowały dwa, a cztery przegrały.[41]",
         "Mężczyźni w sezonie 2023/24 zajęli czwarte miejsce w II lidze. Rok później klub odnotował spadek do III ligi.[29]",
         "19 września 2026 roku przy dwóch stołach stanęły naprzeciwko siebie pierwsza i druga drużyna kobiet MRKS. W pierwszej kolejce I ligi Julia Czaja pokonała Agnieszkę Kaczmarek 3:1. Drugi punkt dla rezerw zdobyła Karolina Białk, wygrywając z Sylwią Rajkowską piątego seta 13:11. Pierwszy zespół wygrał cały mecz 8:2.[42]",
         "Druga drużyna weszła do I ligi po awansie w poprzednim sezonie. Kapitanką została Julia Witkowska, a do składu dołączyła na stałe Martyna Stosio z GKTS Gdańsk. Dzień po derbach pierwszy zespół wygrał w Olsztynie z rezerwami AZS UWM 7:3. Drugi przegrał z AZS AWFiS Gdańsk 2:8.[80,83]"
@@ -879,6 +902,590 @@ window.MRKS = {
     [
       "PZTS, I liga kobiet 2026/27, terminarz i wyniki.",
       "https://www.pzts.pl/rozgrywki-ligowe/liga/?id=83"
+    ],
+    [
+      "PZTS, medaliści młodzieżowych mistrzostw Polski, tabele roczne.",
+      "https://www.pzts.pl/pliki/2324/mp/mmp_folder.pdf"
+    ],
+    [
+      "Pingpong.com.pl, mistrzostwa Polski juniorów, 22 V 2005.",
+      "https://pingpong.com.pl/turnieje-w-polsce/mpj-partyka-i-szarmach-mistrzami-polski/"
+    ],
+    [
+      "Pingpong.com.pl, XI Ogólnopolska Olimpiada Młodzieży, wyniki indywidualne, 10 V 2005.",
+      "https://pingpong.com.pl/zawodnicy/oom-znamy-zwyciezcow/"
+    ],
+    [
+      "Pingpong.com.pl, XI Ogólnopolska Olimpiada Młodzieży, turniej drużynowy, 9 V 2005.",
+      "https://pingpong.com.pl/zawodnicy/oom-znamy-medalistow-turnieju-druzynowego/"
+    ],
+    [
+      "Pingpong.com.pl, mistrzostwa Polski młodzików i młodziczek, 15 V 2005.",
+      "https://pingpong.com.pl/turnieje-w-polsce/mp-szczerkowska-i-dorocinski-mistrzami-polski/"
+    ],
+    [
+      "Pingpong.com.pl, zmiany barw klubowych, 7 VII 2005.",
+      "https://pingpong.com.pl/zawodnicy/such-partyka-smetek-perek-i-inni-zmieniaja-barwy-klubowe/"
+    ],
+    [
+      "Pingpong.com.pl, Ogólnopolska Olimpiada Młodzieży w Ostródzie, drużyny, 6 V 2006.",
+      "https://pingpong.com.pl/turnieje-w-polsce/oom-mks-pogon-siedlce-i-glks-nadarzyn-najlepsi-w-druzynowce/"
+    ],
+    [
+      "Pingpong.com.pl, Klaudia Kusińska w Ostródzie, 7 V 2006.",
+      "https://pingpong.com.pl/turnieje-w-polsce/klaudia-kusinska-gwiazda-oom-w-ostrodzie/"
+    ],
+    [
+      "Pingpong.com.pl, Puchar Polski młodzików, 14 V 2006.",
+      "https://pingpong.com.pl/turnieje-w-polsce/pp-mlodzikow-maja-krzewicka-i-tomasz-wisniewski-najlepsi/"
+    ],
+    [
+      "Pingpong.com.pl, komunikat PZTS o wycofaniu MRKS z ekstraklasy, 12 VI 2006.",
+      "https://pingpong.com.pl/inne-wiadomosci/mrks-gdansk-wycofal-sie-z-rozgrywek-ekstraklasy-18363/"
+    ],
+    [
+      "Pingpong.com.pl, zapowiedź meczów I ligi mężczyzn, 7 XI 2006.",
+      "https://pingpong.com.pl/inne-wiadomosci/rozpoczynamy-drugi-etap-pingpongowego-bukmachera/"
+    ],
+    [
+      "Pingpong.com.pl, ćwierćfinały singla kadetów, 12 V 2007.",
+      "https://pingpong.com.pl/turnieje-w-polsce/znamy-polfinalistow-gry-pojedynczej/"
+    ],
+    [
+      "Pingpong.com.pl, półfinały debla kadetów, 12 V 2007.",
+      "https://pingpong.com.pl/turnieje-w-polsce/sensacja-w-polfinale/"
+    ],
+    [
+      "Pingpong.com.pl, finał debla kadetów, 13 V 2007.",
+      "https://pingpong.com.pl/turnieje-w-polsce/tomasz-wisniewski-i-kamil-tomaszuk-mistrzami-polski-kadetow-w-grze-podwojnej/"
+    ],
+    [
+      "Pingpong.com.pl, drużynowe finały kadetów, 9 V 2008.",
+      "https://pingpong.com.pl/turnieje-w-polsce/mrks-gdansk-i-glks-nadarzyn-druzynowymi-mistrzami-polski-kadetow/"
+    ],
+    [
+      "Pingpong.com.pl, półfinały debla i miksta kadetów, 10 V 2008.",
+      "https://pingpong.com.pl/turnieje-w-polsce/jedrzej-malolepszy-multimedalista-oom/"
+    ],
+    [
+      "Pingpong.com.pl, finały debla kadetów, 11 V 2008.",
+      "https://pingpong.com.pl/turnieje-w-polsce/radoslaw-bortnowski-i-jedrzej-malolepszy-oraz-kinga-jablonska-i-zuzanna-samsel-mistrzami-polski-kadetow-w-grze-podwojnej/"
+    ],
+    [
+      "Pingpong.com.pl, finały singla kadetów, 11 V 2008.",
+      "https://pingpong.com.pl/turnieje-w-polsce/maja-krzewicka-i-tomasz-wisniewski-mistrzami-polski-kadetow/"
+    ],
+    [
+      "Pingpong.com.pl, drużynowe finały młodzików, 24 V 2008.",
+      "https://pingpong.com.pl/turnieje-w-polsce/glks-nadarzyn-i-ks-tur-bogoria-grodzisk-mazowiecki-mistrzami-polski-mlodzikow/"
+    ],
+    [
+      "Pingpong.com.pl, Puchar Polski młodzików, 25 V 2008.",
+      "https://pingpong.com.pl/turnieje-w-polsce/sandra-wabik-i-jakub-dyjas-z-pucharem-polski-mlodzikow/"
+    ],
+    [
+      "Pingpong.com.pl, drużynowe mistrzostwa Polski juniorów, 15 V 2009.",
+      "https://pingpong.com.pl/turnieje-w-polsce/lks-odra-gloska-i-glks-nadarzyn-druzynowymi-mistrzami-polski-juniorow/"
+    ],
+    [
+      "Pingpong.com.pl, Puchar Polski młodzików, 24 V 2009.",
+      "https://pingpong.com.pl/turnieje-w-polsce/natalia-bajor-i-adam-dosz-mistrzami-polski-mlodzikow/"
+    ],
+    [
+      "Pingpong.com.pl, awans MRKS do I ligi mężczyzn, 7 VI 2009.",
+      "https://pingpong.com.pl/liga-profesjonalna/mrks-gdansk-w-1-lidze/"
+    ],
+    [
+      "Pingpong.com.pl, Ogólnopolska Olimpiada Młodzieży, medaliści, 9 V 2010.",
+      "https://pingpong.com.pl/turnieje-w-polsce/sandra-wabik-i-jakub-dyjas-mistrzami-polski-kadetow/"
+    ],
+    [
+      "Pingpong.com.pl, drużynowe mistrzostwa Polski juniorów, 15 V 2010.",
+      "https://pingpong.com.pl/turnieje-w-polsce/mrks-gdansk-i-glks-nadarzyn-dmp-juniorow/"
+    ],
+    [
+      "Pingpong.com.pl, drużynowe mistrzostwa Polski młodzików, 15 V 2010.",
+      "https://pingpong.com.pl/turnieje-w-polsce/mks-rokita-brzeg-dolny-i-mlks-snieznik-stronie-slaskie-dmp-mlodzikow/"
+    ],
+    [
+      "Pingpong.com.pl, Ogólnopolska Olimpiada Młodzieży, finały, 8 V 2011.",
+      "https://pingpong.com.pl/turnieje-w-polsce/natalia-bajor-i-patryk-zatowka-mistrzami-polski-kadetow/"
+    ],
+    [
+      "W. Pycka, kronika klubu z Torunia, s. 158, finał juniorów, 13 V 2011.",
+      "https://kpbc.umk.pl/Content/207620/ZC_PDF_001_171.pdf#page=156"
+    ],
+    [
+      "Pingpong.com.pl, mistrzostwa Polski juniorów, medaliści, 16 V 2011.",
+      "https://pingpong.com.pl/turnieje-w-polsce/klaudia-kusinska-i-jakub-dyjas-mistrzami-polski-juniorow/"
+    ],
+    [
+      "Pingpong.com.pl, mistrzostwa Polski juniorów w Toruniu, 13 V 2012.",
+      "https://pingpong.com.pl/turnieje-w-polsce/katarzyna-nowocin-i-konrad-kulpa-mistrzami-polski-juniorow/"
+    ],
+    [
+      "SportGniezno.pl, Paulina Nowacka mistrzynią Polski, relacja z finału debla, 2012.",
+      "https://www.sportgniezno.pl/wiadomosc%2CPaulina_Nowacka_Mistrzynia_Polski.html"
+    ],
+    [
+      "SportoSporto.pl, Puchar Polski młodzików w Rzeszowie, klasyfikacja i składy, 20 V 2012.",
+      "https://sportosporto.pl/Obrazy/20_05_12/20_05_12.htm"
+    ],
+    [
+      "Pingpong.com.pl, Puchar Polski młodzików w Rzeszowie, finały, 20 V 2012.",
+      "https://pingpong.com.pl/turnieje-w-polsce/agata-szczuka-i-kamil-nalepa-mistrzami-polski-mlodzikow/"
+    ],
+    [
+      "Pingpong.com.pl, mistrzostwa Polski kadetów, medaliści, 3 VII 2012.",
+      "https://pingpong.com.pl/turnieje-w-polsce/patryk-zatowka-i-natalia-bajor-mistrzami-polski-kadetow/"
+    ],
+    [
+      "Pingpong.com.pl, młodzieżowe mistrzostwa Polski, 24 III 2013.",
+      "https://pingpong.com.pl/turnieje-w-polsce/magdalena-szczerkowska-i-konrad-kulpa-mlodziezowymi-mistrzami-polski/"
+    ],
+    [
+      "Pingpong.com.pl, finały singla mistrzostw Polski juniorów, V 2013.",
+      "https://pingpong.com.pl/turnieje-w-polsce/jakub-dyjas-i-natalia-bajor-zostali-mistrzami-polski-juniorow/"
+    ],
+    [
+      "Pingpong.com.pl, mecze barażowe o ekstraklasę, 31 V 2014.",
+      "https://pingpong.com.pl/liga-profesjonalna/bydgoszcz-i-gdansk-w-ekstraklasie/"
+    ],
+    [
+      "Pingpong.com.pl, mistrzostwa Polski kadetów, medaliści, 24 V 2015.",
+      "https://pingpong.com.pl/turnieje-w-polsce/katarzyna-wegrzyn-i-samuel-kulczycki-mistrzami-polski-kadetow/"
+    ],
+    [
+      "ETTU, finał debla kadetek na mistrzostwach Europy w Ostrawie, VII 2019.",
+      "https://www.ettu.org/en-n-news-2019-july-cadetgirls-doublesfinal/"
+    ],
+    [
+      "Pingpong.com.pl, mistrzostwa Polski seniorów, medaliści, 28 III 2021.",
+      "https://pingpong.com.pl/turnieje-w-polsce/samuel-kulczycki-i-natalia-bajor-mistrzami-polski/"
+    ],
+    [
+      "Pingpong.com.pl, mistrzostwa Polski juniorów, medaliści, 30 V 2021.",
+      "https://pingpong.com.pl/turnieje-w-polsce/wiktoria-wrobel-i-milosz-redzimski-mistrzami-polski-juniorow/"
+    ],
+    [
+      "PZTS, mistrzostwa Polski żaków w Ostródzie, debel żaczek, 2021.",
+      "https://www.pzts.pl/pliki/2021/mp/mpz_db_k.pdf"
+    ],
+    [
+      "PZTS, mistrzostwa Polski kadetów w Rawie Mazowieckiej, debel kadetów, 2021.",
+      "https://www.pzts.pl/pliki/2021/mp/mpk_db_m.pdf"
+    ],
+    [
+      "Pingpong.com.pl, drużynowe mistrzostwa Polski juniorów w Gliwicach, 22 IV 2022.",
+      "https://pingpong.com.pl/turnieje-w-polsce/mrks-gdansk-i-bogoria-grodzisk-mazowiecki-druzynowymi-mistrzami-polski-juniorow/"
+    ],
+    [
+      "Pingpong.com.pl, mistrzostwa Polski kadetów, medaliści, 8 V 2022.",
+      "https://pingpong.com.pl/turnieje-w-polsce/natalia-bogdanowicz-i-marcel-blaszczyk-mistrzami-polski-kadetow/"
+    ],
+    [
+      "Pingpong.com.pl, mistrzostwa Europy w Belgradzie, medale Polaków, 15 VII 2022.",
+      "https://pingpong.com.pl/turnieje-za-granica/natalia-bogdanowicz-multimedalistka-mistrzostw-europy-worek-medali-polakow/"
+    ],
+    [
+      "PZTS, mistrzostwa Polski juniorów w Zielonej Górze, debel juniorek, 2023.",
+      "https://www.pzts.pl/pliki/2223/mp/mpj_db_k.pdf"
+    ],
+    [
+      "PZTS, mistrzostwa Polski w Gdańsku, debel kobiet, 2024.",
+      "https://www.pzts.pl/pliki/2324/mp/imp_db_k.pdf"
+    ],
+    [
+      "PZTS, mistrzostwa Polski juniorów w Zielonej Górze, debel juniorów, 2024.",
+      "https://www.pzts.pl/pliki/2324/mp/mpj_db_m.pdf"
+    ],
+    [
+      "PZTS, młodzieżowe mistrzostwa Polski w Gliwicach, mikst, 2024.",
+      "https://www.pzts.pl/pliki/2324/mp/mmp_mikst.pdf"
+    ],
+    [
+      "PZTS, mistrzostwa Polski juniorów w Gliwicach, debel juniorek, 2025.",
+      "https://www.pzts.pl/pliki/2425/mp/mpj_db_k.pdf"
+    ],
+    [
+      "PZTS, mistrzostwa Polski juniorów w Gliwicach, debel juniorów, 2025.",
+      "https://www.pzts.pl/pliki/2425/mp/mpj_db_m.pdf"
+    ],
+    [
+      "PZTS, mistrzostwa Polski kadetów w Białymstoku, mikst, 2025.",
+      "https://www.pzts.pl/pliki/2425/mp/mpk_mikst.pdf"
+    ],
+    [
+      "ETTU, finał debla juniorów na mistrzostwach Europy w Ostrawie, VII 2025.",
+      "https://www.ettu.org/chirita-claims-back-to-back-doubles-gold-this-time-with-abiodun/"
+    ],
+    [
+      "Pingpong.com.pl, Ogólnopolska Olimpiada Młodzieży w Dobrzeniu Wielkim, 11 V 2007.",
+      "https://pingpong.com.pl/turnieje-w-polsce/kadetki-z-nadarzyna-najlepsze-w-polsce/"
+    ],
+    [
+      "Pingpong.com.pl, finały singla kadetów, 13 V 2007.",
+      "https://pingpong.com.pl/turnieje-w-polsce/magdalena-szczczerkowska-i-robert-floras-mistrzami-polski-kadetow/"
+    ],
+    [
+      "Pingpong.com.pl, pierwszy mecz barażowy o I ligę mężczyzn, 24 V 2009.",
+      "https://pingpong.com.pl/liga-profesjonalna/mrks-gdansk-coraz-blizej-1-ligi/"
+    ],
+    [
+      "PZTS, I liga kobiet, grupa północna, tabela końcowa sezonu 2013/14.",
+      "https://www.pzts.pl/rozgrywki-ligowe/liga/?id=5"
+    ],
+    [
+      "PZTS, Ekstraklasa kobiet, tabela końcowa sezonu 2014/15.",
+      "https://www.pzts.pl/rozgrywki-ligowe/liga/?id=8"
+    ],
+    [
+      "PZTS, I liga kobiet, grupa północna, tabela końcowa sezonu 2015/16.",
+      "https://www.pzts.pl/rozgrywki-ligowe/liga/?id=17"
+    ],
+    [
+      "PZTS, I liga kobiet, grupa północna, tabela końcowa sezonu 2016/17.",
+      "https://www.pzts.pl/rozgrywki-ligowe/liga/?id=23"
+    ],
+    [
+      "PZTS, I liga kobiet, grupa północna, tabela końcowa sezonu 2017/18.",
+      "https://www.pzts.pl/rozgrywki-ligowe/liga/?id=29"
+    ],
+    [
+      "PZTS, I liga kobiet, grupa północna, tabela końcowa sezonu 2019/20.",
+      "https://www.pzts.pl/rozgrywki-ligowe/liga/?id=41"
+    ],
+    [
+      "PZTS, I liga kobiet, grupa północna, tabela końcowa sezonu 2020/21.",
+      "https://www.pzts.pl/rozgrywki-ligowe/liga/?id=47"
+    ],
+    [
+      "PZTS, I liga kobiet, grupa północna, tabela końcowa sezonu 2021/22.",
+      "https://www.pzts.pl/rozgrywki-ligowe/liga/?id=53"
+    ],
+    [
+      "PZTS, I liga kobiet, grupa północna, tabela końcowa sezonu 2022/23.",
+      "https://www.pzts.pl/rozgrywki-ligowe/liga/?id=59"
+    ],
+    [
+      "PZTS, I liga kobiet, grupa północna, tabela końcowa sezonu 2023/24.",
+      "https://www.pzts.pl/rozgrywki-ligowe/liga/?id=65"
+    ],
+    [
+      "PZTS, I liga kobiet, grupa północna, tabela końcowa sezonu 2024/25.",
+      "https://www.pzts.pl/rozgrywki-ligowe/liga/?id=71"
+    ],
+    [
+      "PZTS, I liga mężczyzn, grupa północna, tabela końcowa sezonu 2013/14.",
+      "https://www.pzts.pl/rozgrywki-ligowe/liga/?id=3"
+    ],
+    [
+      "PZTS, awans MRKS do ekstraklasy kobiet, 2 VI 2014.",
+      "https://www.pzts.pl/aktualnosci/bydgoszcz-w-superlidze-gdansk-i-bialystok-w-ekstraklasie/"
+    ],
+    [
+      "PZTS, podsumowanie rundy zasadniczej i obsada baraży, 15 V 2014.",
+      "https://www.pzts.pl/aktualnosci/rozgrywki-ligowe-wkraczaja-w-faze-play-off-i-barazy/"
+    ],
+    [
+      "PZTS, MRKS Gdańsk w I lidze kobiet 2020/21, bilans zawodniczek.",
+      "https://www.pzts.pl/rozgrywki-ligowe/druzyna/?id=482"
+    ],
+    [
+      "PZTS, wyniki mistrzostw Polski seniorów i seniorek, Raszków, 2–4 III 2018.",
+      "https://www.pzts.pl/pliki/1718/mp/imp.pdf"
+    ],
+    [
+      "PZTS, wyniki mistrzostw Polski juniorów i juniorek, Krosno, 26–29 IV 2018.",
+      "https://www.pzts.pl/pliki/1718/mp/mpj.pdf"
+    ],
+    [
+      "PZTS, wyniki mistrzostw Polski żaków i żaczek, Kraśnik, 9–10 VI 2018.",
+      "https://www.pzts.pl/pliki/1718/mp/mpz.pdf"
+    ],
+    [
+      "PZTS, wyniki mistrzostw Polski juniorów i juniorek, Mława, 25–28 IV 2019.",
+      "https://www.pzts.pl/pliki/1819/mp/mpj.pdf"
+    ],
+    [
+      "PZTS, wyniki mistrzostw Polski kadetów i kadetek, Bilcza, 2–5 V 2019.",
+      "https://www.pzts.pl/pliki/1819/mp/mpk.pdf"
+    ],
+    [
+      "PZTS, wyniki mistrzostw Polski seniorów i seniorek, Białystok, 28 II – 1 III 2020.",
+      "https://www.pzts.pl/pliki/1920/mp/imp.pdf"
+    ],
+    [
+      "PZTS, wyniki mistrzostw Polski kadetów i kadetek, Kraśnik, 24–27 IX 2020.",
+      "https://www.pzts.pl/pliki/1920/mp/mpk.pdf"
+    ],
+    [
+      "PZTS, wyniki mistrzostw Polski żaków i żaczek, Grodzisk Mazowiecki, 10–11 X 2020.",
+      "https://www.pzts.pl/pliki/1920/mp/mpz.pdf"
+    ],
+    [
+      "PZTS, wyniki mistrzostw Polski seniorów i seniorek, Arłamów, 26–28 III 2021.",
+      "https://www.pzts.pl/pliki/2021/mp/imp.pdf"
+    ],
+    [
+      "PZTS, wyniki mistrzostw Polski juniorów i juniorek, Ustrzyki Dolne, 27–30 V 2021.",
+      "https://www.pzts.pl/pliki/2021/mp/mpj.pdf"
+    ],
+    [
+      "PZTS, wyniki mistrzostw Polski kadetów i kadetek, Rawa Mazowiecka, 17–20 VI 2021.",
+      "https://www.pzts.pl/pliki/2021/mp/mpk.pdf"
+    ],
+    [
+      "PZTS, wyniki mistrzostw Polski żaków i żaczek, Ostróda, 29–30 V 2021.",
+      "https://www.pzts.pl/pliki/2021/mp/mpz.pdf"
+    ],
+    [
+      "PZTS, wyniki mistrzostw Polski juniorów i juniorek, Gliwice, 21–24 IV 2022.",
+      "https://www.pzts.pl/pliki/2122/mp/mpj.pdf"
+    ],
+    [
+      "PZTS, wyniki mistrzostw Polski kadetów i kadetek, Białystok, 5–8 V 2022.",
+      "https://www.pzts.pl/pliki/2122/mp/mpk.pdf"
+    ],
+    [
+      "PZTS, wyniki mistrzostw Polski młodzików i młodziczek, Dębica, 27–29 V 2022.",
+      "https://www.pzts.pl/pliki/2122/mp/mpm.pdf"
+    ],
+    [
+      "PZTS, wyniki mistrzostw Polski seniorów i seniorek, Płock, 24–26 III 2023.",
+      "https://www.pzts.pl/pliki/2223/mp/imp.pdf"
+    ],
+    [
+      "PZTS, wyniki mistrzostw Polski juniorów i juniorek, Zielona Góra, 27–30 IV 2023.",
+      "https://www.pzts.pl/pliki/2223/mp/mpj.pdf"
+    ],
+    [
+      "PZTS, wyniki mistrzostw Polski seniorów i seniorek, Gdańsk, 22–24 III 2024.",
+      "https://www.pzts.pl/pliki/2324/mp/imp.pdf"
+    ],
+    [
+      "PZTS, wyniki mistrzostw Polski juniorów i juniorek, Zielona Góra, 25–28 IV 2024.",
+      "https://www.pzts.pl/pliki/2324/mp/mpj.pdf"
+    ],
+    [
+      "PZTS, wyniki młodzieżowych mistrzostw Polski, Gliwice, 23–26 V 2024.",
+      "https://www.pzts.pl/pliki/2324/mp/mmp.pdf"
+    ],
+    [
+      "PZTS, wyniki mistrzostw Polski juniorów i juniorek, Gliwice, 24–27 IV 2025.",
+      "https://www.pzts.pl/pliki/2425/mp/mpj.pdf"
+    ],
+    [
+      "PZTS, wyniki mistrzostw Polski kadetów i kadetek, Białystok, 1–4 V 2025.",
+      "https://www.pzts.pl/pliki/2425/mp/mpk.pdf"
+    ],
+    [
+      "PZTS, wyniki mistrzostw Polski seniorów i seniorek, Szczecin, 20–22 III 2026.",
+      "https://www.pzts.pl/pliki/2526/mp/imp.pdf"
+    ],
+    [
+      "PZTS, wyniki mistrzostw Polski juniorów i juniorek, Kraków, 23–26 IV 2026.",
+      "https://www.pzts.pl/pliki/2526/mp/mpj.pdf"
+    ],
+    [
+      "PZTS, wyniki młodzieżowych mistrzostw Polski, Gdańsk, 14–17 V 2026.",
+      "https://www.pzts.pl/pliki/2526/mp/mmp.pdf"
+    ],
+    [
+      "Trojmiasto.pl, Tenis stołowy – dobry start MRKS-u, 10 IX 2001.",
+      "https://www.trojmiasto.pl/sport/Tenis-stolowy-dobry-start-MRKS-u-n626.html"
+    ],
+    [
+      "Trojmiasto.pl, Ekstraklasa tenisa stołowego, 4 XI 2001.",
+      "https://www.trojmiasto.pl/sport/Ekstraklasa-tenisa-stolowego-n1582.html"
+    ],
+    [
+      "Trojmiasto.pl, Elektryczna Pogoń. I liga tenisa stołowego, 12 XI 2001.",
+      "https://www.trojmiasto.pl/sport/Elektryczna-Pogon-I-liga-tenisa-stolowego-n1646.html"
+    ],
+    [
+      "Trojmiasto.pl, Wrócili z tarczą z Siedlec, 13 XII 2001.",
+      "https://www.trojmiasto.pl/sport/Wrocili-z-tarcza-z-Siedlec-MRKS-DGT-Gdansk-n1876.html"
+    ],
+    [
+      "Trojmiasto.pl, Alan Woś bez sukcesów w Nowym Sadzie, 30 I 2002.",
+      "https://www.trojmiasto.pl/sport/Alan-Wos-bez-sukcesow-w-Nowym-Sadzie-n2393.html"
+    ],
+    [
+      "Trojmiasto.pl, Miłe złego początki, 13 II 2002.",
+      "https://www.trojmiasto.pl/sport/Mile-zlego-poczadki-n2554.html"
+    ],
+    [
+      "Trojmiasto.pl, MRKS wygrał rywalizację w grupie północnej, 19 III 2002.",
+      "https://www.trojmiasto.pl/sport/MRKS-wygral-rywalizacje-w-grupie-polnocnej-n2955.html"
+    ],
+    [
+      "Trojmiasto.pl, Degradacja MRKS DGT, 25 III 2002.",
+      "https://www.trojmiasto.pl/sport/Degradacja-MRKS-DGT-n3021.html"
+    ],
+    [
+      "Trojmiasto.pl, MRKS Gdańsk – pożegnanie z elitą, 10 IV 2002.",
+      "https://www.trojmiasto.pl/sport/MRKS-Gdansk-pozegnanie-z-elita-n3178.html"
+    ],
+    [
+      "Trojmiasto.pl, Tenis stołowy. Ekstraklasa nie dla nas, 15 IV 2002.",
+      "https://www.trojmiasto.pl/sport/Tenis-stolowy-Ekstraklasa-nie-dla-nas-n3228.html"
+    ],
+    [
+      "Trojmiasto.pl, Idea Polish Youth Open Championships, 11 VI 2002.",
+      "https://www.trojmiasto.pl/sport/Idea-Polish-Youth-Open-Championships-n3838.html"
+    ],
+    [
+      "Trojmiasto.pl, Ekstraklasa tenisa stołowego, 9 IX 2003.",
+      "https://www.trojmiasto.pl/sport/Ekstraklasa-tenisa-stolowego-n9057.html"
+    ],
+    [
+      "Trojmiasto.pl, Ceramika Gliwice – MRKS DGT Gdańsk 3:4, 23 IX 2003.",
+      "https://www.trojmiasto.pl/sport/Ceramika-Gliwice-MRKS-DGT-Gdansk-3-4-n9249.html"
+    ],
+    [
+      "Trojmiasto.pl, I chłopakom daje radę, rozmowa z Natalią Partyką, 28 VII 2004.",
+      "https://www.trojmiasto.pl/sport/I-chlopakom-daje-rade-n12877.html"
+    ],
+    [
+      "Trojmiasto.pl, Rozmowa z Natalią Partyką, 5 X 2004.",
+      "https://www.trojmiasto.pl/sport/Rozmowa-z-Natalia-Partyka-n13743.html"
+    ],
+    [
+      "Trojmiasto.pl, Rafał Formela przez łzy do złotych medali, 28 VII 2020.",
+      "https://www.trojmiasto.pl/sport/Sport-Talent-Tenisista-stolowy-Rafal-Formela-przez-lzy-do-zlotych-medali-n146846.html"
+    ],
+    [
+      "Trojmiasto.pl, Anna Januszyk znowu w Gdańsku, 8 X 2003.",
+      "https://www.trojmiasto.pl/sport/Anna-Januszyk-znowu-w-Gdansku-n9450.html"
+    ],
+    [
+      "Trojmiasto.pl, Ekstraklasa tenisa stołowego, 13 X 2003.",
+      "https://www.trojmiasto.pl/sport/Ekstraklasa-tenisa-stolowego-n9511.html"
+    ],
+    [
+      "Trojmiasto.pl, Odra – MRKS DGT 4:0, 16 X 2003.",
+      "https://www.trojmiasto.pl/sport/Odra-MRKS-DGT-4-0-n9560.html"
+    ],
+    [
+      "Trojmiasto.pl, MRKS DGT Gdańsk – Olimpia Unia Grudziądz, 6 XII 2003.",
+      "https://www.trojmiasto.pl/sport/MRKS-DGT-Gdansk-Olimpia-Unia-Grudziadz-n10163.html"
+    ],
+    [
+      "„Dziennik Bałtycki”, 29 V 1998, s. 34, Baraży ciąg dalszy.",
+      "https://bibliotekacyfrowa.eu/Content/68218/69743.pdf#page=34"
+    ],
+    [
+      "„Dziennik Bałtycki”, 3 IV 2001, s. 26, MRKS wygrywa grupę północną.",
+      "https://bibliotekacyfrowa.eu/Content/70043/68685.pdf#page=26"
+    ],
+    [
+      "„Dziennik Bałtycki”, 15 V 2001, s. 28, Wykorzystana okazja.",
+      "https://bibliotekacyfrowa.eu/Content/70377/68718.pdf#page=28"
+    ],
+    [
+      "„Dziennik Bałtycki”, 29 IV 2003, s. 37, Wróciliśmy do elity.",
+      "https://bibliotekacyfrowa.eu/Content/73725/79465.pdf#page=37"
+    ],
+    [
+      "„Dziennik Bałtycki”, 6 IV 2004, s. 59, MRKS DGT w barażach.",
+      "https://bibliotekacyfrowa.eu/Content/76095/82017.pdf#page=59"
+    ],
+    [
+      "„Dziennik Bałtycki”, 19 IV 2004, s. 55, Cenny remis i Siódme miejsce na koniec sezonu.",
+      "https://bibliotekacyfrowa.eu/Content/76106/82028.pdf#page=55"
+    ],
+    [
+      "„Dziennik Bałtycki”, 4 V 2004, s. 54, Dołączyły do kolegów.",
+      "https://bibliotekacyfrowa.eu/Content/76135/81932.pdf#page=54"
+    ],
+    [
+      "„Dziennik Bałtycki”, 24 V 2000, s. 43, „Wojownicy” w Gdańsku.",
+      "https://bibliotekacyfrowa.eu/Content/66532/68404.pdf#page=43"
+    ],
+    [
+      "„Dziennik Bałtycki”, 30 V 2000, s. 29, Finał odwołany.",
+      "https://bibliotekacyfrowa.eu/Content/66537/68409.pdf#page=29"
+    ],
+    [
+      "„Dziennik Bałtycki”, 13 VI 2000, s. 30, Porażka DGT MRKS.",
+      "https://bibliotekacyfrowa.eu/Content/66911/68421.pdf#page=30"
+    ],
+    [
+      "„Dziennik Bałtycki”, 7 V 1985, s. 2, Przerwany mecz.",
+      "https://bibliotekacyfrowa.eu/Content/48299/outimg-0001.pdf#page=2"
+    ],
+    [
+      "„Dziennik Bałtycki”, 14 V 1987, s. 2, turniej w Gdańskiej Stoczni Remontowej.",
+      "https://bibliotekacyfrowa.eu/Content/49942/outimg-0001.pdf#page=2"
+    ],
+    [
+      "„Dziennik Bałtycki”, 30 V 1989, s. 2, zapowiedź turnieju TKKF „Wyspa”.",
+      "https://bibliotekacyfrowa.eu/Content/51283/outimg-0001.pdf#page=2"
+    ],
+    [
+      "„Dziennik Bałtycki”, 12 IX 1984, s. 2, Turniej klasyfikacyjny tenisa stołowego.",
+      "https://bibliotekacyfrowa.eu/Content/46949/outimg-0001.pdf#page=2"
+    ],
+    [
+      "„Dziennik Bałtycki”, 3 X 1984, s. 2, turniej makroregionu „Pomorze”.",
+      "https://bibliotekacyfrowa.eu/Content/46965/outimg-0001.pdf#page=2"
+    ],
+    [
+      "„Dziennik Bałtycki”, 8 X 1984, s. 6, derby w II lidze kobiet.",
+      "https://bibliotekacyfrowa.eu/Content/46969/outimg-0001.pdf#page=6"
+    ],
+    [
+      "„Dziennik Bałtycki”, 9 XI 1984, s. 2, tabele rozgrywek o wejście do II ligi.",
+      "https://bibliotekacyfrowa.eu/Content/47041/outimg-0001.pdf#page=2"
+    ],
+    [
+      "„Dziennik Bałtycki”, 4 I 1985, s. 2, mistrzostwa województwa seniorów.",
+      "https://bibliotekacyfrowa.eu/Content/46660/outimg-0001.pdf#page=2"
+    ],
+    [
+      "„Dziennik Bałtycki”, 5 III 1985, s. 2, Turniej klasyfikacyjny młodych tenisistów stołowych.",
+      "https://bibliotekacyfrowa.eu/Content/47528/48269.pdf#page=2"
+    ],
+    [
+      "„Dziennik Bałtycki”, 8 III 1985, s. 2, wojewódzka spartakiada.",
+      "https://bibliotekacyfrowa.eu/Content/48256/outimg-0001.pdf#page=2"
+    ],
+    [
+      "„Dziennik Bałtycki”, 12 XI 1985, s. 2, derby kobiet AZS AWF – MRKS.",
+      "https://bibliotekacyfrowa.eu/Content/48447/outimg-0001.pdf#page=2"
+    ],
+    [
+      "„Dziennik Bałtycki”, 5 V 1997, s. 3, cykl turniejów o puchar gazety.",
+      "https://bibliotekacyfrowa.eu/Content/62698/58385.pdf#page=3"
+    ],
+    [
+      "„Dziennik Bałtycki”, 14 V 1997, s. 20, Atak na I ligę.",
+      "https://bibliotekacyfrowa.eu/Content/62706/58393.pdf#page=20"
+    ],
+    [
+      "„Dziennik Bałtycki”, 17–18 V 1997, s. 15, W medalowej strefie.",
+      "https://bibliotekacyfrowa.eu/Content/62709/58396.pdf#page=15"
+    ],
+    [
+      "„Dziennik Bałtycki”, 29 V 2000, s. 28, finał turniejów o puchar gazety.",
+      "https://bibliotekacyfrowa.eu/Content/66536/68408.pdf#page=28"
+    ],
+    [
+      "„Dziennik Bałtycki”, 17 V 2005, s. 39, To już koniec.",
+      "https://bibliotekacyfrowa.eu/Content/78946/85563.pdf#page=39"
+    ],
+    [
+      "„Dziennik Bałtycki”, 8 V 1996, s. 15, Dla lepszego samopoczucia.",
+      "https://bibliotekacyfrowa.eu/Content/61565/PDF/57873.pdf#page=15"
+    ],
+    [
+      "„Dziennik Bałtycki”, 20 V 1996, s. 16, Olimpiada młodzieży pod znakiem sukcesów.",
+      "https://bibliotekacyfrowa.eu/Content/61603/PDF/57883_0001.pdf#page=16"
+    ],
+    [
+      "„Dziennik Bałtycki”, 16 V 1995, s. 16, W 16 turniejach o Puchar „DB”.",
+      "https://bibliotekacyfrowa.eu/Content/58635/64699.pdf#page=16"
     ]
   ],
   "extra39": [
@@ -1756,56 +2363,6 @@ window.MRKS = {
       "https://jbc.bj.uj.edu.pl/Content/870302/NDIGCZAS051332_1956_009.pdf#page=1"
     ]
   ],
-  "final": [
-    [
-      "MRKS Gdańsk",
-      "KU AZS UE Wrocław",
-      "Sety",
-      "Mecz"
-    ],
-    [
-      "Agnieszka Kaczmarek",
-      "Anna Węgrzyn",
-      "1:3",
-      "0:1"
-    ],
-    [
-      "Aleksandra Michalak",
-      "Zuzanna Gaworska",
-      "3:0",
-      "1:1"
-    ],
-    [
-      "Maja Miklaszewska",
-      "Katarzyna Węgrzyn",
-      "3:0",
-      "2:1"
-    ],
-    [
-      "Michalak i Miklaszewska",
-      "A. i K. Węgrzyn",
-      "0:3",
-      "2:2"
-    ],
-    [
-      "Aleksandra Michalak",
-      "Anna Węgrzyn",
-      "3:2",
-      "3:2"
-    ],
-    [
-      "Agnieszka Kaczmarek",
-      "Katarzyna Węgrzyn",
-      "0:3",
-      "3:3"
-    ],
-    [
-      "Maja Miklaszewska",
-      "Zuzanna Gaworska",
-      "3:0",
-      "4:3"
-    ]
-  ],
   "rank": [
     [
       "Rok lub sezon",
@@ -1859,35 +2416,101 @@ window.MRKS = {
   "league": [
     [
       "Sezon",
-      "Miejsce"
+      "Liga",
+      "Miejsce",
+      "Mecze",
+      "Gry"
     ],
     [
-      "2019/20",
-      "3."
+      "2013/14[141]",
+      "I liga",
+      "2.",
+      "14–2–2",
+      "130:50"
     ],
     [
-      "2020/21",
-      "1."
+      "2014/15[142]",
+      "ekstraklasa",
+      "10.",
+      "0–0–18",
+      "9:54"
     ],
     [
-      "2021/22",
-      "4."
+      "2015/16[143]",
+      "I liga",
+      "1.",
+      "14–3–1",
+      "121:59"
     ],
     [
-      "2022/23",
-      "4."
+      "2016/17[144]",
+      "I liga",
+      "3.",
+      "14–1–3",
+      "125:55"
     ],
     [
-      "2023/24",
-      "3."
+      "2017/18[145]",
+      "I liga",
+      "1.",
+      "16–1–1",
+      "135:45"
     ],
     [
-      "2024/25",
-      "3."
+      "2018/19[77]",
+      "ekstraklasa",
+      "9.",
+      "4–0–14",
+      "16:47"
     ],
     [
-      "2025/26",
-      "3."
+      "2019/20[146]",
+      "I liga",
+      "2.",
+      "8–3–2",
+      "73:57"
+    ],
+    [
+      "2020/21[147]",
+      "I liga",
+      "1.",
+      "15–0–3",
+      "122:58"
+    ],
+    [
+      "2021/22[148]",
+      "I liga",
+      "4.",
+      "8–5–5",
+      "99:81"
+    ],
+    [
+      "2022/23[149]",
+      "I liga",
+      "4.",
+      "9–4–5",
+      "95:85"
+    ],
+    [
+      "2023/24[150]",
+      "I liga",
+      "3.",
+      "7–6–5",
+      "92:88"
+    ],
+    [
+      "2024/25[151]",
+      "I liga",
+      "5.",
+      "8–1–9",
+      "97:83"
+    ],
+    [
+      "2025/26[41]",
+      "I liga",
+      "3.",
+      "12–2–4",
+      "112:68"
     ]
   ],
   "intro": "W protokole z 19 września 2026 roku nazwa MRKS Gdańsk widnieje dwukrotnie. W pierwszej kolejce I ligi kobiet spotkały się dwie drużyny tego samego klubu. Ponad sześćdziesiąt lat wcześniej, w lidze okręgowej juniorów, gdańszczanie grali jeszcze jako Motława.[3,42]",
@@ -1904,6 +2527,170 @@ window.MRKS = {
       ],
       "",
       "10"
+    ],
+    [
+      "1996",
+      "Ogólnopolska Olimpiada Młodzieży, Olkusz",
+      "j",
+      "singiel",
+      1,
+      [
+        "Anna Smykowska"
+      ],
+      "",
+      "228"
+    ],
+    [
+      "1996",
+      "Ogólnopolska Olimpiada Młodzieży, Olkusz",
+      "j",
+      "debel",
+      2,
+      [
+        "Anna Smykowska"
+      ],
+      "z Patrycją Molik z Górnika Mysłowice",
+      "228"
+    ],
+    [
+      "1997",
+      "Ogólnopolska Olimpiada Młodzieży, Gdańsk",
+      "j",
+      "drużyna",
+      3,
+      [
+        "Adrian Rybak",
+        "Karol Skolimowski",
+        "Jakub Wańkowicz",
+        "Andrzej Lasota"
+      ],
+      "",
+      "224"
+    ],
+    [
+      "1997",
+      "mistrzostwa Polski młodzików, Brenna",
+      "j",
+      "drużyna",
+      2,
+      [
+        "Bartosz Jachimowicz",
+        "Maciej Ludwiczak"
+      ],
+      "",
+      "223"
+    ],
+    [
+      "1997",
+      "mistrzostwa Polski młodzików, Brenna",
+      "j",
+      "debel",
+      2,
+      [
+        "Marta Bastrzyk"
+      ],
+      "z Magdaleną Cichocką z Mrągowii",
+      "223"
+    ],
+    [
+      "1997",
+      "mistrzostwa Polski młodzików, Brenna",
+      "j",
+      "singiel",
+      3,
+      [
+        "Bartosz Jachimowicz"
+      ],
+      "",
+      "223"
+    ],
+    [
+      "1998",
+      "młodzieżowe mistrzostwa Polski, Częstochowa",
+      "j",
+      "mikst",
+      2,
+      [
+        "Karol Skolimowski"
+      ],
+      "z Wioletą Świniuch z Krakowa",
+      "84"
+    ],
+    [
+      "1999",
+      "młodzieżowe mistrzostwa Polski, Częstochowa",
+      "j",
+      "debel",
+      2,
+      [
+        "Karol Skolimowski"
+      ],
+      "z Rybakiem z MRKS, prawdopodobnie Adrianem",
+      "84"
+    ],
+    [
+      "2000",
+      "Drużynowy Puchar Polski mężczyzn",
+      "s",
+      "drużyna",
+      2,
+      [
+        "Karol Skolimowski",
+        "Jakub Wańkowicz",
+        "Alan Woś"
+      ],
+      "Woś nie zagrał w finale z powodu choroby",
+      "208,210"
+    ],
+    [
+      "2000",
+      "mistrzostwa Polski juniorów",
+      "j",
+      "drużyna",
+      2,
+      [
+        "Alan Woś",
+        "Filip Szymański",
+        "Paweł Lemański"
+      ],
+      "",
+      "208"
+    ],
+    [
+      "2000",
+      "mistrzostwa Polski juniorów",
+      "j",
+      "singiel",
+      3,
+      [
+        "Alan Woś"
+      ],
+      "",
+      "208"
+    ],
+    [
+      "2000",
+      "mistrzostwa Polski juniorów",
+      "j",
+      "mikst",
+      3,
+      [
+        "Alan Woś"
+      ],
+      "gazeta nie podaje partnerki",
+      "208"
+    ],
+    [
+      "2001",
+      "młodzieżowe mistrzostwa Polski, Częstochowa",
+      "j",
+      "debel",
+      2,
+      [
+        "Marta Chrząszcz"
+      ],
+      "z Agnieszką Kiezik, imię Marta za tabelą PZTS",
+      "84"
     ],
     [
       "2002",
@@ -1966,6 +2753,18 @@ window.MRKS = {
       "22"
     ],
     [
+      "2002",
+      "młodzieżowe mistrzostwa Polski, Nowa Ruda",
+      "j",
+      "debel",
+      3,
+      [
+        "Filip Szymański"
+      ],
+      "z Krzysztofem Stamirowskim z Zielonej Góry",
+      "84"
+    ],
+    [
       "2003",
       "Ogólnopolska Olimpiada Młodzieży",
       "j",
@@ -1978,6 +2777,42 @@ window.MRKS = {
       "22"
     ],
     [
+      "2003",
+      "młodzieżowe mistrzostwa Polski, Drzonków",
+      "j",
+      "debel",
+      3,
+      [
+        "Alan Woś"
+      ],
+      "z Łukaszem Godlewskim z Ostródy",
+      "84"
+    ],
+    [
+      "2003",
+      "młodzieżowe mistrzostwa Polski, Drzonków",
+      "j",
+      "debel",
+      3,
+      [
+        "Agnieszka Chrząszcz"
+      ],
+      "z Agnieszką Kiezik",
+      "84"
+    ],
+    [
+      "2003",
+      "młodzieżowe mistrzostwa Polski, Drzonków",
+      "j",
+      "mikst",
+      3,
+      [
+        "Alan Woś"
+      ],
+      "z Mileną Feliks z Krakowa",
+      "84"
+    ],
+    [
       "2004",
       "igrzyska paralimpijskie, Ateny",
       "m",
@@ -1988,6 +2823,18 @@ window.MRKS = {
       ],
       "klasa 10, także w barwach Startu Wejherowo",
       "21,22"
+    ],
+    [
+      "2004",
+      "igrzyska paralimpijskie, Ateny",
+      "m",
+      "drużyna",
+      2,
+      [
+        "Natalia Partyka"
+      ],
+      "kategoria otwarta, także w barwach Startu Wejherowo",
+      "195"
     ],
     [
       "2004",
@@ -2010,8 +2857,8 @@ window.MRKS = {
       [
         "Natalia Partyka"
       ],
-      "",
-      "22"
+      "z Františkiem Plackiem z Czech",
+      "22,194"
     ],
     [
       "2004",
@@ -2034,48 +2881,121 @@ window.MRKS = {
       [
         "Natalia Partyka"
       ],
+      "z Natalią Bąk",
+      "22,194"
+    ],
+    [
+      "2004",
+      "młodzieżowe mistrzostwa Polski, Brzeg Dolny",
+      "j",
+      "debel",
+      3,
+      [
+        "Alan Woś",
+        "Filip Szymański"
+      ],
       "",
-      "22"
+      "84"
+    ],
+    [
+      "2004",
+      "młodzieżowe mistrzostwa Polski, Brzeg Dolny",
+      "j",
+      "mikst",
+      3,
+      [
+        "Filip Szymański"
+      ],
+      "z Renatą Krawczyk z Wrocławia",
+      "84"
     ],
     [
       "2005",
-      "mistrzostwa Polski młodzików",
+      "mistrzostwa Polski juniorów",
       "j",
       "singiel",
       1,
       [
-        "Tomasz Wiśniewski"
+        "Natalia Partyka"
       ],
       "",
-      "22"
+      "85"
+    ],
+    [
+      "2005",
+      "mistrzostwa Polski juniorów",
+      "j",
+      "debel",
+      2,
+      [
+        "Natalia Partyka"
+      ],
+      "z Martą Gołotą z Krakowa",
+      "85"
+    ],
+    [
+      "2005",
+      "mistrzostwa Polski juniorów",
+      "j",
+      "mikst",
+      2,
+      [
+        "Natalia Partyka"
+      ],
+      "z Karolem Szarmachem z Ostródy",
+      "85"
+    ],
+    [
+      "2005",
+      "mistrzostwa Polski juniorów",
+      "j",
+      "debel",
+      3,
+      [
+        "Marcin Kubiak"
+      ],
+      "z Michałem Kuternozińskim z Gliwic",
+      "85"
     ],
     [
       "2005",
       "mistrzostwa Polski młodziczek",
       "j",
       "singiel",
-      1,
+      2,
       [
         "Klaudia Kusińska"
       ],
       "",
-      "22"
+      "88"
     ],
     [
       "2005",
-      "mistrzostwa Polski kadetek",
+      "Ogólnopolska Olimpiada Młodzieży, Tomaszów Lubelski",
       "j",
-      "drużyna",
-      1,
+      "singiel",
+      2,
       [
-        "MRKS Gdańsk"
+        "Joanna Ściblak"
       ],
       "",
-      "22"
+      "86"
     ],
     [
       "2005",
-      "Ogólnopolska Olimpiada Młodzieży",
+      "Ogólnopolska Olimpiada Młodzieży, Tomaszów Lubelski",
+      "j",
+      "debel",
+      3,
+      [
+        "Joanna Ściblak"
+      ],
+      "z Agatą Dudą z Nadarzyna",
+      "86"
+    ],
+    [
+      "2006",
+      "Ogólnopolska Olimpiada Młodzieży, Ostróda",
       "j",
       "singiel",
       1,
@@ -2083,47 +3003,60 @@ window.MRKS = {
         "Klaudia Kusińska"
       ],
       "",
-      "22"
+      "91"
     ],
     [
-      "2005",
-      "Ogólnopolska Olimpiada Młodzieży",
+      "2006",
+      "Ogólnopolska Olimpiada Młodzieży, Ostróda",
       "j",
       "debel",
       1,
       [
         "Klaudia Kusińska"
       ],
-      "",
-      "22"
+      "z Magdaleną Szczerkowską z Nadarzyna",
+      "91"
     ],
     [
-      "2005",
-      "Ogólnopolska Olimpiada Młodzieży",
+      "2006",
+      "Ogólnopolska Olimpiada Młodzieży, Ostróda",
       "j",
       "mikst",
       1,
       [
         "Klaudia Kusińska"
       ],
-      "",
-      "22"
+      "z Jakubem Dorocińskim z Księginic",
+      "91"
     ],
     [
       "2006",
-      "mistrzostwa Polski kadetek",
+      "Ogólnopolska Olimpiada Młodzieży, Ostróda",
       "j",
       "drużyna",
-      1,
+      2,
       [
-        "MRKS Gdańsk"
+        "Klaudia Kusińska",
+        "Paulina Okoń"
       ],
       "",
-      "22"
+      "90"
     ],
     [
       "2006",
-      "mistrzostwa Polski młodzików",
+      "Ogólnopolska Olimpiada Młodzieży, Ostróda",
+      "j",
+      "singiel",
+      3,
+      [
+        "Michał Dąbrowski"
+      ],
+      "",
+      "91"
+    ],
+    [
+      "2006",
+      "Puchar Polski młodzików",
       "j",
       "drużyna",
       1,
@@ -2132,43 +3065,103 @@ window.MRKS = {
         "Marcin Ściblak"
       ],
       "",
-      "22"
+      "22,92"
+    ],
+    [
+      "2006",
+      "Puchar Polski młodzików",
+      "j",
+      "singiel",
+      1,
+      [
+        "Tomasz Wiśniewski"
+      ],
+      "",
+      "92"
+    ],
+    [
+      "2006",
+      "Puchar Polski młodzików",
+      "j",
+      "debel",
+      2,
+      [
+        "Tomasz Wiśniewski"
+      ],
+      "z Kamilem Puchalskim",
+      "92"
+    ],
+    [
+      "2006",
+      "młodzieżowe mistrzostwa Polski, Czarnków",
+      "j",
+      "debel",
+      2,
+      [
+        "Zbigniew Grześlak"
+      ],
+      "z Pawłem Chudobą z Łasku",
+      "84"
+    ],
+    [
+      "2006",
+      "młodzieżowe mistrzostwa Polski, Czarnków",
+      "j",
+      "mikst",
+      3,
+      [
+        "Zbigniew Grześlak"
+      ],
+      "z Adrianną Turalską z Moszczenicy",
+      "84"
+    ],
+    [
+      "2006",
+      "młodzieżowe mistrzostwa Polski, Czarnków",
+      "j",
+      "mikst",
+      3,
+      [
+        "Maciej Pietkiewicz"
+      ],
+      "z Sylwią Olendzką z Ornety",
+      "84"
     ],
     [
       "2007",
-      "Ogólnopolska Olimpiada Młodzieży",
+      "Ogólnopolska Olimpiada Młodzieży, Dobrzeń Wielki",
       "j",
       "debel",
       1,
       [
         "Tomasz Wiśniewski"
       ],
-      "",
-      "22"
+      "z Kamilem Tomaszukiem z Ostródy",
+      "22,97"
     ],
     [
-      "2008",
-      "mistrzostwa Polski młodziczek",
+      "2007",
+      "Ogólnopolska Olimpiada Młodzieży, Dobrzeń Wielki",
       "j",
-      "debel",
-      1,
+      "singiel",
+      3,
       [
-        "Agnieszka Kaczmarek"
-      ],
-      "z Martą Krajewską",
-      "22"
-    ],
-    [
-      "2008",
-      "mistrzostwa Polski młodzików",
-      "j",
-      "debel",
-      1,
-      [
-        "Filip Gajewski"
+        "Tomasz Wiśniewski"
       ],
       "",
-      "22"
+      "95,139,138"
+    ],
+    [
+      "2007",
+      "Ogólnopolska Olimpiada Młodzieży, Dobrzeń Wielki",
+      "j",
+      "debel",
+      3,
+      [
+        "Marcin Ściblak"
+      ],
+      "z Michałem Koryckim",
+      "96"
     ],
     [
       "2008",
@@ -2180,7 +3173,7 @@ window.MRKS = {
         "Tomasz Wiśniewski"
       ],
       "",
-      "22"
+      "22,101"
     ],
     [
       "2008",
@@ -2193,19 +3186,118 @@ window.MRKS = {
         "Marcin Ściblak"
       ],
       "",
-      "22"
+      "22,98"
+    ],
+    [
+      "2008",
+      "Ogólnopolska Olimpiada Młodzieży",
+      "j",
+      "debel",
+      2,
+      [
+        "Tomasz Wiśniewski"
+      ],
+      "z Łukaszem Nadolskim z Rudna",
+      "100"
+    ],
+    [
+      "2008",
+      "Ogólnopolska Olimpiada Młodzieży",
+      "j",
+      "mikst",
+      3,
+      [
+        "Marcin Ściblak"
+      ],
+      "z Anną Urbańczyk z Mysłowic",
+      "99"
+    ],
+    [
+      "2008",
+      "Puchar Polski młodzików",
+      "j",
+      "debel",
+      1,
+      [
+        "Agnieszka Kaczmarek"
+      ],
+      "z Martą Krajewską ze Straszyna",
+      "22,103"
+    ],
+    [
+      "2008",
+      "Puchar Polski młodzików",
+      "j",
+      "debel",
+      1,
+      [
+        "Filip Gajewski"
+      ],
+      "z Michałem Bańkoszem z Wrocławia",
+      "22,103"
+    ],
+    [
+      "2008",
+      "Puchar Polski młodzików",
+      "j",
+      "drużyna",
+      2,
+      [
+        "Filip Gajewski",
+        "Damian Kreft"
+      ],
+      "",
+      "102"
+    ],
+    [
+      "2008",
+      "Puchar Polski młodzików",
+      "j",
+      "singiel",
+      3,
+      [
+        "Damian Kreft"
+      ],
+      "",
+      "103"
     ],
     [
       "2009",
-      "mistrzostwa Polski młodzików",
+      "mistrzostwa Polski juniorów",
+      "j",
+      "drużyna",
+      3,
+      [
+        "Tomasz Wiśniewski",
+        "Marcin Ściblak",
+        "Przemysław Perzyński"
+      ],
+      "",
+      "104"
+    ],
+    [
+      "2009",
+      "Puchar Polski młodzików",
       "j",
       "debel",
       1,
       [
         "Damian Kreft"
       ],
+      "z Patrykiem Zatówką z Grodziska Mazowieckiego",
+      "22,105"
+    ],
+    [
+      "2009",
+      "Puchar Polski młodzików",
+      "j",
+      "singiel",
+      3,
+      [
+        "Damian Kreft"
+      ],
       "",
-      "22"
+      "105"
     ],
     [
       "2010",
@@ -2231,7 +3323,180 @@ window.MRKS = {
         "Mateusz Dykowski"
       ],
       "",
-      "22"
+      "22,108"
+    ],
+    [
+      "2010",
+      "Ogólnopolska Olimpiada Młodzieży",
+      "j",
+      "singiel",
+      3,
+      [
+        "Agnieszka Kaczmarek"
+      ],
+      "",
+      "107"
+    ],
+    [
+      "2010",
+      "Ogólnopolska Olimpiada Młodzieży",
+      "j",
+      "debel",
+      3,
+      [
+        "Agnieszka Kaczmarek"
+      ],
+      "z Natalią Cięszczyk z Lublina",
+      "107"
+    ],
+    [
+      "2010",
+      "Ogólnopolska Olimpiada Młodzieży",
+      "j",
+      "mikst",
+      3,
+      [
+        "Agnieszka Kaczmarek"
+      ],
+      "z Bartoszem Jemilianowiczem",
+      "107"
+    ],
+    [
+      "2010",
+      "Ogólnopolska Olimpiada Młodzieży",
+      "j",
+      "mikst",
+      3,
+      [
+        "Filip Gajewski"
+      ],
+      "z Sylwią Pawlak z Krakowa",
+      "107"
+    ],
+    [
+      "2010",
+      "drużynowe mistrzostwa Polski młodziczek",
+      "j",
+      "drużyna",
+      2,
+      [
+        "Daria Kędzior",
+        "Kamila Kaźmierowska"
+      ],
+      "",
+      "109"
+    ],
+    [
+      "2011",
+      "mistrzostwa Polski juniorów",
+      "j",
+      "drużyna",
+      2,
+      [
+        "Marcin Ściblak",
+        "Tomasz Wiśniewski",
+        "Mateusz Dykowski"
+      ],
+      "",
+      "111"
+    ],
+    [
+      "2011",
+      "mistrzostwa Polski juniorów",
+      "j",
+      "singiel",
+      3,
+      [
+        "Tomasz Wiśniewski"
+      ],
+      "",
+      "112"
+    ],
+    [
+      "2011",
+      "mistrzostwa Polski juniorów",
+      "j",
+      "mikst",
+      3,
+      [
+        "Tomasz Wiśniewski"
+      ],
+      "z Sandrą Wabik z Nadarzyna",
+      "112"
+    ],
+    [
+      "2011",
+      "mistrzostwa Polski juniorów",
+      "j",
+      "debel",
+      3,
+      [
+        "Agnieszka Kaczmarek"
+      ],
+      "z Natalią Cięszczyk z Lublina",
+      "112"
+    ],
+    [
+      "2011",
+      "Ogólnopolska Olimpiada Młodzieży",
+      "j",
+      "debel",
+      2,
+      [
+        "Damian Kreft"
+      ],
+      "z Patrykiem Zatówką z Grodziska Mazowieckiego",
+      "110"
+    ],
+    [
+      "2012",
+      "mistrzostwa Polski juniorów, Toruń",
+      "j",
+      "singiel",
+      2,
+      [
+        "Agnieszka Kaczmarek"
+      ],
+      "",
+      "113"
+    ],
+    [
+      "2012",
+      "mistrzostwa Polski juniorów, Toruń",
+      "j",
+      "debel",
+      2,
+      [
+        "Agnieszka Kaczmarek"
+      ],
+      "z Sandrą Wabik z Nadarzyna",
+      "114"
+    ],
+    [
+      "2012",
+      "mistrzostwa Polski kadetów",
+      "j",
+      "mikst",
+      3,
+      [
+        "Daria Kędzior"
+      ],
+      "z Oskarem Sroczyńskim",
+      "117"
+    ],
+    [
+      "2012",
+      "Puchar Polski młodziczek, Rzeszów",
+      "j",
+      "drużyna",
+      2,
+      [
+        "Weronika Richert",
+        "Julia Witkowska",
+        "Julia Jedlikowska"
+      ],
+      "",
+      "115,116"
     ],
     [
       "2013",
@@ -2244,6 +3509,30 @@ window.MRKS = {
       ],
       "",
       "28"
+    ],
+    [
+      "2013",
+      "młodzieżowe mistrzostwa Polski, Częstochowa",
+      "j",
+      "debel",
+      2,
+      [
+        "Marcin Ściblak"
+      ],
+      "z Konradem Kulpą z Torunia",
+      "84,118"
+    ],
+    [
+      "2013",
+      "mistrzostwa Polski juniorów",
+      "j",
+      "singiel",
+      2,
+      [
+        "Agnieszka Kaczmarek"
+      ],
+      "",
+      "119"
     ],
     [
       "2014",
@@ -2326,8 +3615,8 @@ window.MRKS = {
       [
         "Marta Krajewska"
       ],
-      "",
-      "29"
+      "z Sandrą Wabik",
+      "29,84"
     ],
     [
       "2015",
@@ -2338,8 +3627,8 @@ window.MRKS = {
       [
         "Marta Krajewska"
       ],
-      "",
-      "29"
+      "z Konradem Kulpą",
+      "29,84"
     ],
     [
       "2015",
@@ -2350,8 +3639,8 @@ window.MRKS = {
       [
         "Honorata Olczak"
       ],
-      "",
-      "29"
+      "z Adamem Doszem",
+      "29,84"
     ],
     [
       "2015",
@@ -2374,8 +3663,8 @@ window.MRKS = {
       [
         "Damian Kreft"
       ],
-      "",
-      "29"
+      "z Patrycją Paszek z Nysy",
+      "29,84"
     ],
     [
       "2015",
@@ -2386,8 +3675,8 @@ window.MRKS = {
       [
         "Maja Miklaszewska"
       ],
-      "",
-      "29"
+      "z Janem Zandeckim",
+      "29,121"
     ],
     [
       "2016",
@@ -2466,7 +3755,7 @@ window.MRKS = {
         "Aleksandra Michalak"
       ],
       "",
-      "30"
+      "30,156"
     ],
     [
       "2018",
@@ -2477,8 +3766,8 @@ window.MRKS = {
       [
         "Aleksandra Michalak"
       ],
-      "",
-      "30"
+      "z Arturem Grelą z Grudziądza",
+      "30,157"
     ],
     [
       "2018",
@@ -2491,7 +3780,7 @@ window.MRKS = {
         "Aleksandra Michalak"
       ],
       "",
-      "30"
+      "30,157"
     ],
     [
       "2018",
@@ -2503,7 +3792,7 @@ window.MRKS = {
         "Aleksandra Michalak"
       ],
       "",
-      "30"
+      "30,157"
     ],
     [
       "2018",
@@ -2516,7 +3805,19 @@ window.MRKS = {
         "Aleksandra Michalak"
       ],
       "",
-      "30"
+      "30,157"
+    ],
+    [
+      "2018",
+      "mistrzostwa Polski żaków, Kraśnik",
+      "j",
+      "debel",
+      2,
+      [
+        "Rafał Formela"
+      ],
+      "z Samuelem Michną z Sierakowic",
+      "30,158"
     ],
     [
       "2018",
@@ -2528,7 +3829,7 @@ window.MRKS = {
         "Rafał Formela"
       ],
       "",
-      "30"
+      "30,158"
     ],
     [
       "2019",
@@ -2553,8 +3854,8 @@ window.MRKS = {
       [
         "Wiktoria Wróbel"
       ],
-      "",
-      "32"
+      "z Iloną Sztwiertnią, w kategorii kadetek",
+      "32,122"
     ],
     [
       "2019",
@@ -2565,8 +3866,8 @@ window.MRKS = {
       [
         "Maja Miklaszewska"
       ],
-      "",
-      "32"
+      "z Szymonem Kolasą z Ostródy",
+      "32,159"
     ],
     [
       "2019",
@@ -2577,8 +3878,8 @@ window.MRKS = {
       [
         "Aleksandra Michalak"
       ],
-      "",
-      "32"
+      "z Maciejem Kubikiem z Grudziądza",
+      "32,159"
     ],
     [
       "2019",
@@ -2591,7 +3892,7 @@ window.MRKS = {
         "Aleksandra Michalak"
       ],
       "",
-      "32"
+      "32,159"
     ],
     [
       "2019",
@@ -2605,7 +3906,7 @@ window.MRKS = {
         "Paulina Oleksik"
       ],
       "",
-      "32"
+      "32,159"
     ],
     [
       "2019",
@@ -2617,7 +3918,7 @@ window.MRKS = {
         "Maja Miklaszewska"
       ],
       "",
-      "32"
+      "32,159"
     ],
     [
       "2019",
@@ -2629,7 +3930,7 @@ window.MRKS = {
         "Aleksandra Michalak"
       ],
       "",
-      "32"
+      "32,159"
     ],
     [
       "2019",
@@ -2641,7 +3942,7 @@ window.MRKS = {
         "Wiktoria Wróbel"
       ],
       "",
-      "32"
+      "32,160"
     ],
     [
       "2019",
@@ -2652,8 +3953,8 @@ window.MRKS = {
       [
         "Wiktoria Wróbel"
       ],
-      "",
-      "32"
+      "z Iloną Sztwiertnią z Krakowa",
+      "32,160"
     ],
     [
       "2020",
@@ -2665,7 +3966,7 @@ window.MRKS = {
         "Wiktoria Wróbel"
       ],
       "",
-      "33"
+      "33,161"
     ],
     [
       "2020",
@@ -2677,7 +3978,7 @@ window.MRKS = {
         "Wiktoria Wróbel"
       ],
       "",
-      "33"
+      "33,162"
     ],
     [
       "2020",
@@ -2690,7 +3991,7 @@ window.MRKS = {
         "Zuzanna Czaja"
       ],
       "",
-      "33"
+      "33,162"
     ],
     [
       "2020",
@@ -2701,8 +4002,8 @@ window.MRKS = {
       [
         "Wiktoria Wróbel"
       ],
-      "",
-      "33"
+      "z Julią Furman z Wrocławia",
+      "33,162"
     ],
     [
       "2020",
@@ -2713,8 +4014,8 @@ window.MRKS = {
       [
         "Wiktoria Wróbel"
       ],
-      "",
-      "33"
+      "z Dawidem Michną z Sierakowic",
+      "33,162"
     ],
     [
       "2020",
@@ -2725,8 +4026,8 @@ window.MRKS = {
       [
         "Julia Czaja"
       ],
-      "",
-      "33"
+      "z Emilką Laskowską z Łaskarzewa",
+      "33,163"
     ],
     [
       "2021",
@@ -2761,8 +4062,8 @@ window.MRKS = {
       [
         "Wiktoria Wróbel"
       ],
-      "",
-      "34"
+      "z Iloną Sztwiertnią z Krakowa",
+      "34,123,164"
     ],
     [
       "2021",
@@ -2774,7 +4075,7 @@ window.MRKS = {
         "Wiktoria Wróbel"
       ],
       "",
-      "34"
+      "34,165"
     ],
     [
       "2021",
@@ -2785,8 +4086,8 @@ window.MRKS = {
       [
         "Wiktoria Wróbel"
       ],
-      "",
-      "34"
+      "z Iloną Sztwiertnią z Krakowa",
+      "34,124,165"
     ],
     [
       "2021",
@@ -2799,7 +4100,7 @@ window.MRKS = {
         "Adrianna Licbarska"
       ],
       "",
-      "34"
+      "34,165"
     ],
     [
       "2021",
@@ -2811,7 +4112,7 @@ window.MRKS = {
         "Rafał Formela"
       ],
       "",
-      "34"
+      "34,166"
     ],
     [
       "2021",
@@ -2822,8 +4123,8 @@ window.MRKS = {
       [
         "Rafał Formela"
       ],
-      "",
-      "34"
+      "z Mikołajem Łukaszewskim z Bydgoszczy",
+      "34,126,166"
     ],
     [
       "2021",
@@ -2836,7 +4137,7 @@ window.MRKS = {
         "Jan Sękowski"
       ],
       "",
-      "34"
+      "34,166"
     ],
     [
       "2021",
@@ -2847,8 +4148,8 @@ window.MRKS = {
       [
         "Julia Czaja"
       ],
-      "",
-      "34"
+      "z Zuzanną Piekarczyk z Wadowic",
+      "34,125,167"
     ],
     [
       "2022",
@@ -2871,8 +4172,8 @@ window.MRKS = {
       [
         "Wiktoria Wróbel"
       ],
-      "",
-      "35"
+      "z Miłoszem Redzimskim",
+      "35,129"
     ],
     [
       "2022",
@@ -2895,8 +4196,8 @@ window.MRKS = {
       [
         "Wiktoria Wróbel"
       ],
-      "",
-      "35"
+      "z Iloną Sztwiertnią",
+      "35,129"
     ],
     [
       "2022",
@@ -2907,8 +4208,8 @@ window.MRKS = {
       [
         "Wiktoria Wróbel"
       ],
-      "z I. Sztwiertnią z Sochaczewa",
-      "35"
+      "z Iloną Sztwiertnią z Sochaczewa",
+      "35,168"
     ],
     [
       "2022",
@@ -2920,7 +4221,7 @@ window.MRKS = {
         "Wiktoria Wróbel"
       ],
       "z Dawidem Michną z Torunia",
-      "35"
+      "35,168"
     ],
     [
       "2022",
@@ -2933,7 +4234,7 @@ window.MRKS = {
         "Adrianna Licbarska"
       ],
       "",
-      "35"
+      "35,127,168"
     ],
     [
       "2022",
@@ -2945,7 +4246,7 @@ window.MRKS = {
         "Wiktoria Wróbel"
       ],
       "",
-      "35"
+      "35,168"
     ],
     [
       "2022",
@@ -2957,7 +4258,7 @@ window.MRKS = {
         "Rafał Formela"
       ],
       "",
-      "35"
+      "35,169"
     ],
     [
       "2022",
@@ -2968,8 +4269,8 @@ window.MRKS = {
       [
         "Rafał Formela"
       ],
-      "",
-      "35"
+      "z Arturem Gromkiem z Lidzbarka Warmińskiego",
+      "35,128,169"
     ],
     [
       "2022",
@@ -2980,8 +4281,8 @@ window.MRKS = {
       [
         "Rafał Formela"
       ],
-      "",
-      "35"
+      "z Zofią Śliwką z Grodziska Mazowieckiego",
+      "35,128,169"
     ],
     [
       "2022",
@@ -2993,7 +4294,7 @@ window.MRKS = {
         "Julia Czaja"
       ],
       "",
-      "35"
+      "35,170"
     ],
     [
       "2023",
@@ -3017,7 +4318,7 @@ window.MRKS = {
         "Wiktoria Wróbel"
       ],
       "",
-      "36"
+      "36,171"
     ],
     [
       "2023",
@@ -3028,8 +4329,8 @@ window.MRKS = {
       [
         "Wiktoria Wróbel"
       ],
-      "z I. Sztwiertnią z Sochaczewa",
-      "36"
+      "z Iloną Sztwiertnią z Sochaczewa",
+      "36,171"
     ],
     [
       "2023",
@@ -3041,7 +4342,7 @@ window.MRKS = {
         "Wiktoria Wróbel"
       ],
       "",
-      "36"
+      "36,172"
     ],
     [
       "2023",
@@ -3053,7 +4354,7 @@ window.MRKS = {
         "Wiktoria Wróbel"
       ],
       "z Dawidem Michną z Torunia",
-      "36"
+      "36,172"
     ],
     [
       "2023",
@@ -3067,7 +4368,7 @@ window.MRKS = {
         "Beata Traczyk-Kępa"
       ],
       "",
-      "36"
+      "36,172"
     ],
     [
       "2023",
@@ -3078,8 +4379,8 @@ window.MRKS = {
       [
         "Wiktoria Wróbel"
       ],
-      "z I. Sztwiertnią z Sochaczewa",
-      "36"
+      "z Iloną Sztwiertnią z Sochaczewa",
+      "36,172"
     ],
     [
       "2023",
@@ -3091,7 +4392,7 @@ window.MRKS = {
         "Adrianna Licbarska"
       ],
       "z Marcelem Błaszczykiem z Kielc",
-      "36"
+      "36,172"
     ],
     [
       "2023",
@@ -3102,8 +4403,8 @@ window.MRKS = {
       [
         "Adrianna Licbarska"
       ],
-      "z Zuzanną Brzyską z Jarosławia",
-      "36"
+      "z Anną Brzyską z Jarosławia",
+      "36,130,172"
     ],
     [
       "2024",
@@ -3119,31 +4420,31 @@ window.MRKS = {
     ],
     [
       "2024",
-      "mistrzostwa Polski seniorek",
+      "mistrzostwa Polski seniorek, Gdańsk",
       "s",
       "debel",
       3,
       [
         "Wiktoria Wróbel"
       ],
-      "",
-      "37"
+      "z Iloną Sztwiertnią z Krakowa",
+      "37,131,173"
     ],
     [
       "2024",
-      "młodzieżowe mistrzostwa Polski",
+      "młodzieżowe mistrzostwa Polski, Gliwice",
       "j",
       "mikst",
       3,
       [
         "Adrianna Licbarska"
       ],
-      "",
-      "37"
+      "z Aleksandrem Majchrzakiem z Ostródy",
+      "37,133,175"
     ],
     [
       "2024",
-      "mistrzostwa Polski juniorów",
+      "mistrzostwa Polski juniorów, Zielona Góra",
       "j",
       "singiel",
       3,
@@ -3151,23 +4452,23 @@ window.MRKS = {
         "Rafał Formela"
       ],
       "",
-      "37"
+      "37,174"
     ],
     [
       "2024",
-      "mistrzostwa Polski juniorów",
+      "mistrzostwa Polski juniorów, Zielona Góra",
       "j",
       "debel",
       3,
       [
         "Rafał Formela"
       ],
-      "",
-      "37"
+      "z Arturem Gromkiem z Lidzbarka Warmińskiego",
+      "37,132,174"
     ],
     [
       "2024",
-      "mistrzostwa Polski juniorów",
+      "mistrzostwa Polski juniorów, Zielona Góra",
       "j",
       "drużyna",
       3,
@@ -3177,7 +4478,7 @@ window.MRKS = {
         "Jan Sękowski"
       ],
       "",
-      "37"
+      "37,174"
     ],
     [
       "2025",
@@ -3188,24 +4489,24 @@ window.MRKS = {
       [
         "Rafał Formela"
       ],
-      "",
-      "38"
+      "z Alanem Kulczyckim",
+      "38,137"
     ],
     [
       "2025",
-      "mistrzostwa Polski juniorów",
+      "mistrzostwa Polski juniorów, Gliwice",
       "j",
       "debel",
       1,
       [
         "Sylwia Rajkowska"
       ],
-      "",
-      "38"
+      "z Katarzyną Rajkowską z Jeżewa",
+      "38,134,176"
     ],
     [
       "2025",
-      "mistrzostwa Polski juniorów",
+      "mistrzostwa Polski juniorów, Gliwice",
       "j",
       "singiel",
       2,
@@ -3213,31 +4514,31 @@ window.MRKS = {
         "Rafał Formela"
       ],
       "",
-      "38"
+      "38,176"
     ],
     [
       "2025",
-      "mistrzostwa Polski juniorów",
+      "mistrzostwa Polski juniorów, Gliwice",
       "j",
       "debel",
       2,
       [
         "Rafał Formela"
       ],
-      "",
-      "38"
+      "z Arturem Gromkiem z Lidzbarka Warmińskiego",
+      "38,135,176"
     ],
     [
       "2025",
-      "Ogólnopolska Olimpiada Młodzieży",
+      "Ogólnopolska Olimpiada Młodzieży, Białystok",
       "j",
       "mikst",
       3,
       [
         "Julia Czaja"
       ],
-      "",
-      "38"
+      "z Alanem Brykiem z Zielonej Góry",
+      "38,136,177"
     ],
     [
       "2026",
@@ -3248,15 +4549,58 @@ window.MRKS = {
       [
         "Rafał Formela"
       ],
-      "z Natalią Bogdanowicz",
-      "78"
+      "z Natalią Bogdanowicz z Lidzbarka Warmińskiego",
+      "78,178"
+    ],
+    [
+      "2026",
+      "młodzieżowe mistrzostwa Polski, Gdańsk",
+      "j",
+      "drużyna",
+      2,
+      [
+        "Adrianna Licbarska",
+        "Wiktoria Wróbel",
+        "Beata Traczyk-Kępa",
+        "Sylwia Rajkowska"
+      ],
+      "",
+      "180"
+    ],
+    [
+      "2026",
+      "młodzieżowe mistrzostwa Polski, Gdańsk",
+      "j",
+      "mikst",
+      3,
+      [
+        "Wiktoria Wróbel"
+      ],
+      "z Alanem Kulczyckim z Białegostoku",
+      "180"
+    ],
+    [
+      "2026",
+      "mistrzostwa Polski juniorów, Kraków",
+      "j",
+      "debel",
+      3,
+      [
+        "Rafał Formela"
+      ],
+      "z Arturem Gromkiem z Lidzbarka Warmińskiego",
+      "179"
     ]
   ],
-  "medalLead": "Zebraliśmy miejsca na podium mistrzostw świata, Europy i Polski, igrzysk paralimpijskich oraz Pucharu Polski. Numer źródła stoi przy nazwie zawodów.",
+  "medalLead": "Zebraliśmy miejsca na podium mistrzostw świata, Europy i Polski, igrzysk paralimpijskich oraz Pucharu Polski. Mistrzostwa Polski kadetów rozgrywano też pod nazwą Ogólnopolskiej Olimpiady Młodzieży. Numer źródła stoi przy nazwie zawodów.",
   "medalNotes": [
-    "Za lata 2002–2010 dysponujemy zestawieniem najważniejszych osiągnięć, które z mistrzostw krajowych podaje tylko złote medale. Medali z lat 2011 i 2012 nie udało się ustalić, a sprzed 2002 roku mamy tylko tytuł ze Strzelina. Ostatnie sprawozdanie w archiwum klubu dotyczy sezonu 2024/25. Srebro Rafała Formeli z 2026 roku znamy z wiadomości na stronie klubu.[10,22,29,78]",
-    "Dwa sprawozdania podają sprzeczne wyniki. Rafał Formela w deblu żaków w 2018 roku był drugi albo trzeci. Adrianna Licbarska w 2019 roku raz figuruje z medalami debla i miksta kadetów, a raz z miejscem 5–8 w deblu. Tych medali nie wpisaliśmy.[30,32]",
-    "Medale Natalii Partyki obejmują lata, w których według zestawienia reprezentowała MRKS. Późniejsze złoto i srebro z Pekinu przypisano Startowi Wejherowo.[22]"
+    "Za lata 2002–2010 mamy zestawienie, które z mistrzostw krajowych podaje tylko złote medale.[22] Uzupełniliśmy je relacjami z turniejów i tabelami PZTS z młodzieżowych mistrzostw Polski.[84] Relacje często wymieniają samych finalistów, dlatego brązowych medali z lat 1996–2013 może brakować. Medale z lat 1996, 1997 i 2000 znamy z „Dziennika Bałtyckiego”. Starszy jest tylko tytuł ze Strzelina.[10] Od 2018 roku wszystkie medale mistrzostw Polski sprawdziliśmy w komunikatach PZTS. Nie mamy tylko wyników żaków po 2021 roku.",
+    "Zestawienie datuje na 2005 rok trzy złote medale Klaudii Kusińskiej z Ogólnopolskiej Olimpiady Młodzieży i zwycięstwo Tomasza Wiśniewskiego wśród młodzików. Według relacji z zawodów oboje wygrali w maju 2006 roku. Przyjęliśmy tę datę.[22,91,92]",
+    "Trzech złotych medali z tego zestawienia nie wpisaliśmy, bo relacje podają inne wyniki. W mistrzostwach młodziczek w 2005 roku Kusińska zajęła drugie miejsce. Drużynowe mistrzostwo kadetek zdobyły w 2005 roku Księginice, a w 2006 roku Nadarzyn po finale z MRKS.[22,87,88,90]",
+    "W 2018 i 2019 roku klub podawał w dwóch sprawozdaniach różne medale. Rozstrzygają to komunikaty PZTS. Rafał Formela był w 2018 roku drugi w deblu żaków. Adrianna Licbarska zajęła w 2019 roku w deblu kadetek miejsce 5–8, a w mikście odpadła w pierwszej rundzie, dlatego tych medali tu nie ma.[30,32,158,160]",
+    "Medale Natalii Partyki obejmują lata, w których według zestawienia reprezentowała MRKS. Latem 2005 roku przeszła do Ornety. Późniejsze złoto i srebro z Pekinu przypisano Startowi Wejherowo.[22,89]",
+    "Tabela PZTS wymienia Martę Chrząszcz w 2001 roku i Agnieszkę Chrząszcz w 2003 roku. W obu parach grała Agnieszka Kiezik, a relacje z ligi z sezonu 2001/02 wymieniają tylko Agnieszkę Chrząszcz. Prawdopodobnie chodzi o jedną zawodniczkę. Tabela kilka razy zapisuje też nazwisko Zbigniewa Grześlaka jako Grzelak.[84,181,187]",
+    "Tomasz Wiśniewski zdobył w 2013 roku brąz młodzieżowych mistrzostw Polski w deblu jako zawodnik niezrzeszony, dlatego nie ma tu tego medalu. Brąz Damiana Krefta w mikście z 2015 roku klub zalicza do swojego dorobku. Tabela PZTS podaje przy nim AZS-AWFiS.[29,84]"
   ],
   "calendar": [
     [
@@ -3330,6 +4674,11 @@ window.MRKS = {
       "kronika/5"
     ],
     [
+      "V 1985",
+      "Mecz II ligi kobiet w Płocku zostaje przerwany po pierwszym secie. MRKS przegrywa walkowerem.[211]",
+      "kronika/5"
+    ],
+    [
       "1993/94",
       "MRKS i okręgowy związek organizują jedenaście turniejów dla uczniów. W każdym gra średnio około 120 dzieci.[50]",
       "kronika/6"
@@ -3340,8 +4689,23 @@ window.MRKS = {
       "kronika/6"
     ],
     [
+      "V 1996",
+      "Anna Smykowska zdobywa w Olkuszu złoto Ogólnopolskiej Olimpiady Młodzieży.[228]",
+      "kronika/6"
+    ],
+    [
+      "V 1997",
+      "Juniorzy MRKS zdobywają w hali na Zaspie brąz Ogólnopolskiej Olimpiady Młodzieży.[224]",
+      "kronika/6"
+    ],
+    [
       "V 1998",
-      "Pierwszy mecz barażu z Naprzodem Rydułtowy zostaje przełożony na niedzielę, bo Piotr Chmielak i Karol Skolimowski zdają maturę.[17]",
+      "Pierwszy mecz barażu z Naprzodem Rydułtowy zostaje przełożony na niedzielę, bo Piotr Chmielak i Karol Skolimowski zdają maturę. Kończy się remisem 5:5.[17,201]",
+      "kronika/6"
+    ],
+    [
+      "VI 2000",
+      "Mężczyźni przegrywają finał Pucharu Polski z Odrą Księginice 1:4.[210]",
       "kronika/6"
     ],
     [
@@ -3350,8 +4714,28 @@ window.MRKS = {
       "kronika/7"
     ],
     [
+      "V 2001",
+      "Mężczyźni wygrywają u siebie z AZS WSP Częstochowa 9:1 i pierwszy raz awansują do ekstraklasy.[203]",
+      "kronika/8"
+    ],
+    [
       "IX 2001",
       "Mężczyźni debiutują w ekstraklasie. Przegrywają z Odrą 2:4.[23]",
+      "kronika/8"
+    ],
+    [
+      "III 2002",
+      "Kobiety wygrywają grupę północną I ligi. Mężczyźni po jednym sezonie spadają z ekstraklasy.[187,188]",
+      "kronika/8"
+    ],
+    [
+      "IV 2003",
+      "Mężczyźni po barażu z Bolesławcem wracają do ekstraklasy.[204]",
+      "kronika/8"
+    ],
+    [
+      "2 V 2004",
+      "Kobiety wygrywają w hali przy Meissnera z Eltą Łódź 6:4 i awansują do ekstraklasy.[206,207]",
       "kronika/8"
     ],
     [
@@ -3365,13 +4749,53 @@ window.MRKS = {
       "kronika/8"
     ],
     [
-      "2010",
-      "Tomasz Wiśniewski, Marcin Ściblak i Mateusz Dykowski zostają drużynowymi mistrzami Polski juniorów.[22]",
+      "V 2005",
+      "Natalia Partyka zdobywa mistrzostwo Polski juniorek. W finale odrabia straty od stanu 0:3 w setach.[85]",
+      "kronika/9"
+    ],
+    [
+      "V 2006",
+      "Klaudia Kusińska wygrywa w Ostródzie singiel, debel i mikst na Ogólnopolskiej Olimpiadzie Młodzieży.[91]",
+      "kronika/9"
+    ],
+    [
+      "12 VI 2006",
+      "PZTS informuje, że MRKS wycofał męską drużynę z ekstraklasy.[93]",
+      "kronika/8"
+    ],
+    [
+      "VI 2009",
+      "Mężczyźni po wygranym barażu wracają do I ligi.[106]",
+      "kronika/8"
+    ],
+    [
+      "V 2010",
+      "Tomasz Wiśniewski, Marcin Ściblak i Mateusz Dykowski zostają drużynowymi mistrzami Polski juniorów. W finale pokonują AZS-AWFiS Gdańsk 3:2.[22,108]",
+      "kronika/9"
+    ],
+    [
+      "13 V 2011",
+      "Ta sama drużyna juniorów przegrywa finał mistrzostw Polski z Elektrykiem Toruń 2:3.[111]",
+      "kronika/9"
+    ],
+    [
+      "V 2012",
+      "Agnieszka Kaczmarek zdobywa w Toruniu dwa srebrne medale mistrzostw Polski juniorek.[113,114]",
       "kronika/9"
     ],
     [
       "I 2013",
       "Trzecie miejsce kobiet w Drużynowym Pucharze Polski.[28]",
+      "kronika/10"
+    ],
+    [
+      "V 2014",
+      "Drużyna kobiet wygrywa baraż o ekstraklasę z zespołem z Gdowa. Mężczyźni spadają do II ligi.[153,154]",
+      "kronika/10"
+    ],
+    [
+      "2015/16",
+      "Po roku w ekstraklasie kobiety wygrywają grupę północną I ligi.[142,143]",
       "kronika/10"
     ],
     [
@@ -3393,6 +4817,11 @@ window.MRKS = {
       "21 V 2019",
       "Kobiety wygrywają finał Pucharu Polski z KU AZS UE Wrocław 4:3.[31]",
       "kronika/11"
+    ],
+    [
+      "V 2021",
+      "Wiktoria Wróbel zostaje w Ustrzykach Dolnych mistrzynią Polski juniorek w singlu.[34,165]",
+      "kronika/12"
     ],
     [
       "2021",
@@ -3425,6 +4854,11 @@ window.MRKS = {
       "kronika/13"
     ],
     [
+      "V 2026",
+      "Kobiety zdobywają w Gdańsku drużynowe srebro młodzieżowych mistrzostw Polski.[180]",
+      "kronika/13"
+    ],
+    [
       "19 IX 2026",
       "Pierwsza drużyna kobiet MRKS wygrywa z drugą 8:2 w meczu I ligi.[42]",
       "kronika/14"
@@ -3444,7 +4878,7 @@ window.MRKS = {
     [
       "Kto grał dla Motławy w sezonie 1965/66?",
       "Kronika Startu Elbląg podaje wynik meczu juniorów i nazwiska elblążan. Składu gdańszczan ani daty spotkania w niej nie ma.[3]",
-      "kronika/2"
+      "apel"
     ],
     [
       "Jak naprawdę nazywał się Wan-Te?",
@@ -3458,17 +4892,32 @@ window.MRKS = {
     ],
     [
       "Jak skończył się baraż z Rydułtowami?",
-      "Pierwszy mecz przesunięto z powodu matur, rewanż w Gdańsku wyznaczono na 30 maja 1998 roku. Wyników obu spotkań nie znaleźliśmy.[17]",
+      "Pierwszy mecz skończył się remisem 5:5. Rewanż w hali na Zaspie wyznaczono na 30 maja 1998 roku. Jego wyniku nie znaleźliśmy. MRKS prawdopodobnie się utrzymał, bo w 2001 roku gazeta pisała o trzech ostatnich sezonach na zapleczu ekstraklasy.[17,201,203]",
       "kronika/6"
     ],
     [
-      "Jakie medale zdobyto w latach 2011 i 2012?",
-      "Archiwum na stronie klubu zaczyna się od sezonu 2013/14. Wcześniejsze zestawienie kończy się na 2010 roku.[22,29]",
+      "Których medali młodzieżowych jeszcze brakuje?",
+      "Medale z lat 1996–2013 znamy głównie z relacji, które często wymieniają tylko finalistów. Szukamy pełnych komunikatów z zawodów, dyplomów i list wyników.[22,84]",
       "medale"
+    ],
+    [
+      "Kiedy kadetki zdobyły drużynowe mistrzostwo Polski?",
+      "Jedno z opracowań przypisuje MRKS złoto w 2005 i 2006 roku. Relacje z obu turniejów wymieniają innych zwycięzców. Możliwe, że chodzi o wcześniejsze zawody.[22,87,90]",
+      "medale"
+    ],
+    [
+      "Czy w 2016 roku kobiety zagrały w barażach?",
+      "W sezonie 2015/16 wygrały grupę północną I ligi, ale w następnym nadal w niej grały. Nie wiemy, czy przystąpiły do baraży i jak się one skończyły.[143,144]",
+      "kronika/10"
     ],
     [
       "Jak wyglądały treningi przed 1984 rokiem?",
       "Sekcja korzystała ze szkolnych sal. Nie mamy żadnego zdjęcia drużyny Motławy ani treningów MRKS z tamtych lat.[11,13]",
+      "kronika/5"
+    ],
+    [
+      "Czy w 1985 roku mężczyźni awansowali do II ligi?",
+      "Po trzech kolejkach prowadzili w strefie pomorskiej z kompletem punktów. Końcowej tabeli ani informacji o awansie nie znaleźliśmy.[217]",
       "kronika/5"
     ]
   ],
@@ -3653,6 +5102,7 @@ window.MRKS = {
     [
       "Kaczmarek Agnieszka",
       [
+        "kronika/9",
         "kronika/10",
         "kronika/11",
         "kronika/14",
@@ -3780,6 +5230,7 @@ window.MRKS = {
       "Licbarska Adrianna",
       [
         "kronika/12",
+        "kronika/13",
         "kronika/15"
       ]
     ],
@@ -3891,7 +5342,8 @@ window.MRKS = {
     [
       "Partyka Sandra",
       [
-        "kronika/7"
+        "kronika/7",
+        "kronika/8"
       ]
     ],
     [
@@ -3962,13 +5414,15 @@ window.MRKS = {
     [
       "Szymański Filip",
       [
+        "kronika/6",
         "kronika/8"
       ]
     ],
     [
       "Ściblak Marcin",
       [
-        "kronika/9"
+        "kronika/9",
+        "kronika/10"
       ]
     ],
     [
@@ -3980,7 +5434,8 @@ window.MRKS = {
     [
       "Traczyk-Kępa Beata",
       [
-        "kronika/12"
+        "kronika/12",
+        "kronika/13"
       ]
     ],
     [
@@ -4022,7 +5477,8 @@ window.MRKS = {
     [
       "Węgrzyn Katarzyna",
       [
-        "kronika/11"
+        "kronika/11",
+        "kronika/12"
       ]
     ],
     [
@@ -4034,12 +5490,14 @@ window.MRKS = {
     [
       "Wiśniewski Tomasz",
       [
+        "kronika/8",
         "kronika/9"
       ]
     ],
     [
       "Woś Alan",
       [
+        "kronika/6",
         "kronika/7",
         "kronika/8",
         "kronika/9"
@@ -4103,6 +5561,7 @@ window.MRKS = {
     [
       "Witkowska Julia",
       [
+        "kronika/9",
         "kronika/14"
       ]
     ],
@@ -4110,6 +5569,419 @@ window.MRKS = {
       "Stosio Martyna",
       [
         "kronika/14"
+      ]
+    ],
+    [
+      "Duda Agata",
+      [
+        "kronika/10"
+      ]
+    ],
+    [
+      "Rzeszutek Aleksandra",
+      [
+        "kronika/10"
+      ]
+    ],
+    [
+      "Chrząszcz Marta",
+      []
+    ],
+    [
+      "Chrząszcz Agnieszka",
+      [
+        "kronika/6",
+        "kronika/7",
+        "kronika/8"
+      ]
+    ],
+    [
+      "Kubiak Marcin",
+      []
+    ],
+    [
+      "Ściblak Joanna",
+      []
+    ],
+    [
+      "Okoń Paulina",
+      []
+    ],
+    [
+      "Dąbrowski Michał",
+      []
+    ],
+    [
+      "Kaźmierowska Kamila",
+      []
+    ],
+    [
+      "Grześlak Zbigniew",
+      [
+        "kronika/8"
+      ]
+    ],
+    [
+      "Pietkiewicz Maciej",
+      [
+        "kronika/8"
+      ]
+    ],
+    [
+      "Lemański Paweł",
+      [
+        "kronika/6",
+        "kronika/8"
+      ]
+    ],
+    [
+      "Perzyński Przemysław",
+      [
+        "kronika/8"
+      ]
+    ],
+    [
+      "Richert Weronika",
+      [
+        "kronika/9"
+      ]
+    ],
+    [
+      "Jedlikowska Julia",
+      [
+        "kronika/9"
+      ]
+    ],
+    [
+      "Gołota Marta",
+      [
+        "kronika/9"
+      ]
+    ],
+    [
+      "Szczerkowska Magdalena",
+      [
+        "kronika/9"
+      ]
+    ],
+    [
+      "Małolepszy Jędrzej",
+      [
+        "kronika/9"
+      ]
+    ],
+    [
+      "Sankowski Marcin",
+      [
+        "kronika/9"
+      ]
+    ],
+    [
+      "Bańkosz Michał",
+      [
+        "kronika/9"
+      ]
+    ],
+    [
+      "Zatówka Patryk",
+      [
+        "kronika/9"
+      ]
+    ],
+    [
+      "Nadolski Łukasz",
+      [
+        "kronika/9"
+      ]
+    ],
+    [
+      "Troka Mateusz",
+      [
+        "kronika/9"
+      ]
+    ],
+    [
+      "Dyjas Jakub",
+      [
+        "kronika/9"
+      ]
+    ],
+    [
+      "Kulpa Konrad",
+      [
+        "kronika/9",
+        "kronika/10"
+      ]
+    ],
+    [
+      "Nowocin Katarzyna",
+      [
+        "kronika/9"
+      ]
+    ],
+    [
+      "Wabik Sandra",
+      [
+        "kronika/9"
+      ]
+    ],
+    [
+      "Jabłońska Kinga",
+      [
+        "kronika/9"
+      ]
+    ],
+    [
+      "Nowacka Paulina",
+      [
+        "kronika/9"
+      ]
+    ],
+    [
+      "Bajor Natalia",
+      [
+        "kronika/10"
+      ]
+    ],
+    [
+      "Sztwiertnia Ilona",
+      [
+        "kronika/12"
+      ]
+    ],
+    [
+      "Brzyska Anna",
+      [
+        "kronika/12",
+        "kronika/13"
+      ]
+    ],
+    [
+      "Gromek Artur",
+      [
+        "kronika/13"
+      ]
+    ],
+    [
+      "Furman Julia",
+      [
+        "kronika/13"
+      ]
+    ],
+    [
+      "Kiliszek Kamila",
+      [
+        "kronika/13"
+      ]
+    ],
+    [
+      "Wielgos Zuzanna",
+      [
+        "kronika/12"
+      ]
+    ],
+    [
+      "Wątor Oliwia",
+      [
+        "kronika/12"
+      ]
+    ],
+    [
+      "Kulczycki Alan",
+      [
+        "kronika/13"
+      ]
+    ],
+    [
+      "Rajkowska Katarzyna",
+      [
+        "kronika/13"
+      ]
+    ],
+    [
+      "Świniarska Marzena",
+      [
+        "kronika/7"
+      ]
+    ],
+    [
+      "Kubisiak Kacper",
+      [
+        "kronika/7"
+      ]
+    ],
+    [
+      "Placek František",
+      [
+        "kronika/7"
+      ]
+    ],
+    [
+      "Januszyk Anna",
+      [
+        "kronika/8"
+      ]
+    ],
+    [
+      "Mielewczyk Katarzyna",
+      [
+        "kronika/5"
+      ]
+    ],
+    [
+      "Maksoń Jacek",
+      [
+        "kronika/5"
+      ]
+    ],
+    [
+      "Kobylarz Ewa",
+      [
+        "kronika/5"
+      ]
+    ],
+    [
+      "Piński Kazimierz",
+      [
+        "kronika/5"
+      ]
+    ],
+    [
+      "Kotarba Izabela",
+      [
+        "kronika/5"
+      ]
+    ],
+    [
+      "Truszczyński Andrzej",
+      [
+        "kronika/5"
+      ]
+    ],
+    [
+      "Rutkowski Grzegorz",
+      [
+        "kronika/5"
+      ]
+    ],
+    [
+      "Sikora Piotr",
+      [
+        "kronika/5"
+      ]
+    ],
+    [
+      "Lasota Andrzej",
+      [
+        "kronika/6"
+      ]
+    ],
+    [
+      "Jachimowicz Bartosz",
+      [
+        "kronika/6"
+      ]
+    ],
+    [
+      "Ludwiczak Maciej",
+      [
+        "kronika/6"
+      ]
+    ],
+    [
+      "Zygmanowska Maria",
+      [
+        "kronika/6"
+      ]
+    ],
+    [
+      "Kich Małgorzata",
+      [
+        "kronika/6"
+      ]
+    ],
+    [
+      "Kich Aleksander",
+      [
+        "kronika/6"
+      ]
+    ],
+    [
+      "Jarosz Iwona",
+      [
+        "kronika/6"
+      ]
+    ],
+    [
+      "Bastrzyk Marta",
+      [
+        "kronika/6"
+      ]
+    ],
+    [
+      "Smętek Marta",
+      [
+        "kronika/6"
+      ]
+    ],
+    [
+      "Piastowska Katarzyna",
+      [
+        "kronika/6"
+      ]
+    ],
+    [
+      "Kostecka Anna",
+      [
+        "kronika/8"
+      ]
+    ],
+    [
+      "Barczuk Agnieszka",
+      [
+        "kronika/8"
+      ]
+    ],
+    [
+      "Turalska Adriana",
+      [
+        "kronika/8"
+      ]
+    ],
+    [
+      "Kowalska Małgorzata",
+      [
+        "kronika/8"
+      ]
+    ],
+    [
+      "Wandachowicz Jacek",
+      [
+        "kronika/8"
+      ]
+    ],
+    [
+      "Szotek Karol",
+      [
+        "kronika/8"
+      ]
+    ],
+    [
+      "Gołdyn Michał",
+      [
+        "kronika/8"
+      ]
+    ],
+    [
+      "Tomicki Jarosław",
+      [
+        "kronika/8"
+      ]
+    ],
+    [
+      "Makowski Andrzej",
+      [
+        "kronika/13"
       ]
     ]
   ],
@@ -4237,7 +6109,7 @@ window.MRKS = {
       "page": "https://commons.wikimedia.org/wiki/File:Natalia_Partyka_(Poland)_(47181213).jpg",
       "at": [
         7,
-        4
+        5
       ],
       "edit": ""
     },
@@ -4325,5 +6197,528 @@ window.MRKS = {
       ],
       "edit": ""
     }
-  ]
+  ],
+  "finals": [
+    {
+      "chapter": 8,
+      "year": "2003",
+      "title": "Mecz w Gliwicach 2003",
+      "rival": [
+        "Ceramika",
+        "Gliwice"
+      ],
+      "caption": "Ekstraklasa mężczyzn • 20 września 2003",
+      "refs": "[193]",
+      "rows": [
+        [
+          "MRKS Gdańsk",
+          "Ceramika Gliwice",
+          "Sety",
+          "Mecz"
+        ],
+        [
+          "Alan Woś",
+          "Karol Szotek",
+          "2:3",
+          "0:1"
+        ],
+        [
+          "Filip Szymański",
+          "Michał Gołdyn",
+          "3:0",
+          "1:1"
+        ],
+        [
+          "Paweł Michna",
+          "Jarosław Tomicki",
+          "3:2",
+          "2:1"
+        ],
+        [
+          "Woś i Skolimowski",
+          "Tomicki i Szotek",
+          "1:3",
+          "2:2"
+        ],
+        [
+          "Filip Szymański",
+          "Karol Szotek",
+          "1:3",
+          "2:3"
+        ],
+        [
+          "Alan Woś",
+          "Jarosław Tomicki",
+          "3:2",
+          "3:3"
+        ],
+        [
+          "Paweł Michna",
+          "Michał Gołdyn",
+          "3:2",
+          "4:3"
+        ]
+      ]
+    },
+    {
+      "chapter": 8,
+      "year": "2004",
+      "title": "Baraż o ekstraklasę 2004",
+      "rival": [
+        "Elta",
+        "Łódź"
+      ],
+      "caption": "Rewanżowy mecz barażowy kobiet • 2 maja 2004",
+      "refs": "[206,207]",
+      "rows": [
+        [
+          "MRKS Gdańsk",
+          "Elta Łódź",
+          "Sety",
+          "Mecz"
+        ],
+        [
+          "Anna Januszyk",
+          "Anna Kostecka",
+          "3:1",
+          "1:0"
+        ],
+        [
+          "Agnieszka Chrząszcz",
+          "Agnieszka Barczuk",
+          "0:3",
+          "1:1"
+        ],
+        [
+          "Natalia Partyka",
+          "Małgorzata Kowalska",
+          "3:2",
+          "2:1"
+        ],
+        [
+          "Sandra Partyka",
+          "Adriana Turalska",
+          "1:3",
+          "2:2"
+        ],
+        [
+          "Januszyk i S. Partyka",
+          "Barczuk i Turalska",
+          "1:3",
+          "2:3"
+        ],
+        [
+          "N. Partyka i Chrząszcz",
+          "Kostecka i Kowalska",
+          "3:0",
+          "3:3"
+        ],
+        [
+          "Anna Januszyk",
+          "Agnieszka Barczuk",
+          "3:0",
+          "4:3"
+        ],
+        [
+          "Agnieszka Chrząszcz",
+          "Anna Kostecka",
+          "3:1",
+          "5:3"
+        ],
+        [
+          "Natalia Partyka",
+          "Adriana Turalska",
+          "3:1",
+          "6:3"
+        ],
+        [
+          "Sandra Partyka",
+          "Małgorzata Kowalska",
+          "2:3",
+          "6:4"
+        ]
+      ]
+    },
+    {
+      "chapter": 9,
+      "year": "2010",
+      "title": "Finał juniorów 2010",
+      "rival": [
+        "AZS-AWFiS",
+        "Gdańsk"
+      ],
+      "caption": "Finał drużynowych mistrzostw Polski juniorów • maj 2010",
+      "refs": "[108]",
+      "rows": [
+        [
+          "MRKS Gdańsk",
+          "AZS-AWFiS Gdańsk",
+          "Sety",
+          "Mecz"
+        ],
+        [
+          "Marcin Ściblak",
+          "Łukasz Nadolski",
+          "2:3",
+          "0:1"
+        ],
+        [
+          "Tomasz Wiśniewski",
+          "Mateusz Troka",
+          "3:2",
+          "1:1"
+        ],
+        [
+          "Mateusz Dykowski",
+          "Maciej Prendota",
+          "2:3",
+          "1:2"
+        ],
+        [
+          "Tomasz Wiśniewski",
+          "Łukasz Nadolski",
+          "3:2",
+          "2:2"
+        ],
+        [
+          "Marcin Ściblak",
+          "Mateusz Troka",
+          "3:0",
+          "3:2"
+        ]
+      ]
+    },
+    {
+      "chapter": 9,
+      "year": "2011",
+      "title": "Finał juniorów 2011",
+      "rival": [
+        "Elektryk",
+        "Toruń"
+      ],
+      "caption": "Finał drużynowych mistrzostw Polski juniorów • 13 maja 2011",
+      "refs": "[111]",
+      "rows": [
+        [
+          "MRKS Gdańsk",
+          "Elektryk Toruń",
+          "Sety",
+          "Mecz"
+        ],
+        [
+          "Marcin Ściblak",
+          "Jakub Dyjas",
+          "1:3",
+          "0:1"
+        ],
+        [
+          "Tomasz Wiśniewski",
+          "Konrad Kulpa",
+          "0:3",
+          "0:2"
+        ],
+        [
+          "Mateusz Dykowski",
+          "Piotr Maruszak",
+          "3:0",
+          "1:2"
+        ],
+        [
+          "Tomasz Wiśniewski",
+          "Jakub Dyjas",
+          "3:2",
+          "2:2"
+        ],
+        [
+          "Marcin Ściblak",
+          "Konrad Kulpa",
+          "1:3",
+          "2:3"
+        ]
+      ]
+    },
+    {
+      "chapter": 11,
+      "year": "2019",
+      "title": "Finał gra po grze",
+      "rival": [
+        "KU AZS UE",
+        "Wrocław"
+      ],
+      "caption": "Finał Pucharu Polski kobiet • maj 2019",
+      "refs": "[31]",
+      "rows": [
+        [
+          "MRKS Gdańsk",
+          "KU AZS UE Wrocław",
+          "Sety",
+          "Mecz"
+        ],
+        [
+          "Agnieszka Kaczmarek",
+          "Anna Węgrzyn",
+          "1:3",
+          "0:1"
+        ],
+        [
+          "Aleksandra Michalak",
+          "Zuzanna Gaworska",
+          "3:0",
+          "1:1"
+        ],
+        [
+          "Maja Miklaszewska",
+          "Katarzyna Węgrzyn",
+          "3:0",
+          "2:1"
+        ],
+        [
+          "Michalak i Miklaszewska",
+          "A. i K. Węgrzyn",
+          "0:3",
+          "2:2"
+        ],
+        [
+          "Aleksandra Michalak",
+          "Anna Węgrzyn",
+          "3:2",
+          "3:2"
+        ],
+        [
+          "Agnieszka Kaczmarek",
+          "Katarzyna Węgrzyn",
+          "0:3",
+          "3:3"
+        ],
+        [
+          "Maja Miklaszewska",
+          "Zuzanna Gaworska",
+          "3:0",
+          "4:3"
+        ]
+      ]
+    },
+    {
+      "chapter": 12,
+      "year": "2022",
+      "title": "Finał juniorek 2022",
+      "rival": [
+        "Politechnika",
+        "Rzeszów"
+      ],
+      "caption": "Finał drużynowych mistrzostw Polski juniorek • kwiecień 2022",
+      "refs": "[127]",
+      "rows": [
+        [
+          "MRKS Gdańsk",
+          "Politechnika Rzeszów",
+          "Sety",
+          "Mecz"
+        ],
+        [
+          "Wiktoria Wróbel",
+          "Oliwia Wątor",
+          "3:0",
+          "1:0"
+        ],
+        [
+          "Adrianna Licbarska",
+          "Zuzanna Wielgos",
+          "0:3",
+          "1:1"
+        ],
+        [
+          "Wróbel i Licbarska",
+          "Wielgos i Stachniak",
+          "1:3",
+          "1:2"
+        ],
+        [
+          "Wiktoria Wróbel",
+          "Zuzanna Wielgos",
+          "3:1",
+          "2:2"
+        ],
+        [
+          "Adrianna Licbarska",
+          "Oliwia Wątor",
+          "3:0",
+          "3:2"
+        ]
+      ]
+    },
+    {
+      "chapter": 13,
+      "year": "2026",
+      "title": "Półfinał młodzieżowych mistrzostw 2026",
+      "rival": [
+        "Bronowianka",
+        "Kraków"
+      ],
+      "caption": "Półfinał młodzieżowych mistrzostw Polski kobiet • 14 maja 2026",
+      "refs": "[180]",
+      "rows": [
+        [
+          "MRKS Gdańsk",
+          "Bronowianka Kraków",
+          "Sety",
+          "Mecz"
+        ],
+        [
+          "Adrianna Licbarska",
+          "Anna Brzyska",
+          "0:3",
+          "0:1"
+        ],
+        [
+          "Wiktoria Wróbel",
+          "Kamila Kiliszek",
+          "3:1",
+          "1:1"
+        ],
+        [
+          "Licbarska i Wróbel",
+          "Brzyska i Kiliszek",
+          "2:3",
+          "1:2"
+        ],
+        [
+          "Wiktoria Wróbel",
+          "Anna Brzyska",
+          "3:0",
+          "2:2"
+        ],
+        [
+          "Adrianna Licbarska",
+          "Kamila Kiliszek",
+          "3:0",
+          "3:2"
+        ]
+      ]
+    }
+  ],
+  "appeal": {
+    "title": "Kto grał dla Motławy przeciwko Startowi Elbląg?",
+    "body": [
+      "Znamy wynik meczu juniorów z sezonu 1965/66. Motława przegrała 1:5. Kronika elbląskiego klubu podaje nazwiska zawodników Startu, ale nie wymienia gdańszczan.[3]",
+      "Może w rodzinnym albumie jest zdjęcie drużyny z podpisami na odwrocie. Mogła też zachować się legitymacja zawodnicza, dyplom albo protokół."
+    ],
+    "steps": [
+      "Sfotografuj obie strony pamiątki. Telefon wystarczy.",
+      "Napisz, skąd pochodzi i kogo rozpoznajesz. Zaznacz nazwiska, co do których masz wątpliwości.",
+      "Dodaj, czy zgadzasz się na publikację i jak podpisać zdjęcie. Oryginał zachowaj."
+    ]
+  },
+  "news": [
+    [
+      "31 XII 2026",
+      "Sezon 1984/85 w hali na Zaspie",
+      "W rozdziale 5 dodaliśmy wyniki z pierwszego sezonu przy Meissnera, przerwany mecz kobiet w Płocku i turnieje z lat 1987 i 1989.[217,211,212]",
+      "kronika/5"
+    ],
+    [
+      "31 XII 2026",
+      "Finał Pucharu Polski i olimpiady młodzieży",
+      "W rozdziale 6 opisaliśmy finał Pucharu Polski mężczyzn z 2000 roku i olimpiady młodzieży z 1996 i 1997 roku. Do spisu medali doszło dziesięć miejsc na podium z tych trzech lat.[228,224,208,210]",
+      "kronika/6"
+    ],
+    [
+      "31 XII 2026",
+      "Trzy awanse do ekstraklasy",
+      "W rozdziale 8 opisaliśmy baraże mężczyzn z 2001 i 2003 roku, awans kobiet w 2004 roku i pierwszy sezon w elicie. Dwa mecze możesz prześledzić gra po grze.[203,204,207]",
+      "kronika/8"
+    ],
+    [
+      "31 XII 2026",
+      "Siostry Partyki w jednej drużynie",
+      "W rozdziale 7 opisaliśmy ich wspólny sezon w I lidze i cztery medale Natalii z Budapesztu. W zestawieniu medali jest już drużynowe srebro z Aten.[183,194,195]",
+      "kronika/7"
+    ],
+    [
+      "31 XII 2026",
+      "Medale od 2018 roku sprawdzone w PZTS",
+      "Dodaliśmy srebro Rafała Formeli w deblu żaków z 2018 roku i trzy medale z wiosny 2026 roku. Uzupełniliśmy też partnerów z lat 2018–2020.[158,179,180]",
+      "medale"
+    ],
+    [
+      "31 XII 2026",
+      "Srebro młodzieżowych mistrzostw w Gdańsku",
+      "W rozdziale 13 opisaliśmy turniej z maja 2026 roku i dodaliśmy półfinał z Bronowianką gra po grze.[180]",
+      "kronika/13"
+    ],
+    [
+      "31 XII 2026",
+      "Trzynaście sezonów drużyny kobiet",
+      "W rozdziale 14 dodaliśmy ligę, miejsce i bilans od sezonu 2013/14. Poprawiliśmy przy tym miejsca z sezonów 2019/20 i 2024/25. Według tabel PZTS drużyna była druga i piąta, a nie trzecia.[146,151]",
+      "kronika/14"
+    ],
+    [
+      "31 XII 2026",
+      "Medale z lat 1998–2013",
+      "Dodaliśmy miejsca na podium znalezione w relacjach z turniejów i w tabelach PZTS. W zestawieniu są już medale z 2011 i 2012 roku, których wcześniej brakowało.[84,112,113]",
+      "medale"
+    ],
+    [
+      "31 XII 2026",
+      "Poprawione daty z 2005 i 2006 roku",
+      "Klaudia Kusińska zdobyła trzy złote medale Ogólnopolskiej Olimpiady Młodzieży w 2006 roku. Wcześniej podawaliśmy 2005 rok. Wykreśliliśmy też trzy tytuły, którym przeczą relacje z zawodów.[22,91,88]",
+      "kronika/9"
+    ],
+    [
+      "31 XII 2026",
+      "Finały juniorów i juniorek gra po grze",
+      "W rozdziale 9 dodaliśmy przebieg finałów z 2010 i 2011 roku, a w rozdziale 12 finału z 2022 roku. Każdy z nich rozstrzygnęła piąta gra.[108,111,127]",
+      "kronika/9"
+    ],
+    [
+      "31 XII 2026",
+      "Kto z kim grał w deblu i mikście",
+      "Przy większości medali zdobytych od 2015 roku dopisaliśmy brakujących partnerów. W deblu juniorek z 2023 roku poprawiliśmy imię. Adrianna Licbarska grała z Anną Brzyską.[130,122,137]",
+      "medale"
+    ],
+    [
+      "31 XII 2026",
+      "Co się stało z drużyną mężczyzn",
+      "Uzupełniliśmy wycofanie z ekstraklasy w 2006 roku i powrót do I ligi trzy lata później.[93,106]",
+      "kronika/8"
+    ],
+    [
+      "31 XII 2026",
+      "Przepisane wycinki prasowe",
+      "Pod każdym z 24 wycinków możesz otworzyć jego treść. Nazwiska i wyniki z gazet znajdziesz też w wyszukiwarce.",
+      "prasa"
+    ],
+    [
+      "31 XII 2026",
+      "Sezon kobiet w ekstraklasie 2014/15",
+      "Po wygranym barażu z zespołem z Gdowa drużyna spędziła w ekstraklasie jeden sezon. Opisaliśmy też jej powrót do I ligi.[153,142]",
+      "kronika/10"
+    ]
+  ],
+  "transcripts": {
+    "adr.png": "18. K.S. Kolejarz Ostrów — ul. Wiślna, Gdańska Stocznia Remontowa",
+    "gsr.png": "6. K.S. Kolejarz Stocznia Remontowa — L.Z.S. PGR Jazowo — N. Dwór",
+    "wzl56.png": "14. K.S. Kolejarz Woj. Zarz. Łączności — L.Z.S. Jasna pow. Sztum",
+    "wzl.png": "17. Zieliński Henryk, Kolejarz WZŁ Gdańsk, 19 pkt.\n18. Echaust Włodzimierz, AZS A.M. Gdańsk, 16 pkt.\nSawicki Albin, Kolejarz WZŁ Gdańsk, 15 pkt.",
+    "team4.png": "4. KS Kolejarz WZŁ Gdańsk",
+    "pksspring.png": "15 maja 1955 r.\nWłókniarz II Starogard — Kolejarz PKS Gdańsk, sędzia Felski L.",
+    "wrz.png": "Kolejarz Gdańsk — Włókniarz II Starogard, s. Ostojska",
+    "first.png": "Włókniarz II Starogard — Kol. Gdańsk — 6:4 i 2 pkt. dla Włókniarza",
+    "second.png": "„Kolejarz” Gdańsk — „Włókniarz” II Starogard 6:4 i 2 pkt. dla „Kolejarza”",
+    "table1.png": "6. KS Kolejarz PKS Gdańsk 7 6 27:43",
+    "pks.png": "6. „Kolejarz” PKS Gdańsk 12 11 45:75",
+    "klub.png": "Klub Sportowy „Victoria” przy Gdańskiej Stoczni Remontowej z siedzibą Gdańsk-Ostrów […]",
+    "fut60.png": "Wyniki spotkań mistrzowskich piłkarskiej A klasy: — Pogoń Tczew — Jurand Malbork 1:3, Fala Elbląg — Victoria Gdańsk 3:1, Arka Ib Gdynia — […]",
+    "akwen.png": "Zebrania\nGdańsk, klub „Akwen” przy Wałach Piastowskich 24, godz. 10 — walne zebranie KS Victoria.",
+    "automatic.png": "[…] z siedzibą (jak poprzednio) Gdańsk-Ostrów, ul. Na Ostrowiu 1. Zgodnie ze statutem klubu dotychczasowi zawodnicy KS „Victoria” stają się automatycznie zawodnikami ZKS „Motława”. (st)",
+    "srGmini.png": "Klasyfikacyjny turniej pingpongistów",
+    "dates66b.png": "[…] 27 i 28 bm. Dziś o godz. 16 w sali GSR rozpoczynają gry seniorki i seniorzy, natomiast […]",
+    "note6.png": "W kategorii juniorów pierwszym był J. Giersz (Start Elbląg), przed Z. Skwierczyńskim (Conradia Gdańsk), a wśród juniorek L. Florek (MZKS) i Z. Grzegorzewska (Motława Gdańsk).",
+    "points2.png": "[…] Motławy. Wan-Te zdobył dla swojego zespołu 3 punkty. Pozostałe uzyskali: Weisbrodt — 2 pkt i Biuk — 1 pkt. Zwycięstwa dla […]",
+    "taba.png": "Oto tabela:\nMotława Gdańsk 6:0 54:12\nBUDOWLANI Koszalin 5:1 45:21",
+    "mr2.png": "[…] Motławy. W pierwszej rundzie spotkań zespół koszaliński musiał bowiem uznać wyższość gdańszczan, ulegając im na własnym podwórku 5:6. W niedzielę Budowlani zrehabilitowali się za tę porażkę, zwyciężając Motławę 7:4.",
+    "sep.png": "[…] Zaw. Prac. Łączności. Zwycięski zespół grał w składzie: R. Weisbrodt, J. Kaczyński i J. Mekelburg. Dal[…]",
+    "ws3.png": "W konkurencji seniorów I miejsce zajął Weisbrodt (Motława Gdańsk), który w finale wygrał z Niedziałkowskim (Start Gdynia).",
+    "novsen.png": "Seniorzy — 1) Ryszard Weisbrodt (MRKS Gdańsk), 2) Janusz Bilik (MRKS Gdańsk), […]"
+  }
 };

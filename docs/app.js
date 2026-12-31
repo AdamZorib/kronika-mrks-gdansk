@@ -14,9 +14,12 @@ const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>'
 const pad = n => String(n).padStart(2, '0');
 const clean = s => s.replace(/\[[\d,]+\]/g,'');
 const arrow = '<span class="arr" aria-hidden="true">→</span>';
-const link = (url, label, cls='') => `<a class="${cls}" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(label)} <span aria-hidden="true">↗</span></a>`;
+const link = (url, label, cls='') => `<a class="${cls}" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(label)}&nbsp;<span aria-hidden="true">↗</span></a>`;
 const source = n => link(D.sources[n][1], D.sources[n][0]);
-const cite = s => esc(s).replace(/(^|\s)([aiouwzAIOUWZ]) /g,'$1$2\u00a0').replace(/\[([\d,]+)\]/g, (_,refs) => '<sup>'+refs.split(',').map(n =>
+// Jednoliterowe wyrazy przechodzą do następnego wiersza razem z kolejnym słowem.
+const tidy = s => esc(s).replace(/(\s)([aiouwzAIOUWZ]) /g,'$1$2\u00a0')
+ .replace(/\b(\d{1,2}) (?=stycz|lut|mar|kwie|maj|czerw|lip|sierp|wrześ|paźdz|listop|grud|[IVX]+\b)/g,'$1\u00a0');
+const cite = s => tidy(s).replace(/\[([\d,]+)\]/g, (_,refs) => '<sup>'+refs.split(',').map(n =>
   `<a href="#zrodla/${n}" title="${esc(D.sources[n][0])}" aria-label="Źródło ${n}">${n}</a>`).join(', ')+'</sup>');
 const num = (collection, n) => collection[n-1];
 const para = s => `<p>${cite(s)}</p>`;
@@ -59,16 +62,16 @@ function home(){
  <div class="cards">${[1,3,5].map(n=>viewCard(view(n))).join('')}</div></section>
  <section class="wrap lists"><div class="shelf"><h2>Sprawdź wynik lub nazwisko</h2></div>
  <div class="list">
-  ${[['medale',D.medals.length,'1979–2026','Medale i tytuły'],['kalendarium',D.calendar.length,'1953–2026','Kalendarium'],['osoby',D.people.length,'od A do Z','Indeks osób'],['pytania',D.questions.length,'Pomóż w kwerendzie','Czego jeszcze nie wiemy']]
+  ${[['medale',D.medals.length,'1979–2026','Medale i tytuły'],['kalendarium',D.calendar.length,'1953–2026','Kalendarium'],['osoby',D.people.length,'od A do Z','Indeks osób'],['pytania',D.questions.length,'Pomóż w kwerendzie','Czego jeszcze nie wiemy'],['nowosci',D.news.length,'Zmiany z '+D.news[0][0],'Co nowego w kronice']]
    .map(([k,n,t,h])=>`<a href="#${k}"><b>${n}</b><span>${t}</span><h2>${h}</h2>${arrow}</a>`).join('')}
  </div></section>
  <aside class="call"><div class="wrap"><div><div class="meta">Kwerenda prasowa &nbsp; / &nbsp; 1953–1965</div><h2>137 numerów gazet i biuletynów</h2></div><a class="btn" href="#roczniki">Zobacz wykaz numerów ${arrow}</a></div></aside>`;
 }
 const key=path=>path.split('/')[0];
 const viewCard=v=>`<a href="#zdjecia/${v.n}" class="feature"><div class="tile${v.top?' top':''}"><img loading="lazy" src="${esc(v.src)}" alt="${esc(v.alt)}"></div><span class="meta">${esc(v.stamp)}</span><h3>${esc(v.title)} ${arrow}</h3></a>`;
-function feature(path,cat,title,date,pic,alt,free){
+function feature(path,cat,title,date,pic,alt,free,tag='h3'){
  const v=!shown(pic)&&free&&view(free);
- return `<a href="#${path}" class="feature">${v?`<div class="tile${v.top?' top':''}"><img loading="lazy" src="${esc(v.src)}" alt="${esc(v.alt)}"></div>`:tile(pic,alt,date)}<span class="meta">${v&&key(path)==='ludzie'?'Fotografia / '+v.stamp:cat}</span><h3>${title} ${arrow}</h3></a>`;
+ return `<a href="#${path}" class="feature">${v?`<div class="tile${v.top?' top':''}"><img loading="lazy" src="${esc(v.src)}" alt="${esc(v.alt)}"></div>`:tile(pic,alt,date)}<span class="meta">${v&&key(path)==='ludzie'?'Fotografia / '+v.stamp:cat}</span><${tag}>${title} ${arrow}</${tag}></a>`;
 }
 function tile(pic,alt,date){
  return shown(pic) ? `<div class="tile"><img loading="lazy" src="${esc(file(pic))}" alt="${esc(alt)}"></div>`:
@@ -79,9 +82,11 @@ function chapters(){
  <div class="list">${D.chapters.map(({date,title},i)=>`<a href="#kronika/${i+1}"><b>${pad(i+1)}</b><span>${date}</span><h2>${esc(title)}</h2>${arrow}</a>`).join('')}</div>
  <div class="cta"><a class="btn" href="#kalendarium">Zobacz kalendarium ${arrow}</a><a class="dl" href="#poczatki">Kiedy powstała sekcja?</a>${local?download:''}</div></section>`;
 }
-function table(data,cap,refs){
- return `<div class="table" tabindex="0"><table><caption>${cite(cap+refs)}</caption><thead><tr>${data[0].map(t=>`<th scope="col">${esc(t)}</th>`).join('')}</tr></thead><tbody>${data.slice(1).map(row=>'<tr>'+row.map(t=>`<td>${esc(t)}</td>`).join('')+'</tr>').join('')}</tbody></table></div>`;
+function table(data,cap,refs,kind=''){
+ return `<div class="table ${kind}" tabindex="0"><table><caption>${cite(cap+refs)}</caption><thead><tr>${data[0].map(t=>`<th scope="col">${esc(t)}</th>`).join('')}</tr></thead><tbody>${data.slice(1).map(row=>'<tr>'+row.map(t=>`<td>${cite(t)}</td>`).join('')+'</tr>').join('')}</tbody></table></div>`;
 }
+const address=$('meta[property="og:url"]').content;
+const quote=(path,title)=>`<details class="quote"><summary>Zacytuj ten rozdział</summary><p>„${esc(title)}”, w: „Od Motławy do MRKS. Kronika sekcji tenisa stołowego”, ${esc(address+'#'+path)}, dostęp ${new Date().toLocaleDateString('pl-PL',{day:'numeric',month:'long',year:'numeric'})}.</p></details>`;
 function chapter(n){
  const c=num(D.chapters,n);
  const related=D.photos.map((ph,i)=>ph.chapter===n+2?`<a class="related" href="#ludzie/${i+1}"><span class="meta">Ludzie</span>${esc(ph.head)} ${arrow}</a>`:'').join('');
@@ -90,9 +95,10 @@ function chapter(n){
  ${section(c.date,c.title)}
  <div class="prose initial">${c.body.map((t,i)=>para(t)+views.filter(v=>v.at[0]===n&&v.at[1]===i+1).map(figure).join('')).join('')}</div>
  ${clubLinks(n)}
+ ${D.finals.map((f,i)=>f.chapter===n?scoreboard(f,i)+table(f.rows,f.caption,f.refs):'').join('')}
  ${n===9?table(D.rank,'Młodzieżowa klasyfikacja klubów PZTS w Polsce','[22]'):''}
- ${n===11?scoreboard()+table(D.final,'Finał Pucharu Polski kobiet • maj 2019','[31]'):''}
- ${n===14?table(D.league,'MRKS Gdańsk • I liga kobiet, grupa północna','[29,40,41]'):''}
+ ${n===14?table(D.league,'Drużyna kobiet MRKS w ekstraklasie i I lidze • mecze: zwycięstwa, remisy, porażki','','seasons'):''}
+ ${quote('kronika/'+n,c.title)}
  ${paths[n]?`<a class="related" href="#${paths[n][0]}"><span class="meta">Zobacz też</span>${paths[n][1]} ${arrow}</a>`:''}
  ${related}${pager('kronika',n,D.chapters,'Rozdziały')}</article>`;
 }
@@ -115,7 +121,7 @@ const names=['Adam Giersz i Leszek Kucharski','Tadeusz Klimkowski','Natalia Part
 const initials=['AG / LK','TK','NP','KS / BZ','4:3','RW'];
 function people(){
  return `<section class="wrap content">${section('Album • 06 opowieści','Ludzie sekcji','Adam Giersz z Klubowym Pucharem Europy, Natalia Partyka w Grudziądzu, drużyna MRKS po finale z 2019 roku. Do każdej z sześciu opowieści podajemy źródło.')}
- <div class="cards album">${D.photos.map((ph,i)=>feature('ludzie/'+(i+1),ph.stamp,names[i],initials[i],ph.pic,ph.alt,ph.free)).join('')}</div>
+ <div class="cards album">${D.photos.map((ph,i)=>feature('ludzie/'+(i+1),ph.stamp,names[i],initials[i],ph.pic,ph.alt,ph.free,'h2')).join('')}</div>
  <div class="cta"><a class="btn" href="#osoby">Otwórz indeks osób ${arrow}</a><a class="dl" href="#zdjecia">Zobacz album</a><a class="dl" href="#kronika/15">Od zawodnika do trenera</a></div></section>`;
 }
 function person(n){
@@ -143,18 +149,47 @@ function press(){
  <div class="list cutlist">${D.papers.map((x,i)=>`<a href="#prasa/${i+1}"><b>${pad(i+1)}</b><span>${esc(x.date)}</span><div><h2>${esc(x.title)}</h2><p>${esc(clean(x.lead))}</p></div>${arrow}</a>`).join('')}</div>
  <p class="note">${esc(D.pressNote)}</p><a class="btn" href="#roczniki">Wykaz 137 numerów ${arrow}</a></section>`;
 }
+const transcript=pic=>`<details><summary>Przeczytaj treść wycinka</summary><p>${tidy(D.transcripts[pic]).replace(/\n/g,'<br>')}</p></details>`;
 function paper(n){
  const p=num(D.papers,n);
  return `<article class="reader"><div class="crumb">${part('prasa',n,D.papers.length,'Wycinki')}</div>${section(p.date,p.title,p.lead)}
- <div class="prose press">${p.parts.map(([title,text,images])=>`<h2>${esc(title)}</h2>${para(text)}${images.map(([pic,alt,i])=>`<figure>${imageButton(pic,alt,D.pressCap[i])}<figcaption>${esc(alt)}${link(D.sources[i][1],D.pressCap[i])}</figcaption></figure>`).join('')}`).join('')}
+ <div class="prose press">${p.parts.map(([title,text,images])=>`<h2>${esc(title)}</h2>${para(text)}${images.map(([pic,alt,i])=>`<figure>${imageButton(pic,alt,D.pressCap[i])}<figcaption>${tidy(alt)}${link(D.sources[i][1],D.pressCap[i])}</figcaption>${transcript(pic)}</figure>`).join('')}`).join('')}
  ${p.foot?`<h2>${esc(p.foot[0])}</h2>${para(p.foot[1])}`:''}</div>
  <a class="related" href="#roczniki">Sprawdź roczniki 1953–1965 ${arrow}</a>${pager('prasa',n,D.papers,'Wycinki')}</article>`;
 }
+// Gdzie w kronice stoi przypis do danego źródła.
+const usedIn=new Map();
+function uses(path,...texts){
+ for(const m of texts.join(' ').matchAll(/\[([\d,]+)\]/g))for(const n of m[1].split(',')){
+  if(!usedIn.has(+n))usedIn.set(+n,new Set());
+  usedIn.get(+n).add(path);
+ }
+}
+D.chapters.forEach((c,i)=>uses('kronika/'+(i+1),...c.body,...D.finals.filter(f=>f.chapter===i+1).map(f=>f.refs),i===8?'[22]':i===13?D.league.flat().join(' '):''));
+uses('poczatki',D.originLead,...D.origins.flat(),...D.notes);
+D.papers.forEach((p,i)=>uses('prasa/'+(i+1),p.lead,...p.parts.flatMap(([,b,pics])=>[b,...pics.map(c=>`[${c[2]}]`)]),...(p.foot||[])));
+D.photos.forEach((p,i)=>uses('ludzie/'+(i+1),p.story));
+views.forEach(v=>uses('zdjecia/'+v.n,v.caption));
+uses('medale',D.medalLead,...D.medalNotes,...D.medals.map(m=>`[${m[7]}]`));
+uses('kalendarium',...D.calendar.map(c=>c[1]));
+uses('pytania',...D.questions.map(q=>q[1]));
+// grupa wynika z początku opisu bibliograficznego
+const shelves=[['','Wszystkie',/./],['gazety','Gazety',/„(Dziennik Bałtycki|Głos Słupski|Wieczór Wybrzeża|Gazeta Gdańska|Przegląd Sportowy)”/],['archiwa','Biuletyny i archiwa',/^(WKKF|AP w|Archiwum)/],['pzts','PZTS',/^PZTS/],['pingpong','Pingpong.com.pl',/^Pingpong/],['trojmiasto','Trojmiasto.pl',/^Trojmiasto/],['klub','Klub',/^MRKS/],['inne','Pozostałe',/^/]];
+const shelf=label=>shelves.slice(1).find(([,,re])=>re.test(label))[0];
 function sources(n){
  return `<section class="wrap content sources">${section('Bibliografia • pozycje 1–'+(D.sources.length-1),'Źródła','Artykuły, kroniki, protokoły i inwentarze archiwalne. Numeracja odpowiada przypisom w portalu. Linki do materiałów zewnętrznych otwierają się w nowej karcie.')}
  <a class="related" href="#roczniki">Prasa z lat 1953–1965 • wykaz 137 numerów ${arrow}</a>
- <div class="sourceList">${D.sources.slice(1).map(([label,url],i)=>`<div tabindex="-1" id="s${i+1}" class="${i+1===n?'selected':''}"><b>${pad(i+1)}</b><div>${link(url,label)}${i===38?link(D.extra39[1],D.extra39[0]):''}</div></div>`).join('')}</div></section>`;
+ <div class="filters" role="group" aria-label="Rodzaj źródła">${shelves.map(([k,t])=>`<button type="button" data-shelf="${k}" aria-pressed="${!k}">${t}</button>`).join('')}</div>
+ <p class="meta" id="count" role="status">Źródła • ${D.sources.length-1}</p>
+ <div class="sourceList">${D.sources.slice(1).map(([label,url],i)=>`<div tabindex="-1" id="s${i+1}" data-kind="${shelf(label)}" class="${i+1===n?'selected':''}"><b>${pad(i+1)}</b><div>${link(url,label)}${i===38?link(D.extra39[1],D.extra39[0]):''}${usedIn.has(i+1)?`<p class="used"><span class="meta">Przypis w</span>${mentions([...usedIn.get(i+1)])}</p>`:''}</div></div>`).join('')}</div></section>`;
 }
+main.addEventListener('click',e=>{
+ const b=e.target.closest('[data-shelf]');if(!b)return;
+ b.parentElement.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
+ const rows=[...main.querySelectorAll('.sourceList>div')];
+ rows.forEach(r=>{r.hidden=!!b.dataset.shelf&&r.dataset.kind!==b.dataset.shelf;});
+ $('#count').textContent='Źródła • '+rows.filter(r=>!r.hidden).length;
+});
 function issues(){
  const sets=[['db','„Dziennik Bałtycki”',106],['wk','„Biuletyn Urzędowy” WKKF w Gdańsku',31]];
  return `<section class="wrap content sources"><a class="back" href="#zrodla">← Źródła</a>
@@ -170,18 +205,20 @@ const fullName=n=>n.split(' ').slice(1).concat(n.split(' ')[0]).join(' ');
 const holder=new Map(D.people.map(([n],i)=>[fullName(n),i+1]));
 const medalsOf=n=>D.medals.filter(m=>m[5].some(p=>holder.get(p)===n));
 const places=['','złoto','srebro','brąz'];
-const place=([,event,,,p])=>event.includes('Puchar')?(p===1?'puchar':p+'. miejsce'):places[p];
+const place=([,event,,kind,p])=>event.includes('Puchar')?(p===1&&kind==='drużyna'?'puchar':p+'. miejsce'):places[p];
+const refsOf=set=>'['+[...new Set(set.flatMap(r=>r[7].split(',')))].sort((a,b)=>a-b).join(',')+']';
 function medalList(rows,own=0){
  const years=[...new Set(rows.map(r=>r[0]))].sort().reverse();
  return years.map(y=>{
   const inYear=rows.filter(r=>r[0]===y);
   return `<section class="year"><h2>${y}</h2><div>${[...new Set(inYear.map(r=>r[1]))].map(ev=>{
    const set=inYear.filter(r=>r[1]===ev);
-   return `<h3>${esc(ev[0].toUpperCase()+ev.slice(1))}${cite('['+set[0][7]+']')}</h3><ul>${set.map(r=>`<li><b class="medal m${r[4]}">${place(r)}</b><span><i>${r[3]}</i>${(own&&r[5].length===1?[]:r[5]).map(p=>{
-    const i=holder.get(p);return i&&i!==own?`<a href="#medale/${i}">${esc(p)}</a>`:esc(p);}).join(', ')}${r[6]?`<small>${esc(r[6])}</small>`:''}</span></li>`).join('')}</ul>`;
+   return `<h3>${esc(ev[0].toUpperCase()+ev.slice(1))}${cite(refsOf(set))}</h3><ul>${set.map(r=>`<li><b class="medal m${r[4]}">${place(r)}</b><span><i>${r[3]}</i>${(own&&r[5].length===1?[]:r[5]).map(p=>{
+    const i=holder.get(p);return i&&i!==own?`<a href="#medale/${i}">${esc(p)}</a>`:esc(p);}).join(', ')}${r[6]?`<small>${tidy(r[6])}</small>`:''}</span></li>`).join('')}</ul>`;
   }).join('')}</div></section>`;}).join('');
 }
 const levels=[['','Wszystkie'],['m','Międzynarodowe'],['s','Seniorskie'],['j','Młodzieżowe']];
+const spans=[['','Wszystkie lata'],['2020','2020–2026'],['2010','2010–2019'],['2000','2000–2009'],['1970','1979–1999']];
 function medals(n){
  const rows=n?medalsOf(n):[];
  if(rows.length){
@@ -193,19 +230,22 @@ function medals(n){
  }
  return `<section class="wrap content sources">${section('1979–2026','Medale i tytuły',D.medalLead)}
  <div class="filters" role="group" aria-label="Rodzaj zawodów">${levels.map(([k,t])=>`<button type="button" data-level="${k}" aria-pressed="${!k}">${t}</button>`).join('')}</div>
+ <div class="filters" role="group" aria-label="Lata">${spans.map(([k,t])=>`<button type="button" data-span="${k}" aria-pressed="${!k}">${t}</button>`).join('')}</div>
  <p class="meta" id="count" role="status">Miejsca na podium • ${D.medals.length}</p>
  <div class="medals">${medalList(D.medals)}</div>
  <h2 class="gap">Czego brakuje w zestawieniu?</h2>${D.medalNotes.map(t=>`<p class="note">${cite(t)}</p>`).join('')}</section>`;
 }
 main.addEventListener('click',e=>{
- const b=e.target.closest('[data-level]');if(!b)return;
- main.querySelectorAll('[data-level]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
- const rows=D.medals.filter(m=>!b.dataset.level||m[2]===b.dataset.level);
- main.querySelector('.medals').innerHTML=medalList(rows);
+ const b=e.target.closest('[data-level],[data-span]');if(!b)return;
+ b.parentElement.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
+ const on=k=>main.querySelector(`[data-${k}][aria-pressed="true"]`).dataset[k];
+ const level=on('level'),from=+on('span'),to=from===1970?1999:from+9;
+ const rows=D.medals.filter(m=>(!level||m[2]===level)&&(!from||+m[0]>=from&&+m[0]<=to));
+ main.querySelector('.medals').innerHTML=medalList(rows)||'<p class="note">W tych latach nie mamy takich miejsc na podium.</p>';
  $('#count').textContent='Miejsca na podium • '+rows.length;
 });
-const kinds={kronika:'Rozdział',ludzie:'Portret',zdjecia:'Fotografia',prasa:'Wycinki',poczatki:'Początki'};
-const titleOf=path=>{const [k,n]=path.split('/');return k==='kronika'?D.chapters[n-1].title:k==='ludzie'?names[n-1]:k==='zdjecia'?D.gallery[n-1].title:k==='prasa'?D.papers[n-1].title:'Kiedy powstała sekcja?';};
+const kinds={medale:'Medale',kalendarium:'Kalendarium',pytania:'Pytania',kronika:'Rozdział',ludzie:'Portret',zdjecia:'Fotografia',prasa:'Wycinki',poczatki:'Początki'};
+const titleOf=path=>{const [k,n]=path.split('/');return k==='kronika'?D.chapters[n-1].title:k==='ludzie'?names[n-1]:k==='zdjecia'?D.gallery[n-1].title:k==='prasa'?D.papers[n-1].title:({medale:'Medale i tytuły',kalendarium:'Kalendarium',pytania:'Czego jeszcze nie wiemy'})[k]||'Kiedy powstała sekcja?';};
 const mentions=paths=>paths.map(p=>{const [k,n]=p.split('/');return `<a href="#${p}" title="${esc(titleOf(p))}">${kinds[k]}${n?' '+n:''}</a>`;}).join('');
 function calendar(){
  return `<section class="wrap content sources"><a class="back" href="#kronika">← Kronika</a>${section('1953–2026','Kalendarium')}
@@ -219,15 +259,28 @@ function persons(){
  <div class="people">${letters.map(l=>`<section class="year"><h2>${l}</h2><ul>${list.filter(p=>p.n[0]===l).map(p=>
   `<li><strong>${esc(p.n)}</strong><span class="mentions">${mentions(p.paths)}${p.m?`<a class="won" href="#medale/${p.i}">Medale • ${p.m}</a>`:''}</span></li>`).join('')}</ul></section>`).join('')}</div></section>`;
 }
+function appeal(){
+ const a=D.appeal;
+ return `<article class="reader"><div class="crumb"><a href="#pytania">← Czego jeszcze nie wiemy</a></div>
+ ${section('Sezon 1965/66 • apel',a.title)}
+ <div class="prose">${a.body.map(para).join('')}<h2>Jak możesz pomóc</h2><ol>${a.steps.map(t=>`<li>${tidy(t)}</li>`).join('')}</ol></div>
+ <div class="cta">${link('https://www.mrks.pl/kontakt/','Skontaktuj się z klubem','btn')}</div>
+ <a class="related" href="#kronika/2"><span class="meta">Kronika</span>${esc(D.chapters[1].title)} ${arrow}</a></article>`;
+}
+function news(){
+ return `<section class="wrap content sources"><a class="back" href="#start">← Strona główna</a>
+ ${section('Uzupełnienia i poprawki','Co nowego w kronice','Zapisujemy, co się zmieniło, i podajemy źródła.')}
+ <ol class="calendar news">${D.news.map(([when,title,what,path])=>`<li><b>${esc(when)}</b><div><h2>${esc(title)}</h2>${para(what)}</div><a href="#${path}">${path==='medale'?'Medale':path==='prasa'?'Wycinki':'Rozdział '+path.split('/')[1]} ${arrow}</a></li>`).join('')}</ol></section>`;
+}
 function questions(){
  return `<article class="reader"><div class="crumb"><a href="#kronika">← Kronika</a></div>
  ${section('Kwerenda trwa','Czego jeszcze nie wiemy','Na te pytania nie odpowiedziały dotąd ani gazety, ani archiwum klubu. Może pomóc rodzinny album, legitymacja albo czyjaś pamięć.')}
- <div class="prose">${D.questions.map(([q,a,path])=>`<h2>${esc(q)}</h2>${para(a)}<p><a class="more" href="#${path}">${path==='medale'?'Zobacz zestawienie medali':path==='poczatki'?'Sprawdź, co już ustalono':'Przeczytaj rozdział '+path.split('/')[1]} ${arrow}</a></p>`).join('')}
+ <div class="prose">${D.questions.map(([q,a,path])=>`<h2>${esc(q)}</h2>${para(a)}<p><a class="more" href="#${path}">${path==='medale'?'Zobacz zestawienie medali':path==='apel'?'Zobacz, czego szukamy':path==='poczatki'?'Sprawdź, co już ustalono':'Przeczytaj rozdział '+path.split('/')[1]} ${arrow}</a></p>`).join('')}
  <h2>Masz zdjęcie lub dokument?</h2><p>Zgłoś się do klubu. Przy fotografii zapisz nazwiska, przybliżoną datę i autora. Dodaj, czy zgadzasz się na publikację. Oryginał zachowaj. Na początek wystarczy skan albo zdjęcie zrobione telefonem.</p></div>
  <div class="cta">${link('https://www.mrks.pl/kontakt/','Skontaktuj się z klubem','btn')}</div></article>`;
 }
 const routes = {
- medale:[medals,medals,D.people.length],kalendarium:[calendar],osoby:[persons],pytania:[questions],
+ medale:[medals,medals,D.people.length],kalendarium:[calendar],osoby:[persons],pytania:[questions],apel:[appeal],nowosci:[news],
  start:[home],kronika:[chapters,chapter,D.chapters.length],ludzie:[people,person,D.photos.length],
  zdjecia:[gallery,gallery,views.length],prasa:[press,paper,D.papers.length],zrodla:[sources,sources,D.sources.length-1],
  roczniki:[issues],poczatki:[origins]
@@ -248,7 +301,7 @@ function route(){
  main.innerHTML=n?detail(n):page();
  document.title=(k==='start'?'Od Motławy do MRKS • Tenis stołowy w Gdańsku':main.querySelector('h1').textContent+' • MRKS Gdańsk');
  nav.querySelectorAll('a').forEach(a=>{
-  const active=({poczatki:'kronika',kalendarium:'kronika',pytania:'kronika',osoby:'ludzie',roczniki:'zrodla'})[k]||k;
+  const active=({poczatki:'kronika',kalendarium:'kronika',pytania:'kronika',apel:'kronika',osoby:'ludzie',roczniki:'zrodla'})[k]||k;
   if(a.hash==='#'+active) a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');
  });
  window.scrollTo(0,history.state?.y||0);
@@ -259,7 +312,8 @@ function route(){
 menu.addEventListener('click',()=>menu.setAttribute('aria-expanded',String(nav.classList.toggle('open'))));
 // Własne przywracanie pozycji, bo treść powstaje dopiero po zmianie adresu.
 history.scrollRestoration='manual';
-const keepPlace=()=>history.replaceState({y:window.scrollY},'');
+// Przy bardzo szybkim przewijaniu Safari i Firefox odmawiają zapisu. Wtedy zostaje poprzednia pozycja.
+const keepPlace=()=>{try{history.replaceState({y:window.scrollY},'');}catch{}};
 window.addEventListener('scrollend',keepPlace);
 window.addEventListener('hashchange',route);
 window.addEventListener('click',e=>{
@@ -295,13 +349,15 @@ function entry(path,tag,title,items){
  index.push({path,tag,title,lines,text:norm([tag,title,...lines].join(' '))});
 }
 entry('poczatki','Początki','Kiedy powstała sekcja?',[D.originLead,...D.origins.flat(),...D.notes]);
-D.chapters.forEach((c,i)=>entry('kronika/'+(i+1),'Kronika • '+c.date,c.title,[...c.body,...(i===10?D.final.map(r=>r.join(' ')):[])]));
+D.chapters.forEach((c,i)=>entry('kronika/'+(i+1),'Kronika • '+c.date,c.title,[...c.body,...D.finals.filter(f=>f.chapter===i+1).flatMap(f=>[f.caption,...f.rows.slice(1).map(r=>r.join(' '))])]));
 D.photos.forEach((p,i)=>entry('ludzie/'+(i+1),'Ludzie • '+p.stamp,names[i],[p.story,p.caption,p.credit,p.head]));
 views.forEach(v=>entry('zdjecia/'+v.n,'Fotografia • '+v.stamp,v.title,[v.caption,v.alt,v.author]));
-D.papers.forEach((p,i)=>entry('prasa/'+(i+1),'Prasa • '+p.date,p.title,[p.lead,...p.parts.flatMap(([t,b,pics])=>[t,b,...pics.flatMap(([,a,n])=>[a,D.pressCap[n]])]),...(p.foot||[])]));
+D.papers.forEach((p,i)=>entry('prasa/'+(i+1),'Prasa • '+p.date,p.title,[p.lead,...p.parts.flatMap(([t,b,pics])=>[t,b,...pics.flatMap(([pic,a,n])=>[a,D.pressCap[n],D.transcripts[pic]])]),...(p.foot||[])]));
 D.people.forEach(([n],i)=>{const own=medalsOf(i+1);if(own.length)entry('medale/'+(i+1),'Medale • '+own.length,fullName(n),own.map(m=>`${m[0]}, ${m[1]}, ${m[3]}, ${place(m)}`));});
 entry('kalendarium','Kronika','Kalendarium',D.calendar.map(([a,b])=>a+' '+b));
 entry('pytania','Kwerenda','Czego jeszcze nie wiemy',D.questions.flatMap(([a,b])=>[a,b]));
+entry('apel','Kwerenda',D.appeal.title,[...D.appeal.body,...D.appeal.steps]);
+entry('nowosci','Kronika','Co nowego w kronice',D.news.flatMap(([a,b,c])=>[a+' '+b,c]));
 entry('osoby','Ludzie','Indeks osób',['Nazwiska od A do Z']);
 entry('roczniki','Biblioteka','137 numerów gazet i biuletynów',D.issues.map(([k,y,n])=>(k==='db'?'Dziennik Bałtycki':'Biuletyn Urzędowy WKKF')+' '+y+' nr '+n));
 D.sources.slice(1).forEach(([title],i)=>entry('zrodla/'+(i+1),'Źródło '+(i+1),title,i===38?[D.extra39[0]]:[]));
@@ -334,20 +390,22 @@ document.addEventListener('keydown',e=>{
 });
 route();
 
-function game(i){
- const [home,away,sets,score]=D.final[i];
- return `<span class="meta">${i===7?'Wynik końcowy':'Po grze nr '+i}</span>
- <div class="score"><strong>MRKS<br>Gdańsk</strong><b>${score}</b><strong>KU AZS UE<br>Wrocław</strong></div>
- <div class="rally">${home}<b>${sets}</b>${away}</div>`;
+function game(f,i){
+ const [home,away,sets,score]=f.rows[i];
+ return `<span class="meta">${i===f.rows.length-1?'Wynik końcowy':'Po grze nr '+i}</span>
+ <div class="score"><strong>MRKS<br>Gdańsk</strong><b>${score}</b><strong>${f.rival.map(esc).join('<br>')}</strong></div>
+ <div class="rally">${esc(home)}<b>${sets}</b>${esc(away)}</div>`;
 }
-function scoreboard(){
- return `<section class="board" aria-label="Finał Pucharu Polski kobiet w 2019 roku">
- <h2>Finał gra po grze</h2><div class="step" aria-live="polite" aria-atomic="true">${game(7)}</div>
- <div class="steps" role="group" aria-label="Wybierz grę">
- ${D.final.slice(1).map((_,i)=>`<button type="button" data-game="${i+1}" aria-label="Gra ${i+1}" aria-pressed="${i===6}">${i+1}</button>`).join('')}</div></section>`;
+function scoreboard(f,k){
+ const last=f.rows.length-1;
+ return `<section class="board" data-final="${k}" aria-labelledby="final${k}">
+ <h2 id="final${k}">${tidy(f.title)}</h2><div class="step" aria-live="polite" aria-atomic="true">${game(f,last)}</div>
+ <div class="steps${last>7?" long":""}" style="--n:${last}" role="group" aria-label="Wybierz grę">
+ ${f.rows.slice(1).map((_,i)=>`<button type="button" data-game="${i+1}" aria-label="Gra ${i+1}" aria-pressed="${i+1===last}">${i+1}</button>`).join('')}</div></section>`;
 }
 main.addEventListener('click',e=>{
  const b=e.target.closest('[data-game]');if(!b)return;
- main.querySelectorAll('[data-game]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
- main.querySelector('.step').innerHTML=game(+b.dataset.game);
+ const board=b.closest('.board');
+ board.querySelectorAll('[data-game]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
+ board.querySelector('.step').innerHTML=game(D.finals[board.dataset.final],+b.dataset.game);
 });
