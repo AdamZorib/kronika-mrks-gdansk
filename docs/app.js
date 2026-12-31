@@ -52,7 +52,7 @@ function home(){
  <nav class="timeline" aria-label="Oś czasu"><div class="wrap">
    ${eras.map(([y,t,i])=>`<a href="#kronika/${i}"><strong>${y}</strong><i></i><span>${t}</span></a>`).join('')}
  </div></nav>
- <section class="wrap picks"><div class="shelf"><h2>Z archiwum</h2><a href="#prasa">Wszystkie wycinki ${arrow}</a></div>
+ <section class="wrap picks"><div class="shelf"><h2>Z archiwum</h2><a href="#archiwum">Archiwum prasy ${arrow}</a></div>
  <div class="cards">
   ${feature('poczatki','Początki sekcji','Co wiadomo o pierwszej drużynie Motławy?','1965/66','akwen.png','Wycinek z zapowiedzią walnego zebrania Victorii')}
   ${feature('kronika/7','Ludzie sekcji','Natalia Partyka zaczęła trenować jako siedmiolatka','1999','nat99.png',D.photos[2].alt,D.photos[2].free)}
@@ -157,6 +157,7 @@ function gallery(n){
 }
 function press(){
  return `<section class="wrap content">${section('24 wycinki • 1955–1969','Wycinki prasowe','Który Kolejarz grał w klasie B? Gdzie Motława wygrała z Budowlanymi? Sprawdziliśmy to w terminarzach, tabelach i krótkich relacjach z meczów.')}
+ ${archiveJump()}
  <div class="list cutlist">${D.papers.map((x,i)=>`<a href="#prasa/${i+1}"><b>${pad(i+1)}</b><span>${esc(x.date)}</span><div><h2>${esc(x.title)}</h2><p>${esc(clean(x.lead))}</p></div>${arrow}</a>`).join('')}</div>
  <p class="note">${esc(D.pressNote)}</p><a class="btn" href="#roczniki">Wykaz przejrzanych numerów ${arrow}</a></section>`;
 }
@@ -188,10 +189,11 @@ uses('sezony',D.seasonNote,...D.seasons.flatMap(s=>[s[1],s[2]]));
 uses('sale',...D.halls.map(h=>h[2]));
 uses('pytania',...D.questions.map(q=>q[1]));
 // grupa wynika z początku opisu bibliograficznego
-const shelves=[['','Wszystkie',/./],['gazety','Gazety',/„(Dziennik Bałtycki|Głos Słupski|Wieczór Wybrzeża|Gazeta Gdańska|Przegląd Sportowy)”/],['archiwa','Biuletyny i archiwa',/^(WKKF|AP w|Archiwum)/],['pzts','PZTS',/^PZTS/],['pwzts','Pomorski związek',/^Pomorski/],['pingpong','Pingpong.com.pl',/^Pingpong/],['trojmiasto','Trojmiasto.pl',/^Trojmiasto/],['klub','Klub',/^MRKS/],['inne','Pozostałe',/^/]];
+const shelves=[['','Wszystkie',/./],['gazety','Gazety',/„(Dziennik Bałtycki|Głos Słupski|Wieczór Wybrzeża|Gazeta Gdańska|Przegląd Sportowy|Głos Pomorza|Głos Wybrzeża|Głos Koszaliński \/ Głos Słupski|Nowiny)”/],['archiwa','Biuletyny i archiwa',/^(WKKF|AP w|Archiwum)/],['pzts','PZTS',/^PZTS/],['pwzts','Pomorski związek',/^Pomorski/],['pingpong','Pingpong.com.pl',/^Pingpong/],['trojmiasto','Trojmiasto.pl',/^Trojmiasto/],['klub','Klub',/^MRKS/],['inne','Pozostałe',/^/]];
 const shelf=label=>shelves.slice(1).find(([,,re])=>re.test(label))[0];
 function sources(n){
  return `<section class="wrap content sources">${section('Bibliografia • pozycje 1–'+(D.sources.length-1),'Źródła','Artykuły, kroniki, protokoły i inwentarze archiwalne. Numeracja odpowiada przypisom w portalu. Linki do materiałów zewnętrznych otwierają się w nowej karcie.')}
+ ${archiveJump()}
  <a class="related" href="#roczniki">Prasa z lat 1953–${lastScan} • wykaz przejrzanych numerów ${arrow}</a>
  <div class="filters" role="group" aria-label="Rodzaj źródła">${shelves.map(([k,t])=>`<button type="button" data-shelf="${k}" aria-pressed="${!k}">${t}</button>`).join('')}</div>
  <p class="meta" id="count" role="status">Źródła • ${D.sources.length-1}</p>
@@ -268,7 +270,7 @@ main.addEventListener('click',e=>{
  main.querySelector('.medals').innerHTML=medalList(rows)||'<p class="note">W tych latach nie mamy takich miejsc na podium.</p>';
  $('#count').textContent=tally(rows);
 });
-const kinds={skrot:'Skrót',osoby:'Indeks osób',sezony:'Sezony',sale:'Sale',medale:'Medale',kalendarium:'Kalendarium',pytania:'Pytania',kronika:'Rozdział',ludzie:'Portret',zdjecia:'Fotografia',prasa:'Wycinki',poczatki:'Początki'};
+const kinds={archiwum:'Archiwum prasy',skrot:'Skrót',osoby:'Indeks osób',sezony:'Sezony',sale:'Sale',medale:'Medale',kalendarium:'Kalendarium',pytania:'Pytania',kronika:'Rozdział',ludzie:'Portret',zdjecia:'Fotografia',prasa:'Wycinki',poczatki:'Początki'};
 const titleOf=path=>{const [k,n]=path.split('/');return k==='kronika'?D.chapters[n-1].title:k==='ludzie'?names[n-1]:k==='zdjecia'?D.gallery[n-1].title:k==='prasa'?D.papers[n-1].title:({skrot:'Historia w trzy minuty',sezony:'Sezon po sezonie',sale:'Gdzie grała sekcja',medale:'Medale i tytuły',kalendarium:'Kalendarium',pytania:'Czego jeszcze nie wiemy'})[k]||'Kiedy powstała sekcja?';};
 const mentions=paths=>paths.map(p=>{const [k,n]=p.split('/');return `<a href="#${p}" title="${esc(titleOf(p))}">${kinds[k]}${n?' '+n:''}</a>`;}).join('');
 // Zdania o osobie. Nazwiska odmieniamy, a rodzeństwo rozróżniamy po imieniu w akapicie.
@@ -404,10 +406,9 @@ function seasonRows(){
  }
  return rows;
 }
-// Szczebel liczymy od najwyższej ligi w kraju. W kwietniu 1987 roku finał A mistrzostw I ligi grali najlepsi w kraju,
-// a w marcu 1996 roku nad I ligą była już ekstraklasa. W marcu 1995 roku gazeta pisała już
-// o awansie z I ligi do ekstraklasy. Roku zmiany nie znamy, dlatego sezon 1993/94 ma szczebel przyjęty według następnego.
-const renamed=1990;
+// Szczebel liczymy od najwyższej ligi w kraju. Wiosną 1993 roku o tytuł mistrza Polski grano jeszcze w I lidze,
+// a w kwietniu 1994 roku „Dziennik Bałtycki” pisał już o meczach ekstraklasy. Sezon 1993/94 jest pierwszym z nowymi nazwami.
+const renamed=1993;
 const ladder=y=>y<renamed?['I liga','II liga','liga międzywojewódzka']:['ekstraklasa','I liga','II liga','III liga'];
 // Źródło mówi wprost, że drużyny seniorów w tabeli nie było. To co innego niż brak danych.
 const absent=new Set(['1965/66 mężczyźni']);
@@ -488,12 +489,12 @@ function levelFigure(chosen){
  const top=t=>D.seasons.filter(s=>!running(s)&&standing(s,t).level===0).map(s=>s[0]).join(', ').replace(/, ([^,]*)$/,' i $1');
  const key=(kind,text)=>`<li><svg viewBox="0 0 34 14" aria-hidden="true">${kind==='gap'?'<rect class="gap" x=".5" y=".5" width="33" height="13" fill="url(#lukaK)"/>':kind==='none'?glyph('none',1,17,7):glyph(kind,0,9,7)+glyph(kind,1,25,7)}</svg>${text}</li>`;
  return `<figure class="chart" aria-labelledby="wykres-tytul"><h2 id="wykres-tytul">Na jakim szczeblu grały drużyny</h2>
- <p id="wykres-opis">${tidy(`W najwyższej lidze kobiety grały w sezonach ${top(0)}, a mężczyźni w sezonach ${top(1)}. W środku wykresu zmieniają się nazwy, bo nad I ligą powstała ekstraklasa.`)}</p>
+ <p id="wykres-opis">${tidy(`W najwyższej lidze kobiety grały w sezonach ${top(0)}, a mężczyźni w sezonach ${top(1)}. Od sezonu 1993/94 zmieniają się nazwy, bo nad I ligą jest już ekstraklasa.`)}</p>
  <svg width="0" height="0" class="defs" aria-hidden="true"><pattern id="lukaK" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V6" class="hatch"/></pattern></svg>
  <div class="plot">${levelChart(false,chosen)}${levelChart(true,chosen)}<div class="tip" hidden></div></div>
  <figcaption><ul>${key('gap','nie znamy ligi ani miejsca')}${key('open','drużyna grała, ligi nie znamy')}${key('none','bez drużyny seniorów w lidze okręgowej')}</ul>
  <p class="hint">Wybierz sezon, a przejdziesz do wiersza w tabeli.<span> Na klawiaturze zmieniasz sezon strzałkami.</span></p>
- <p class="hint">${tidy('Nie wiemy dokładnie, kiedy powstała ekstraklasa. Dla sezonu 1993/94 przyjęliśmy podział z następnego.')}</p></figcaption></figure>`;
+ <p class="hint">${tidy('W marcu 1993 roku „Dziennik Bałtycki” pisał o walce o mistrzostwo Polski w I lidze, a w kwietniu 1994 roku już o ekstraklasie.')}</p></figcaption></figure>`;
 }
 const team=(cell,who)=>{
  const [league,text]=cell.split('|');
@@ -573,7 +574,7 @@ const routes = {
  medale:[medals,human,D.people.length],kalendarium:[calendar],sezony:[seasons,seasons,2100],sale:[halls],osoby:[persons,human,D.people.length],pytania:[questions],skrot:[brief],apel:[appeal],nowosci:[news],
  start:[home],kronika:[chapters,chapter,D.chapters.length],ludzie:[people,person,D.photos.length],
  zdjecia:[gallery,gallery,views.length],prasa:[press,paper,D.papers.length],zrodla:[sources,sources,D.sources.length-1],
- roczniki:[issues],poczatki:[origins]
+ archiwum:[pressArchive,archiveDetail,D.sources.length-1],roczniki:[issues],poczatki:[origins]
 };
 const menu=$('.menu'), nav=$('#nav');
 function closeNav(){
@@ -595,10 +596,11 @@ function route(){
  if(key&&k!==key&&key!=='tresc'&&key!=='gora'||id&&!n||!id&&/[^/]/.test(rest))main.insertAdjacentHTML('afterbegin','<p class="wrap lost">Nie ma strony o takim adresie. Skorzystaj z tej albo z wyszukiwarki.</p>');
  document.title=(k==='start'?'Od Motławy do MRKS • Tenis stołowy w Gdańsku':main.querySelector('h1').textContent+' • MRKS Gdańsk');
  nav.querySelectorAll('a').forEach(a=>{
-  const active=({poczatki:'kronika',skrot:'kronika',kalendarium:'kronika',sezony:'kronika',sale:'kronika',pytania:'kronika',apel:'kronika',osoby:'ludzie',roczniki:'zrodla'})[k]||k;
+  const active=({poczatki:'kronika',skrot:'kronika',kalendarium:'kronika',sezony:'kronika',sale:'kronika',pytania:'kronika',apel:'kronika',osoby:'ludzie',roczniki:'archiwum',prasa:'archiwum'})[k]||k;
   if(a.hash==='#'+active) a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');
  });
  const was=history.state;leaving=false;
+ if(k==='archiwum'&&!n)loadArchive(was?.archive);
  (was?.on||[]).forEach(([k,v])=>main.querySelector(`.filters [data-${k}="${v}"]`)?.click());
  window.scrollTo(0,was?.y||0);if(was)keep();
  if(was?.panel==='search')showSearch(was.query);
@@ -660,7 +662,7 @@ window.addEventListener('click',e=>{
  if(!e.target.closest('header'))closeNav();
  if(!a||!a.getAttribute('href')?.startsWith('#')||e.metaKey||e.ctrlKey||e.shiftKey)return;
  if(backing){e.preventDefault();afterBack(()=>a.click());return;}
- const hit=matches.contains(a)&&!/^#(osoby|ludzie|zdjecia|zrodla)/.test(a.hash)?wanted:null;
+ const hit=matches.contains(a)&&!/^#(osoby|ludzie|zdjecia|zrodla|archiwum)/.test(a.hash)?wanted:null;
  if(hit)addEventListener('hashchange',()=>showHit(hit),{once:true});
  closeNav();if(!$('#search').contains(a))$('#search').close();
  if(a.hash==='#gora'||a.hash==='#tresc'){
@@ -698,6 +700,107 @@ function entry(path,tag,title,items,also=''){
  const norms=lines.map(norm);
  index.push({path,tag,title,lines,norms,text:norm(tag+' '+title+' '+also)+' '+norms.join(' ')});
 }
+// Wpisy prasowe korzystają z identyfikatorów bibliografii. Nie zmieniamy historycznych numerów przy dodawaniu materiału.
+const archiveCuts=new Map();
+D.papers.forEach((p,i)=>p.parts.forEach(([, ,cuts])=>cuts.forEach(([pic,alt,id])=>{
+ if(!archiveCuts.has(id))archiveCuts.set(id,[]);
+ archiveCuts.get(id).push({pic,alt,num:i+1});
+})));
+const months=['','I','II','III','IV','V','VI','VII','VIII','IX','X','XI','XII'];
+const archiveIndex=[];
+D.sources.forEach((s,id)=>{
+ if(!s)return;
+ const [label,url]=s;
+ const title=label.match(/„([^”]+)”/);
+ const journal=label.startsWith('WKKF,')?'Biuletyn WKKF':title&&shelf(label)==='gazety'?title[1]:'';
+ if(!journal && !D.pressArchive[id])return;
+ const mark=label.match(/\b(?:19|20)\d{2}\b/), year=mark?+mark[0]:0;
+ const datePart=label.split('”, ')[1]||label.replace(/^WKKF, /,'');
+ const date=year?datePart.split(',')[0]:'nr '+(label.match(/” (\d+)/)?.[1]||'—');
+ const [,day,mon]=date.match(/^(\d+)(?:–\d+)? ([IVX]+)/)||[];
+ const order=year*10000+Math.max(0,months.indexOf(mon))*100+(+day||0);
+ const extra=D.pressArchive[id],cuts=archiveCuts.get(id)||[];
+ const loc=label.match(/s\. \d+[s]?(?:–\d+)?/)?.[0]||'Sport trójmiejski';
+ const own=label.split(/s\. \d+(?:–\d+)?(?:, PDF \d+)?[,.]\s|Sport trójmiejski, /).pop().replace(/\.$/,'');
+ const lead=extra?.[0]||(id===43?'Ryszard Weisbrodt o początkach kariery Natalii Partyki':id===50?'Ryszard Weisbrodt o turniejach szkolnych':own.charAt(0).toUpperCase()+own.slice(1));
+ const desc=extra?.[1]||cuts[0]?.alt||(id===43?'Rozmowę Tomasza Łunkiewicza z Ryszardem Weisbrodtem ilustruje fotografia przy stole. W tle widać tablicę z nazwą MRKS. Brak podpisu identyfikującego wszystkie osoby.':'');
+ const gameIndex=D.finals.findIndex(f=>f.refs==='['+id+']');
+ const words=norm([label,lead,desc,...cuts.map(c=>D.transcripts[c.pic]),...(D.finals[gameIndex]?.rows.flat()||[])].join(' '));
+ archiveIndex.push({id,label,url,journal:journal||'Inne',year,date,order,lead,desc,loc,cuts,words,gameIndex,recent:Boolean(extra)});
+});
+const archiveById=new Map(archiveIndex.map(r=>[r.id,r]));
+const archiveJump=()=>`<a class="related archive-jump" href="#archiwum"><span class="meta">${archiveIndex.length} pozycji</span>Przeszukaj archiwum prasy ${arrow}</a>`;
+const archiveOptions=values=>values.map(v=>`<option value="${esc(v)}">${esc(v)}</option>`).join('');
+function pressArchive(){
+ const papers=[...new Set(archiveIndex.map(r=>r.journal))].sort((a,b)=>a.localeCompare(b,'pl'));
+ const terms=[...new Set(archiveIndex.filter(r=>r.year).map(r=>Math.floor(r.year/10)*10))].sort();
+ return `<section class="wrap content archive">
+ <div class="archive-top"><div class="pagehead">
+ <span class="meta flag">Gdańsk • Tenis stołowy</span><h1>Archiwum <em>prasy</em></h1>
+ <p>Wyniki, nazwiska i historie z gazet oraz biuletynów sportowych. Każdy opis prowadzi do oryginału w bibliotece lub u wydawcy.</p>
+ <div class="archive-links"><a href="#prasa">Wycinki z odpisami ${arrow}</a><a href="#roczniki">Sprawdzone roczniki ${arrow}</a></div>
+ </div><a class="paper-stack" href="#archiwum/53" aria-label="Zobacz tabelę Motławy z 25 października 1967 roku">
+ <img src="${file('points2.png')}" alt=""><img src="${file('taba.png')}" alt=""><span>Głos Słupski • 1967</span></a></div>
+ <div class="archive-features">${[[407,'1994','Awans w Sulęcinie'],[418,'1998','Rewanż z Naprzodem'],[423,'2000','Mistrz Polski pokonany']].map(([n,y,h])=>`<a href="#archiwum/${n}"><span>${y}</span>${h} ${arrow}</a>`).join('')}</div>
+ <form id="archive-form" role="search" aria-label="Archiwum prasy">
+ <div class="archive-controls">
+ <label>Szukaj w archiwum<input type="search" name="words" placeholder="Nazwisko, klub, rok lub wynik" autocapitalize="off"></label>
+ <label>Gazeta lub biuletyn<select name="journal"><option value="">Wszystkie tytuły</option>${archiveOptions(papers)}</select></label>
+ <label>Lata<select name="period"><option value="">Wszystkie lata</option>${terms.map(t=>`<option value="${t}">${t}–${t+9}</option>`).join('')}</select></label>
+ <label>Kolejność<select name="sort"><option value="added">Ostatnio dodane</option><option value="desc">Od najnowszych</option><option value="asc">Od najstarszych</option></select></label>
+ </div>
+ <div class="archive-tools"><div><label><input type="checkbox" name="cut"> Z wycinkiem</label><label><input type="checkbox" name="match"> Gra po grze</label></div>
+ <button type="reset">Wyczyść filtry</button></div></form>
+ <div class="archive-summary"><span class="meta" role="status" id="archive-count"></span><a href="dane/prasa.csv" download>Pobierz katalog CSV ↓</a></div>
+ <div id="archive-list"></div><a class="related" href="#gora">Wróć do filtrów ↑</a></section>`;
+}
+function archiveDetail(id){
+ const r=archiveById.get(id);
+ if(!r)return `<article class="reader"><h1>Inne źródło</h1><a class="btn" href="#zrodla/${id}">Zobacz w bibliografii ${arrow}</a></article>`;
+ const f=D.finals[r.gameIndex],paths=[...(usedIn.get(id)||[])];
+ return `<article class="reader archive-item"><a class="back" href="#archiwum">← Archiwum prasy</a>
+ ${section(esc(r.journal)+' • '+esc(r.date),r.lead,r.desc)}
+ <p class="archive-bib">${tidy(r.label)}</p>
+ <div class="archive-links">${link(r.url,'Otwórz oryginał','btn')}<a href="#zrodla/${id}">Źródło ${id} ${arrow}</a></div>
+ ${f?scoreboard(f,r.gameIndex)+table(f.rows,f.caption,f.refs):''}
+ ${r.cuts.map(({pic,alt,num})=>`<figure class="arch-cut">${imageButton(pic,alt,D.pressCap[id])}<figcaption>${tidy(alt)} ${transcript(pic)}<a class="more" href="#prasa/${num}">Opracowanie wycinka ${arrow}</a></figcaption></figure>`).join('')}
+ ${paths.length?`<p class="used"><span class="meta">W kronice</span>${mentions(paths)}</p>`:''}
+ <a class="related" href="#archiwum">Wszystkie materiały prasowe ${arrow}</a></article>`;
+}
+function loadArchive(saved){
+ const form=$('#archive-form'), fields=form.elements;
+ if(saved)for(const e of form.querySelectorAll('input,select')){
+  if(e.type==='checkbox')e.checked=!!saved[e.name];
+  else if(saved[e.name]!==undefined)e.value=saved[e.name];
+ }
+ const draw=()=>{
+  const values=Object.fromEntries(new FormData(form)), terms=norm(values.words.trim()).split(/\s+/).filter(Boolean);
+  const hits=archiveIndex.filter(r=>(!values.cut||r.cuts.length)&&(!values.match||r.gameIndex>=0)
+   &&(!values.journal||r.journal===values.journal)&&(!values.period||Math.floor(r.year/10)*10===+values.period)
+   &&terms.every(t=>r.words.includes(t)));
+  hits.sort((a,b)=>values.sort==='added'?b.id-a.id:!a.order||!b.order?Number(!a.order)-Number(!b.order):(a.order-b.order||a.id-b.id)*(values.sort==='asc'?1:-1));
+  $('#archive-count').textContent='Pozycje • '+hits.length+' z '+archiveIndex.length;
+  $('#archive-list').innerHTML=hits.map(r=>`<article class="archive-row"><div><time>${esc(r.date)}</time><p>${esc(r.journal)} • ${esc(r.loc)}</p></div>
+   <div><h2><a href="#archiwum/${r.id}">${tidy(r.lead)}</a></h2>${r.desc?para(r.desc):''}
+   <div class="archive-links"><a href="#archiwum/${r.id}">${r.gameIndex>=0?'Gra po grze':r.cuts.length?'Wycinek i odpis':'Opis i przypisy'} ${arrow}</a>${link(r.url,'Oryginał')}</div></div></article>`).join('')||'<p class="archive-empty">Brak wyników. Spróbuj podać krótszy fragment nazwiska lub wyczyść filtry.</p>';
+ };
+ form.addEventListener('submit',e=>e.preventDefault());
+ form.addEventListener('input',()=>{draw();keep({archive:Object.fromEntries(new FormData(form))});});
+ form.addEventListener('reset',e=>{
+  e.preventDefault();
+  for(const field of form.querySelectorAll('input,select')){
+   if(field.type==='checkbox')field.checked=false;
+   else if(field.tagName==='SELECT')field.selectedIndex=0;
+   else field.value='';
+  }
+  draw();keep({archive:null});fields.words.focus();
+ });
+ draw();
+}
+entry('archiwum','Prasa','Archiwum prasy',['Katalog gazet, biuletynów sportowych, wyników i wycinków']);
+for(const r of archiveIndex)if(r.recent)entry('archiwum/'+r.id,'Prasa • '+r.date,r.lead,[r.desc,r.journal]);
+
+
 entry('poczatki','Początki','Kiedy powstała sekcja?',[D.originLead,...D.origins.flat(),...D.notes],'data założenia rok powstania');
 D.chapters.forEach((c,i)=>entry('kronika/'+(i+1),'Kronika • '+c.date,c.title,[...c.body,...D.finals.filter(f=>f.chapter===i+1).flatMap(f=>[f.caption,...f.rows.slice(1).map(r=>r.join(' '))])]));
 D.photos.forEach((p,i)=>entry('ludzie/'+(i+1),'Ludzie • '+p.stamp,names[i],[p.story,p.caption,p.credit,p.head]));
@@ -823,7 +926,7 @@ function game(f,i){
  const [home,away,sets,score]=f.rows[i];
  return `<span class="meta">${i===f.rows.length-1?'Wynik końcowy':'Po grze nr '+i}</span>
  <div class="score"><strong>MRKS<br>Gdańsk</strong><b>${score}</b><strong>${f.rival.map(esc).join('<br>')}</strong></div>
- <div class="rally">${esc(home)}<b>${sets}</b>${esc(away)}</div>`;
+ <div class="rally">${esc(home)}<b>${sets}</b>${esc(away)}</div>${f.points?`<p class="game-sets">${f.points[i-1].map(esc).join(" · ")}</p>`:""}`;
 }
 function scoreboard(f,k){
  const last=f.rows.length-1;

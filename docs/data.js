@@ -68,7 +68,7 @@ window.MRKS = {
         "Na początku maja MRKS wygrał we Włocławku ze Startem 8:2 i prowadził w grupie finałowej. Najskuteczniej grały Marlena Kolbusz i debiutująca w klubie Małgorzata Kucharska. O awansie rozstrzygnął turniej barażowy, w którym zagrały Marlena i Małgorzata Kolbusz oraz Kucharska. Drużynę trenowali Ryszard Weisbrodt i Aleksander Mielewczyk.[237,239] Kucharska wygrała też w maju mistrzostwa okręgu juniorek przed klubową koleżanką Karoliną Kubiak. Kubiak zwyciężyła w młodszej grupie, a trzecia była tam Ewa Kobylarz.[238]",
         "Jesienią grały już w I lidze. W dwóch meczach z Pogonią Siedlce zremisowały 5:5 i zwyciężyły 7:3. Marlena Kolbusz zdobyła w tych spotkaniach pięć punktów w singlu. Małgorzata Kolbusz dołożyła trzy punkty, Małgorzata Kucharska dwa, a Małgorzata Kattan jeden. Jeden punkt przyniosła też wygrana Kucharskiej i Marleny Kolbusz w deblu.[12]",
         "Pod koniec listopada MRKS przegrał z AZS Gliwice 1:9 i 2:8, a w grudniu dwa razy uległ u siebie 2:8 Motorowi Lublin. Po dwunastu meczach miał trzy punkty, wszystkie ze spotkań z Pogonią. W tabeli wyprzedzał tylko drużynę z Siedlec i trafił do grupy walczącej o utrzymanie.[12,240,241,242,244]",
-        "W marcu 1983 roku, w turnieju w Gdańsku, MRKS przegrał 1:9 z AZS Gliwice i 3:7 z Siarką Tarnobrzeg, a Pogoń pokonał 8:2. Gazeta uznała wtedy spadek MRKS i Pogoni za przesądzony. W kwietniu, w ostatnim turnieju w Tarnobrzegu, gdańszczanki jeszcze raz wygrały z drużyną z Siedlec, tym razem 7:3.[247,248]",
+        "W marcu 1983 roku, w turnieju w Gdańsku, MRKS przegrał 1:9 z AZS Gliwice i 3:7 z Siarką Tarnobrzeg, a Pogoń pokonał 8:2. Gazeta uznała wtedy spadek MRKS i Pogoni za przesądzony. W kwietniu, w ostatnim turnieju w Tarnobrzegu, gdańszczanki jeszcze raz wygrały z drużyną z Siedlec, tym razem 7:3.[247,248] Jesienią wróciły do II ligi. W listopadzie „Głos Pomorza” opisał dwa mecze w Gdańsku ze Spółdzielcą Koszalin. Po remisie 5:5 MRKS wygrał 8:2.[403]",
         "W regionie te same zawodniczki należały do czołówki. W styczniowym turnieju klasyfikacyjnym województwa zwyciężyła Kucharska przed Marleną Kolbusz i Kattan. Wśród mężczyzn wygrał Jacek Maksoń, a drugi był Sylwin Paszyński, także z MRKS. Trzy tygodnie później Marlena Kolbusz była najlepsza w turnieju strefowym. W mistrzostwach województwa w Starogardzie Gdańskim Kucharska zdobyła złoto w mikście ze Zbigniewem Kucharskim z AZS AWF, srebro w deblu z Kattan i brąz w singlu. Kattan była w singlu druga.[243,245,246]",
         "Rok później, znów w Starogardzie, Ewa Kobylarz wygrała miksta z Janem Łowieckim z AZS AWF. Karolina Kubiak była w singlu druga, a Kattan trzecia. Razem zajęły trzecie miejsce w deblu.[249] W kwietniu 1984 roku wojewódzki turniej juniorek wygrała Izabella Korycka, wcześniej zawodniczka AZS AWF. Wśród juniorek młodszych Izabela Kotarba była druga, a Katarzyna Mielewczyk trzecia.[246,250]",
         "Jedną z sal tamtego czasu zapamiętał dziennikarz Radia Gdańsk. Na mecze Jacka Mielewczyka, syna trenera Aleksandra i podstawowego zawodnika trzecioligowej drużyny, chodził do szkoły przy ówczesnej ulicy Karola Marksa.[13,24] Najpewniej była to sala Zespołu Szkół Budownictwa Okrętowego we Wrzeszczu. W 1981 roku „Wieczór Wybrzeża” nazwał ją „salą sportową MRKS”, a w listopadzie 1982 roku zapowiedziano tam ligowe mecze z AZS Gliwice.[305,302]",
@@ -81,44 +81,50 @@ window.MRKS = {
         "W styczniu 1986 roku Kobylarz i Truszczyński zajęli trzecie miejsca w wojewódzkim turnieju klasyfikacyjnym, a Krzysztof Piński był czwarty. W strefowym turnieju seniorów Piński zajął drugie miejsce, a Kobylarz czwarte.[330] Miesiąc później w eliminacjach do mistrzostw Polski seniorów Izabela Kubicka i Piński zajęli drugie miejsca. Truszczyński wygrał debla w parze z Piotrem Frąckowiakiem z AZS AWF. W marcowym turnieju młodzieży K. Pułaski był najlepszy wśród juniorów i wśród juniorów młodszych. W strefowym turnieju młodzieży w Gdańsku drugie miejsca zajęli I. Olczak wśród juniorek młodszych i Rutkowski wśród juniorów.[312,314,316,321]",
         "W sezonie 1986/87 mężczyźni grali już w II lidze. W dwóch ostatnich kolejkach, wiosną 1987 roku, zremisowali z drugą drużyną AZS AWF 9:9 i wygrali z nią 10:6. Sana Poznań pokonali 10:4 i 10:3. Zajęli drugie miejsce wśród sześciu drużyn, za rezerwami AZS AWF, a przed Pogonią Lębork. Dało im to prawo gry w barażach o I ligę.[322,350] Jak się one skończyły, nie wiemy.",
         "W maju 1987 roku Katarzyna Mielewczyk i Piotr Sikora z MRKS wygrali turniej o puchar przewodniczącego zakładowego ZSMP w Gdańskiej Stoczni Remontowej.[212] W maju 1988 roku klub gościł mistrzostwa okręgu gdańskiego seniorów. Andrzej Truszczyński zajął w singlu drugie miejsce, a Krzysztof Piński trzecie. Po srebro sięgnęły też dwie pary MRKS: Maksoń z Truszczyńskim w deblu oraz Kich z Pińskim w mikście.[398] Amatorzy nadal spotykali się na Zaspie. Na początku kwietnia 1989 roku odbył się tam pierwszy turniej Grand Prix Gdańska.[338] Pod koniec maja „Wyspa” zapraszała na szósty turniej Grand Prix, ostatni przed wakacjami.[213]",
-        "W sezonie 1989/90 mężczyźni grali w II lidze. 12 maja 1990 roku mieli w Oliwie dwa mecze, z rezerwami AZS AWF i z Pogonią Lębork. Wyników nie znaleźliśmy.[386]",
+        "W listopadzie 1987 roku MRKS zremisował w II lidze z MZKS Płońsk 9:9 i przegrał ze Startem Włocławek 4:10.[425,426] W grudniu następnego roku był siódmy wśród ośmiu drużyn.[427]",
         "Na początku maja 1990 roku „Dziennik Bałtycki” podał, że Dariusz Kich zdobył w Koszalinie brązowy medal Ogólnopolskiej Spartakiady Młodzieży wśród juniorów młodszych.[384] W tym samym czasie w hali MRKS odbyły się drużynowe mistrzostwa Polski amatorów. Z jedenastu drużyn wygrał Gdańsk, złożony z zawodników stoczniowego ogniska TKKF „Wyspa”. Grali w nim między innymi Zbigniew Kucharski, Jacek Maksoń, Sławomir Borkowski i Eugeniusz Górecki. Na widowni był Leszek Kucharski. Gazeta napisała, że zawzięcie dopingował „brata i mamę”.[385] Rok później we Wrocławiu „Wyspa” znów zdobyła mistrzostwo. Gdańską ekipą kierował wtedy Stanisław Pszczółkowski, przewodniczący stoczniowej „Solidarności”. Tak samo nazywał się prezes MRKS z 1997 roku.[388,325]",
+        "Na 12 maja 1990 roku w Oliwie zapowiedziano dwa drugoligowe spotkania MRKS. Gdańszczanie pokonali Pogoń Lębork 10:6 i AZS AWF II Gdańsk 10:5. Przed ostatnim turniejem prowadzili w grupie spadkowej z szesnastoma punktami.[386,428]",
         "Na środę 6 czerwca 1990 roku klub zaprosił na Zaspę uczennice i uczniów szkół podstawowych z całego Trójmiasta. Wystarczyło przyjść z legitymacją, rakietką i strojem sportowym. Nagrody dla finalistek i finalistów ufundował Andrzej Grubba.[396]",
-        "W lutym 1991 roku „Dziennik Bałtycki” wydrukował tabelę II ligi mężczyzn po pierwszej rundzie. MRKS był siódmy wśród ośmiu drużyn. Dwa dni później redakcja przeprosiła czytelników, bo dostała tabele przestarzałe.[399,400] Końcowej kolejności nie znamy.",
+        "W styczniu 1991 roku „Głos Pomorza” podał, że po pierwszej rundzie MRKS z 34 punktami zajmował drugie miejsce za Pogonią Lębork.[429] W lutym „Dziennik Bałtycki” umieścił gdańszczan na siódmym miejscu. Dwa dni później redakcja przeprosiła za publikację nieaktualnych tabel. Końcowej kolejności nie znamy.[399,400]",
         "W tym samym miesiącu Truszczyński zajął drugie miejsce w wojewódzkich eliminacjach do mistrzostw Polski seniorów, a D. Kich trzecie. Potem Truszczyński wygrał turniej strefowy. W decydującym meczu pokonał 2:1 Krzysztofa Pińskiego, grającego już w Pogoni Lębork. Ostatniego seta wygrał 21:19. Wśród kobiet trzecia była Małgorzata Kich.[400,401]",
         "W marcu 1991 roku Joanna Dobrolińska z MRKS wygrała strefowy turniej klasyfikacyjny juniorek młodszych. W rankingu po trzech turniejach prowadziła jej klubowa koleżanka Anna Smykowska, a wśród chłopców Dariusz Kich.[332]",
         "W kwietniu 1991 roku MRKS wystawił w mistrzostwach Wybrzeża po trzy drużyny juniorów i juniorek młodszych. W obu kategoriach zajęły one całe podium. Singla juniorek wygrała Błażek. Wśród juniorek młodszych trzy pierwsze miejsca zajęły Daria Dzierzbicka, Dobrolińska i Anna Wojewnik.[387]",
         "W maju 1991 roku w hali MRKS rozegrano młodzieżowe mistrzostwa strefy pomorskiej. Wśród juniorek zwyciężyła Anna Błażek, wśród juniorów Radosław Miklaszewski, oboje z MRKS. Deble w młodszych kategoriach wygrali Smykowska z Dobrolińską oraz Dariusz Kich z Tadeuszem Smykowskim. Zawody były też eliminacją do finałów ogólnopolskiej spartakiady młodzieży.[333]",
         "Kilkanaście dni później Dariusz Kich zdobył złoty medal Ogólnopolskiej Spartakiady Młodzieży. W deblu wywalczył srebro z klubowym kolegą Smykowskim. Gazeta nazwała go tym razem Krzysztofem, a nie Tadeuszem.[397]",
-        "W kwietniu 1992 roku mistrzami Wybrzeża juniorów zostali Anna Smykowska i Piotr Szapski. Wojewnik zajęła drugie miejsce.[389] Dariusz Kich przeszedł potem do AZS AWF. W maju 1993 roku znalazł się wśród sportowców, którym Gdańsk przyznał stypendia.[390]"
+        "W styczniu 1992 roku Pogoń Lębork wygrała u siebie z MRKS 10:4. Na półmetku II ligi gdańszczanie byli trzeci.[430,431] Dwa miesiące później wygrali rewanż z Pogonią 10:2. D. Kich zdobył 3,5 punktu, P. Szapski 3, A. Truszczyński 2,5, a R. Sak 1. W tej samej relacji „Głos Słupski” odnotował porażkę z Mlexerem Elbląg 7:10. W czołowej czwórce został do rozegrania już tylko mecz Pogoni z Elektrykiem Toruń, a MRKS był trzeci.[432]",
+        "W kwietniu 1992 roku mistrzami Wybrzeża juniorów zostali Anna Smykowska i Piotr Szapski. Wojewnik zajęła drugie miejsce.[389] Dariusz Kich przeszedł potem do AZS AWF. W maju 1993 roku znalazł się wśród sportowców, którym Gdańsk przyznał stypendia.[390]",
+        "Jesienią 1992 roku MRKS wygrał rundę wstępną w grupie B II ligi strefy pomorskiej. Z bilansem punktów 7:1 zakwalifikował się do dalszej gry o I ligę B.[433]"
       ]
     },
     {
       "date": "1993–2000",
       "title": "Najpierw matura",
       "body": [
-        "W maju 1993 roku Anna Smykowska została w Ciechanowie mistrzynią Polski kadetek. W finale pokonała Kingę Stefańską z Katowic 2:1, a trzeciego seta wygrała 23:21. Drugie złoto zdobyła z Anną Wojewnik w turnieju drużynowym, a srebro w deblu z Anną Sukiennik z Wrocławia. Karol Skolimowski i Zbigniew Kaczmarek z Łodzi zajęli trzecie miejsce w deblu kadetów. Młodych zawodników MRKS trenowali Ryszard Weisbrodt i Aleksander Kich.[391]",
+        "W grudniu 1992 roku Anna Smykowska wygrała w Świdwinie turniej kadetek.[404,434] W maju 1993 roku Anna Smykowska została w Ciechanowie mistrzynią Polski kadetek. W finale pokonała Kingę Stefańską z Katowic 2:1, a trzeciego seta wygrała 23:21. Drugie złoto zdobyła z Anną Wojewnik w turnieju drużynowym, a srebro w deblu z Anną Sukiennik z Wrocławia. Karol Skolimowski i Zbigniew Kaczmarek z Łodzi zajęli trzecie miejsce w deblu kadetów. Młodych zawodników MRKS trenowali Ryszard Weisbrodt i Aleksander Kich.[391]",
         "W roku szkolnym 1993/94 MRKS i okręgowy związek zorganizowały w hali jedenaście turniejów dla dzieci. Średnio w każdym grało około 120 uczniów. Ostatni turniej, w Dniu Dziecka, wyłonił mistrzów gdańskich szkół podstawowych.[50] Zawody indywidualne prowadził Bronisław Zygmanowski, a pomagali mu Aleksander Mielewczyk i Aleksander Kich. Wśród najlepszych dziewcząt w obu grupach wiekowych były Agnieszka Chrząszcz, Katarzyna Piastowska, Marta Chybińska i Marta Augustyn. Cztery lata później grały razem w drużynie MRKS, która wygrała grupę II ligi. W starszej grupie chłopców zwyciężył Karol Skolimowski.[351,323]",
         "Tenisistki grały w tym sezonie w II lidze. W marcu 1994 roku podejmowały w Gdańsku lidera, Mlexer Elbląg, i wygrały 10:3. Anna Smykowska zdobyła 3,5 punktu, Daria Dzierzbicka i Anna Wojewnik po 2,5, a Małgorzata Lindner 1,5. Nazwisko Dzierzbickiej gazeta drukowała w tych latach jako „Dzierbicka”. Drużyna oparta na juniorkach wyszła na pierwsze miejsce. Oba zespoły zapewniły sobie grę w barażach o I ligę.[342,344]",
-        "W kwietniu 1994 roku „Dziennik Bałtycki” napisał, że cztery szesnastolatki z MRKS „szturmują I ligę”. Były to Dzierzbicka, Lindner, Smykowska i Wojewnik, a prowadził je Ryszard Weisbrodt. W pierwszym turnieju barażowym, rozegranym na Zaspie, pokonały AZS Kielce 10:1, drugi zespół Spółdzielcy Płock 10:6 i Kormoran Morliny Ostróda 10:3.[345] W maju, także u siebie, wygrały z Hermesem Łomża 10:7 i z Tarnovią Tarnów 10:8, a przegrały z JKS Jastrzębie 2:10. Zajęły drugie miejsce i weszły do finału baraży.[349] Jego wyniku nie znaleźliśmy. W następnym sezonie MRKS grał już w I lidze.[16]",
-        "W marcu 1994 roku na Zaspie odbył się też strefowy turniej młodzieży z Pomorza. Wśród juniorek zwyciężyła Wojewnik, a Dzierzbicka zajęła trzecie miejsce. Wojewnik awansowała do finału mistrzostw Polski. Jakub Martwicki, zapisany w gazecie jako Markwicki, był czwarty wśród kadetów.[340] Na początku maja gazeta podała, że kadet Michał Lemański wygrał mistrzostwa makroregionu, a MRKS zwyciężył w nich drużynowo.[347] W mistrzostwach Wybrzeża juniorek całe podium singla zajęły Dzierzbicka, Lindner i Wojewnik. Dzierzbicka wygrała też debla z Dobrolińską i miksta z Martwickim.[349]",
-        "Pod koniec sezonu 1994/95 tenisistki MRKS broniły się przed spadkiem z I ligi. W marcu 1995 roku niespodziewanie wygrały w Legnicy z wyżej notowanym Konfeksem 8:6. Smykowska i Wojewnik zdobyły po trzy punkty, a Dzierzbicka i Lindner po jednym. Na dwie kolejki przed końcem były dziewiąte.[377]",
+        "W kwietniu 1994 roku „Dziennik Bałtycki” napisał, że cztery szesnastolatki z MRKS „szturmują I ligę”. Były to Dzierzbicka, Lindner, Smykowska i Wojewnik, a prowadził je Ryszard Weisbrodt. W pierwszym turnieju barażowym, rozegranym na Zaspie, pokonały AZS Kielce 10:1, drugi zespół Spółdzielcy Płock 10:6 i Kormoran Morliny Ostróda 10:3.[345] W maju, także u siebie, wygrały z Hermesem Łomża 10:7 i z Tarnovią Tarnów 10:8, a przegrały z drużyną z Jastrzębia. Zajęły drugie miejsce i weszły do finału baraży.[349] Według relacji gdańskiej mecz z Jastrzębiem zakończył się wynikiem 2:10. Rybnickie „Nowiny” podają 3:10.[349,407]",
+        "Finał rozegrano w Sulęcinie. O dwa miejsca w I lidze walczyły MRKS, JKTS Jastrzębie, SP 43 Katowice i Gorzovia Gorzów Wielkopolski. Gdańszczanki przegrały z JKTS, ale obie drużyny awansowały. Dwa lata później redakcja „Dziennika Bałtyckiego” przypomniała ten sukces w rozmowie z trenerem Bronisławem Zygmanowskim. Pełnej tabeli turnieju wciąż szukamy.[407,411,16]",
+        "W marcu 1994 roku na Zaspie odbył się też strefowy turniej młodzieży z Pomorza. Wśród juniorek zwyciężyła Wojewnik, a Dzierzbicka zajęła trzecie miejsce. Wojewnik awansowała do finału mistrzostw Polski. Jakub Martwicki, zapisany w gazecie jako Markwicki, był czwarty wśród kadetów.[340] Na początku maja gazeta podała, że kadet Michał Lemański wygrał mistrzostwa makroregionu, a MRKS zwyciężył w nich drużynowo.[347] W mistrzostwach Wybrzeża juniorek całe podium singla zajęły Dzierzbicka, Lindner i Wojewnik. Dzierzbicka wygrała też debla z Dobrolińską i miksta z Martwickim.[349] W tym samym sezonie pierwsza drużyna mężczyzn zajęła szóste miejsce w grupie finałowej II ligi strefy pomorskiej. Zremisowała m.in. z Elektrykiem Toruń 9:9.[405,406]",
+        "Jesienią 1994 roku MRKS miał dwie drużyny kobiet w dwóch ligach. Pierwsza grała w I lidze, a rezerwy w II. W grudniu drugą drużynę zapowiadano w Słupsku na meczu z AZS WSP.[408,16] Pod koniec sezonu 1994/95 tenisistki MRKS broniły się przed spadkiem z I ligi. W marcu 1995 roku niespodziewanie wygrały w Legnicy z wyżej notowanym Konfeksem 8:6. Smykowska i Wojewnik zdobyły po trzy punkty, a Dzierzbicka i Lindner po jednym. Na dwie kolejki przed końcem były dziewiąte.[377]",
         "Potem wygrały zaległe spotkanie z Górnikiem w Mysłowicach. Mimo to w ostatniej kolejce nie wszystko zależało od nich. Musiały pokonać u siebie Chełmno, a Konfeks musiał wygrać we Wrocławiu.[16]",
         "Na Zaspie zespół Bronisława Zygmanowskiego pokonał rywalki z Chełmna 8:2. Daria Dzierzbicka, Anna Smykowska i Małgorzata Lindner wygrały po dwa single. Gdańszczanki zdobyły też oba punkty w deblach. Z Wrocławia nadeszła wiadomość o wygranej Konfeksu 8:6. MRKS zajął ósme miejsce wśród dziesięciu drużyn i utrzymał się w lidze.[16]",
         "W tym samym miesiącu Dzierzbicka zajęła drugie miejsce w mistrzostwach Wybrzeża seniorek, a Wojewnik wygrała na Zaspie strefowy turniej juniorek. Wśród juniorów zwyciężył Skolimowski.[378] Smykowska i Skolimowski doszli też do finałów strefowego turnieju seniorów. Smykowska dostała dziką kartę na mistrzostwa Polski w Katowicach. Miała tam zagrać razem z Wojewnik.[379]",
-        "Rok później znów o wszystkim decydowała ostatnia kolejka. W marcu 1996 roku gdańszczanki przegrały na Zaspie ze Stalą Zawadzkie 1:8 i z Bronowianką II Kraków 4:8. Spadły na ostatnie, dziewiąte miejsce.[292,293] Żeby mieć jeszcze szansę na utrzymanie, musiały wygrać w Przemyślu z Nurtem. Smykowska zdobyła dwa punkty w singlu, Anna Wojewnik i Aleksandra Pawelczuk po jednym, a Smykowska z Wojewnik wygrały też debla. MRKS przegrał jednak 5:8 i spadł z I ligi.[294]",
-        "W sezonie 1995/96 mężczyźni zajęli czwarte miejsce w II lidze. Rok wcześniej mieli kłopoty z utrzymaniem. W zespole grali Kacper Kubisiak i Tomasz Jarosz.[227] W maju 1996 roku Anna Smykowska wygrała w Olkuszu singla Ogólnopolskiej Olimpiady Młodzieży. W deblu z Patrycją Molik z Mysłowic zdobyła srebro.[228] W tym samym miesiącu drużyny MRKS wygrały eliminacje makroregionu juniorek, juniorów, kadetek i młodzików. Indywidualnie zwyciężyli Tomasz Jarosz wśród juniorów i Łukasz Luchowski wśród młodzików.[392] Rok później Smykowska grała już w Górniku Mysłowice.[393]",
+        "W następnym sezonie tenisistki MRKS uległy Stali Zawadzkie 2:8. Punkt zdobyła Anna Wojewnik, drugi dołożyły w deblu Anna Smykowska i Aleksandra Pawelczuk.[409] W styczniu w hali na Zaspie gdańszczanki przegrały z Iskrą Konin 5:8. Pawelczuk wygrała dwie gry, Smykowska i Wojewnik po jednej. Wojewnik zwyciężyła też w parze z Małgorzatą Lindner.[409,410] W marcu 1996 roku gdańszczanki przegrały na Zaspie ze Stalą Zawadzkie 1:8 i z Bronowianką II Kraków 4:8. Spadły na ostatnie, dziewiąte miejsce.[292,293] Żeby mieć jeszcze szansę na utrzymanie, musiały wygrać w Przemyślu z Nurtem. Smykowska zdobyła dwa punkty w singlu, Anna Wojewnik i Aleksandra Pawelczuk po jednym, a Smykowska z Wojewnik wygrały też debla. MRKS przegrał jednak 5:8 i spadł z I ligi.[294]",
+        "W sezonie 1995/96 mężczyźni zajęli czwarte miejsce w II lidze. Rok wcześniej mieli kłopoty z utrzymaniem. W zespole grali Kacper Kubisiak i Tomasz Jarosz.[227] W maju 1996 roku Anna Smykowska wygrała w Olkuszu singla Ogólnopolskiej Olimpiady Młodzieży. W deblu z Patrycją Molik z Mysłowic zdobyła srebro.[228] W tym samym miesiącu drużyny MRKS wygrały eliminacje makroregionu juniorek, juniorów, kadetek i młodzików. Indywidualnie zwyciężyli Tomasz Jarosz wśród juniorów i Łukasz Luchowski wśród młodzików.[392] Rok później Smykowska grała już w Górniku Mysłowice.[393] W styczniu 1997 roku, po zwycięstwie 8:0 nad Elektrykiem II Toruń, mężczyźni prowadzili w II lidze. W lutym pokonali Gwiazdę Bydgoszcz 8:1, a w marcu w Leśnicach Tęczę Nowa Wieś Lęborska 8:6. Po siedemnastu kolejkach zajmowali drugie miejsce.[413,414,415]",
         "W maju 1997 roku w odnowionej hali MRKS odbył się turniej Ogólnopolskiej Olimpiady Młodzieży. Adrian Rybak, Karol Skolimowski, Jakub Wańkowicz i Andrzej Lasota pokonali w meczu o brąz Jedynkę Łódź 4:3.[224] Kilka dni wcześniej z mistrzostw Polski młodzików w Brennej wrócili z medalami Marta Bastrzyk, Bartosz Jachimowicz i Maciej Ludwiczak. Seniorzy walczyli w tym czasie o I ligę. W ćwierćfinale baraży w Ożarowie zajęli drugie miejsce. Przegrali z Izolatorem Boguchwała 0:6, a Wawel Wirek i Alit Ożarów pokonali po 6:0. Po trzy punkty zdobyli w tym turnieju Karol Skolimowski, Tomasz Jarosz i Piotr Chmielak.[223]",
-        "Wiosną 1998 roku tenisistki MRKS wygrały swoją grupę II ligi. O pierwszym miejscu rozstrzygnął mecz z Koroną Koronowo na Zaspie, wygrany 8:6. Trzy punkty zdobyła Katarzyna Piastowska, dwa Agnieszka Chrząszcz, a po jednym Marta Augustyn i Marta Chybińska. Ósmy punkt dał debel Chybińskiej i Chrząszcz. Trzy z tych czterech zawodniczek były jeszcze juniorkami. Drużynę trenował Bronisław Zygmanowski. W ostatni weekend maja gdańszczanki miały zagrać we Wrocławiu w turnieju barażowym z Aparelem Łęczyca, AZS Kielce i miejscową Akademią Ekonomiczną. Awans dawały dwa pierwsze miejsca. Wyniku turnieju nie znamy.[323,201]",
+        "W pierwszoligowym spotkaniu ze Spójnią Paszel Świdwin gdańszczanie przegrywali już 1:5. Karol Skolimowski i Adrian Rybak wygrali po 2:0. Przy stanie 3:5 zwycięstwo gości przypieczętował Roman Sowiński, pokonując Piotra Chmielaka. W ostatniej grze Jarosz wygrał trzeciego seta 24:22. MRKS przegrał 4:6.[416]",
+        "W styczniu 1998 roku tenisistki MRKS pokonały Skoczka Sopot 8:0. Po siedmiu meczach miały komplet czternastu punktów.[417] Wiosną 1998 roku tenisistki MRKS wygrały swoją grupę II ligi. O pierwszym miejscu rozstrzygnął mecz z Koroną Koronowo na Zaspie, wygrany 8:6. Trzy punkty zdobyła Katarzyna Piastowska, dwa Agnieszka Chrząszcz, a po jednym Marta Augustyn i Marta Chybińska. Ósmy punkt dał debel Chybińskiej i Chrząszcz. Trzy z tych czterech zawodniczek były jeszcze juniorkami. Drużynę trenował Bronisław Zygmanowski. W ostatni weekend maja gdańszczanki miały zagrać we Wrocławiu w turnieju barażowym z Aparelem Łęczyca, AZS Kielce i miejscową Akademią Ekonomiczną. Awans dawały dwa pierwsze miejsca. Wyniku turnieju nie znamy.[323,201]",
         "Na początku maja 1998 roku „Dziennik Bałtycki” podał wyniki drużynowych mistrzostw Wybrzeża rozegranych w hali MRKS. Gospodarze wygrali trzy z czterech kategorii młodzieżowych. W zwycięskich drużynach grali Marta Bastrzyk i Izabela Gleń, Paweł Lemański i Bartosz Jachimowicz oraz Marta Augustyn i Katarzyna Piastowska. Juniorzy zajęli drugie miejsce za AZS AWF.[317] Wcześniej, w marcu, Augustyn i Tomasz Jarosz wygrali mistrzostwa Gdańska szkół ponadpodstawowych. Adrian Rybak był drugi, a Jakub Wańkowicz piąty. Rok wcześniej, w sali MRKS, w tych samych zawodach zwyciężyli Augustyn i Piotr Chmielak.[326,337] W połowie maja juniorki MRKS zajęły w Ciechanowie miejsce 5–8 w drużynowych mistrzostwach Polski.[334]",
-        "W połowie maja 1998 roku mężczyźni zakończyli rozgrywki I ligi wygraną z Pogonią Siedlce 7:3. Zajęli szóste miejsce wśród ośmiu drużyn, z ośmioma punktami.[295] Żeby się w niej utrzymać, musieli jeszcze zagrać baraż z Naprzodem Rydułtowy. Pierwszy mecz, na wyjeździe, trzeba było przesunąć ze środy na niedzielę, bo Piotr Chmielak i Karol Skolimowski zdawali maturę. Wyjazd zaplanowano na sobotę na godzinę szesnastą. W składzie znaleźli się także Adrian Rybak, Tomasz Jarosz i Jakub Wańkowicz. W Rydułtowach gdańszczanie zremisowali 5:5. Rewanż w Gdańsku zaplanowano na 30 maja, ale jego wyniku nie znamy.[17,201] W tym samym roku Skolimowski zdobył w Częstochowie srebro młodzieżowych mistrzostw Polski w mikście, a rok później w deblu.[84]",
-        "W sezonie 1998/99 drużyna nadal grała w I lidze, już pod nazwą DGT MRKS. W marcu 1999 roku pokonała w Gdańsku Ogrodnika Grójec 6:4, a w Warszawie SKS 40 8:2.[296,297] Na koniec wygrała w Międzychodzie z Jeziorakiem 6:4. Prowadziła już 5:1. Wańkowicz zdobył dwa punkty w singlu, Skolimowski i Jarosz po jednym. MRKS wygrał też oba deble. Rozgrywki zakończył na piątym miejscu wśród ośmiu drużyn, z czternastoma punktami.[298] W kwietniu Skolimowski i Adrian Rybak zdobyli srebro w deblu młodzieżowych mistrzostw Polski w Częstochowie. W singlu Rybak zajął szóste miejsce, a Skolimowski dziewiąte. Na Zaspie Marta Smętek wygrała w tym czasie strefowy turniej kadetek.[380] Miesiąc później Marta Bastrzyk zajęła w Biłgoraju drugie miejsce w singlu Ogólnopolskiej Olimpiady Młodzieży. Renata Krawczyk była trzecia w mikście.[395]",
+        "W połowie maja 1998 roku mężczyźni zakończyli rozgrywki I ligi wygraną z Pogonią Siedlce 7:3. Zajęli szóste miejsce wśród ośmiu drużyn, z ośmioma punktami.[295] Żeby się w niej utrzymać, musieli jeszcze zagrać baraż z Naprzodem Rydułtowy. Pierwszy mecz, na wyjeździe, trzeba było przesunąć ze środy na niedzielę, bo Piotr Chmielak i Karol Skolimowski zdawali maturę. Wyjazd zaplanowano na sobotę na godzinę szesnastą. W składzie znaleźli się także Adrian Rybak, Tomasz Jarosz i Jakub Wańkowicz. W Rydułtowach gdańszczanie zremisowali 5:5. Rewanż wyznaczono na 30 maja o godzinie 11 w hali przy Meissnera na Zaspie.[17,201] MRKS wygrał 7:3 i utrzymał się w I lidze. Oba wyniki przypomniał we wrześniu Maciej Polny w „Dzienniku Bałtyckim”.[418] W tym samym roku Skolimowski zdobył w Częstochowie srebro młodzieżowych mistrzostw Polski w mikście, a rok później w deblu.[84]",
+        "W sezonie 1998/99 drużyna mężczyzn nadal grała w I lidze, już pod nazwą DGT MRKS. W marcu 1999 roku pokonała w Gdańsku Ogrodnika Grójec 6:4, a w Warszawie SKS 40 8:2.[296,297] Na koniec wygrała w Międzychodzie z Jeziorakiem 6:4. Prowadziła już 5:1. Wańkowicz zdobył dwa punkty w singlu, Skolimowski i Jarosz po jednym. MRKS wygrał też oba deble. Rozgrywki zakończył na piątym miejscu wśród ośmiu drużyn, z czternastoma punktami.[298] W kwietniu Skolimowski i Adrian Rybak zdobyli srebro w deblu młodzieżowych mistrzostw Polski w Częstochowie. W singlu Rybak zajął szóste miejsce, a Skolimowski dziewiąte. Na Zaspie Marta Smętek wygrała w tym czasie strefowy turniej kadetek.[380] Miesiąc później Marta Bastrzyk zajęła w Biłgoraju drugie miejsce w singlu Ogólnopolskiej Olimpiady Młodzieży. Renata Krawczyk była trzecia w mikście.[395]",
+        "Jesienią 1998 roku oba zespoły kobiet grały w II lidze. Pierwszy pokonał Noteć II Inowrocław 8:5 i w Ustce wygrał z miejscowym STS 8:4. W kolejnej rundzie walczył o awans, a rezerwy o miejsca 7–10.[418,419,420,421] W niedzielę 7 marca 1999 roku w Ustce padł remis 7:7. Trzy punkty zdobyła Marta Bastrzyk, dwa Sandra Partyka, po jednym Katarzyna Piastowska i Marta Augustyn.[422]",
         "W hali grali też amatorzy. Cykl turniejów open zaproponował „Dziennikowi Bałtyckiemu” w 1993 roku Aleksander Mielewczyk. Gazeta objęła go patronatem, bo zagrać mógł każdy. W sezonie 1993/94 odbyło się szesnaście turniejów, a sklasyfikowano 249 osób.[348] W marcu do czołówki po raz pierwszy weszła kobieta. Anna Smykowska, wtedy juniorka MRKS, zajęła czwarte miejsce. Wygrał Karol Skolimowski przed Tomaszem Jaroszem.[342] W całym cyklu zwyciężył Michał Górecki przed Skolimowskim.[346] Za seniora imprezy uchodził sześćdziesięciosiedmioletni Henryk Kopowski, który wykładał matematykę na Uniwersytecie Gdańskim. W tenisa stołowego zaczął grać po pięćdziesiątce.[348]",
-        "W sezonie 1994/95 wpisowe wynosiło 4 zł, a z turnieju odpadało się dopiero po czwartej porażce. Razem z Mielewczykiem zawody prowadzili Maria i Bronisław Zygmanowscy, Małgorzata i Aleksander Kichowie oraz Iwona Jarosz.[229] Rok później graczy podzielono na dwie grupy wiekowe. Wśród młodszych wygrał Kacper Kubisiak, a wśród starszych Zygmunt Dzięgielewski.[381] W sezonie 1996/97 na każdy z szesnastu turniejów przychodziło około 70 osób.[222] Pod koniec marca 1997 roku z powodu remontu hali nie znano jeszcze dokładnych terminów dalszych turniejów. Najbliższy planowano na 5 kwietnia.[341] Aleksander Mielewczyk, który te zawody wymyślił, nie doczekał zakończenia cyklu w maju 1997 roku. Zmarł niedługo wcześniej. Prowadzenie turniejów przejęli Zygmanowski i Aleksander Kich, a prezes MRKS Stanisław Pszczółkowski obiecał, że klub nadal będzie użyczał hali.[325]",
+        "W sezonie 1994/95 wpisowe wynosiło 4 zł, a z turnieju odpadało się dopiero po czwartej porażce. Razem z Mielewczykiem zawody prowadzili Maria i Bronisław Zygmanowscy, Małgorzata i Aleksander Kichowie oraz Iwona Jarosz.[229] Rok później graczy podzielono na dwie grupy wiekowe. Wśród młodszych wygrał Kacper Kubisiak, a wśród starszych Zygmunt Dzięgielewski.[381] W trzecim turnieju sezonu 1996/97 zagrało 90 osób. Był to wówczas rekord sezonu.[412] Na każdy z szesnastu turniejów przychodziło około 70 osób.[222] Pod koniec marca 1997 roku z powodu remontu hali nie znano jeszcze dokładnych terminów dalszych turniejów. Najbliższy planowano na 5 kwietnia.[341] Aleksander Mielewczyk, który te zawody wymyślił, nie doczekał zakończenia cyklu w maju 1997 roku. Zmarł niedługo wcześniej. Prowadzenie turniejów przejęli Zygmanowski i Aleksander Kich, a prezes MRKS Stanisław Pszczółkowski obiecał, że klub nadal będzie użyczał hali.[325]",
         "W maju 1998 roku „Dziennik Bałtycki” przedstawił jednego z uczestników, Jacka Gąsiorowskiego z Elbląga. Przyjechał na piętnaście z szesnastu turniejów dla amatorów o puchar gazety. Cztery wygrał, cztery razy był drugi.[18,19]",
         "W 1999 roku cykl wygrał pięćdziesięciopięcioletni Eugeniusz Górecki, który najdłużej grał właśnie w MRKS. „Młodzi grają szybko, ale są niecierpliwi”, mówił gazecie.[300] W sezonie 1999/2000 sklasyfikowano 245 zawodników.[225] Wśród starszych zwyciężył Zbigniew Kucharski, który w 1969 roku jako junior MRKS wygrał zawody w Malborku.[47] Najlepszy z młodszych, Radosław Miklaszewski, pierwsze treningi odbył w MRKS, ale grał już w Konradii Gdańsk.[299] W maju 2005 roku skończyła się dwunasta edycja. Ostatni turniej w grupie do 40 lat wygrała Agnieszka Chrząszcz.[226]",
         "W kwietniu 2000 roku Marta Smętek zdobyła cztery tytuły w mistrzostwach województwa młodzików i kadetów. Wygrała singla, debla i turniej drużynowy w parze z Sandrą Partyką oraz miksta z Piotrem Lahmannem. Paweł Dzierżek był drugi w singlu.[336] Mężczyźni zremisowali na początku miesiąca w I lidze z Jeziorakiem w Międzychodzie 5:5.[335]",
-        "Wiosną 2000 roku Skolimowski, Wańkowicz i Alan Woś doszli do finału Pucharu Polski jako drużyna z I ligi. Najpierw wyeliminowali AZS AWF Gdańsk, Pabianice i Wysokie Mazowieckie. Przed półfinałem z mistrzem Polski, Warriorem Ostróda, Zygmanowski mówił, że wygrana graniczyłaby z cudem. Wyniku tego meczu nie znamy, ale to gdańszczanie zagrali o puchar. W czerwcu przegrali na wyjeździe z Odrą Księginice 1:4. Woś był chory, a jedyny punkt zdobył Skolimowski.[208,209,210]",
+        "Wiosną 2000 roku Skolimowski, Wańkowicz i Alan Woś doszli do finału Pucharu Polski jako drużyna z I ligi. Wcześniej wygrali z AZS AWF Gdańsk 4:1, z PTS Pabianice 4:3 i z drużyną z Wysokiego Mazowieckiego 4:0.[208] Przed półfinałem z mistrzem Polski, Warriorem Ostróda, Zygmanowski mówił, że wygrana graniczyłaby z cudem. 24 maja na Zaspie gdańszczanie wygrali 4:0. Ostródzianie przyjechali bez trzech podstawowych zawodników. Woś i Skolimowski przegrali pierwsze sety swoich pojedynków, a potem obaj wygrali po 2:1. Wańkowicz pokonał Zbigniewa Prużanina 2:0. O awansie zdecydował debel Skolimowskiego i Wosia. Zwyciężyli 21:19 i 21:13.[208,423] W czerwcu przegrali na wyjeździe z Odrą Księginice 1:4. Woś był chory, a jedyny punkt zdobył Skolimowski.[208,209,210]",
         "W maju tego samego roku Woś, Filip Szymański i Paweł Lemański zostali drużynowymi wicemistrzami Polski juniorów. Tenisistki MRKS wróciły do I ligi. W barażu w Wierzbięcinie Agnieszka Chrząszcz, Marta Bastrzyk, Marta Smętek i Katarzyna Piastowska wygrały z miejscowym klubem 8:3.[208,209]"
       ]
     },
@@ -571,7 +577,7 @@ window.MRKS = {
       "stamp": "Gdańsk   /   21 września 2016",
       "w": 300,
       "caption": "Karol Skolimowski (z lewej) i Bronisław Zygmanowski z wyróżnieniami podczas walnego zjazdu Pomorskiego Wojewódzkiego Związku Tenisa Stołowego w Gdańsku.",
-      "story": "Gdy MRKS debiutował w męskiej ekstraklasie w 2001 roku, Zygmanowski wystawił do gry między innymi Skolimowskiego. W klubowym sprawozdaniu za sezon 2022/23 obaj są już wymienieni wśród trenerów.[23,36]",
+      "story": "Gdy MRKS debiutował w męskiej ekstraklasie w 2001 roku, Zygmanowski wystawił do gry między innymi Skolimowskiego. Przed sezonem 2005/06 Karol Skolimowski przeszedł do Pogoni Lębork. Jego zdjęcie w koszulce Pogoni opublikował we wrześniu „Głos Pomorza”.[424] W klubowym sprawozdaniu za sezon 2022/23 obaj są już wymienieni wśród trenerów.[23,36]",
       "alt": "Karol Skolimowski i Bronisław Zygmanowski pokazują otwarte etui z wyróżnieniami.",
       "credit": "Fotografia z relacji PWZTS. Autor niepodany.",
       "refs": [
@@ -792,7 +798,7 @@ window.MRKS = {
       "https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=7987"
     ],
     [
-      "T. Łunkiewicz, wywiad z Ryszardem Weisbrodtem, „Gazeta Gdańska” 685, s. 11.",
+      "T. Łunkiewicz, Wystawiłbym sobie 3+, „Gazeta Gdańska”, 17 IX 2021, nr 685, s. 11, rozmowa z Ryszardem Weisbrodtem i fotografia z hali MRKS.",
       "https://wybrzeze24.pl/component/jdownloads/finish/3-gazeta-gdaska/3001-gazeta-gdaska-685#page=11"
     ],
     [
@@ -1452,7 +1458,7 @@ window.MRKS = {
       "https://bibliotekacyfrowa.eu/Content/76135/81932.pdf#page=54"
     ],
     [
-      "„Dziennik Bałtycki”, 24 V 2000, s. 43, „Wojownicy” w Gdańsku.",
+      "„Dziennik Bałtycki”, 24 V 2000, s. 25, PDF 43, „Wojownicy” w Gdańsku.",
       "https://bibliotekacyfrowa.eu/Content/66532/68404.pdf#page=43"
     ],
     [
@@ -1460,7 +1466,7 @@ window.MRKS = {
       "https://bibliotekacyfrowa.eu/Content/66537/68409.pdf#page=29"
     ],
     [
-      "„Dziennik Bałtycki”, 13 VI 2000, s. 30, Porażka DGT MRKS.",
+      "„Dziennik Bałtycki”, 13 VI 2000, s. 18, PDF 30, Porażka DGT MRKS.",
       "https://bibliotekacyfrowa.eu/Content/66911/68421.pdf#page=30"
     ],
     [
@@ -2226,6 +2232,138 @@ window.MRKS = {
     [
       "„Dziennik Bałtycki”, 2–3 III 1991, s. 2, strefowy turniej seniorów przed mistrzostwami w Olkuszu.",
       "https://bibliotekacyfrowa.eu/Content/52686/55664.pdf#page=2"
+    ],
+    [
+      "„Dziennik Bałtycki”, 8–9 IX 1968, s. 2, Sala ZKS Motława.",
+      "https://bibliotekacyfrowa.eu/Content/28979/30082-0001.pdf#page=2"
+    ],
+    [
+      "„Głos Pomorza”, 15 XI 1983, s. 7, Ze stołów pingpongowych.",
+      "https://bibliotekacyfrowa.eu/Content/4745/Image001.pdf#page=7"
+    ],
+    [
+      "„Głos Koszaliński / Głos Słupski”, 14 XII 1992, s. 7, Turniej w Świdwinie.",
+      "https://bibliotekacyfrowa.eu/Content/26159/PDF/26598-0001.pdf#page=7"
+    ],
+    [
+      "„Głos Pomorza”, 3 XII 1993, s. 5, Remis z Elektrykiem.",
+      "https://bibliotekacyfrowa.eu/Content/12989/6198-0001.pdf#page=5"
+    ],
+    [
+      "„Głos Pomorza”, 14 IV 1994, s. 5, Zabrakło dwóch punktów.",
+      "https://bibliotekacyfrowa.eu/Content/11948/6334-0001.pdf#page=5"
+    ],
+    [
+      "„Nowiny”, 13 VII 1994, s. 20, Mocny powrót JKTS Jastrzębie.",
+      "https://sbc.org.pl/Content/595607/PDF/Nowiny_1994_28.pdf#page=20"
+    ],
+    [
+      "„Głos Pomorza”, 2 XII 1994, s. 12, Przy drugoligowych stołach.",
+      "https://bibliotekacyfrowa.eu/Content/12158/outimg-0001.pdf#page=12"
+    ],
+    [
+      "„Głos Wybrzeża”, 20 XI 1995, s. 8, Śląsk nie dla MRKS.",
+      "https://pbc.gda.pl/Content/67164/Nr_268.pdf#page=8"
+    ],
+    [
+      "„Dziennik Bałtycki”, 15 I 1996, s. 7, Miało być odwrotnie.",
+      "https://bibliotekacyfrowa.eu/Content/61434/PDF/57436_0001.pdf#page=7"
+    ],
+    [
+      "„Dziennik Bałtycki”, 27–28 I 1996, s. 14, Stawiają na naukę.",
+      "https://bibliotekacyfrowa.eu/Content/61462/PDF/57447-0001.pdf#page=14"
+    ],
+    [
+      "„Dziennik Bałtycki”, 15 XI 1996, s. 19, Amatorskie rozgrywki pod naszym patronatem.",
+      "https://bibliotekacyfrowa.eu/Content/62685/PDF/58158.pdf#page=19"
+    ],
+    [
+      "„Głos Pomorza”, 13 I 1997, s. 7, Lider po 11 kolejkach.",
+      "https://bibliotekacyfrowa.eu/Content/5493/Image001.pdf#page=7"
+    ],
+    [
+      "„Głos Pomorza”, 24 II 1997, s. 7, Wygrana z Gwiazdą.",
+      "https://bibliotekacyfrowa.eu/Content/5528/Image0001.pdf#page=7"
+    ],
+    [
+      "„Głos Pomorza”, 25 III 1997, s. 8, Porażka Tęczy.",
+      "https://bibliotekacyfrowa.eu/Content/5553/Image0001.pdf#page=8"
+    ],
+    [
+      "„Głos Słupski”, 1 XII 1997, s. 13, Kłopoty z koncentracją.",
+      "https://bibliotekacyfrowa.eu/Content/31163/31715-0001.pdf#page=13"
+    ],
+    [
+      "„Głos Słupski”, 27 I 1998, s. 11, Juvenia pauzowała.",
+      "https://bibliotekacyfrowa.eu/Content/30395/32653-0001.pdf#page=11"
+    ],
+    [
+      "„Dziennik Bałtycki”, 10 IX 1998, s. 35, Najpierw I liga.",
+      "https://bibliotekacyfrowa.eu/Content/63063/PDF/58931.pdf#page=35"
+    ],
+    [
+      "„Głos Pomorza”, 25 IX 1998, s. 8, Początek II ligi.",
+      "https://bibliotekacyfrowa.eu/Content/6008/Image001.pdf#page=8"
+    ],
+    [
+      "„Głos Słupski”, 24 XI 1998, s. 12, Ze zmiennym szczęściem.",
+      "https://bibliotekacyfrowa.eu/Content/30135/32942-0001.pdf#page=12"
+    ],
+    [
+      "„Głos Słupski”, 8 I 1999, s. 9, Dwie drużyny kobiet.",
+      "https://bibliotekacyfrowa.eu/Content/30612/33357-0001.pdf#page=9"
+    ],
+    [
+      "„Głos Pomorza”, 9 III 1999, s. 15, Remis w Ustce.",
+      "https://bibliotekacyfrowa.eu/Content/7877/8154-0001.pdf#page=15"
+    ],
+    [
+      "„Dziennik Bałtycki”, 25 V 2000, dodatek „Sport”, s. 4s, PDF 12, Historyczny awans.",
+      "https://bibliotekacyfrowa.eu/Content/66533/68405.pdf#page=12"
+    ],
+    [
+      "„Głos Pomorza”, 8 IX 2005, s. 10, Inny cel Pogoni.",
+      "https://bibliotekacyfrowa.eu/Content/23825/PDF/22082-0001.pdf#page=10"
+    ],
+    [
+      "„Głos Pomorza”, 2 X 1987, s. 7, Początek rozgrywek w grupie A.",
+      "https://bibliotekacyfrowa.eu/Content/5561/Image001.pdf#page=7"
+    ],
+    [
+      "„Głos Pomorza”, 11 XI 1987, s. 7, Remis z Płońskiem.",
+      "https://bibliotekacyfrowa.eu/Content/4473/Image001.pdf#page=7"
+    ],
+    [
+      "„Głos Pomorza”, 21 XII 1988, s. 7, Grudniowa tabela II ligi.",
+      "https://bibliotekacyfrowa.eu/Content/3871/Image001.pdf#page=7"
+    ],
+    [
+      "„Głos Pomorza”, 16 V 1990, s. 7, Dwie wygrane w Gdańsku.",
+      "https://bibliotekacyfrowa.eu/Content/15872/PDF/4855-0001.pdf#page=7"
+    ],
+    [
+      "„Głos Pomorza”, 22 I 1991, s. 7, Za Pogonią po pierwszej rundzie.",
+      "https://bibliotekacyfrowa.eu/Content/11536/PDF/5250-0001.pdf#page=7"
+    ],
+    [
+      "„Głos Słupski”, 13 I 1992, s. 8, Mecz w Lęborku.",
+      "https://bibliotekacyfrowa.eu/Content/24543/PDF/26065-0001.pdf#page=8"
+    ],
+    [
+      "„Głos Słupski”, 28 I 1992, s. 8, Trzecie miejsce na półmetku.",
+      "https://bibliotekacyfrowa.eu/Content/24580/PDF/26078-0001.pdf#page=8"
+    ],
+    [
+      "„Głos Słupski”, 17 III 1992, s. 8, Rewanż z Pogonią.",
+      "https://bibliotekacyfrowa.eu/Content/24714/PDF/26121-0001.pdf#page=8"
+    ],
+    [
+      "„Głos Pomorza”, 24 XI 1992, s. 5, Pierwsze miejsce w grupie B.",
+      "https://bibliotekacyfrowa.eu/Content/12580/5834-0001.pdf#page=5"
+    ],
+    [
+      "„Głos Pomorza”, 14 XII 1992, s. 5, Smykowska najlepsza wśród kadetek.",
+      "https://bibliotekacyfrowa.eu/Content/12597/5852-0001.pdf#page=5"
     ]
   ],
   "extra39": [
@@ -5601,6 +5739,11 @@ window.MRKS = {
       "kronika/5"
     ],
     [
+      "XI 1983",
+      "W dwóch meczach II ligi w Gdańsku tenisistki remisują ze Spółdzielcą Koszalin 5:5 i wygrywają 8:2.[403]",
+      "kronika/5"
+    ],
+    [
       "1984",
       "Hala przy Meissnera 1 na Zaspie zostaje przystosowana do gry z pomocą Gdańskiej Stoczni Remontowej.[14]",
       "kronika/5"
@@ -5661,6 +5804,11 @@ window.MRKS = {
       "kronika/6"
     ],
     [
+      "1994",
+      "W Sulęcinie tenisistki MRKS i JKTS Jastrzębie zdobywają dwa miejsca w I lidze.[349,407,411]",
+      "kronika/6"
+    ],
+    [
       "III 1995",
       "Tenisistki pokonują rywalki z Chełmna 8:2. Po tym meczu i wygranej Konfeksu Legnica zostają w I lidze.[16]",
       "kronika/6"
@@ -5687,12 +5835,22 @@ window.MRKS = {
     ],
     [
       "V 1998",
-      "Pierwszy mecz barażu z Naprzodem Rydułtowy zostaje przełożony na niedzielę, bo Piotr Chmielak i Karol Skolimowski zdają maturę. Kończy się remisem 5:5.[17,201]",
+      "Z powodu matur Piotra Chmielaka i Karola Skolimowskiego pierwszy mecz barażu przesunięto na niedzielę. Po 5:5 w Rydułtowach MRKS wygrywa rewanż z Naprzodem 7:3 i utrzymuje się w I lidze.[17,201,418]",
+      "kronika/6"
+    ],
+    [
+      "7 III 1999",
+      "W Ustce MRKS I remisuje 7:7. Punktują Marta Bastrzyk, Sandra Partyka, Katarzyna Piastowska i Marta Augustyn.[422]",
       "kronika/6"
     ],
     [
       "III 1999",
       "Mężczyźni wygrywają w Międzychodzie z Jeziorakiem 6:4 i kończą I ligę na piątym miejscu.[298]",
+      "kronika/6"
+    ],
+    [
+      "24 V 2000",
+      "Na Zaspie DGT MRKS pokonuje mistrza Polski Warrior Morliny Ostróda 4:0 i awansuje do finału Pucharu Polski.[208,423]",
       "kronika/6"
     ],
     [
@@ -5903,18 +6061,18 @@ window.MRKS = {
       "kronika/5"
     ],
     [
-      "W jakich ligach grały drużyny MRKS w latach 1987–1993?",
-      "W maju 1990 i w lutym 1991 roku mężczyźni byli w II lidze, ale końcowych miejsc nie znamy. Z 1988 roku mamy tylko wyniki mistrzostw okręgu. O lidze kobiet z tych lat nie znaleźliśmy żadnej relacji.[386,399,398]",
+      "Jakie były końcowe wyniki w latach 1987–1993?",
+      "W sześciu kolejnych sezonach potwierdziliśmy grę mężczyzn w II lidze. Szukamy końcowych tabel i wiadomości o drużynie kobiet z tych lat.[425,427,428,429,431,433]",
       "sezony"
     ],
     [
-      "Czy w 1994 roku kobiety wygrały finał baraży?",
-      "W maju zajęły drugie miejsce w drugim etapie i awansowały do finału. Jego wyniku nie znaleźliśmy. W następnym sezonie grały w I lidze.[349,377]",
+      "Jakie były wyniki tenisistek w Sulęcinie w 1994 roku?",
+      "Znamy cztery drużyny, awans MRKS do I ligi i porażkę z JKTS Jastrzębie. Szukamy tabeli, wyników poszczególnych gier i daty turnieju.[349,407,411]",
       "kronika/6"
     ],
     [
-      "Jak skończyły się baraże w maju 1998 roku?",
-      "Mężczyźni zremisowali w Rydułtowach 5:5, a rewanż na Zaspie wyznaczono na 30 maja. W ten sam weekend kobiety miały walczyć we Wrocławiu o I ligę. W „Dzienniku Bałtyckim” z pierwszej połowy czerwca wyników nie ma. W następnym sezonie mężczyźni nadal grali w I lidze. Nie sprawdziliśmy jeszcze „Głosu Wybrzeża” z tych dni.[17,201,298]",
+      "Jak wypadły tenisistki w barażach we Wrocławiu w 1998 roku?",
+      "Jesienią MRKS I nadal grał w II lidze. Brakuje wyników majowego turnieju. Wyniki męskiego barażu z Naprzodem Rydułtowy są już znane.[201,418,419]",
       "kronika/6"
     ],
     [
@@ -7219,6 +7377,30 @@ window.MRKS = {
       [
         "kronika/6"
       ]
+    ],
+    [
+      "Gunkowski Tomasz",
+      [
+        "kronika/6"
+      ]
+    ],
+    [
+      "Parol Marcin",
+      [
+        "kronika/6"
+      ]
+    ],
+    [
+      "Prużanin Zbigniew",
+      [
+        "kronika/6"
+      ]
+    ],
+    [
+      "Sowiński Roman",
+      [
+        "kronika/6"
+      ]
     ]
   ],
   "gallery": [
@@ -7831,6 +8013,194 @@ window.MRKS = {
           "3:2"
         ]
       ]
+    },
+    {
+      "chapter": 6,
+      "year": "1997",
+      "title": "MRKS i Spójnia Świdwin",
+      "rival": [
+        "Spójnia Paszel",
+        "Świdwin"
+      ],
+      "caption": "I liga mężczyzn • Gdańsk • relacja z 1 grudnia 1997",
+      "refs": "[416]",
+      "rows": [
+        [
+          "MRKS Gdańsk",
+          "Spójnia Paszel Świdwin",
+          "Sety",
+          "Mecz"
+        ],
+        [
+          "Skolimowski",
+          "Sowiński",
+          "2:1",
+          "1:0"
+        ],
+        [
+          "Rybak",
+          "Iwaniec",
+          "1:2",
+          "1:1"
+        ],
+        [
+          "Chmielak",
+          "Gieraga",
+          "1:2",
+          "1:2"
+        ],
+        [
+          "Kubisiak",
+          "Michna",
+          "0:2",
+          "1:3"
+        ],
+        [
+          "Chmielak i Jarosz",
+          "Sowiński i Iwaniec",
+          "0:2",
+          "1:4"
+        ],
+        [
+          "Skolimowski i Rybak",
+          "Gieraga i Michna",
+          "0:2",
+          "1:5"
+        ],
+        [
+          "Skolimowski",
+          "Gieraga",
+          "2:0",
+          "2:5"
+        ],
+        [
+          "Rybak",
+          "Michna",
+          "2:0",
+          "3:5"
+        ],
+        [
+          "Chmielak",
+          "Sowiński",
+          "0:2",
+          "3:6"
+        ],
+        [
+          "Jarosz",
+          "Iwaniec",
+          "2:1",
+          "4:6"
+        ]
+      ],
+      "points": [
+        [
+          "21:16",
+          "16:21",
+          "21:16"
+        ],
+        [
+          "22:20",
+          "18:21",
+          "17:21"
+        ],
+        [
+          "13:21",
+          "21:19",
+          "11:21"
+        ],
+        [
+          "14:21",
+          "18:21"
+        ],
+        [
+          "14:21",
+          "10:21"
+        ],
+        [
+          "15:21",
+          "18:21"
+        ],
+        [
+          "21:15",
+          "21:13"
+        ],
+        [
+          "21:5",
+          "21:13"
+        ],
+        [
+          "15:21",
+          "13:21"
+        ],
+        [
+          "21:18",
+          "14:21",
+          "24:22"
+        ]
+      ]
+    },
+    {
+      "chapter": 6,
+      "year": "2000",
+      "title": "Półfinał Pucharu Polski 2000",
+      "rival": [
+        "Warrior Morliny",
+        "Ostróda"
+      ],
+      "caption": "Półfinał Pucharu Polski mężczyzn • Gdańsk, Zaspa • 24 maja 2000",
+      "refs": "[423]",
+      "rows": [
+        [
+          "DGT MRKS Gdańsk",
+          "Warrior Morliny Ostróda",
+          "Sety",
+          "Mecz"
+        ],
+        [
+          "Alan Woś",
+          "Tomasz Gunkowski",
+          "2:1",
+          "1:0"
+        ],
+        [
+          "Karol Skolimowski",
+          "Marcin Parol",
+          "2:1",
+          "2:0"
+        ],
+        [
+          "Jakub Wańkowicz",
+          "Zbigniew Prużanin",
+          "2:0",
+          "3:0"
+        ],
+        [
+          "Skolimowski i Woś",
+          "Gunkowski i Parol",
+          "2:0",
+          "4:0"
+        ]
+      ],
+      "points": [
+        [
+          "11:21",
+          "21:19",
+          "21:12"
+        ],
+        [
+          "17:21",
+          "23:21",
+          "21:15"
+        ],
+        [
+          "25:23",
+          "21:17"
+        ],
+        [
+          "21:19",
+          "21:13"
+        ]
+      ]
     }
   ],
   "appeal": {
@@ -7849,7 +8219,7 @@ window.MRKS = {
     [
       "1966–1973",
       "Sala stoczni na Ostrowiu",
-      "W sierpniu 1966 roku w sali Gdańskiej Stoczni Remontowej miał się odbyć okręgowy turniej o puchary dyrektora i rady zakładowej.[51] MRKS grał tam mecze II ligi co najmniej od stycznia 1971 do czerwca 1973 roku.[258,280]\nW zapowiedziach „Dziennika Bałtyckiego” sala ma kilka nazw. Pojawia się jako „sala GSR Ostrów”, „sala MRKS” i „sala na Ostrowiu”. Rozstrzyga zapis z 1 października 1972 roku: „sala MRKS Gdańsk na Ostrowiu (Gdańskiej Remontowej)”.[258,276,274,279] W listopadzie tego roku gazeta podała też adres, Na Ostrowiu 1. Zapowiadała tam turniej drużyn szkolnych, organizowany przez MRKS i miejski komitet kultury fizycznej.[282]",
+      "W sierpniu 1966 roku w sali Gdańskiej Stoczni Remontowej miał się odbyć okręgowy turniej o puchary dyrektora i rady zakładowej.[51] We wrześniu 1968 roku „Dziennik Bałtycki” zapowiadał turniej klasyfikacyjny w sali ZKS Motława. Nie podał adresu.[402] MRKS rozgrywał na Ostrowiu mecze II ligi co najmniej od stycznia 1971 do czerwca 1973 roku.[258,280]\nW zapowiedziach „Dziennika Bałtyckiego” sala ma kilka nazw. Pojawia się jako „sala GSR Ostrów”, „sala MRKS” i „sala na Ostrowiu”. Rozstrzyga zapis z 1 października 1972 roku: „sala MRKS Gdańsk na Ostrowiu (Gdańskiej Remontowej)”.[258,276,274,279] W listopadzie tego roku gazeta podała też adres, Na Ostrowiu 1. Zapowiadała tam turniej drużyn szkolnych, organizowany przez MRKS i miejski komitet kultury fizycznej.[282]",
       1
     ],
     [
@@ -7878,6 +8248,12 @@ window.MRKS = {
     ]
   ],
   "news": [
+    [
+      "31 XII 2026",
+      "Co przyniosła lektura gazet",
+      "W finale baraży w Sulęcinie tenisistki awansowały do I ligi. W 1998 roku mężczyźni utrzymali się po wygranej 7:3 z Naprzodem. Dwa lata później ograli mistrza Polski 4:0. W archiwum prasy można odszukać każdą z relacji.[407,411,418,423]",
+      "archiwum"
+    ],
     [
       "31 XII 2026",
       "Wicemistrzostwo Polski z 1975 roku",
@@ -8420,6 +8796,12 @@ window.MRKS = {
       5
     ],
     [
+      "1983/84",
+      "II liga|W Gdańsku remis 5:5 i zwycięstwo 8:2 ze Spółdzielcą Koszalin.[403]",
+      "",
+      5
+    ],
+    [
       "1984/85",
       "II liga|Dwa razy 1:9 w derbach z AZS AWF. Walkower w Płocku.[216,211]",
       "liga międzywojewódzka|2. miejsce za drugą drużyną AZS AWF Gdańsk.[253]",
@@ -8438,21 +8820,45 @@ window.MRKS = {
       5
     ],
     [
+      "1987/88",
+      "",
+      "II liga|Grupa A. Remis z MZKS Płońsk 9:9 i porażka ze Startem Włocławek 4:10.[425,426]",
+      5
+    ],
+    [
+      "1988/89",
+      "",
+      "II liga|W grudniu 7. miejsce wśród ośmiu drużyn, 2 punkty.[427]",
+      5
+    ],
+    [
       "1989/90",
       "",
-      "II liga|W maju mecze z rezerwami AZS AWF i Pogonią Lębork. Wyników nie znamy.[386]",
+      "II liga|W Gdańsku wygrane z Pogonią Lębork 10:6 i AZS AWF II Gdańsk 10:5.[386,428]",
       5
     ],
     [
       "1990/91",
       "",
-      "II liga|7. miejsce wśród ośmiu drużyn po pierwszej rundzie. Gazeta zastrzegła, że tabela była nieaktualna.[399,400]",
+      "II liga|Po pierwszej rundzie według „Głosu Pomorza” 2. miejsce z 34 punktami. Tabelę z lutego „Dziennik Bałtycki” uznał za nieaktualną.[429,399,400]",
+      5
+    ],
+    [
+      "1991/92",
+      "",
+      "II liga|3. miejsce w czołowej czwórce, gdy do rozegrania został jeden mecz rywali. Z Pogonią Lębork 4:10 i 10:2, z Mlexerem Elbląg 7:10.[430,431,432]",
+      5
+    ],
+    [
+      "1992/93",
+      "",
+      "II liga|1. miejsce w rundzie wstępnej grupy B strefy pomorskiej. Bilans punktów 7:1.[433]",
       5
     ],
     [
       "1993/94",
-      "II liga|Miejsce premiowane barażami, awans do ich finału.[342,349]",
-      "",
+      "II liga|Awans do I ligi po turnieju finałowym w Sulęcinie.[342,349,407,411]",
+      "II liga|6. miejsce w grupie finałowej strefy pomorskiej, 3 punkty.[405,406]",
       6
     ],
     [
@@ -8470,25 +8876,25 @@ window.MRKS = {
     [
       "1996/97",
       "",
-      "|2. miejsce w makroregionie, baraże o I ligę.[223]",
+      "II liga|2. miejsce w makroregionie, baraże o I ligę.[413,414,415,223]",
       6
     ],
     [
       "1997/98",
-      "II liga|1. miejsce w grupie, prawo gry w barażu o I ligę.[323]",
-      "I liga|6. miejsce wśród ośmiu drużyn, baraż o utrzymanie z Rydułtowami.[295,17,201]",
+      "II liga|1. miejsce w grupie. Na koniec maja zapowiedziano turniej o I ligę we Wrocławiu.[417,323,201]",
+      "I liga|6. miejsce wśród ośmiu drużyn. Utrzymanie po barażu z Naprzodem Rydułtowy, 5:5 i 7:3.[295,17,201,418]",
       6
     ],
     [
       "1998/99",
-      "",
+      "II liga|MRKS I w grupie walczącej o awans, MRKS II w grupie o miejsca 7–10.[418,419,420,421,422]",
       "I liga|5. miejsce wśród ośmiu drużyn.[298]",
       6
     ],
     [
       "1999/2000",
       "II liga|1. miejsce w grupie, awans po barażu.[209]",
-      "I liga|Finał Pucharu Polski.[203,210]",
+      "I liga|W półfinale Pucharu Polski 4:0 z Warriorem Morliny Ostróda. W finale 1:4 z Odrą Księginice.[208,423,210]",
       6
     ],
     [
@@ -8744,5 +9150,139 @@ window.MRKS = {
       "kronika/14",
       10
     ]
-  ]
+  ],
+  "pressArchive": {
+    "402": [
+      "Sala ZKS Motława",
+      "Zapowiedź okręgowego turnieju klasyfikacyjnego w Gdańsku o 8.30. W rubryce tenisa stołowego podano nazwę sali bez adresu. Brakuje podstaw, by utożsamić ją z konkretnym budynkiem."
+    ],
+    "403": [
+      "Ze stołów pingpongowych",
+      "W Gdańsku tenisistki MRKS zremisowały ze Spółdzielcą Koszalin 5:5, po czym wygrały 8:2 w II lidze. Gazeta podaje nazwiska rywalek. Hali nie wskazuje."
+    ],
+    "404": [
+      "Turniej w Świdwinie",
+      "Wśród kadetek zwyciężyła Anna Smykowska z MRKS. Wśród juniorów wygrał Dariusz Kich, wtedy zawodnik AZS AWF Gdańsk. Przed podaniem numeru turnieju trzeba porównać komunikaty organizatora."
+    ],
+    "405": [
+      "Remis z Elektrykiem",
+      "W pierwszej serii grupy finałowej II ligi strefy pomorskiej mężczyźni MRKS zremisowali z Elektrykiem Toruń 9:9."
+    ],
+    "406": [
+      "Zabrakło dwóch punktów",
+      "MRKS zamknął tabelę grupy finałowej II ligi mężczyzn strefy pomorskiej. Zajął szóste miejsce z trzema punktami. Wygrał Mlexer Elbląg."
+    ],
+    "407": [
+      "Mocny powrót JKTS Jastrzębie",
+      "W finale w Sulęcinie grały MRKS, JKTS Jastrzębie, SP 43 Katowice i Gorzovia Gorzów Wlkp. Awansowały dwie drużyny. JKTS pokonał MRKS, a następnie SP 43. Wynik 10:5 dotyczy spotkania z Katowicami."
+    ],
+    "408": [
+      "Przy drugoligowych stołach",
+      "Podczas gdy pierwsza drużyna kobiet grała w I lidze, MRKS II figurował w zapowiedzi II ligi na siódmym miejscu. Rywalem rezerw miał być AZS WSP Słupsk."
+    ],
+    "409": [
+      "Śląsk nie dla MRKS",
+      "Tenisistki przegrały ze Stalą Zawadzkie 2:8. Punkty zdobyły Anna Wojewnik i debel Anny Smykowskiej z Aleksandrą Pawelczuk. Gazeta wymienia Iskrę Konin. W opisie meczu z Jastrzębiem tekst i zestawienie wyników są sprzeczne."
+    ],
+    "410": [
+      "Miało być odwrotnie",
+      "MRKS – Iskra 5:8 na Zaspie. Aleksandra Pawelczuk zdobyła dwa punkty, Anna Smykowska i Anna Wojewnik po jednym. Piąty punkt wywalczył debel Małgorzaty Lindner i Anny Wojewnik."
+    ],
+    "411": [
+      "Stawiają na naukę",
+      "We wstępie i pytaniu Macieja Polnego do Bronisława Zygmanowskiego pada wyraźne potwierdzenie awansu MRKS do I ligi w 1994 roku. Rozmowa dotyczy także zmian w zespole i łączenia szkoły ze sportem."
+    ],
+    "412": [
+      "Amatorskie rozgrywki pod naszym patronatem",
+      "W trzecim turnieju sezonu w hali MRKS zagrało 90 osób. To ówczesny rekord frekwencji w tym sezonie. Turniej organizowała sekcja tenisa stołowego."
+    ],
+    "413": [
+      "Lider po 11 kolejkach",
+      "MRKS wygrał z Elektrykiem II Toruń 8:0. Prowadził w tabeli z 20 punktami i bilansem gier 86:28."
+    ],
+    "414": [
+      "Wygrana z Gwiazdą",
+      "MRKS zwyciężył Gwiazdę Bydgoszcz 8:1. Po 14 kolejkach miał 26 punktów i bilans gier 110:35. Datę numeru potwierdza pierwsza strona."
+    ],
+    "415": [
+      "Porażka Tęczy",
+      "W Leśnicach MRKS pokonał Tęczę Nowa Wieś Lęborska 8:6. Po 17 kolejkach II ligi zajmował drugie miejsce z 30 punktami i bilansem gier 131:51."
+    ],
+    "416": [
+      "Kłopoty z koncentracją",
+      "MRKS Gdańsk – Spójnia Paszel Świdwin 4:6. Przy stanie 1:5 Karol Skolimowski i Adrian Rybak wygrali swoje single po 2:0. Ostatniego seta meczu Jarosz wygrał 24:22. Gazeta podaje komplet dziesięciu gier."
+    ],
+    "417": [
+      "Juvenia pauzowała",
+      "Kobiety MRKS wygrały w II lidze ze Skoczkiem Sopot 8:0. Po siedmiu meczach miały 14 punktów i bilans 56:14. Prowadząca Korona rozegrała o jedno spotkanie więcej."
+    ],
+    "418": [
+      "Najpierw I liga",
+      "Maciej Polny podaje remis 5:5 i zwycięstwo 7:3 nad Naprzodem Rydułtowy w barażu o utrzymanie. Wymienia sześciu zawodników na nowy sezon. Tekst potwierdza też II ligę kobiet oraz zgłoszenie dwóch męskich drużyn do II ligi."
+    ],
+    "419": [
+      "Początek II ligi",
+      "Tenisistki MRKS I pokonały Noteć II Inowrocław 8:5 w grupie A strefy pomorskiej. To wynik sezonu 1998/99."
+    ],
+    "420": [
+      "Ze zmiennym szczęściem",
+      "STS Ustka przegrał u siebie z MRKS 4:8 w II lidze kobiet. W rozgrywkach mężczyzn MMKS I Chełmno pokonał MRKS II 8:2."
+    ],
+    "421": [
+      "Dwie drużyny kobiet",
+      "MRKS I miał grać w grupie walczącej o I ligę, MRKS II o miejsca 7–10. To zapowiedź rundy finałowej. Osobno gazeta wymienia rezerwy mężczyzn."
+    ],
+    "422": [
+      "Remis w Ustce",
+      "W niedzielę 7 marca STS Ustka i MRKS I Gdańsk zremisowały 7:7. Marta Bastrzyk zdobyła trzy punkty, Sandra Partyka dwa, Katarzyna Piastowska i Marta Augustyn po jednym. MRKS I był wówczas trzeci w grupie finałowej."
+    ],
+    "423": [
+      "Historyczny awans",
+      "DGT MRKS wygrał na Zaspie półfinał Pucharu Polski z Warriorem Morliny Ostróda 4:0. Wszyscy trzej gdańszczanie wygrali single, a Skolimowski i Woś rozstrzygnęli spotkanie w deblu. Gazeta podaje wszystkie dziesięć setów."
+    ],
+    "424": [
+      "Inny cel Pogoni",
+      "Dolne zdjęcie przedstawia Karola Skolimowskiego po przejściu z MRKS do Pogoni Lębork. Podpis przy fotografii wskazuje Radosława Koleśnika. Przy górnej fotografii wydrukowano „Fot. Archiwum”."
+    ],
+    "425": [
+      "Początek rozgrywek w grupie A",
+      "Po dwóch seriach turniejowych drugoligowy MRKS zajmował szóste miejsce w grupie A."
+    ],
+    "426": [
+      "Remis z Płońskiem",
+      "W meczu z MZKS Płońsk padł remis 9:9. Ze Startem Włocławek gdańszczanie przegrali 4:10."
+    ],
+    "427": [
+      "Grudniowa tabela II ligi",
+      "MRKS zajmował siódme miejsce wśród ośmiu drużyn. Miał dwa punkty i wyprzedzał Elektryka Toruń."
+    ],
+    "428": [
+      "Dwie wygrane w Gdańsku",
+      "MRKS pokonał Pogoń Lębork 10:6 i AZS AWF II Gdańsk 10:5. Przed ostatnim turniejem prowadził w grupie spadkowej z 16 punktami."
+    ],
+    "429": [
+      "Za Pogonią po pierwszej rundzie",
+      "Według styczniowej relacji MRKS z 34 punktami ustępował tylko Pogoni Lębork. W lutym gdańska gazeta opublikowała inną tabelę i następnie uznała ją za nieaktualną."
+    ],
+    "430": [
+      "Mecz w Lęborku",
+      "Pogoń Lębork pokonała u siebie MRKS Gdańsk 10:4. W rewanżu lepsi byli gdańszczanie."
+    ],
+    "431": [
+      "Trzecie miejsce na półmetku",
+      "Po wygranej 10:2 z AZS II Gdańsk i porażce 3:10 z Elektrykiem Toruń MRKS był trzeci w tabeli z 13 punktami."
+    ],
+    "432": [
+      "Rewanż z Pogonią",
+      "MRKS wygrał z Pogonią Lębork 10:2. D. Kich zdobył 3,5 punktu, P. Szapski 3, A. Truszczyński 2,5, R. Sak 1. Z Mlexerem Elbląg gdańszczanie przegrali 7:10."
+    ],
+    "433": [
+      "Pierwsze miejsce w grupie B",
+      "MRKS wygrał rundę wstępną grupy B II ligi strefy pomorskiej z bilansem punktów 7:1. Zakwalifikował się do dalszej gry o I ligę B."
+    ],
+    "434": [
+      "Smykowska najlepsza wśród kadetek",
+      "W Świdwinie A. Smykowska z MRKS zajęła pierwsze miejsce w kategorii kadetek. W równoległej relacji z tego samego dnia podano jej pełne imię, Anna."
+    ]
+  }
 };
