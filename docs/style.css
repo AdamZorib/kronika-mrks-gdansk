@@ -175,6 +175,8 @@ tr:nth-child(even) td{background:#ede6d7}
 .issues a span{font-size:11px;color:var(--brick)}
 .issues a:hover{background:var(--ink);color:white}
 .issues a:hover span{color:var(--gold)}
+.issues p a,.issues p a:hover{font:inherit;padding:0;border:0;background:none;color:inherit;text-decoration:underline;text-underline-offset:3px}
+.issues p+h2{margin-top:45px}
 body:has(dialog[open]){overflow:hidden}
 dialog{background:var(--paper);color:var(--ink);border:0;padding:28px 32px;width:min(94vw,670px);max-width:none;max-height:88dvh;overscroll-behavior:contain}
 dialog::backdrop{background:#031a24ca}

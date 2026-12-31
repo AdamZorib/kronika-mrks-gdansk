@@ -80,7 +80,7 @@ function tile(pic,alt,date){
 function chapters(){
  return `<section class="wrap content">${section('15 rozdziałów','Kronika',D.intro)}
  <div class="list">${D.chapters.map(({date,title},i)=>`<a href="#kronika/${i+1}"><b>${pad(i+1)}</b><span>${date}</span><h2>${esc(title)}</h2>${arrow}</a>`).join('')}</div>
- <div class="cta"><a class="btn" href="#kalendarium">Zobacz kalendarium ${arrow}</a><a class="dl" href="#sezony">Sezon po sezonie</a><a class="dl" href="#poczatki">Kiedy powstała sekcja?</a>${local?download:''}</div></section>`;
+ <div class="cta"><a class="btn" href="#kalendarium">Zobacz kalendarium ${arrow}</a><a class="dl" href="#sezony">Sezon po sezonie</a><a class="dl" href="#sale">Gdzie grała sekcja</a><a class="dl" href="#poczatki">Kiedy powstała sekcja?</a>${local?download:''}</div></section>`;
 }
 function table(data,cap,refs,kind=''){
  return `<div class="table ${kind}" tabindex="0"><table><caption>${cite(cap+refs)}</caption><thead><tr>${data[0].map(t=>`<th scope="col">${esc(t)}</th>`).join('')}</tr></thead><tbody>${data.slice(1).map(row=>'<tr>'+row.map(t=>`<td>${cite(t)}</td>`).join('')+'</tr>').join('')}</tbody></table></div>`;
@@ -90,7 +90,7 @@ const quote=(path,title)=>`<details class="quote"><summary>Zacytuj ten rozdział
 function chapter(n){
  const c=num(D.chapters,n);
  const related=D.photos.map((ph,i)=>ph.chapter===n+2?`<a class="related" href="#ludzie/${i+1}"><span class="meta">Ludzie</span>${esc(ph.head)} ${arrow}</a>`:'').join('');
- const paths={1:['poczatki','Kiedy powstała sekcja?'],2:['prasa/5','Koszalin, potem Gdańsk'],3:['prasa/6','Weisbrodt w wynikach'],6:['sezony','Sezon po sezonie'],8:['sezony','Sezon po sezonie'],9:['medale','Medale i tytuły'],12:['medale','Medale i tytuły'],13:['medale','Medale i tytuły'],14:['sezony','Sezon po sezonie']};
+ const paths={1:['poczatki','Kiedy powstała sekcja?'],2:['prasa/5','Koszalin, potem Gdańsk'],3:['prasa/6','Weisbrodt w wynikach'],4:['sale','Gdzie grała sekcja'],5:['sale','Gdzie grała sekcja'],6:['sezony','Sezon po sezonie'],8:['sezony','Sezon po sezonie'],9:['medale','Medale i tytuły'],12:['medale','Medale i tytuły'],13:['medale','Medale i tytuły'],14:['sezony','Sezon po sezonie']};
  return `<article class="reader"><div class="crumb">${part('kronika',n,D.chapters.length,'Kronika')}</div>
  ${section(c.date,c.title)}
  <div class="prose initial">${c.body.map((t,i)=>para(t)+views.filter(v=>v.at[0]===n&&v.at[1]===i+1).map(figure).join('')).join('')}</div>
@@ -173,6 +173,7 @@ views.forEach(v=>uses('zdjecia/'+v.n,v.caption));
 uses('medale',D.medalLead,...D.medalNotes,...D.medals.map(m=>`[${m[7]}]`));
 uses('kalendarium',...D.calendar.map(c=>c[1]));
 uses('sezony',D.seasonNote,...D.seasons.flatMap(s=>[s[1],s[2]]));
+uses('sale',...D.halls.map(h=>h[2]));
 uses('pytania',...D.questions.map(q=>q[1]));
 // grupa wynika z początku opisu bibliograficznego
 const shelves=[['','Wszystkie',/./],['gazety','Gazety',/„(Dziennik Bałtycki|Głos Słupski|Wieczór Wybrzeża|Gazeta Gdańska|Przegląd Sportowy)”/],['archiwa','Biuletyny i archiwa',/^(WKKF|AP w|Archiwum)/],['pzts','PZTS',/^PZTS/],['pingpong','Pingpong.com.pl',/^Pingpong/],['trojmiasto','Trojmiasto.pl',/^Trojmiasto/],['klub','Klub',/^MRKS/],['inne','Pozostałe',/^/]];
@@ -201,9 +202,12 @@ function issues(){
  `<div><b>${y}</b><div>${files.filter(r=>r[1]===y).map(([k,year,no,u])=>link(u,no+(u.includes('27475-')?'¹':u.includes('27481-')?'²':''))).join('')}</div></div>`).join('')}</div>`;
  }).join('')}
  <p class="note">¹ Skan nr 271 z 1965 roku zaczyna się stroną z nr 270. Od drugiej strony zawiera wydanie z 14–15 listopada.<br>² Na pierwszej stronie wydania z 21–22 listopada 1965 widnieje 272. Na s. 2 wydrukowano 277 (6652).</p>
- <div class="issues ranges"><h2>Późniejsze lata „Dziennika Bałtyckiego” <small>(${D.scanned.reduce((s,r)=>s+r[1],0)})</small></h2>
+ <div class="issues ranges"><h2>Późniejsze lata</h2>
  <p>Te numery przeszukaliśmy automatycznie. Program szukał w tekście ze skanów nazw Motława i MRKS oraz nazwisk znanych z kroniki. Wiadomości, które trafiły do rozdziałów, sprawdziliśmy na obrazie strony. Części numerów nie udało się pobrać. Brak trafienia nie znaczy, że gazeta milczała, bo na słabych skanach program myli litery.</p>
- ${D.scanned.map(([y,n,list])=>`<div><b>${y}</b><div>nr ${esc(list).replace(/–/g,'\u2060–\u2060')}</div></div>`).join('')}</div></section>`;
+ <h2>Czego jeszcze nie sprawdziliśmy</h2>
+ <p>„Głos Wybrzeża” też drukował wyniki tenisa stołowego. Skany z lat 1947–2005 ma ${link('https://pbc.gda.pl/','Pomorska Biblioteka Cyfrowa')}. Numery z czasów Motławy i MRKS udostępnia tylko w sieci Uniwersytetu Gdańskiego. Przejrzeliśmy otwarte wydania poniedziałkowe i wtorkowe z lat 1953–1955. Jest w nich mecz bokserów Kolejarza-Ostrowa, ale o tenisie stołowym na Ostrowiu nic nie znaleźliśmy. Jeśli z niej korzystasz, ${`<a href="#pytania">zobacz, czego szukamy</a>`}.</p></div>
+ ${D.scanned.map(([title,years])=>`<div class="issues ranges"><h2>${title} <small>(${years.reduce((s,r)=>s+r[1],0)})</small></h2>
+ ${years.map(([y,n,list])=>`<div><b>${y}</b><div>nr ${esc(list).replace(/–/g,'\u2060–\u2060')}</div></div>`).join('')}</div>`).join('')}</section>`;
 }
 const fullName=n=>n.split(' ').slice(1).concat(n.split(' ')[0]).join(' ');
 const holder=new Map(D.people.map(([n],i)=>[fullName(n),i+1]));
@@ -248,8 +252,8 @@ main.addEventListener('click',e=>{
  main.querySelector('.medals').innerHTML=medalList(rows)||'<p class="note">W tych latach nie mamy takich miejsc na podium.</p>';
  $('#count').textContent='Miejsca na podium • '+rows.length;
 });
-const kinds={sezony:'Sezony',medale:'Medale',kalendarium:'Kalendarium',pytania:'Pytania',kronika:'Rozdział',ludzie:'Portret',zdjecia:'Fotografia',prasa:'Wycinki',poczatki:'Początki'};
-const titleOf=path=>{const [k,n]=path.split('/');return k==='kronika'?D.chapters[n-1].title:k==='ludzie'?names[n-1]:k==='zdjecia'?D.gallery[n-1].title:k==='prasa'?D.papers[n-1].title:({sezony:'Sezon po sezonie',medale:'Medale i tytuły',kalendarium:'Kalendarium',pytania:'Czego jeszcze nie wiemy'})[k]||'Kiedy powstała sekcja?';};
+const kinds={sezony:'Sezony',sale:'Sale',medale:'Medale',kalendarium:'Kalendarium',pytania:'Pytania',kronika:'Rozdział',ludzie:'Portret',zdjecia:'Fotografia',prasa:'Wycinki',poczatki:'Początki'};
+const titleOf=path=>{const [k,n]=path.split('/');return k==='kronika'?D.chapters[n-1].title:k==='ludzie'?names[n-1]:k==='zdjecia'?D.gallery[n-1].title:k==='prasa'?D.papers[n-1].title:({sezony:'Sezon po sezonie',sale:'Gdzie grała sekcja',medale:'Medale i tytuły',kalendarium:'Kalendarium',pytania:'Czego jeszcze nie wiemy'})[k]||'Kiedy powstała sekcja?';};
 const mentions=paths=>paths.map(p=>{const [k,n]=p.split('/');return `<a href="#${p}" title="${esc(titleOf(p))}">${kinds[k]}${n?' '+n:''}</a>`;}).join('');
 function calendar(){
  return `<section class="wrap content sources"><a class="back" href="#kronika">← Kronika</a>${section('1953–2026','Kalendarium')}
@@ -280,6 +284,13 @@ function seasons(){
  <p class="note">Bilans meczów kobiet od sezonu 2013/14 podajemy w <a class="more" href="#kronika/14">rozdziale 14</a>.</p>
  <p class="note">${cite(D.seasonNote)}</p>
  <a class="related" href="#pytania"><span class="meta">Kwerenda</span>Masz tabelę, dyplom albo protokół z brakujących lat? ${arrow}</a></section>`;
+}
+function halls(){
+ return `<article class="reader"><div class="crumb"><a href="#kronika">← Kronika</a></div>
+ ${section('Miejsca','Gdzie grała sekcja','Od stoczniowej sali na Ostrowiu przez szkoły do hali na Zaspie. Zebraliśmy to, co o miejscach gry mówią gazety, klub i radiowe wspomnienie.')}
+ <div class="prose">${D.halls.map(([when,name,text,pic])=>`<h2>${esc(name)}</h2><span class="meta">${esc(when)}</span>${text.split('\n').map(para).join('')}${pic?figure(view(pic)):''}`).join('')}</div>
+ <a class="related" href="#pytania"><span class="meta">Kwerenda</span>Masz zdjęcie sali albo drużyny z tamtych lat? ${arrow}</a>
+ <a class="related" href="#zdjecia"><span class="meta">Fotografie</span>Miejsca i ludzie ${arrow}</a></article>`;
 }
 const personRow=p=>`<li><strong>${esc(p.n)}</strong><span class="mentions">${mentions(p.paths)}${p.m?`<a class="won" href="#medale/${p.i}">Medale • ${p.m}</a>`:''}</span></li>`;
 const block=(head,list)=>`<section class="year"><h2>${head}</h2><ul>${list.map(personRow).join('')}</ul></section>`;
@@ -314,17 +325,17 @@ function appeal(){
 function news(){
  return `<section class="wrap content sources"><a class="back" href="#start">← Strona główna</a>
  ${section('Uzupełnienia i poprawki','Co nowego w kronice','Zapisujemy, co się zmieniło, i podajemy źródła.')}
- <ol class="calendar news">${D.news.map(([when,title,what,path])=>`<li><b>${esc(when)}</b><div><h2>${esc(title)}</h2>${para(what)}</div><a href="#${path}">${path==='medale'?'Medale':path==='sezony'?'Sezony':path==='poczatki'?'Początki':path==='prasa'?'Wycinki':'Rozdział '+path.split('/')[1]} ${arrow}</a></li>`).join('')}</ol></section>`;
+ <ol class="calendar news">${D.news.map(([when,title,what,path])=>`<li><b>${esc(when)}</b><div><h2>${esc(title)}</h2>${para(what)}</div><a href="#${path}">${kinds[key(path)]} ${path.split('/')[1]||''} ${arrow}</a></li>`).join('')}</ol></section>`;
 }
 function questions(){
  return `<article class="reader"><div class="crumb"><a href="#kronika">← Kronika</a></div>
  ${section('Kwerenda trwa','Czego jeszcze nie wiemy','Na te pytania nie odpowiedziały dotąd ani gazety, ani archiwum klubu. Może pomóc rodzinny album, legitymacja albo czyjaś pamięć.')}
- <div class="prose">${D.questions.map(([q,a,path])=>`<h2>${esc(q)}</h2>${para(a)}<p><a class="more" href="#${path}">${path==='medale'?'Zobacz zestawienie medali':path==='apel'?'Zobacz, czego szukamy':path==='poczatki'?'Sprawdź, co już ustalono':'Przeczytaj rozdział '+path.split('/')[1]} ${arrow}</a></p>`).join('')}
+ <div class="prose">${D.questions.map(([q,a,path])=>`<h2>${esc(q)}</h2>${para(a)}<p><a class="more" href="#${path}">${path==='medale'?'Zobacz zestawienie medali':path==='apel'?'Zobacz, czego szukamy':path==='poczatki'?'Sprawdź, co już ustalono':path==='sale'?'Zobacz, gdzie grała sekcja':'Przeczytaj rozdział '+path.split('/')[1]} ${arrow}</a></p>`).join('')}
  <h2>Masz zdjęcie lub dokument?</h2><p>Zgłoś się do klubu. Przy fotografii zapisz nazwiska, przybliżoną datę i autora. Dodaj, czy zgadzasz się na publikację. Oryginał zachowaj. Na początek wystarczy skan albo zdjęcie zrobione telefonem.</p></div>
  <div class="cta">${link('https://www.mrks.pl/kontakt/','Skontaktuj się z klubem','btn')}</div></article>`;
 }
 const routes = {
- medale:[medals,medals,D.people.length],kalendarium:[calendar],sezony:[seasons],osoby:[persons],pytania:[questions],apel:[appeal],nowosci:[news],
+ medale:[medals,medals,D.people.length],kalendarium:[calendar],sezony:[seasons],sale:[halls],osoby:[persons],pytania:[questions],apel:[appeal],nowosci:[news],
  start:[home],kronika:[chapters,chapter,D.chapters.length],ludzie:[people,person,D.photos.length],
  zdjecia:[gallery,gallery,views.length],prasa:[press,paper,D.papers.length],zrodla:[sources,sources,D.sources.length-1],
  roczniki:[issues],poczatki:[origins]
@@ -345,7 +356,7 @@ function route(){
  main.innerHTML=n?detail(n):page();
  document.title=(k==='start'?'Od Motławy do MRKS • Tenis stołowy w Gdańsku':main.querySelector('h1').textContent+' • MRKS Gdańsk');
  nav.querySelectorAll('a').forEach(a=>{
-  const active=({poczatki:'kronika',kalendarium:'kronika',sezony:'kronika',pytania:'kronika',apel:'kronika',osoby:'ludzie',roczniki:'zrodla'})[k]||k;
+  const active=({poczatki:'kronika',kalendarium:'kronika',sezony:'kronika',sale:'kronika',pytania:'kronika',apel:'kronika',osoby:'ludzie',roczniki:'zrodla'})[k]||k;
   if(a.hash==='#'+active) a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');
  });
  window.scrollTo(0,history.state?.y||0);
@@ -400,6 +411,7 @@ D.papers.forEach((p,i)=>entry('prasa/'+(i+1),'Prasa • '+p.date,p.title,[p.lead
 D.people.forEach(([n],i)=>{const own=medalsOf(i+1);if(own.length)entry('medale/'+(i+1),'Medale • '+own.length,fullName(n),own.map(m=>`${m[0]}, ${m[1]}, ${m[3]}, ${place(m)}`));});
 entry('kalendarium','Kronika','Kalendarium',D.calendar.map(([a,b])=>a+' '+b));
 entry('sezony','Kronika','Sezon po sezonie',D.seasons.flatMap(([s,w,m])=>[w&&`${s}, kobiety: ${w.replace('|',' ')}`,m&&`${s}, mężczyźni: ${m.replace('|',' ')}`].filter(Boolean)));
+entry('sale','Kronika','Gdzie grała sekcja',D.halls.map(([a,b,c])=>`${b}, ${a}. ${c}`));
 entry('pytania','Kwerenda','Czego jeszcze nie wiemy',D.questions.flatMap(([a,b])=>[a,b]));
 entry('apel','Kwerenda',D.appeal.title,[...D.appeal.body,...D.appeal.steps]);
 entry('nowosci','Kronika','Co nowego w kronice',D.news.flatMap(([a,b,c])=>[a+' '+b,c]));
