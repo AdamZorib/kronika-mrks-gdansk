@@ -46,18 +46,18 @@ window.MRKS = {
         "W marcu 1972 roku MRKS wygrał obie konkurencje na mistrzostwach okręgu seniorów w Lęborku. Mistrzynią została trzynastoletnia Teresa Zamiela, a drugie miejsce zajęła jej klubowa koleżanka, czternastoletnia Grażyna Mioduszewska. Wśród mężczyzn zwyciężył Bogdan Niedziałkowski.[267] Pod koniec kwietnia drużyna MRKS przegrała w sali stoczni remontowej mecz II ligi z Polonią Warszawa 4:7. Dwa punkty zdobył Niedziałkowski, po jednym Zamiela i Weisbrodt. Kobiety i mężczyźni grali więc w jednym zespole.[268,269]",
         "Jesienią 1972 roku MRKS wygrał cztery mecze II ligi. Na początku października pokonał Hutnika Warszawa 9:2 i 10:1, a w listopadzie dwa razy po 8:3 AZS Białystok. Zimą i wiosną gazeta zapowiadała w Gdańsku mecze z Tęczą i Eltą z Łodzi oraz z Neptunem Starogard Gdański. Ich wyników nie znaleźliśmy. W czerwcu 1973 roku MRKS wygrał oba spotkania z Elektrykiem Poznań, 7:4 i 8:3.[277,283,274,278,279,281] W marcu 1973 roku Ryszard Weisbrodt znalazł się wśród dziesięciorga trenerów i wychowawców wyróżnionych w województwie przez Związek Młodzieży Socjalistycznej. Klubów gazeta nie wymieniła.[275]",
         "Pierwsza drużyna MRKS nadal grała w II lidze. We wrześniu 1973 roku wygrała w Starogardzie z Neptunem 8:3 i 10:1, a w listopadzie w Szczecinie dwa razy po 8:3 z Czarnymi. Pod koniec miesiąca dwukrotnie uległa rezerwom Startu Włocławek, 4:7 i 3:8.[284,285,286] W grudniu Bogdan Niedziałkowski był już zawodnikiem Arki Gdynia, która prowadziła w lidze okręgowej.[287]",
-        "W styczniu 1974 roku Teresa Zamiela i Grażyna Mioduszewska wystąpiły w Lubinie w 42. indywidualnych mistrzostwach Polski. Razem zajęły piąte miejsce w deblu, a Zamiela była siódma w singlu. W mikście Mioduszewska i Marek Skibiński z Włocławka zajęli piąte miejsce, a Zamiela i Adam Pade ze Szczecina szóste. Magdalena Kucharska, wtedy już zawodniczka AZS Gdańsk, była szósta w deblu.[7]",
+        "W styczniu 1974 roku Teresa Zamiela i Grażyna Mioduszewska wystąpiły w Lubinie w 42. indywidualnych mistrzostwach Polski. Razem zajęły piąte miejsce w deblu, a Zamiela była siódma w singlu. W mikście Mioduszewska i Marek Skibiński z Włocławka zajęli piąte miejsce, a Zamiela i Adam Pade ze Szczecina szóste. Magdalena Kucharska, wtedy już zawodniczka AZS Gdańsk, była szósta w deblu.[7] W mikście wystąpiła z synem Leszkiem.[451]",
         "W niedzielę 27 stycznia 1974 roku w sali gdyńskiego Startu reprezentacje juniorskie Polski i NRD rozegrały dwa mecze. Z pięciorga polskich zawodników czworo reprezentowało MRKS.[6]",
         "Teresa Zamiela i Grażyna Mioduszewska wygrały 3:0. Jacek Mielewczyk i Tadeusz Klimkowski z MRKS zagrali z Leszkiem Kucharskim, który reprezentował już SZS-AZS. Czternastoletni Polacy pokonali starszych o dwa i trzy lata przeciwników 5:4.[6,8,13]",
         "W sobotę 16 lutego 1974 roku MRKS pokonał AZS Gdańsk 9:2, a nazajutrz przegrał rewanż 5:6. W marcu dwa razy wygrał ze Ślęzą Wrocław, 6:5 i 7:4. Wiosną przywiózł dwa zwycięstwa z Chodzieży, 7:4 i 8:3. W Gorzowie po porażce z Wartą 4:7 wygrał rewanż 8:3.[270,271,272,273]",
-        "W kwietniu 1975 roku tenisistki MRKS zdobyły w Lubinie drużynowe wicemistrzostwo Polski. W turnieju grało 28 drużyn. Gdańszczanki wyprzedziła tylko Spójnia Warszawa, a trzecie miejsce zajęło Zagłębie Lubin. Składu MRKS gazeta nie podała.[382,383]",
-        "Jeszcze w kwietniu 1975 roku w Gliwicach Teresa Zamiela z MRKS i piętnastoletnia Jolanta Szatko z krakowskiej Wandy zdobyły brązowy medal mistrzostw Polski seniorek w deblu.[435,436,444]",
+        "W kwietniu 1975 roku tenisistki MRKS zdobyły w Lubinie drużynowe wicemistrzostwo Polski. W turnieju grało 28 drużyn. Gdańszczanki wyprzedziła tylko Spójnia Warszawa, a trzecie miejsce zajęło Zagłębie Lubin, w którym grały Alicja Skrzypicka i Danuta Mania. Składu MRKS gazeta nie podała.[382,383,453]",
+        "Jeszcze w kwietniu 1975 roku w Gliwicach Teresa Zamiela z MRKS i piętnastoletnia Jolanta Szatko z krakowskiej Wandy zdobyły brązowy medal mistrzostw Polski seniorek w deblu.[435,436,444] Prasa zapowiadała te zawody na 25–27 kwietnia. Wiesław Pięta, autor książek o tenisie stołowym, wspominał sześć stołów marki Tajfun i pełne trybuny.[449,450,451]",
         "W maju 1975 roku Zamiela zdobyła w Gdyni dwa tytuły mistrzyni Polski juniorek. W czwartek 29 maja w sali Startu wygrała finał singla 2:0, a w deblu zwyciężyła razem z Szatko.[436,437,438] W lipcu obie znalazły się w składzie reprezentacji Polski na mistrzostwa Europy juniorów w Zagrzebiu.[439]",
         "Wiosną 1976 roku MRKS walczył we Włocławku o wejście do I ligi. Awansował GKS Jastrzębie, który uległ miejscowemu Startowi 7:11, ale pokonał gdańszczan. Wyniku tego meczu rybnickie „Nowiny” nie podały. Ta sama gazeta zapowiedziała, że od nowego sezonu drużyny męskie i żeńskie będą grać w I i II lidze osobno.[440]",
         "Klimkowski po latach wspominał dwa starty w mistrzostwach Europy juniorów, w austriackim Mödling w 1976 roku i we francuskim Vichy rok później. Najtrudniej było mu wytrzymać napięcie w ćwierćfinałach, kiedy do medalu brakowało jednego zwycięstwa.[8] Później wzmocnił AZS AWF Gdańsk. W sezonie 1978/79 akademicy, których trenował Giersz, zostali drużynowymi mistrzami Polski.[339]",
         "W sezonie 1976/77 MRKS miał w II lidze dwóch rywali z Trójmiasta, Arkę Gdynia i Konradię Gdańsk. W styczniu 1977 roku pokonał Burzę Wrocław i Olimpię Grudziądz, oba razy 15:3, oraz Ślęzę Wrocław 11:7. Po pierwszej rundzie był czwarty wśród dziesięciu drużyn.[288,289] W lutym zakończył serię pięciu zwycięstw Arki, wygrywając z nią 12:6. Ryszard Weisbrodt i Jacek Mielewczyk zdobyli po cztery punkty. Gdynian prowadził Bogdan Niedziałkowski, kilka lat wcześniej zawodnik MRKS.[290] Na początku marca uległ liderowi, Stali Stoczni Szczecin, 7:11.[327] W kwietniu, po wygranej z Burzą 11:7, gdańszczanie zajmowali trzecie miejsce. Końcowej tabeli nie znaleźliśmy.[291]",
         "W styczniu 1977 roku Mielewczyk i Klimkowski byli też najlepsi w wojewódzkim turnieju klasyfikacyjnym. Wśród seniorek druga była Magdalena Kucharska, wtedy zawodniczka AZS Gdańsk.[288]",
-        "W lutym 1977 roku w I lidze punktowały dla Zagłębia Lubin Zamiela i Mioduszewska. Gazeta podała same nazwiska.[442]",
+        "W sezonie 1976/77 Teresa Zamiela i Grażyna Mioduszewska grały już w Zagłębiu Lubin. We wrześniu 1976 roku „Konkrety” podały, że razem z Przygodą wywalczyły dla tego klubu awans do I ligi kobiet. W lutym 1977 roku obie zdobywały punkty w meczach z Odrą Wrocław.[442,452,453]",
         "Wiosną 1979 roku w Starogardzie Gdańskim Małgorzata Kolbusz i Marlena Kolbusz zajęły drugie i trzecie miejsce w singlu seniorek w mistrzostwach okręgu. Razem zdobyły srebro w deblu. W maju ze Strzelina nadeszła wiadomość o tytule mistrzyń Polski juniorek młodszych dla MRKS. Wywalczyły go Marlena Kolbusz i Małgorzata Kattan.[9,10]",
         "W lutym 1980 roku odbyły się w Gdańsku mistrzostwa Wybrzeża juniorów młodszych. Tomasz Gajewski z MRKS był drugi, a jego klubowy kolega Sylwin Paszyński trzeci. Gazeta zapisała jego imię jako Sylwiusz. Wśród dziewcząt całe podium zajęły zawodniczki AZS WSWF. Wygrała Małgorzata Kucharska przed Ewą Góralską i Karoliną Kubiak.[266]",
         "W sezonie 1979/80 tenisistki MRKS debiutowały w II lidze i zajęły piąte miejsce. Mężczyźni zaczęli te rozgrywki w całkiem nowym składzie, a skończyli na siódmym. W maju 1980 roku „Wieczór Wybrzeża” pisał też, że Marlena Kolbusz zdobyła w rozgrywkach juniorów tytuł mistrzyni Polski, a jej drużyna wygrała drużynowe mistrzostwa Polski. Nie podał daty zawodów.[310]",
@@ -2431,6 +2431,26 @@ window.MRKS = {
     [
       "„Dziennik Bałtycki”, 6 IX 1967, nr 210 (7204), s. 2, W Gdańsku odbył się turniej tenisa stołowego o puchar im. Obrońców Poczty Polskiej.",
       "https://bibliotekacyfrowa.eu/Content/26993/28573-0001.pdf#page=2"
+    ],
+    [
+      "„Życie Radomskie”, 3 IV 1975, nr 76, wyd. R, s. 6, Sportowy kwiecień.",
+      "https://www.bc.radom.pl/dlibra/publication/37740"
+    ],
+    [
+      "„Życie Radomskie”, 21 IV 1975, nr 91, wyd. R, s. 5, Od poniedziałku do niedzieli.",
+      "https://www.bc.radom.pl/dlibra/publication/37833"
+    ],
+    [
+      "PZTS, Pięta: W Gliwicach nastąpiła zmiana pokoleniowa, 16 II 2019, wspomnienie o mistrzostwach indywidualnych z 1975 roku.",
+      "https://www.pzts.pl/aktualnosci/pieta-w-gliwicach-nastapila-zmiana-pokoleniowa/"
+    ],
+    [
+      "„Konkrety”, 17 IX 1976, nr 38 (225), s. 11, Krótko, awans pingpongistek Zagłębia Lubin.",
+      "https://bibliotekamiedziowa.pl/Content/1762/01_KONKRETY_1976_NR_38.pdf#page=11"
+    ],
+    [
+      "„Wiadomości Lubińskie”, 21 V 2020, nr 627, s. 19, Mariusz Babicz, Historia tenisa stołowego w Lubinie – część 2.",
+      "https://bibliotekamiedziowa.pl/Content/3176/01_WIADOMOSCI_LUBINSKIE_2020_NR_627.pdf#page=19"
     ]
   ],
   "extra39": [
@@ -5869,6 +5889,11 @@ window.MRKS = {
       "kronika/4"
     ],
     [
+      "IX 1976",
+      "„Konkrety” wymieniają Zamielę i Mioduszewską, wcześniej zawodniczki MRKS, w drużynie Zagłębia Lubin, która awansowała do I ligi kobiet.[452]",
+      "kronika/4"
+    ],
+    [
       "II 1977",
       "W derbach II ligi MRKS wygrywa z Arką Gdynia 12:6. Ryszard Weisbrodt i Jacek Mielewczyk zdobywają po cztery punkty.[290]",
       "kronika/4"
@@ -6212,7 +6237,7 @@ window.MRKS = {
     ],
     [
       "Jak skończyły się baraże mężczyzn w 1987 roku?",
-      "W kwietniu 1987 roku MRKS zajął drugie miejsce w II lidze i miał grać w barażach o I ligę. Ich wyniku jeszcze nie znamy.[350]",
+      "W kwietniu 1987 roku MRKS zajął drugie miejsce w II lidze i miał grać w barażach o I ligę. Ich wyniku jeszcze nie znamy.[350] W „Dzienniku Bałtyckim” z maja tego roku nie znaleźliśmy żadnej relacji.",
       "kronika/5"
     ],
     [
@@ -7574,6 +7599,24 @@ window.MRKS = {
       [
         "kronika/4"
       ]
+    ],
+    [
+      "Skrzypicka Alicja",
+      [
+        "kronika/4"
+      ]
+    ],
+    [
+      "Mania Danuta",
+      [
+        "kronika/4"
+      ]
+    ],
+    [
+      "Przygoda Anna",
+      [
+        "kronika/4"
+      ]
     ]
   ],
   "gallery": [
@@ -8423,6 +8466,12 @@ window.MRKS = {
   "news": [
     [
       "31 XII 2026",
+      "Z MRKS do Zagłębia Lubin",
+      "Teresa Zamiela i Grażyna Mioduszewska w styczniu 1974 roku grały razem dla MRKS. We wrześniu 1976 roku były już w drużynie Zagłębia Lubin, która awansowała do I ligi. Kiedy zmieniły klub, jeszcze nie wiemy.[7,452]",
+      "kronika/4"
+    ],
+    [
+      "31 XII 2026",
       "Trzy medale Teresy Zamieli z 1975 roku",
       "W gazetach z Gdańska, Krakowa i Łodzi odnaleźliśmy dwa złote medale mistrzostw Polski juniorek i brąz mistrzostw Polski seniorek. Składu drużyny, która w tym samym roku zdobyła wicemistrzostwo Polski, nadal szukamy.[435,437,438,382]",
       "kronika/4"
@@ -8768,8 +8817,8 @@ window.MRKS = {
         ],
         [
           "1987",
-          132,
-          "52–53, 58–59, 64–75, 77–80, 82–83, 85–98, 100–103, 105, 107–112, 114–130, 230–241, 243–250, 252–265, 267–275, 277–299, 301–302"
+          135,
+          "52–53, 58–59, 64–75, 77–80, 82–83, 85–98, 100–130, 230–241, 243–250, 252–265, 267–275, 277–299, 301–302"
         ],
         [
           "1988",
@@ -8890,6 +8939,26 @@ window.MRKS = {
           "1981",
           104,
           "1–16, 18–21, 23–41, 43–48, 50–80, 82–96, 98–110"
+        ]
+      ]
+    ],
+    [
+      "„Życie Radomskie”",
+      [
+        [
+          "1975",
+          25,
+          "74–98"
+        ]
+      ]
+    ],
+    [
+      "„Stolica”",
+      [
+        [
+          "1975",
+          6,
+          "14–19"
         ]
       ]
     ]
@@ -9544,6 +9613,22 @@ window.MRKS = {
     "448": [
       "Weisbrodt wygrywa, Konradia trzecia w turnieju drużynowym",
       "Singiel seniorów wygrał Ryszard Weisbrodt. Zdobył puchar ufundowany przez Konradię. Gazeta podała przy nim tylko miasto. Konradia Gdańsk zajęła trzecie miejsce za drużynami Łączności z Krakowa i Lublina. Trzy pierwsze miejsca wśród juniorów zajęli zawodnicy Konradii."
+    ],
+    "449": [
+      "Zapowiedź mistrzostw Polski w Gliwicach",
+      "Radomska gazeta zapowiedziała na kwiecień 43. mistrzostwa Polski w tenisie stołowym w Gliwicach. Teresa Zamiela z MRKS i Jolanta Szatko z Wandy Kraków zdobyły tam brąz w deblu. Ich wynik podał w maju „Głos Nowej Huty”."
+    ],
+    "450": [
+      "Mistrzostwa w Gliwicach 25–27 kwietnia",
+      "W tygodniowym terminarzu gazeta podała datę mistrzostw Polski w Gliwicach, od 25 do 27 kwietnia."
+    ],
+    "452": [
+      "Zamiela i Mioduszewska awansują z Zagłębiem Lubin",
+      "Krótka notatka o awansie tenisistek Zagłębia Lubin do I ligi. Wywalczyły go Przygoda, Zamiela i Mioduszewska. Liga miała osiem drużyn. Kiedy obie gdańszczanki przeszły do Lubina, gazeta nie napisała."
+    ],
+    "453": [
+      "Kto zdobył brąz dla Lubina w 1975 roku",
+      "Mariusz Babicz opisał historię tenisa stołowego w Lubinie. W 1975 roku brąz drużynowych mistrzostw Polski zdobyły dla Zagłębia Alicja Skrzypicka i Danuta Mania. Teresa Zamiela i Grażyna Mioduszewska są w składzie ligowym z lat 1977–1978."
     ]
   }
 };
