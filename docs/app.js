@@ -189,7 +189,7 @@ uses('sezony',D.seasonNote,...D.seasons.flatMap(s=>[s[1],s[2]]));
 uses('sale',...D.halls.map(h=>h[2]));
 uses('pytania',...D.questions.map(q=>q[1]));
 // grupa wynika z początku opisu bibliograficznego
-const shelves=[['','Wszystkie',/./],['gazety','Gazety',/„(Dziennik Bałtycki|Głos Słupski|Wieczór Wybrzeża|Gazeta Gdańska|Przegląd Sportowy|Głos Pomorza|Głos Wybrzeża|Głos Koszaliński \/ Głos Słupski|Nowiny)”/],['archiwa','Biuletyny i archiwa',/^(WKKF|AP w|Archiwum)/],['pzts','PZTS',/^PZTS/],['pwzts','Pomorski związek',/^Pomorski/],['pingpong','Pingpong.com.pl',/^Pingpong/],['trojmiasto','Trojmiasto.pl',/^Trojmiasto/],['klub','Klub',/^MRKS/],['inne','Pozostałe',/^/]];
+const shelves=[['','Wszystkie',/./],['gazety','Gazety',/„(Dziennik Bałtycki|Głos Słupski|Wieczór Wybrzeża|Gazeta Gdańska|Przegląd Sportowy|Głos Pomorza|Głos Wybrzeża|Głos Koszaliński \/ Głos Słupski|Nowiny|Głos Nowej Huty|Dziennik Popularny|Dziennik Łódzki|Konkrety)”/],['archiwa','Biuletyny i archiwa',/^(WKKF|AP w|Archiwum)/],['pzts','PZTS',/^PZTS/],['pwzts','Pomorski związek',/^Pomorski/],['pingpong','Pingpong.com.pl',/^Pingpong/],['trojmiasto','Trojmiasto.pl',/^Trojmiasto/],['klub','Klub',/^MRKS/],['inne','Pozostałe',/^/]];
 const shelf=label=>shelves.slice(1).find(([,,re])=>re.test(label))[0];
 function sources(n){
  return `<section class="wrap content sources">${section('Bibliografia • pozycje 1–'+(D.sources.length-1),'Źródła','Artykuły, kroniki, protokoły i inwentarze archiwalne. Numeracja odpowiada przypisom w portalu. Linki do materiałów zewnętrznych otwierają się w nowej karcie.')}
@@ -741,7 +741,7 @@ function pressArchive(){
  <div class="archive-links"><a href="#prasa">Wycinki z odpisami ${arrow}</a><a href="#roczniki">Sprawdzone roczniki ${arrow}</a></div>
  </div><a class="paper-stack" href="#archiwum/53" aria-label="Zobacz tabelę Motławy z 25 października 1967 roku">
  <img src="${file('points2.png')}" alt=""><img src="${file('taba.png')}" alt=""><span>Głos Słupski • 1967</span></a></div>
- <div class="archive-features">${[[407,'1994','Awans w Sulęcinie'],[418,'1998','Rewanż z Naprzodem'],[423,'2000','Mistrz Polski pokonany']].map(([n,y,h])=>`<a href="#archiwum/${n}"><span>${y}</span>${h} ${arrow}</a>`).join('')}</div>
+ <div class="archive-features">${[[437,'1975','Dwa złota Zamieli'],[407,'1994','Awans w Sulęcinie'],[423,'2000','Mistrz Polski pokonany']].map(([n,y,h])=>`<a href="#archiwum/${n}"><span>${y}</span>${h} ${arrow}</a>`).join('')}</div>
  <form id="archive-form" role="search" aria-label="Archiwum prasy">
  <div class="archive-controls">
  <label>Szukaj w archiwum<input type="search" name="words" placeholder="Nazwisko, klub, rok lub wynik" autocapitalize="off"></label>
@@ -758,6 +758,11 @@ function archiveDetail(id){
  const r=archiveById.get(id);
  if(!r)return `<article class="reader"><h1>Inne źródło</h1><a class="btn" href="#zrodla/${id}">Zobacz w bibliografii ${arrow}</a></article>`;
  const f=D.finals[r.gameIndex],paths=[...(usedIn.get(id)||[])];
+ const dossiers=[
+  ['Śladami Motławy',[235,265,441,51,443,56,52,447,448,4,53,57,54,402]],
+  ['Zawodniczki i wyniki z lat 1974–1977',[7,6,382,444,435,437,438,439,442]]
+ ];
+ const dossier=dossiers.find(([,numbers])=>numbers.includes(id));
  return `<article class="reader archive-item"><a class="back" href="#archiwum">← Archiwum prasy</a>
  ${section(esc(r.journal)+' • '+esc(r.date),r.lead,r.desc)}
  <p class="archive-bib">${tidy(r.label)}</p>
@@ -765,6 +770,7 @@ function archiveDetail(id){
  ${f?scoreboard(f,r.gameIndex)+table(f.rows,f.caption,f.refs):''}
  ${r.cuts.map(({pic,alt,num})=>`<figure class="arch-cut">${imageButton(pic,alt,D.pressCap[id])}<figcaption>${tidy(alt)} ${transcript(pic)}<a class="more" href="#prasa/${num}">Opracowanie wycinka ${arrow}</a></figcaption></figure>`).join('')}
  ${paths.length?`<p class="used"><span class="meta">W kronice</span>${mentions(paths)}</p>`:''}
+ ${dossier?`<aside class="archive-cross"><h2>${esc(dossier[0])}</h2>${dossier[1].filter(n=>n!==id&&archiveById.has(n)).map(n=>{const ar=archiveById.get(n);return `<a href="#archiwum/${n}"><span class="meta">${esc(ar.date)}</span><span>${tidy(ar.lead)} ${arrow}</span></a>`}).join('')}</aside>`:''}
  <a class="related" href="#archiwum">Wszystkie materiały prasowe ${arrow}</a></article>`;
 }
 function loadArchive(saved){

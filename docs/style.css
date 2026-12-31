@@ -595,3 +595,12 @@ mark{background:#f6dfae;color:inherit;padding:0 1px}
 @media print{.archive-controls,.archive-tools,.archive-features,.paper-stack,.archive-links{display:none}.archive-row{break-inside:avoid}.archive .pagehead h1{font-size:38px}.archive-top{display:block}}
 
 @media(min-width:1101px) and (max-width:1190px){#nav{column-gap:20px}.head{column-gap:26px}}
+
+.archive-cross{margin:2.5rem 0 1.75rem}
+.archive-cross h2{margin-bottom:1rem}
+.archive-cross a{display:grid;grid-template-columns:9rem 1fr;gap:1rem;align-items:baseline;padding:.78rem 0;border-top:1px solid #092e3d38;text-decoration:none;line-height:1.35;font-size:1.12rem}
+.archive-cross a:last-child{border-bottom:1px solid #092e3d38}
+.archive-cross a:hover span+span,.archive-cross a:focus-visible span+span{text-decoration:underline;text-underline-offset:.2em}
+.archive-cross .meta{color:#993326;font-size:.81rem}
+.archive-cross svg{width:.9em;height:.9em}
+@media(max-width:600px){.archive-cross a{grid-template-columns:1fr;gap:.22rem}}

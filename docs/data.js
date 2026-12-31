@@ -15,8 +15,10 @@ window.MRKS = {
       "date": "1965–1968",
       "title": "Trzy punkty Wan-Te",
       "body": [
-        "Najstarszy znany wynik Motławy zachowali jej rywale. W sezonie 1965/66 juniorzy Startu Elbląg pokonali gdańszczan 5:1 i zdobyli mistrzostwo okręgu. Wymienieni w elbląskiej kronice Landowski, Giersz, Bykowski i Widman grali dla Startu. Składu Motławy nie podano.[3] Seniorzy Motławy nie grali jeszcze w lidze okręgowej. W jej końcowej tabeli z marca 1966 roku jest dziesięć drużyn, ale nie ma wśród nich klubu ze stoczni.[265]",
+        "Najstarszy znany wynik Motławy zachowali jej rywale. W sezonie 1965/66 juniorzy Startu Elbląg pokonali gdańszczan 5:1 i zdobyli mistrzostwo okręgu. Wymienieni w elbląskiej kronice Landowski, Giersz, Bykowski i Widman grali dla Startu. Składu Motławy nie podano.[3,445] Seniorzy Motławy nie grali jeszcze w lidze okręgowej. W jej końcowej tabeli z marca 1966 roku jest dziesięć drużyn, ale nie ma wśród nich klubu ze stoczni.[265]",
+        "Sezon 1966/67 zawodnicy z okręgu mieli zacząć w sali Gdańskiej Stoczni Remontowej. Na 27 i 28 sierpnia 1966 roku „Dziennik Bałtycki” zapowiedział tam turniej klasyfikacyjny o puchary dyrektora stoczni i rady zakładowej.[51,443] W październiku gazeta wymieniła w relacji z Malborka juniorkę Motławy, Z. Grzegorzewską.[52]",
         "Zanim rozpoczął się sezon 1967/68, Motława wygrała klasyfikację klubową pierwszego okręgowego turnieju w Gdańsku. Zebrała 4174 punkty.[3]",
+        "We wrześniu 1967 roku Ryszard Weisbrodt wygrał w Gdańsku turniej seniorów o puchar imienia Obrońców Poczty Polskiej. Rok wcześniej grał w tych zawodach dla Konradii. Tym razem gazeta podała przy nim tylko miasto.[56,448]",
         "W październiku 1967 roku Budowlani Koszalin rozpoczęli ligowy weekend od zwycięstwa 11:0 nad Polonią Gdańsk. W niedzielę podejmowali Motławę.[4,54]",
         "W Koszalinie Motława wygrała 6:5. Połowę punktów zdobył młody inżynier z Wietnamu, który odbywał praktykę w Stoczni Gdańskiej. „Głos Słupski” zapisał jego nazwisko jako Wan-Te. Ryszard Weisbrodt dołożył dwa punkty. Jeden zdobył zawodnik zapisany jako Biuk, najpewniej Janusz Bilik.[4,47,54]",
         "Po sześciu spotkaniach Motława prowadziła w lidze międzywojewódzkiej z kompletem zwycięstw i bilansem gier 54:12. W marcu 1968 roku w Gdańsku Budowlani wygrali rewanż 7:4.[53,54]",
@@ -28,9 +30,9 @@ window.MRKS = {
       "title": "Do MRKS z awansem",
       "body": [
         "W sezonie 1968/69 Motława znów wygrała sześć pierwszych spotkań. W październiku 1968 roku „Głos Słupski” wydrukował tabelę ligi międzywojewódzkiej po szóstej kolejce. Na czele widniała Motława Gdańsk z bilansem gier 56:10.[5] Miesiąc później „Dziennik Bałtycki” podpowiadał młodym czytelnikom, w których klubach mogą trenować. Przy tenisie stołowym wymienił tylko Start Gdynia i Motławę.[263]",
-        "Jednym z rywali był Start Elbląg. Tym razem gdańszczanie wygrali 11:0. W ich barwach występował wychowanek elbląskiego tenisa Adam Giersz, który jeszcze kilka sezonów wcześniej należał do juniorów Startu. Do Gdańska przyjechał na studia.[339] W 1969 roku został indywidualnym mistrzem Elbląga jako zawodnik Motławy.[3] Dla MRKS grał do 1971 roku. Był już wtedy magistrem i asystentem na uczelni. Potem prowadził jeszcze drużynę AZS Uniwersytetu Gdańskiego.[339] Po latach był ministrem sportu.[3]",
+        "Jednym z rywali był Start Elbląg. Tym razem gdańszczanie wygrali 11:0. W ich barwach występował wychowanek elbląskiego tenisa Adam Giersz, który jeszcze kilka sezonów wcześniej należał do juniorów Startu. Do Gdańska przyjechał na studia.[339] W 1969 roku został indywidualnym mistrzem Elbląga jako zawodnik Motławy.[3,445] Dla MRKS grał do 1971 roku. Był już wtedy magistrem i asystentem na uczelni. Potem prowadził jeszcze drużynę AZS Uniwersytetu Gdańskiego.[339] Po latach był ministrem sportu.[3]",
         "Po pierwszej rundzie Motława prowadziła, a na koniec sezonu zdobyła mistrzostwo ligi i awans do II ligi.[1,3] W maju 1969 roku „Dziennik Bałtycki” wyróżnił ten awans w relacji z walnego zebrania okręgowego związku. W rozgrywkach drużynowych na Wybrzeżu grało wtedy 161 zespołów i około 1200 osób. Aleksander Mielewczyk został w nowym zarządzie przewodniczącym wydziału szkolenia.[264]",
-        "4 lipca 1969 roku członkowie Motławy i Portowca spotkali się w Morskim Domu Kultury w Nowym Porcie. Powołali Morski Robotniczy Klub Sportowy „Gdańsk”. Pierwszym prezesem został Stanisław Chełstowski, a sprawy sportowe powierzono Feliksowi Zawadzkiemu. Oba kluby miały sekcje piłki nożnej i żeglarstwa. Drugoligową sekcję tenisa stołowego wniosła do MRKS Motława.[1]"
+        "4 lipca 1969 roku członkowie Motławy i Portowca spotkali się w Morskim Domu Kultury w Nowym Porcie. Powołali Morski Robotniczy Klub Sportowy „Gdańsk”. Pierwszym prezesem został Stanisław Chełstowski, a sprawy sportowe powierzono Feliksowi Zawadzkiemu. Oba kluby miały sekcje piłki nożnej i żeglarstwa. Drugoligową sekcję tenisa stołowego wniosła do MRKS Motława.[1] W Nowym Porcie grywano rekreacyjnie. Na sierpień 1967 roku ognisko TKKF „Portowiec” zapowiedziało turniej tenisa stołowego dla dzieci i młodzieży, a zapisy przyjmował sekretariat klubu przy Oliwskiej 33.[447]"
       ]
     },
     {
@@ -48,9 +50,13 @@ window.MRKS = {
         "Teresa Zamiela i Grażyna Mioduszewska wygrały 3:0. Jacek Mielewczyk i Tadeusz Klimkowski z MRKS zagrali z Leszkiem Kucharskim, który reprezentował już SZS-AZS. Czternastoletni Polacy pokonali starszych o dwa i trzy lata przeciwników 5:4.[6,7,8,13]",
         "W sobotę 16 lutego 1974 roku MRKS pokonał AZS Gdańsk 9:2, a nazajutrz przegrał rewanż 5:6. W marcu dwa razy wygrał ze Ślęzą Wrocław, 6:5 i 7:4. Wiosną przywiózł dwa zwycięstwa z Chodzieży, 7:4 i 8:3. W Gorzowie po porażce z Wartą 4:7 wygrał rewanż 8:3.[270,271,272,273]",
         "W kwietniu 1975 roku tenisistki MRKS zdobyły w Lubinie drużynowe wicemistrzostwo Polski. W turnieju grało 28 drużyn. Gdańszczanki wyprzedziła tylko Spójnia Warszawa, a trzecie miejsce zajęło Zagłębie Lubin. Składu MRKS gazeta nie podała.[382,383]",
+        "Jeszcze w kwietniu 1975 roku w Gliwicach Teresa Zamiela z MRKS i piętnastoletnia Jolanta Szatko z krakowskiej Wandy zdobyły brązowy medal mistrzostw Polski seniorek w deblu.[435,436,444]",
+        "W maju 1975 roku Zamiela zdobyła w Gdyni dwa tytuły mistrzyni Polski juniorek. W czwartek 29 maja w sali Startu wygrała finał singla 2:0, a w deblu zwyciężyła razem z Szatko.[436,437,438] W lipcu obie znalazły się w składzie reprezentacji Polski na mistrzostwa Europy juniorów w Zagrzebiu.[439]",
+        "Wiosną 1976 roku MRKS walczył we Włocławku o wejście do I ligi. Awansował GKS Jastrzębie, który uległ miejscowemu Startowi 7:11, ale pokonał gdańszczan. Wyniku tego meczu rybnickie „Nowiny” nie podały. Ta sama gazeta zapowiedziała, że od nowego sezonu drużyny męskie i żeńskie będą grać w I i II lidze osobno.[440]",
         "Klimkowski po latach wspominał dwa starty w mistrzostwach Europy juniorów, w austriackim Mödling w 1976 roku i we francuskim Vichy rok później. Najtrudniej było mu wytrzymać napięcie w ćwierćfinałach, kiedy do medalu brakowało jednego zwycięstwa.[8] Później wzmocnił AZS AWF Gdańsk. W sezonie 1978/79 akademicy, których trenował Giersz, zostali drużynowymi mistrzami Polski.[339]",
         "W sezonie 1976/77 MRKS miał w II lidze dwóch rywali z Trójmiasta, Arkę Gdynia i Konradię Gdańsk. W styczniu 1977 roku pokonał Burzę Wrocław i Olimpię Grudziądz, oba razy 15:3, oraz Ślęzę Wrocław 11:7. Po pierwszej rundzie był czwarty wśród dziesięciu drużyn.[288,289] W lutym zakończył serię pięciu zwycięstw Arki, wygrywając z nią 12:6. Ryszard Weisbrodt i Jacek Mielewczyk zdobyli po cztery punkty. Gdynian prowadził Bogdan Niedziałkowski, kilka lat wcześniej zawodnik MRKS.[290] Na początku marca uległ liderowi, Stali Stoczni Szczecin, 7:11.[327] W kwietniu, po wygranej z Burzą 11:7, gdańszczanie zajmowali trzecie miejsce. Końcowej tabeli nie znaleźliśmy.[291]",
         "W styczniu 1977 roku Mielewczyk i Klimkowski byli też najlepsi w wojewódzkim turnieju klasyfikacyjnym. Wśród seniorek druga była Magdalena Kucharska, wtedy zawodniczka AZS Gdańsk.[288]",
+        "W lutym 1977 roku w I lidze punktowały dla Zagłębia Lubin Zamiela i Mioduszewska. Gazeta podała same nazwiska.[442]",
         "Wiosną 1979 roku w Starogardzie Gdańskim Małgorzata Kolbusz i Marlena Kolbusz zajęły drugie i trzecie miejsce w singlu seniorek w mistrzostwach okręgu. Razem zdobyły srebro w deblu. W maju ze Strzelina nadeszła wiadomość o tytule mistrzyń Polski juniorek młodszych dla MRKS. Wywalczyły go Marlena Kolbusz i Małgorzata Kattan.[9,10]",
         "W lutym 1980 roku odbyły się w Gdańsku mistrzostwa Wybrzeża juniorów młodszych. Tomasz Gajewski z MRKS był drugi, a jego klubowy kolega Sylwin Paszyński trzeci. Gazeta zapisała jego imię jako Sylwiusz. Wśród dziewcząt całe podium zajęły zawodniczki AZS WSWF. Wygrała Małgorzata Kucharska przed Ewą Góralską i Karoliną Kubiak.[266]",
         "W sezonie 1979/80 tenisistki MRKS debiutowały w II lidze i zajęły piąte miejsce. Mężczyźni zaczęli te rozgrywki w całkiem nowym składzie, a skończyli na siódmym. W maju 1980 roku „Wieczór Wybrzeża” pisał też, że Marlena Kolbusz zdobyła w rozgrywkach juniorów tytuł mistrzyni Polski, a jej drużyna wygrała drużynowe mistrzostwa Polski. Nie podał daty zawodów.[310]",
@@ -615,13 +621,17 @@ window.MRKS = {
       "stamp": "Hala MRKS   /   publikacja 2021",
       "w": 301,
       "caption": "Turniej „Urodziny Andrzeja” w hali MRKS. Tym zdjęciem „Gazeta Gdańska” zilustrowała rozmowę z Ryszardem Weisbrodtem. Wydanie nosi datę 17 września 2021 roku.",
-      "story": "W 1967 roku w Koszalinie Weisbrodt zdobył dwa punkty dla Motławy. W lutym 1968 roku został mistrzem okręgu seniorów, a w 1969 roku, już jako zawodnik MRKS, zwyciężył w Malborku. W wywiadzie wspominał, jak razem z Aleksandrem Mielewczykiem wprowadzał do rozgrywek młodszych graczy.[4,54,57,47,43]",
+      "story": "W 1967 roku w Koszalinie Weisbrodt zdobył dwa punkty dla Motławy. W lutym 1968 roku został mistrzem okręgu seniorów, a w 1969 roku, już jako zawodnik MRKS, zwyciężył w Malborku. W wywiadzie wspominał, jak razem z Aleksandrem Mielewczykiem wprowadzał do rozgrywek młodszych graczy.[4,54,57,47,43] W 2021 roku Włodzimierz Machnikowski z Radia Gdańsk wspominał, że dzięki niemu na mistrzostwach Polski dziennikarzy nie zawsze przegrywał z byłymi ligowcami. Radio przypomniało też, że Weisbrodt od razu poznał się na talencie siedmioletniej Natalii Partyki, która przyszła do hali przy Meissnera za starszą siostrą.[446]",
       "alt": "W hali MRKS przy stole stoją dwaj mężczyźni, między nimi siedzi kobieta. Z prawej strony mężczyzna trzyma mikrofon i kartkę. Na tablicy wynik 0:0.",
       "credit": "„Gazeta Gdańska” nr 685, s. 11. Autor zdjęcia niepodany.",
       "refs": [
         [
           "T. Łunkiewicz, wywiad z Ryszardem Weisbrodtem, „Gazeta Gdańska” 685, s. 11.",
           "https://wybrzeze24.pl/component/jdownloads/finish/3-gazeta-gdaska/3001-gazeta-gdaska-685#page=11"
+        ],
+        [
+          "Radio Gdańsk, materiał Włodzimierza Machnikowskiego o Ryszardzie Weisbrodcie, 11 IX 2021.",
+          "https://radiogdansk.pl/sport/2021/09/11/50-lat-przy-tenisowym-stole-ryszard-weisbrodt-zdaje-sprawozdanie-i-koncentruje-sie-na-kibicowaniu/"
         ]
       ],
       "chapter": 17
@@ -2364,6 +2374,62 @@ window.MRKS = {
     [
       "„Głos Pomorza”, 14 XII 1992, s. 5, Smykowska najlepsza wśród kadetek.",
       "https://bibliotekacyfrowa.eu/Content/12597/5852-0001.pdf#page=5"
+    ],
+    [
+      "„Głos Nowej Huty”, 9–16 V 1975, nr 19 (959), s. 5, Pingpongowe ciekawostki.",
+      "https://cyfrowa.biblioteka.krakow.pl/Content/2896/PDF/nr19_1975.pdf#page=5"
+    ],
+    [
+      "Paweł Panuś, 75 lat Klubu Sportowego Wanda Kraków, s. 88–89. Medale Jolanty Szatko z Teresą Zamielą i Mileny Feliks z Alanem Wosiem.",
+      "https://wandakrakow.com.pl/wp-content/uploads/2025/11/Wanda_Krakow_2025_v1.pdf#page=88"
+    ],
+    [
+      "„Dziennik Bałtycki”, 30 V 1975, nr 123 (9595), s. 2, W Gdyni odbyły się mistrzostwa Polski młodzików i juniorów w tenisie stołowym.",
+      "https://bibliotekacyfrowa.eu/Content/38440/38279-0001.pdf#page=2"
+    ],
+    [
+      "„Głos Nowej Huty”, 13–19 VI 1975, nr 24 (964), s. 5, Nowinki znad pingpongowego stołu.",
+      "https://cyfrowa.biblioteka.krakow.pl/Content/2901/PDF/nr24_1975.pdf#page=5"
+    ],
+    [
+      "„Dziennik Popularny”, 30 VII 1975, nr 167 (8165), s. 2, Kiełbowska w reprezentacji Polski na ME.",
+      "https://bc.wbp.lodz.pl/Content/50847/Dziennik_Popularny1975nr167.pdf#page=2"
+    ],
+    [
+      "„Nowiny”, 26 V 1976, nr 21 (974), s. 6, Radość w Jastrzębiu oraz Panie grały skuteczniej.",
+      "https://sbc.org.pl/Content/548929/PDF/Nowiny_1976_21.pdf#page=6"
+    ],
+    [
+      "„Dziennik Bałtycki”, 27 V 1966, nr 124 (6808), s. 2, Walne zebranie pingpongistów.",
+      "https://bibliotekacyfrowa.eu/Content/26510/28130-0001.pdf#page=2"
+    ],
+    [
+      "„Konkrety”, 11 II 1977, nr 6 (246), s. 10, Krótko, tenisistki Zagłębia Lubin.",
+      "https://bibliotekamiedziowa.pl/Content/8739/01_KONKRETY_1977_NR_6_OCR.pdf#page=10"
+    ],
+    [
+      "„Dziennik Bałtycki”, 28–29 VIII 1966, nr 204 (6888), s. 2, Niedzielne imprezy sportowe.",
+      "https://bibliotekacyfrowa.eu/Content/26590/28213-0001.pdf#page=2"
+    ],
+    [
+      "„Dziennik Łódzki”, 28 IV 1975, nr 96 (8194), s. 8, Tytuł pozostał w rodzinie.",
+      "https://bc.wbp.lodz.pl/Content/64063/Dziennik_Lodzki_1975_nr96a.pdf#page=8"
+    ],
+    [
+      "LKS Mlexer Elbląg, Historia Mlexer Elbląg, plik PDF, s. 4–5. Sezony 1965/66 i 1968/69. Ten sam tekst co w kronice pod numerem 3.",
+      "https://mlexer-elblag.pl/wp-content/uploads/2024/05/Historia-Mlexer.pdf#page=4"
+    ],
+    [
+      "Włodzimierz Machnikowski, 50 lat przy tenisowym stole. Ryszard Weisbrodt zdaje sprawozdanie i koncentruje się na kibicowaniu, Radio Gdańsk, 11 IX 2021.",
+      "https://radiogdansk.pl/sport/2021/09/11/50-lat-przy-tenisowym-stole-ryszard-weisbrodt-zdaje-sprawozdanie-i-koncentruje-sie-na-kibicowaniu/"
+    ],
+    [
+      "„Dziennik Bałtycki”, 6–7 VIII 1967, nr 184, s. 2, Sportowa akcja letnia dla dzieci i młodzieży w Nowym Porcie.",
+      "https://bibliotekacyfrowa.eu/Content/26967/28495-0001.pdf#page=2"
+    ],
+    [
+      "„Dziennik Bałtycki”, 6 IX 1967, nr 210 (7204), s. 2, W Gdańsku odbył się turniej tenisa stołowego o puchar im. Obrońców Poczty Polskiej.",
+      "https://bibliotekacyfrowa.eu/Content/26993/28573-0001.pdf#page=2"
     ]
   ],
   "extra39": [
@@ -2381,7 +2447,7 @@ window.MRKS = {
     ],
     [
       "Sezon 1965/66",
-      "Elbląska kronika odnotowuje zwycięstwo juniorów Startu nad Motławą 5:1. To najwcześniejszy odnaleziony wynik tenisistów stołowych Motławy. Kronikarz nie podał daty meczu.[3]"
+      "Elbląska kronika odnotowuje zwycięstwo juniorów Startu nad Motławą 5:1. To najwcześniejszy odnaleziony wynik tenisistów stołowych Motławy. Kronikarz nie podał daty meczu.[3,445]"
     ],
     [
       "13 lutego 1966",
@@ -2392,8 +2458,20 @@ window.MRKS = {
       "„Dziennik Bałtycki” wydrukował końcową tabelę ligi okręgowej seniorów. Jest w niej dziesięć drużyn, od Konradii Gdańsk po LZS Kościerzyna. Motławy wśród nich nie ma. W sezonie 1965/66 klub miał więc w rozgrywkach juniorów, ale nie seniorską drużynę w lidze okręgowej.[265]"
     ],
     [
+      "27 maja 1966",
+      "„Dziennik Bałtycki” wymienił A. Mielewczyka w nowym zarządzie okręgowego związku. Klubu nie podał. Trzy lata później Aleksander Mielewczyk został tam przewodniczącym wydziału szkolenia.[441,264]"
+    ],
+    [
+      "27–28 sierpnia 1966",
+      "Sezon miał się rozpocząć w sali Gdańskiej Stoczni Remontowej. W sobotę o 16 mieli zacząć seniorki i seniorzy, w niedzielę o 9 juniorki i juniorzy. Zapowiedź nie mówi, czy wystąpią zawodnicy Motławy.[51,443]"
+    ],
+    [
       "20 października 1966",
       "W relacji z Malborka „Dziennik Bałtycki” wymienił juniorkę Z. Grzegorzewską. To pierwsza zawodniczka Motławy, którą udało się wskazać w odnalezionej prasie.[52]"
+    ],
+    [
+      "Wrzesień 1967",
+      "Ryszard Weisbrodt wygrał w Gdańsku turniej seniorów o puchar imienia Obrońców Poczty Polskiej. Jego klubu gazeta nie podała. W październiku zdobył już dwa punkty dla Motławy w Koszalinie.[448,4]"
     ],
     [
       "4 lipca 1969",
@@ -3418,6 +3496,42 @@ window.MRKS = {
       "382"
     ],
     [
+      "1975",
+      "indywidualne mistrzostwa Polski, Gliwice",
+      "s",
+      "debel",
+      3,
+      [
+        "Teresa Zamiela"
+      ],
+      "z Jolantą Szatko z Wandy Kraków",
+      "435,436"
+    ],
+    [
+      "1975",
+      "mistrzostwa Polski juniorek, Gdynia",
+      "j",
+      "singiel",
+      1,
+      [
+        "Teresa Zamiela"
+      ],
+      "",
+      "437"
+    ],
+    [
+      "1975",
+      "mistrzostwa Polski juniorek, Gdynia",
+      "j",
+      "debel",
+      1,
+      [
+        "Teresa Zamiela"
+      ],
+      "z Jolantą Szatko z Wandy Kraków",
+      "436,438"
+    ],
+    [
       "1979",
       "mistrzostwa Polski juniorek młodszych, Strzelin",
       "j",
@@ -3822,7 +3936,7 @@ window.MRKS = {
         "Alan Woś"
       ],
       "z Mileną Feliks z Krakowa",
-      "84"
+      "84,436"
     ],
     [
       "2004",
@@ -5664,9 +5778,19 @@ window.MRKS = {
       "poczatki"
     ],
     [
+      "27–28 VIII 1966",
+      "Gazeta zapowiada otwarcie sezonu w sali Gdańskiej Stoczni Remontowej.[51,443]",
+      "poczatki"
+    ],
+    [
       "20 X 1966",
       "„Dziennik Bałtycki” wymienia Z. Grzegorzewską. To pierwsza zawodniczka Motławy znana nam z nazwiska.[52]",
       "prasa/4"
+    ],
+    [
+      "IX 1967",
+      "Ryszard Weisbrodt wygrywa w Gdańsku turniej seniorów o puchar imienia Obrońców Poczty Polskiej.[448]",
+      "kronika/2"
     ],
     [
       "X 1967",
@@ -5716,6 +5840,26 @@ window.MRKS = {
     [
       "IV 1975",
       "Tenisistki MRKS zdobywają w Lubinie drużynowe wicemistrzostwo Polski.[382]",
+      "kronika/4"
+    ],
+    [
+      "IV 1975",
+      "W Gliwicach Teresa Zamiela i Jolanta Szatko z Wandy Kraków zdobywają brąz mistrzostw Polski seniorek w deblu.[435,436]",
+      "kronika/4"
+    ],
+    [
+      "V 1975",
+      "W Gdyni Teresa Zamiela zostaje mistrzynią Polski juniorek w singlu, a z Jolantą Szatko także w deblu.[437,438]",
+      "kronika/4"
+    ],
+    [
+      "VII 1975",
+      "Teresa Zamiela trafia do reprezentacji Polski na mistrzostwa Europy juniorów w Zagrzebiu.[439]",
+      "kronika/4"
+    ],
+    [
+      "V 1976",
+      "Gazeta donosi o barażach we Włocławku. MRKS przegrywa z GKS Jastrzębie, który awansuje do I ligi.[440]",
       "kronika/4"
     ],
     [
@@ -6037,7 +6181,7 @@ window.MRKS = {
     ],
     [
       "Kto grał dla Motławy w sezonie 1965/66?",
-      "Kronika Startu Elbląg podaje wynik meczu juniorów i nazwiska elblążan. Składu gdańszczan ani daty spotkania w niej nie ma.[3]",
+      "Kronika Startu Elbląg podaje wynik meczu juniorów i nazwiska elblążan. Składu gdańszczan ani daty spotkania w niej nie ma.[3,445]",
       "apel"
     ],
     [
@@ -6052,7 +6196,12 @@ window.MRKS = {
     ],
     [
       "Kto zdobył wicemistrzostwo Polski w 1975 roku?",
-      "„Dziennik Bałtycki” podał tylko kolejność drużyn. Nazwisk zawodniczek, wyników meczów ani zdjęć jeszcze nie mamy.[382]",
+      "„Dziennik Bałtycki” podał tylko kolejność drużyn. W tym samym roku dla MRKS grała Teresa Zamiela, ale jej udziału w tym turnieju nic nie potwierdza. Szukamy protokołu, programu z nazwiskami albo podpisanego zdjęcia.[382,435,437]",
+      "kronika/4"
+    ],
+    [
+      "Jak MRKS zagrał w barażach w 1976 roku?",
+      "We Włocławku MRKS przegrał z GKS Jastrzębie, który awansował do I ligi. „Nowiny” nie podały wyniku ani składu gdańszczan. Nie wiemy też, jak skończyły się ich pozostałe mecze.[440]",
       "kronika/4"
     ],
     [
@@ -7401,6 +7550,12 @@ window.MRKS = {
       [
         "kronika/6"
       ]
+    ],
+    [
+      "Szatko Jolanta",
+      [
+        "kronika/4"
+      ]
     ]
   ],
   "gallery": [
@@ -8250,6 +8405,12 @@ window.MRKS = {
   "news": [
     [
       "31 XII 2026",
+      "Trzy medale Teresy Zamieli z 1975 roku",
+      "W gazetach z Gdańska, Krakowa i Łodzi odnaleźliśmy dwa złote medale mistrzostw Polski juniorek i brąz mistrzostw Polski seniorek. Składu drużyny, która w tym samym roku zdobyła wicemistrzostwo Polski, nadal szukamy.[435,437,438,382]",
+      "kronika/4"
+    ],
+    [
+      "31 XII 2026",
       "Co przyniosła lektura gazet",
       "W finale baraży w Sulęcinie tenisistki awansowały do I ligi. W 1998 roku mężczyźni utrzymali się po wygranej 7:3 z Naprzodem. Dwa lata później ograli mistrza Polski 4:0. W archiwum prasy można odszukać każdą z relacji.[407,411,418,423]",
       "archiwum"
@@ -8489,13 +8650,13 @@ window.MRKS = {
       [
         [
           "1966",
-          189,
-          "1–105, 225–308"
+          308,
+          "1–308"
         ],
         [
           "1967",
-          161,
-          "20–110, 238–307"
+          307,
+          "1–307"
         ],
         [
           "1968",
@@ -8534,13 +8695,13 @@ window.MRKS = {
         ],
         [
           "1975",
-          165,
-          "1–22, 24–100, 225–290"
+          198,
+          "1–22, 24–100, 103–135, 225–290"
         ],
         [
           "1976",
-          163,
-          "1–100, 230–292"
+          194,
+          "1–100, 102–132, 230–292"
         ],
         [
           "1977",
@@ -8715,7 +8876,7 @@ window.MRKS = {
       ]
     ]
   ],
-  "seasonNote": "Na przełomie lat sześćdziesiątych i siedemdziesiątych w jednej drużynie mogli grać kobiety i mężczyźni. W listopadzie 1967 roku punkt dla Wisły Tczew zdobyła para Padarewska–Janusz. W kwietniu 1972 roku w drugoligowej drużynie MRKS punktowała Teresa Zamiela. Wyniki z lat 1965–1974 wpisujemy w kolumnie mężczyzn także wtedy, gdy skład był mieszany.[262,269]",
+  "seasonNote": "Jeszcze w pierwszej połowie lat siedemdziesiątych w jednej drużynie mogli grać kobiety i mężczyźni. W listopadzie 1967 roku punkt dla Wisły Tczew zdobyła para Padarewska–Janusz. W kwietniu 1972 roku w drugoligowej drużynie MRKS punktowała Teresa Zamiela. W maju 1976 roku „Nowiny” zapowiedziały, że od nowego sezonu drużyny męskie i żeńskie będą grać w I i II lidze osobno. Wyniki z lat 1965–1976 wpisujemy w kolumnie mężczyzn także wtedy, gdy skład był mieszany.[262,269,440]",
   "seasons": [
     [
       "1965/66",
@@ -8769,6 +8930,12 @@ window.MRKS = {
       "1974/75",
       "|Wicemistrzostwo Polski w turnieju 28 drużyn.[382]",
       "",
+      4
+    ],
+    [
+      "1975/76",
+      "",
+      "|Baraże o I ligę we Włocławku bez awansu. Porażka z GKS Jastrzębie, wynik nieznany.[440]",
       4
     ],
     [
@@ -9097,7 +9264,7 @@ window.MRKS = {
     [
       "1968–1981",
       "Awans i nowa nazwa",
-      "W sezonie 1968/69 Motława wygrała ligę międzywojewódzką i awansowała do II ligi.[1,3] Latem 1969 roku członkowie Motławy i Portowca powołali Morski Robotniczy Klub Sportowy „Gdańsk”.[1] Dla MRKS grali wtedy Ryszard Weisbrodt, Magdalena Skuratowicz-Kucharska i jej syn Leszek, późniejszy olimpijczyk.[47,48] W 1972 roku trzynastoletnia Teresa Zamiela została mistrzynią okręgu seniorek.[267] W kwietniu 1975 roku drużyna kobiet zdobyła wicemistrzostwo Polski.[382]",
+      "W sezonie 1968/69 Motława wygrała ligę międzywojewódzką i awansowała do II ligi.[1,3] Latem 1969 roku członkowie Motławy i Portowca powołali Morski Robotniczy Klub Sportowy „Gdańsk”.[1] Dla MRKS grali wtedy Ryszard Weisbrodt, Magdalena Skuratowicz-Kucharska i jej syn Leszek, późniejszy olimpijczyk.[47,48] W 1972 roku trzynastoletnia Teresa Zamiela została mistrzynią okręgu seniorek.[267] W kwietniu 1975 roku drużyna kobiet zdobyła wicemistrzostwo Polski.[382] W maju Teresa Zamiela wywalczyła w Gdyni dwa tytuły mistrzyni Polski juniorek, w singlu i w deblu z Jolantą Szatko.[437,438]",
       "kronika/4",
       0
     ],
@@ -9152,6 +9319,34 @@ window.MRKS = {
     ]
   ],
   "pressArchive": {
+    "7": [
+      "Zamiela i Mioduszewska razem w barwach MRKS",
+      "W zestawieniu wyników z 1974 roku występują razem Teresa Zamiela i Grażyna Mioduszewska z MRKS Gdańsk. To wcześniejszy wspólny występ obu zawodniczek. Aby ustalić skład wicemistrzyń Polski z 1975 roku, potrzebny jest dokument z tamtego turnieju."
+    ],
+    "51": [
+      "Sezon otwiera turniej o puchary stoczni",
+      "W sali Gdańskiej Stoczni Remontowej na 27 i 28 sierpnia zapowiedziano okręgowy turniej. O puchary dyrektora i rady zakładowej mieli zagrać w sobotę seniorzy, a w niedzielę juniorzy."
+    ],
+    "52": [
+      "Z. Grzegorzewska z Motławy wśród najlepszych juniorek",
+      "W relacji z Malborka przy nazwisku juniorki Z. Grzegorzewskiej widnieje Motława Gdańsk. Zachowujemy inicjał imienia. To najwcześniejsza znana nam z prasy zawodniczka tej sekcji."
+    ],
+    "56": [
+      "Weisbrodt jeszcze w Konradii",
+      "R. Weisbrodt, J. Kaczyński i J. Mekelburg wygrali turniej o Puchar Obrońców Poczty Polskiej w Gdańsku jako zespół Konradii. Pisownia nazwy klubu pochodzi z gazety. Rok później Weisbrodt punktował już dla Motławy w Koszalinie."
+    ],
+    "235": [
+      "Mistrzostwa juniorów w sali stoczni",
+      "Na 13 lutego 1966 roku zapowiedziano w Gdańskiej Stoczni Remontowej mistrzostwa okręgu juniorów i juniorek. Sam adres sali nie wystarcza do ustalenia organizatora ani klubów uczestników."
+    ],
+    "265": [
+      "Kogo zabrakło w tabeli seniorów",
+      "Końcową tabelę dziesięciu zespołów ligi okręgowej otwiera Konradia Gdańsk. Motławy w niej nie ma. Równolegle elbląska kronika odnotowuje jej udział w rozgrywkach juniorów."
+    ],
+    "382": [
+      "Wicemistrzostwo Polski kobiet dla MRKS Gdańsk",
+      "W Lubinie rywalizowało 28 drużyn. Przed MRKS znalazła się Spójnia Warszawa, za nim Zagłębie Lubin. Kolejne miejsca zajęły Siarka Tarnobrzeg, ROW Rybnik i Wanda Nowa Huta. Brakuje nazwisk wicemistrzyń, wyników ich spotkań oraz fotografii zespołu."
+    ],
     "402": [
       "Sala ZKS Motława",
       "Zapowiedź okręgowego turnieju klasyfikacyjnego w Gdańsku o 8.30. W rubryce tenisa stołowego podano nazwę sali bez adresu. Brakuje podstaw, by utożsamić ją z konkretnym budynkiem."
@@ -9283,6 +9478,50 @@ window.MRKS = {
     "434": [
       "Smykowska najlepsza wśród kadetek",
       "W Świdwinie A. Smykowska z MRKS zajęła pierwsze miejsce w kategorii kadetek. W równoległej relacji z tego samego dnia podano jej pełne imię, Anna."
+    ],
+    "435": [
+      "Brąz seniorek dla Teresy Zamieli i Jolanty Szatko",
+      "W Gliwicach Teresa Zamiela z MRKS Gdańsk i piętnastoletnia Jolanta Szatko z Wandy Kraków zajęły trzecie miejsce w grze podwójnej kobiet. Wzmianka o dziewiątej lokacie w singlu dotyczy Szatko."
+    ],
+    "437": [
+      "Teresa Zamiela mistrzynią Polski juniorek w singlu",
+      "W czwartek 29 maja w sali Startu w Gdyni Teresa Zamiela z MRKS Gdańsk wygrała finał singla juniorek 2:0. Gazeta zdążyła podać tylko część wyników gier podwójnych. O złocie Zamieli w deblu napisała w czerwcu prasa krakowska."
+    ],
+    "438": [
+      "Drugie złoto juniorek. Debel Szatko i Zamieli",
+      "Jolanta Szatko z krakowskiej Wandy i Teresa Zamiela z Gdańska wygrały grę podwójną juniorek. Szatko zdobyła też srebro w grze mieszanej i brąz w singlu."
+    ],
+    "439": [
+      "Teresa Zamiela z MRKS w kadrze na Zagrzeb",
+      "Łódzka gazeta podała skład reprezentacji Polski na mistrzostwa Europy juniorów, które miały się odbyć od 2 do 10 sierpnia. Są w nim Teresa Zamiela z MRKS Gdańsk i Jolanta Szatko z Wandy Kraków."
+    ],
+    "440": [
+      "Baraże o I ligę we Włocławku w 1976 roku",
+      "GKS Jastrzębie uległ gospodarzom, Startowi Włocławek, 7:11, ale pokonał MRKS Gdańsk i awansował do I ligi. Wyniku meczu z MRKS gazeta nie podała. W artykule obok zapowiedziała, że od sezonu 1976/77 drużyny męskie i żeńskie będą grać w I i II lidze osobno."
+    ],
+    "441": [
+      "A. Mielewczyk w zarządzie gdańskiego związku",
+      "Gazeta wymienia A. Mielewczyka wśród członków nowego zarządu okręgowego związku tenisa stołowego. Podaje tylko inicjał imienia i nie wspomina o klubie."
+    ],
+    "442": [
+      "Zamiela i Mioduszewska punktują dla Zagłębia Lubin",
+      "Zagłębie Lubin przegrało u siebie dwa mecze I ligi z Odrą Wrocław, 3:7 i 4:6. Przygoda zdobyła cztery punkty, Zamiela i Mioduszewska po jednym, a ostatni dołożył debel Przygody i Zamieli. Gazeta podała same nazwiska."
+    ],
+    "443": [
+      "Niedzielne gry w sali Gdańskiej Stoczni Remontowej",
+      "Na niedzielę 28 sierpnia o godz. 9 gazeta zapowiedziała w sali stoczni okręgowy turniej klasyfikacyjny. Z zapowiedzi wydrukowanej dzień wcześniej wiadomo, że tego dnia mieli grać juniorki i juniorzy."
+    ],
+    "444": [
+      "Mistrzostwa Polski seniorów w Gliwicach",
+      "Łódzka gazeta podsumowała 43. indywidualne mistrzostwa Polski. W finale debla kobiet Noworyta i Calińska pokonały Olek i Przygodę 3:0. Brązowych medalistek nie wymieniła. O miejscu Zamieli i Szatko napisał w maju „Głos Nowej Huty”."
+    ],
+    "447": [
+      "Turniej dla dzieci w Nowym Porcie",
+      "Ognisko TKKF „Portowiec” zapowiedziało na 16 sierpnia turniej tenisa stołowego dla dzieci i młodzieży. Zapisy przyjmował sekretariat ZKS Portowiec przy ul. Oliwskiej 33."
+    ],
+    "448": [
+      "Weisbrodt wygrywa, Konradia trzecia w turnieju drużynowym",
+      "Singiel seniorów wygrał Ryszard Weisbrodt. Zdobył puchar ufundowany przez Konradię. Gazeta podała przy nim tylko miasto. Konradia Gdańsk zajęła trzecie miejsce za drużynami Łączności z Krakowa i Lublina. Trzy pierwsze miejsca wśród juniorów zajęli zawodnicy Konradii."
     ]
   }
 };
