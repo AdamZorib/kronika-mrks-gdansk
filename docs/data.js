@@ -46,8 +46,9 @@ window.MRKS = {
         "W marcu 1972 roku MRKS wygrał obie konkurencje na mistrzostwach okręgu seniorów w Lęborku. Mistrzynią została trzynastoletnia Teresa Zamiela, a drugie miejsce zajęła jej klubowa koleżanka, czternastoletnia Grażyna Mioduszewska. Wśród mężczyzn zwyciężył Bogdan Niedziałkowski.[267] Pod koniec kwietnia drużyna MRKS przegrała w sali stoczni remontowej mecz II ligi z Polonią Warszawa 4:7. Dwa punkty zdobył Niedziałkowski, po jednym Zamiela i Weisbrodt. Kobiety i mężczyźni grali więc w jednym zespole.[268,269]",
         "Jesienią 1972 roku MRKS wygrał cztery mecze II ligi. Na początku października pokonał Hutnika Warszawa 9:2 i 10:1, a w listopadzie dwa razy po 8:3 AZS Białystok. Zimą i wiosną gazeta zapowiadała w Gdańsku mecze z Tęczą i Eltą z Łodzi oraz z Neptunem Starogard Gdański. Ich wyników nie znaleźliśmy. W czerwcu 1973 roku MRKS wygrał oba spotkania z Elektrykiem Poznań, 7:4 i 8:3.[277,283,274,278,279,281] W marcu 1973 roku Ryszard Weisbrodt znalazł się wśród dziesięciorga trenerów i wychowawców wyróżnionych w województwie przez Związek Młodzieży Socjalistycznej. Klubów gazeta nie wymieniła.[275]",
         "Pierwsza drużyna MRKS nadal grała w II lidze. We wrześniu 1973 roku wygrała w Starogardzie z Neptunem 8:3 i 10:1, a w listopadzie w Szczecinie dwa razy po 8:3 z Czarnymi. Pod koniec miesiąca dwukrotnie uległa rezerwom Startu Włocławek, 4:7 i 3:8.[284,285,286] W grudniu Bogdan Niedziałkowski był już zawodnikiem Arki Gdynia, która prowadziła w lidze okręgowej.[287]",
-        "W styczniu 1974 roku w sali gdyńskiego Startu reprezentacje juniorskie Polski i NRD rozegrały dwa mecze. Z pięciorga polskich zawodników czworo reprezentowało MRKS.[6]",
-        "Teresa Zamiela i Grażyna Mioduszewska wygrały 3:0. Jacek Mielewczyk i Tadeusz Klimkowski z MRKS zagrali z Leszkiem Kucharskim, który reprezentował już SZS-AZS. Czternastoletni Polacy pokonali starszych o dwa i trzy lata przeciwników 5:4.[6,7,8,13]",
+        "W styczniu 1974 roku Teresa Zamiela i Grażyna Mioduszewska wystąpiły w Lubinie w 42. indywidualnych mistrzostwach Polski. Razem zajęły piąte miejsce w deblu, a Zamiela była siódma w singlu. W mikście Mioduszewska i Marek Skibiński z Włocławka zajęli piąte miejsce, a Zamiela i Adam Pade ze Szczecina szóste. Magdalena Kucharska, wtedy już zawodniczka AZS Gdańsk, była szósta w deblu.[7]",
+        "W niedzielę 27 stycznia 1974 roku w sali gdyńskiego Startu reprezentacje juniorskie Polski i NRD rozegrały dwa mecze. Z pięciorga polskich zawodników czworo reprezentowało MRKS.[6]",
+        "Teresa Zamiela i Grażyna Mioduszewska wygrały 3:0. Jacek Mielewczyk i Tadeusz Klimkowski z MRKS zagrali z Leszkiem Kucharskim, który reprezentował już SZS-AZS. Czternastoletni Polacy pokonali starszych o dwa i trzy lata przeciwników 5:4.[6,8,13]",
         "W sobotę 16 lutego 1974 roku MRKS pokonał AZS Gdańsk 9:2, a nazajutrz przegrał rewanż 5:6. W marcu dwa razy wygrał ze Ślęzą Wrocław, 6:5 i 7:4. Wiosną przywiózł dwa zwycięstwa z Chodzieży, 7:4 i 8:3. W Gorzowie po porażce z Wartą 4:7 wygrał rewanż 8:3.[270,271,272,273]",
         "W kwietniu 1975 roku tenisistki MRKS zdobyły w Lubinie drużynowe wicemistrzostwo Polski. W turnieju grało 28 drużyn. Gdańszczanki wyprzedziła tylko Spójnia Warszawa, a trzecie miejsce zajęło Zagłębie Lubin. Składu MRKS gazeta nie podała.[382,383]",
         "Jeszcze w kwietniu 1975 roku w Gliwicach Teresa Zamiela z MRKS i piętnastoletnia Jolanta Szatko z krakowskiej Wandy zdobyły brązowy medal mistrzostw Polski seniorek w deblu.[435,436,444]",
@@ -660,11 +661,11 @@ window.MRKS = {
       "https://bibliotekacyfrowa.eu/Content/68730/73469-0001.pdf#page=6"
     ],
     [
-      "„Dziennik Bałtycki”, 29 I 1974, s. 2, mecz juniorów Polski i NRD.",
+      "„Dziennik Bałtycki”, 29 I 1974, nr 24 (9181), s. 2, Polska młodzież wygrała z NRD w tenisie stołowym.",
       "https://bibliotekacyfrowa.eu/Content/35279/36671-0001.pdf#page=2"
     ],
     [
-      "„Przegląd Sportowy”, 14 I 1974, s. 2, wyniki Zamieli i Mioduszewskiej.",
+      "„Przegląd Sportowy”, 14 I 1974, nr 9 (6028), s. 2, Artur Cendrowski, Triumf kadrowiczów w XLII MP.",
       "https://mbc.cyfrowemazowsze.pl/Content/134322/00144496_-_Przeglad-Sportowy-1974-nr-9-6028-14-I-_P-703.pdf#page=2"
     ],
     [
@@ -5829,6 +5830,11 @@ window.MRKS = {
     ],
     [
       "I 1974",
+      "W Lubinie Teresa Zamiela i Grażyna Mioduszewska zajmują piąte miejsce w deblu w indywidualnych mistrzostwach Polski.[7]",
+      "kronika/4"
+    ],
+    [
+      "27 I 1974",
       "W Gdyni czworo juniorów MRKS gra w reprezentacji Polski przeciwko NRD.[6]",
       "kronika/4"
     ],
@@ -7553,6 +7559,18 @@ window.MRKS = {
     ],
     [
       "Szatko Jolanta",
+      [
+        "kronika/4"
+      ]
+    ],
+    [
+      "Skibiński Marek",
+      [
+        "kronika/4"
+      ]
+    ],
+    [
+      "Pade Adam",
       [
         "kronika/4"
       ]
@@ -9319,9 +9337,13 @@ window.MRKS = {
     ]
   ],
   "pressArchive": {
+    "6": [
+      "Juniorki MRKS wygrywają dla Polski w Gdyni",
+      "W niedzielę 27 stycznia 1974 roku w sali Startu Teresa Zamiela i Grażyna Mioduszewska z MRKS wygrały dla Polski mecz juniorek z NRD 3:0. Juniorzy zwyciężyli 5:4. Grali Mielewczyk i Klimkowski z MRKS oraz L. Kucharski z SZS-AZS."
+    ],
     "7": [
-      "Zamiela i Mioduszewska razem w barwach MRKS",
-      "W zestawieniu wyników z 1974 roku występują razem Teresa Zamiela i Grażyna Mioduszewska z MRKS Gdańsk. To wcześniejszy wspólny występ obu zawodniczek. Aby ustalić skład wicemistrzyń Polski z 1975 roku, potrzebny jest dokument z tamtego turnieju."
+      "Zamiela i Mioduszewska piąte w deblu w Lubinie",
+      "Wyniki 42. indywidualnych mistrzostw Polski. Teresa Zamiela i Grażyna Mioduszewska z MRKS Gdańsk zajęły piąte miejsce w deblu. Zamiela była siódma w singlu. W mikście Mioduszewska i Marek Skibiński zajęli piąte miejsce, a Zamiela i Adam Pade szóste."
     ],
     "51": [
       "Sezon otwiera turniej o puchary stoczni",
