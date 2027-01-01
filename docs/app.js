@@ -191,7 +191,7 @@ uses('mecze',...D.matches.map(r=>`[${r[7].split(',').filter(n=>/^\d+$/.test(n))}
 uses('sklady',...D.lineups.map(r=>`[${r[3]}]`));
 uses('pytania',...D.questions.map(q=>q[1]));
 // grupa wynika z początku opisu bibliograficznego
-const shelves=[['','Wszystkie',/./],['gazety','Gazety',/„(Dziennik Bałtycki|Głos Słupski|Wieczór Wybrzeża|Gazeta Gdańska|Przegląd Sportowy|Głos Pomorza|Głos Wybrzeża|Głos Koszaliński \/ Głos Słupski|Nowiny|Głos Nowej Huty|Dziennik Popularny|Dziennik Łódzki|Konkrety|Życie Radomskie|Wiadomości Lubińskie|Gazeta Krakowska|Nowiny Rzeszowskie|Nowiny \(Rzeszów\)|Trybuna Robotnicza|Trybuna Śląska|Echo Krakowa)”/],['archiwa','Biuletyny i archiwa',/^(WKKF|AP w|Archiwum)/],['pzts','PZTS',/^PZTS/],['pwzts','Pomorski związek',/^Pomorski/],['pingpong','Pingpong.com.pl',/^Pingpong/],['trojmiasto','Trojmiasto.pl',/^Trojmiasto/],['klub','Klub',/^MRKS/],['inne','Pozostałe',/^/]];
+const shelves=[['','Wszystkie',/./],['gazety','Gazety',/„(Dziennik Bałtycki|Głos Słupski|Wieczór Wybrzeża|Gazeta Gdańska|Przegląd Sportowy|Głos Pomorza|Głos Wybrzeża|Głos Koszaliński \/ Głos Słupski|Nowiny|Głos Nowej Huty|Dziennik Popularny|Dziennik Łódzki|Konkrety|Życie Radomskie|Wiadomości Lubińskie|Gazeta Krakowska|Nowiny Rzeszowskie|Nowiny \(Rzeszów\)|Trybuna Robotnicza|Trybuna Śląska|Echo Krakowa|Kurier Szczeciński|Głos Koszaliński)”/],['archiwa','Biuletyny i archiwa',/^(WKKF|AP w|Archiwum)/],['pzts','PZTS',/^PZTS/],['pwzts','Pomorski związek',/^Pomorski/],['pingpong','Pingpong.com.pl',/^Pingpong/],['trojmiasto','Trojmiasto.pl',/^Trojmiasto/],['klub','Klub',/^MRKS/],['inne','Pozostałe',/^/]];
 const shelf=label=>shelves.slice(1).find(([,,re])=>re.test(label))[0];
 function sources(n){
  return `<section class="wrap content sources">${section('Bibliografia • pozycje 1–'+(D.sources.length-1),'Źródła','Artykuły, kroniki, protokoły i inwentarze archiwalne. Numeracja odpowiada przypisom w portalu. Linki do materiałów zewnętrznych otwierają się w nowej karcie.')}
@@ -284,16 +284,17 @@ const proof=refs=>{const all=refs.split(','),own=all.filter(r=>/^\d+$/.test(r)),
 const outcome=score=>{const [a,b]=score.split(':').map(Number);return !(a>=b)?'loss':a>b?'win':'draw';};
 const matchLine=([season,when,,rival,at,,event,refs,note],byRival)=>[byRival&&season,when&&matchDay(when),venue[at],event,note].filter(Boolean);
 const balance=rows=>[['win','wygrane'],['draw','remisy'],['loss','porażki']].map(([k,t])=>[t,rows.filter(r=>outcome(r[5])===k).length]).filter(([,n])=>n).map(p=>p.join(' ')).join(' • ');
-function matchList(rows,byRival){
+const games=n=>n+' '+plural(n,'mecz','mecze','meczów');
+function matchList(rows,byRival,chosen){
  const at=byRival?3:0,groups=[...new Set(rows.map(r=>r[at]))].map(k=>[k,rows.filter(r=>r[at]===k)]);
  if(byRival)groups.sort((a,b)=>b[1].length-a[1].length||a[0].localeCompare(b[0],'pl'));else groups.sort((a,b)=>b[0].localeCompare(a[0]));
- const count=n=>n+' '+(n===1?'mecz':n%10>1&&n%10<5&&(n%100<10||n%100>20)?'mecze':'meczów');
- return groups.map(([k,set],i)=>`${byRival?`<section class="year rival"><h2>${esc(k[0].toUpperCase()+k.slice(1))}</h2>`:`<details class="season"${i?'':' open'}><summary><h2>${esc(k)}</h2><span class="meta">${count(set.length)} • ${balance(set)}</span></summary>`}<div>${['k','m','j'].map(q=>{
+ const first=Math.max(0,groups.findIndex(([k])=>parseInt(k)===chosen));
+ return groups.map(([k,set],i)=>`${byRival?`<section class="year rival"><h2>${esc(k[0].toUpperCase()+k.slice(1))}</h2>`:`<details class="season"${i===first?' open':''}><summary id="m${parseInt(k)}"><h2>${esc(k)}</h2><span class="meta">${games(set.length)} • ${balance(set)}</span></summary>`}<div>${['k','m','j'].map(q=>{
   const own=set.filter(r=>r[2]===q);
-  return own.length?`<h3>${squadName(q)}</h3><ul>${own.map(r=>`<li><b class="medal ${outcome(r[5])}">${esc(r[5])}</b><span>${byRival?'':`<strong>${esc(r[3])}</strong>`}<small>${tidy(matchLine(r,byRival).join(' • '))}${proof(r[7])}</small></span></li>`).join('')}</ul>`:'';
+  return own.length?`<h3>${squadName(q)}</h3><ul>${own.map(r=>`<li><b class="medal ${outcome(r[5])}">${esc(r[5])}</b><span>${byRival?'':`<strong>${esc(r[3])}</strong>`}<small>${tidy(matchLine(r,byRival).join(' • ')).replace(/\b(I+V?) liga/g,'$1\u00a0liga')}${proof(r[7])}</small></span></li>`).join('')}</ul>`:'';
  }).join('')}</div>${byRival?'</section>':'</details>'}`).join('');
 }
-function results(){
+function results(chosen){
  const all=D.matches;
  return `<section class="wrap content sources"><a class="back" href="#kronika">← Kronika</a>
  ${section(D.seasons[0][0]+' – '+D.seasons[D.seasons.length-1][0],'Mecz po meczu',D.matchNote)}
@@ -301,7 +302,7 @@ function results(){
  <div class="filters" role="group" aria-label="Układ listy">${[['','Według sezonów'],['r','Według rywali']].map(([k,t])=>`<button type="button" data-by="${k}" aria-pressed="${!k}">${t}</button>`).join('')}</div>
  <p class="meta" id="count" role="status">Mecze • ${all.length} • ${balance(all)}</p>
  <p class="note" id="unfold"><button type="button" class="more" data-unfold>Rozwiń wszystkie sezony</button></p>
- <div class="medals games">${matchList(all)}</div>
+ <div class="medals games">${matchList(all,false,chosen)}</div>
  ${sheet('mecze','meczów')}
  <a class="related" href="#sklady"><span class="meta">Składy i bilanse od 2013 roku</span>Kto grał w lidze ${arrow}</a>
  <a class="related" href="#sezony"><span class="meta">Ligi i miejsca</span>Sezon po sezonie ${arrow}</a></section>`;
@@ -576,12 +577,13 @@ const team=(cell,who)=>{
  const [league,text]=cell.split('|');
  return `<td data-team="${who}">${cell?`${league?`<b class="tier ${league==='ekstraklasa'?'top':''}">${tidy(league)}</b>`:''}<span${text[0]==='['?' class="only"':''}>${cite(text)}</span>`:'<span class="none">brak danych</span>'}</td>`;
 };
+const played=new Map();D.matches.forEach(r=>played.set(r[0],(played.get(r[0])||0)+1));
 function seasons(chosen){
  return `<section class="wrap content sources"><a class="back" href="#kronika">← Kronika</a>
  ${section(D.seasons[0][0]+' – '+D.seasons[D.seasons.length-1][0],'Sezon po sezonie','Sprawdź, w jakiej lidze grały pierwsze drużyny kobiet i mężczyzn oraz które miejsca zajęły. Wpisujemy tylko to, co potwierdza źródło. Zaznaczamy też luki, bo pokazują, czego jeszcze szukamy.')}
  ${levelFigure(chosen)}
  <div class="table years"><table><thead><tr><th scope="col">Sezon</th><th scope="col">Kobiety</th><th scope="col">Mężczyźni</th></tr></thead><tbody>
- ${seasonRows().map(([s,w,m,n])=>n?`<tr id="r${s.slice(0,4)}" tabindex="-1"${chosen===+s.slice(0,4)?' class="selected"':''}><th scope="row"><a href="#kronika/${n}" title="${esc(titleOf('kronika/'+n))}">${s}</a></th>${team(w,'Kobiety')}${team(m,'Mężczyźni')}</tr>`
+ ${seasonRows().map(([s,w,m,n])=>n?`<tr id="r${s.slice(0,4)}" tabindex="-1"${chosen===+s.slice(0,4)?' class="selected"':''}><th scope="row"><a href="#kronika/${n}" title="${esc(titleOf('kronika/'+n))}">${s}</a>${played.has(s)?`<a class="played" href="#mecze/${s.slice(0,4)}">${games(played.get(s))}</a>`:''}</th>${team(w,'Kobiety')}${team(m,'Mężczyźni')}</tr>`
   :`<tr class="gapRow"><th scope="row">${s.replace('–','–<wbr>')}</th><td colspan="2">Nie znamy ligi ani miejsca</td></tr>`).join('')}
  </tbody></table></div>
  <p class="note">Bilans meczów kobiet od sezonu 2013/14 podajemy w <a class="more" href="#kronika/14">rozdziale 14</a>.</p>
@@ -648,7 +650,7 @@ function questions(){
  <div class="cta">${link('https://www.mrks.pl/kontakt/','Skontaktuj się z klubem','btn')}</div></article>`;
 }
 const routes = {
- medale:[medals,human,D.people.length],kalendarium:[calendar],sezony:[seasons,seasons,2100],sale:[halls],mecze:[results],sklady:[lineups],osoby:[persons,human,D.people.length],pytania:[questions],skrot:[brief],apel:[appeal],nowosci:[news],
+ medale:[medals,human,D.people.length],kalendarium:[calendar],sezony:[seasons,seasons,2100],sale:[halls],mecze:[results,results,2100],sklady:[lineups],osoby:[persons,human,D.people.length],pytania:[questions],skrot:[brief],apel:[appeal],nowosci:[news],
  start:[home],kronika:[chapters,chapter,D.chapters.length],ludzie:[people,person,D.photos.length],
  zdjecia:[gallery,gallery,views.length],prasa:[press,paper,D.papers.length],zrodla:[sources,sources,D.sources.length-1],
  archiwum:[pressArchive,archiveDetail,D.sources.length-1],roczniki:[issues],poczatki:[origins]
@@ -681,9 +683,9 @@ function route(){
  (was?.on||[]).forEach(([k,v])=>main.querySelector(`.filters [data-${k}="${v}"]`)?.click());
  window.scrollTo(0,was?.y||0);if(was)keep();
  if(was?.panel==='search')showSearch(was.query);
- const ref=n?k==='zrodla'?$('#s'+n):k==='zdjecia'?$('#f'+n):k==='sezony'?$('#r'+n):null:null;
+ const ref=n?k==='zrodla'?$('#s'+n):k==='zdjecia'?$('#f'+n):k==='sezony'?$('#r'+n):k==='mecze'?$('#m'+n):null:null;
  main.setAttribute('aria-label',document.title.split(' • ')[0]);
- if(ref){ref.focus({preventScroll:true});if(was?.y===undefined)ref.scrollIntoView({block:k==='zdjecia'?'start':'center'});}
+ if(ref){ref.focus({preventScroll:true});if(was?.y===undefined)ref.scrollIntoView({block:k==='zdjecia'||k==='mecze'?'start':'center'});}
  else if(started&&!dialog.open)main.focus({preventScroll:true}); // przy wejściu na stronę Tab zaczyna od nagłówka
  started=true;
 }
@@ -836,8 +838,10 @@ function archiveDetail(id){
  if(!r)return `<article class="reader"><h1>Inne źródło</h1><a class="btn" href="#zrodla/${id}">Zobacz w bibliografii ${arrow}</a></article>`;
  const f=D.finals[r.gameIndex],paths=[...(usedIn.get(id)||[])];
  const dossiers=[
-  ['Śladami Motławy',[235,265,441,51,443,56,52,447,448,4,53,57,54,402]],
-  ['Zawodniczki i wyniki z lat 1974–1977',[7,6,449,382,454,458,470,450,444,435,437,438,439,456,457,468,469,455,452,442,453]]
+  ['Śladami Motławy',[235,265,441,51,443,56,52,447,448,4,53,57,54,402,505,506,510,511]],
+  ['Zawodniczki, zawodnicy i wyniki z lat 1974–1977',[7,6,449,382,454,458,470,450,444,435,437,438,439,456,457,468,469,455,452,442,453,501,502,503,504,507,508,509]],
+  ['Medale juniorów i odejścia do AZS, 1976–1981',[469,529,525,528,531,10,527,526,530,532]],
+  ['Zawodniczki i wyniki z lat 1987–1992',[513,514,515,516,425,426,427,517,518,385,428,519,520,429,432,521]]
  ];
  const dossier=dossiers.find(([,numbers])=>numbers.includes(id));
  return `<article class="reader archive-item"><a class="back" href="#archiwum">← Archiwum prasy</a>

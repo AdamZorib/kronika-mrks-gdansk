@@ -468,6 +468,8 @@ summary:hover{color:var(--brick)}
 .years th[scope=row]{background:none;color:var(--ink);font:700 22px/1.15 var(--title);vertical-align:top;width:128px;white-space:nowrap}
 .years th a{text-decoration:underline;text-decoration-color:#9aa79f;text-underline-offset:4px}
 .years th a:hover{color:var(--brick)}
+.years th .played{display:block;width:max-content;margin-top:2px;padding:5px 0;font:500 12px/1.3 var(--mono);color:var(--brick)}
+.season>summary{scroll-margin-top:16px}
 .years td{width:41%;vertical-align:top;font-weight:400}
 .years tr:nth-child(even) td{background:none}
 .years td>span{display:block}
