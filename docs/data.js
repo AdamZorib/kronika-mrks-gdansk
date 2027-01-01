@@ -188,15 +188,15 @@ window.MRKS = {
         "Z Odrą gdańszczanie przegrali 2:4. Oba punkty zdobyli w pięciosetowych pojedynkach z Wojciechem Kołodziejczykiem. Woś prowadził już 2:0, zanim przeciwnik wyrównał. Kołaciński musiał odrabiać straty po dwóch przegranych setach. Trzy następne wygrał na przewagi.[23] W październiku w Zielonej Górze za Kołacińskiego, który miał praktyki studenckie, zadebiutował osiemnastoletni Filip Szymański. MRKS przegrał tam 0:4.[488]",
         "Z Pabianicami i Gliwicami gdańszczanie przegrali u siebie dopiero w siódmej grze, po 3:4.[561,564] Pierwsze punkty zdobyli w szóstej kolejce. MRKS pokonał wtedy u siebie Alumn Płock 4:3. W grudniu wygrał w Siedlcach z Pogonią 4:2. Woś wygrał tam oba single, a w parze ze Skolimowskim także debla. Ostatni punkt zdobył Skolimowski po pięciu setach. Pierwszą rundę beniaminek zakończył na ósmym miejscu.[182,184,565]",
         "W rundzie rewanżowej zespół nie wygrał ani razu. W styczniu w Ostródzie Woś i Skolimowski prowadzili w deblu 2:0 w setach i 7:3 w trzecim, ale tę grę przegrali, a mecz skończył się wynikiem 1:4.[489] W Płocku Woś miał dwie piłki meczowe w grze z Jackiem Wandachowiczem i przegrał piątego seta 13:15. Na początku marca w Pabianicach gdańszczanie wygrali dwie pierwsze gry i przegrali cztery następne.[490] Po porażce 2:4 u siebie z tą samą Pogonią stracili szansę na utrzymanie. Skończyli sezon na ostatnim, dziesiątym miejscu.[186,188,190]",
-        "W sezonie 2002/03 MRKS grał w I lidze w składzie Woś, Skolimowski, Paweł Michna i Filip Szymański. W barażu o ekstraklasę gdańszczanie wygrali u siebie z Bolesławcem 7:3 i zremisowali na wyjeździe 5:5.[204] We wrześniu 2003 roku, już w ekstraklasie, pokonali zespoły z Oławy i Gliwic. Oba mecze skończyły się wynikiem 4:3, a decydującą grę za każdym razem wygrywał Michna. W Gliwicach Woś wcześniej obronił dwie piłki meczowe.[25,192,193] W lutym wygrali z Gliwicami także u siebie, 4:2, a dwa tygodnie później pokonali SKS 40 Warszawa 4:0.[487,499]",
+        "W sezonie 2002/03 MRKS grał w I lidze w składzie Woś, Skolimowski, Paweł Michna i Filip Szymański. W Pucharze Polski przegrali z Odrą Księginice 0:4.[733] W barażu o ekstraklasę gdańszczanie wygrali u siebie z Bolesławcem 7:3 i zremisowali na wyjeździe 5:5.[204] We wrześniu 2003 roku, już w ekstraklasie, pokonali zespoły z Oławy i Gliwic. Oba mecze skończyły się wynikiem 4:3, a decydującą grę za każdym razem wygrywał Michna. W Gliwicach Woś wcześniej obronił dwie piłki meczowe.[25,192,193] W lutym wygrali z Gliwicami także u siebie, 4:2, a dwa tygodnie później pokonali SKS 40 Warszawa 4:0.[487,499]",
         "We wrześniu 2003 roku przy Meissnera odbył się też pierwszy w sezonie wojewódzki turniej klasyfikacyjny seniorów. Wygrali go Aleksandra Pawelczuk z AZS AWFiS i Andrzej Makowski z Pogoni Lębork. Dalej w czołówce byli głównie gospodarze. Agnieszka Chrząszcz zajęła drugie miejsce, a Natalia Partyka trzecie. Wśród mężczyzn drugi był Szymański, trzeci Michna, a piąty Skolimowski. W punktacji drużynowej MRKS wygrał u kobiet i u mężczyzn.[533]",
         "W październiku 2003 roku gdańszczanie mieli na wyjazdowy mecz z Odrą Księginice kilka metrów. Zawodnicy Odry trenowali w hali PZTS przy Meissnera. Tam przyjęli gdańszczan i wygrali 4:0.[198,199] Rozgrywki MRKS zakończył na siódmym miejscu. Wygrał siedem z osiemnastu meczów.[206,573] W sezonie 2004/05 mężczyźni zajęli szóste miejsce w kraju.[26]",
         "Jesienią 2003 roku do kobiecej drużyny przyszła Anna Januszyk, wielokrotna mistrzyni Polski i wychowanka gdańskiego AZS AWF. Wróciła do miasta po jedenastu latach i grała obok Natalii i Sandry Partyk oraz Agnieszki Chrząszcz. Pierwszy mecz sezonu w I lidze gdańszczanki przegrały ze Spójnią w Warszawie 4:6. Sześć następnych wygrały.[197,198,200] W kwietniu 2004 roku pokonały Spójnię u siebie 6:4 i zajęły pierwsze miejsce w grupie. W barażu o ekstraklasę zremisowały w Łodzi z Eltą 5:5.[205,206] W rewanżu 2 maja przy Meissnera prowadziły 5:3, gdy Natalia Partyka wygrała z Turalską i dała drużynie awans. Skończyło się wynikiem 6:4. Dla Januszyk był to ostatni mecz w karierze.[206,207]",
-        "W sezonie 2004/05 w ekstraklasie grały również tenisistki MRKS. W listopadzie wygrały w Mysłowicach z Górnikiem 09 3:2. Pod koniec lutego były siódme wśród ośmiu drużyn.[575,577] O utrzymanie walczyły w barażu z Górnikiem Polkowice. Pierwszy mecz przegrały 1:3. W rewanżu Natalia Partyka zdobyła dwa punkty i gdańszczanki wygrały 3:2, ale przez gorszy bilans obu meczów drużyna wróciła do I ligi.[22,27]",
-        "Zawodnicy z ligowego składu stawali też na podium młodzieżowych mistrzostw Polski. W 2004 roku w Brzegu Dolnym Woś i Szymański zdobyli razem brąz w deblu. Szymański był trzeci również w mikście. Dwa lata później w Czarnkowie Zbigniew Grześlak zajął drugie miejsce w deblu i trzecie w mikście. Brąz w mikście zdobył też Maciej Pietkiewicz.[84]",
+        "W sezonie 2004/05 w ekstraklasie grały również tenisistki MRKS. W listopadzie wygrały w Mysłowicach z Górnikiem 09 3:2. Rozgrywki skończyły na siódmym miejscu wśród ośmiu drużyn.[575,577,738] O utrzymanie walczyły w barażu z Górnikiem Polkowice. Pierwszy mecz przegrały 1:3. W rewanżu Natalia Partyka zdobyła dwa punkty i gdańszczanki wygrały 3:2, ale przez gorszy bilans obu meczów drużyna wróciła do I ligi.[22,27]",
+        "Zawodnicy z ligowego składu stawali też na podium młodzieżowych mistrzostw Polski. W 2004 roku w Brzegu Dolnym Woś i Szymański zdobyli razem brąz w deblu. Szymański był trzeci również w mikście. Dwa lata później w Czarnkowie Zbigniew Grześlak zajął drugie miejsce w deblu i trzecie w mikście. Brąz w mikście zdobył też Maciej Pietkiewicz.[84] W klasyfikacji klubów PZTS liczą się punkty wszystkich kategorii wiekowych, od dzieci do seniorów. MRKS był w niej drugi w sezonach 2001/02 i 2002/03, a w sezonie 2003/04 zajął pierwsze miejsce w kraju przed Odrą Księginice. W dwóch następnych był trzeci.[716,717,718,719,720]",
         "W sezonie 2005/06 kobiety przegrały wszystkie czternaście meczów i spadły z I ligi.[352,354] Mężczyźni zajęli w ekstraklasie piąte miejsce, ale w czerwcu 2006 roku klub wycofał drużynę z rozgrywek.[464,93] Jesienią obie drużyny grały w II lidze. Pierwszy sezon kobiety skończyły na drugim miejscu, a mężczyźni na czwartym.[354,353]",
-        "Wiosną 2009 roku obie drużyny, pod nazwą Budros-MRKS, wygrały swoje grupy II ligi. Kobiety z czternastu meczów wygrały trzynaście, a jeden zremisowały. Mężczyźni wygrali wszystkie dwadzieścia.[357,358] W barażu o I ligę dwa razy pokonali rezerwy Trasko Ostrzeszów, 8:2 i 7:3. W obu meczach wystąpili Skolimowski, Tomasz Wiśniewski, Paweł Lemański i Przemysław Perzyński.[106,140]",
-        "W następnym sezonie obie drużyny grały w I lidze. Mężczyźni zajęli w grupie północnej piąte miejsce.[360] W ogólnej klasyfikacji klubów PZTS za ten sezon MRKS był drugi w kraju, za Nadarzynem, a w młodzieżowej piąty.[492,22] Kobiety utrzymały się po barażu z drużyną Rafaello z Kazimierzy Wielkiej, wygranym 8:2 i 9:1.[359]",
+        "Wiosną 2009 roku obie drużyny, pod nazwą Budros-MRKS, wygrały swoje grupy II ligi. Kobiety z czternastu meczów wygrały trzynaście, a jeden zremisowały. Mężczyźni wygrali wszystkie dwadzieścia.[357,358] Skolimowski wygrał w lidze 43 z 44 pojedynków i był najlepszy w jej rankingu. Paulina Ściblak wygrała w lidze kobiet wszystkie dwadzieścia swoich gier.[744,745] W barażu o I ligę dwa razy pokonali rezerwy Trasko Ostrzeszów, 8:2 i 7:3. W obu meczach wystąpili Skolimowski, Tomasz Wiśniewski, Paweł Lemański i Przemysław Perzyński.[106,140]",
+        "W następnym sezonie obie drużyny grały w I lidze. Mężczyźni zajęli w grupie północnej piąte miejsce.[360] W ogólnej klasyfikacji klubów PZTS za ten sezon MRKS był drugi w kraju, za Nadarzynem, a w młodzieżowej piąty.[492,22] Rocznik dolnośląskiego związku drukuje tabelę młodzieżową po korekcie punktów i w niej MRKS jest siódmy.[724] Kobiety utrzymały się po barażu z drużyną Rafaello z Kazimierzy Wielkiej, wygranym 8:2 i 9:1.[359]",
         "Latem 2010 roku do II ligi awansowała druga drużyna mężczyzn. W barażach w Laskowicach pokonała Echo Biesowice 8:1 i gospodarzy 8:0.[534]",
         "Filipa Szymańskiego wypatrzył na zawodach szkolnych Aleksander Mielewczyk i zaprosił do klubu.[589] Po odejściu z MRKS Szymański grał między innymi w Niemczech. W 2009 roku Szymański został z Moniką Pietkiewicz mistrzem Polski seniorów w mikście. Srebro w tym samym finale zdobył Alan Woś z Antoniną Szymańską. Rok później Szymański i Szymon Malicki wygrali debla.[586,587] W styczniu 2024 roku w Meksyku Szymański zdobył brąz mistrzostw świata w ping-pongu, w konkurencji, w której zawodnik sam wybiera rakietkę.[590] W grudniu 2026 roku w Da Nang Szymański pięć razy stanął na podium Pucharu Świata w grze rakietkami bez profesjonalnych okładzin.[591]",
         "Piotr Kołaciński i Alan Woś zostali trenerami. Kołaciński przez dziesięć lat prowadził Dekorglass Działdowo. W 2018 roku odszedł jako trener zdobywców Pucharu ETTU.[600] W 2025 roku razem ze Skolimowskim wszedł do zarządu pomorskiego związku.[601] Reprezentacja Polski juniorek, którą trenował Woś, zdobyła w lipcu 2024 roku w Szwecji brązowy medal drużynowych mistrzostw Europy.[599]"
@@ -222,10 +222,10 @@ window.MRKS = {
       "title": "Z Ostródy do Raszkowa",
       "body": [
         "W styczniu 2013 roku tenisistki MRKS, grające pod nazwą EUROSTYL MRKS Gdańsk, przegrały 1:4 półfinał Drużynowego Pucharu Polski kobiet z zespołem z Częstochowy, który potem zdobył trofeum. W meczu o trzecie miejsce gdańszczanki pokonały Brzostowiankę Brzostek 4:2.[28] Mężczyźni grali w tym sezonie w I lidze. Z ośmiu jesiennych meczów, których wyniki znamy, wygrali trzy, w tym derby z AZS-AWFiS 7:3.[463] W marcu w Częstochowie Marcin Ściblak i Konrad Kulpa z Torunia zdobyli srebro młodzieżowych mistrzostw Polski w deblu. Dwa lata wcześniej zmierzyli się w decydującej grze finału juniorów.[111,84,118] W maju Agnieszka Kaczmarek doszła do finału singla mistrzostw Polski juniorek. Uległa w nim Natalii Bajor 1:4.[119] W czerwcu na Ogólnopolskiej Olimpiadzie Młodzieży w Radomsku Robert Wołowiecki zajął trzecie miejsce w deblu kadetów. Jego partnerem był Filip Kujawa ze Stelli Gniezno.[461]",
-        "W sezonie 2013/14 Kaczmarek wygrała 29 z 33 ligowych pojedynków i prowadziła w rankingu grupy północnej I ligi. W marcu gdańszczanki zagrały w finałach Pucharu Polski. Po porażkach 1:4 z Bronowianką Kraków i Galaxy Białystok zajęły czwarte miejsce.[494] W lidze były drugie i zagrały o ekstraklasę z zespołem z Gdowa.[141,153] W pierwszym meczu prowadziły 4:2, ale skończył się on remisem 5:5.[153,609] Rewanż w Gdańsku wygrały 10:0. Punkty w rewanżu zdobyły Kaczmarek, Agata Duda, Aleksandra Rzeszutek i Honorata Olczak. Mężczyźni zajęli w tym samym sezonie ostatnie miejsce w swojej grupie I ligi i spadli do II ligi.[141,154,153,120,152]",
+        "W sezonie 2013/14 Kaczmarek wygrała 29 z 33 ligowych pojedynków i prowadziła w rankingu grupy północnej I ligi. W marcu gdańszczanki zagrały w finałach Pucharu Polski. Po porażkach 1:4 z Bronowianką Kraków i Galaxy Białystok zajęły czwarte miejsce.[494] W lidze były drugie i zagrały o ekstraklasę z zespołem z Gdowa.[141,153] W pierwszym meczu, 24 maja w Gdowie, prowadziły 4:2, ale skończył się on remisem 5:5.[153,609,746] Tydzień później wygrały w Gdańsku 10:0. Punkty w rewanżu zdobyły Kaczmarek, Agata Duda, Aleksandra Rzeszutek i Honorata Olczak. Mężczyźni zajęli w tym samym sezonie ostatnie miejsce w swojej grupie I ligi i spadli do II ligi.[141,154,153,120,152] W klasyfikacji klubów PZTS MRKS był pierwszy w kraju dwa sezony z rzędu, 2012/13 i 2013/14. W drugim z nich wyprzedził Bronowiankę Kraków o 151 punktów.[22,727]",
         "W 2014 roku na młodzieżowych mistrzostwach Polski w Ostródzie Kaczmarek zdobyła brąz w singlu i srebro w deblu.[29] W 2015 roku z kolejnej edycji mistrzostw Marta Krajewska przywiozła dwa złote medale, za debla i miksta. W mikście drugie miejsce zajęła Honorata Olczak, a trzecie Damian Kreft. Brąz Krefta klub zalicza do swojego dorobku, choć tabela PZTS podaje przy jego nazwisku AZS-AWFiS.[29,84]",
         "W sezonie 2014/15 gdańszczanki przegrały w ekstraklasie wszystkie osiemnaście meczów. Najbliżej wygranej były w listopadzie 2014 roku z Polkowicami i w kwietniu 2015 roku w Częstochowie. Oba spotkania skończyły się wynikiem 2:3. Po spadku od razu wygrały grupę północną I ligi, z jedną porażką w całym sezonie.[142,143] W marcu 2016 roku, jeszcze przed końcem rozgrywek, były już pewne pierwszego miejsca. Karierę zakończyła wtedy Aleksandra Rzeszutek, która wcześniej grała między innymi w AZS AWFiS i Skoczku Sopot. Dziękował jej wiceprezes klubu Jan Strawiński.[535] W barażu o ekstraklasę zagrał jednak drugi w tabeli Chrobry Międzyzdroje. Powodu nie znamy. W następnym sezonie gdańszczanki zajęły w I lidze trzecie miejsce.[142,143,144,369]",
-        "W kwietniu 2015 roku w hali na Zaspie rozegrano turniej finałowy Drużynowego Pucharu Polski kobiet. Gospodynie przegrały półfinał z Optimą Lublin 0:4, a w meczu o trzecie miejsce pokonały LUKS Chełmno 4:3.[367] Mężczyźni po spadku zajęli w II lidze trzecie miejsce. Rok później ją wygrali, ale klub zrezygnował z baraży o I ligę.[366,368] W sezonie 2018/19 znów byli w niej na trzecim miejscu.[462]",
+        "W kwietniu 2015 roku w hali na Zaspie rozegrano turniej finałowy Drużynowego Pucharu Polski kobiet. Gospodynie przegrały półfinał z Optimą Lublin 0:4, a w meczu o trzecie miejsce pokonały LUKS Chełmno 4:3.[367] Mężczyźni po spadku zajęli w II lidze trzecie miejsce. Rok później ją wygrali, ale klub zrezygnował z baraży o I ligę. Zagrał w nich Remus Kościerzyna.[366,368,749] W sezonie 2018/19 znów byli w niej na trzecim miejscu.[462]",
         "W 2016 roku na Ogólnopolskiej Olimpiadzie Młodzieży w Ostródzie brązowe medale drużynowe zdobyły kadetki i kadeci MRKS. Wśród dziewcząt grały Maja Miklaszewska, Oliwia Weber i Nina Alot. W drużynie chłopców wystąpili Bartosz Czerwiński i Adam Dudzicz.[29]",
         "21 maja 2017 roku w Częstochowie tenisistki MRKS zajęły trzecie miejsce w Drużynowym Pucharze Polski kobiet. W półfinale przegrały z gospodyniami 1:4, a jedyny punkt zdobyła Maja Miklaszewska. Grały w nim też Honorata Olczak i Daria Kędzior. W meczu o trzecie miejsce Marta Krajewska, Miklaszewska i Olczak pokonały UKS ATS Białystok 4:1.[82]",
         "W tym samym roku Miklaszewska dotarła do ćwierćfinału singla mistrzostw Polski seniorek. W marcu 2018 roku w Raszkowie zdobyła brąz w deblu razem z Aleksandrą Michalak, choć obie były jeszcze juniorkami. W sezonie 2017/18 drużyna kobiet przegrała w I lidze tylko jeden mecz i wywalczyła awans do ekstraklasy.[29,30,145] W sezonie 2018/19 gdańszczanki zajęły w niej dziewiąte miejsce wśród dziesięciu zespołów. Wygrały cztery z osiemnastu meczów i spadły do I ligi.[77] Rezerwy kobiet wygrały w tym czasie II ligę bez porażki. W czerwcu 2019 roku dwa razy pokonały drugą drużynę z Lubonia, 7:3 i 8:2, i zdobyły prawo gry w I lidze.[465,466] Jesienią wystąpiła w niej jednak tylko jedna drużyna MRKS.[146]"
@@ -237,7 +237,7 @@ window.MRKS = {
       "body": [
         "Przy stanie 3:3 Maja Miklaszewska wyszła do stołu przeciwko Zuzannie Gaworskiej. Zwyciężczyni tego pojedynku miała rozstrzygnąć, czy Drużynowy Puchar Polski kobiet zostanie w Gdańsku, czy pojedzie do Wrocławia.[31]",
         "W półfinale MRKS pokonał Dojlidy Białystok 4:1. W finale z KU AZS UE Wrocław zagrały Agnieszka Kaczmarek, Aleksandra Michalak i Miklaszewska. Po czterech grach był remis 2:2. W piątej Michalak przegrała dwa pierwsze sety z Anną Węgrzyn 4:11 i 9:11. Wygrała trzy kolejne 11:9, 11:8 i 11:6.[31]",
-        "Katarzyna Węgrzyn wyrównała, pokonując Kaczmarek. Została ostatnia gra. Miklaszewska zwyciężyła 3:0. Ona i Michalak zdobyły w finale po dwa punkty, wszystkie w singlach. MRKS wygrał 4:3 i zdobył Puchar Polski. „Gazeta Gdańska” podała, że klub po raz piąty wystąpił w finałach tych rozgrywek.[31] W klasyfikacji klubów PZTS za sezon 2018/19 MRKS zajął pierwsze miejsce w kraju. Zebrał 28 174 punkty, o 260 więcej niż druga Zielona Góra.[491]",
+        "Katarzyna Węgrzyn wyrównała, pokonując Kaczmarek. Została ostatnia gra. Miklaszewska zwyciężyła 3:0. Ona i Michalak zdobyły w finale po dwa punkty, wszystkie w singlach. MRKS wygrał 4:3 i zdobył Puchar Polski. „Gazeta Gdańska” podała, że klub po raz piąty wystąpił w finałach tych rozgrywek.[31] W klasyfikacji klubów PZTS za sezon 2018/19 MRKS zajął pierwsze miejsce w kraju. Zebrał 28 174 punkty, o 260 więcej niż druga Zielona Góra.[491] Wcześniej wygrał tę klasyfikację w sezonach 2003/04, 2012/13 i 2013/14.[718,22,727]",
         "W maju 2021 roku Maja Miklaszewska i Aleksandra Michalak zdobyły razem srebro młodzieżowych mistrzostw Polski w deblu. Miklaszewska grała już w Luzinie, a Michalak w Lidzbarku Warmińskim. W singlu Miklaszewska miała brąz.[602] W następnym sezonie występowała w czeskiej ekstralidze.[603] W kwietniu 2026 roku wygrała z Uniwersytetem Warszawskim drużynowe akademickie mistrzostwa Polski, rozegrane w Gdańsku.[604]"
       ]
     },
@@ -269,7 +269,7 @@ window.MRKS = {
       "body": [
         "Sezon 2019/20 przerwała pandemia. PZTS ułożył końcową tabelę według stosunku punktów do rozegranych meczów i MRKS zajął w grupie północnej I ligi kobiet drugie miejsce.[146] Klubowe sprawozdanie podaje trzecie.[230] Rok później tę grupę wygrał. Wiktoria Wróbel zwyciężyła w 34 z 36 pojedynków.[147,155] Klub zrezygnował jednak z baraży o ekstraklasę. W sprawozdaniu wyjaśnił, że Wróbel planowała występy w innej drużynie w najwyższej klasie rozgrywkowej.[40]",
         "Przez dwa następne sezony gdańszczanki zajmowały czwarte miejsce, a w sezonie 2023/24 trzecie.[148,149,150] Rok później były piąte. Klubowe sprawozdanie podaje za ten sezon trzecie miejsce, ale przyjęliśmy końcową tabelę PZTS.[151,234] W sezonie 2025/26 wróciły na trzecią pozycję. Z osiemnastu meczów wygrały dwanaście, zremisowały dwa, a cztery przegrały. Agnieszka Kaczmarek grała w pierwszej drużynie w każdym z trzynastu sezonów od 2013/14 do 2025/26. W ekstraklasie i I lidze wygrała w tym czasie 242 z 377 pojedynków. Jej wyniki z każdego sezonu są na stronie „Kto grał w lidze”.[141,41]",
-        "Mężczyźni grali w tych latach w II lidze. W sezonie 2019/20, zakończonym z powodu pandemii po pierwszej rundzie, byli ósmi wśród czternastu drużyn. W sezonach 2021/22 i 2022/23 zajęli piąte miejsce, a w następnym czwarte. W sezonie 2024/25 spadli do III ligi.[230,231,232,233,234] Rok później zajęli w niej czwarte miejsce.[375]",
+        "Mężczyźni grali w tych latach w II lidze. W sezonie 2019/20, zakończonym z powodu pandemii po pierwszej rundzie, byli ósmi wśród czternastu drużyn. Mateusz Dykowski wygrał wszystkie 26 ligowych pojedynków.[754,755] W czerwcu 2021 roku przegrali 4:6 mecz barażowy z trzecią drużyną AZS-AWFiS.[756] W sezonach 2021/22 i 2022/23 zajęli piąte miejsce, a w następnym czwarte. W sezonie 2024/25 byli dziewiąci wśród dwunastu i spadli do III ligi.[230,231,232,233,234,758] Rok później zajęli w niej czwarte miejsce. Jesienią 2026 roku przegrali tylko jeden z ośmiu meczów i kończyli rok na trzeciej pozycji.[375,376] W klasyfikacji klubów PZTS w sezonach od 2019/20 do 2025/26 MRKS był między siódmym a trzynastym miejscem w kraju.[731]",
         "Krystian Kreft z trzecioligowej drużyny MRKS zdobył w styczniu 2026 roku srebro mistrzostw świata w ping-pongu, czyli w grze rakietkami bez profesjonalnych okładzin. W Brazylii przegrał finał jednej z konkurencji 1:2 z Francuzem Xavierem Raynalem. Paweł Lemański, który trenował wtedy w MRKS, był trzeci wśród zawodników po czterdziestce.[593,594] W 2019 roku w Budapeszcie obaj wywalczyli drużynowy brąz mistrzostw Europy.[592]",
         "19 września 2026 roku przy dwóch stołach stanęły naprzeciwko siebie pierwsza i druga drużyna kobiet MRKS. W pierwszej kolejce I ligi Julia Czaja z drugiej drużyny pokonała Agnieszkę Kaczmarek 3:1. Drugi punkt dla rezerw zdobyła Karolina Białk, wygrywając z Sylwią Rajkowską piątego seta 13:11. Pierwszy zespół wygrał cały mecz 8:2.[42]",
         "Druga drużyna awansowała do I ligi w poprzednim sezonie. Kapitanką została Julia Witkowska, a do składu dołączyła na stałe Martyna Stosio z GKTS Gdańsk. Dzień po derbach pierwszy zespół wygrał w Olsztynie z rezerwami AZS UWM 7:3. Drugi przegrał z AZS-AWFiS Gdańsk 2:8.[80,83] Jesienią Wiktoria Wróbel i Rafał Formela doszli do ćwierćfinałów turniejów Grand Prix Polski.[497]"
@@ -3536,6 +3536,194 @@ window.MRKS = {
     [
       "„Dziennik Bałtycki”, 10–11 XII 1961, nr 295, s. 7, W III lidze tenisa stołowego.",
       "https://bibliotekacyfrowa.eu/Content/22613/PDF/23218-0001.pdf#page=7"
+    ],
+    [
+      "Dolnośląski OZTS, Rocznik sezonu 2000/2001, s. 27, klasyfikacja klubów.",
+      "https://dozts.pl/wp-content/uploads/2018/09/rocznik-sezonu-2000_2001.pdf#page=27"
+    ],
+    [
+      "Dolnośląski OZTS, Rocznik sezonu 2001/2002, s. 28, klasyfikacja klubów.",
+      "https://dozts.pl/wp-content/uploads/2018/09/rocznik-sezonu-2001_2002.pdf#page=28"
+    ],
+    [
+      "Dolnośląski OZTS, Rocznik sezonu 2002/2003, s. 27, klasyfikacja klubów.",
+      "https://dozts.pl/wp-content/uploads/2018/09/rocznik-sezonu-2002_2003.pdf#page=27"
+    ],
+    [
+      "Dolnośląski OZTS, Rocznik sezonu 2003/2004, s. 29, klasyfikacja klubów.",
+      "https://dozts.pl/wp-content/uploads/2018/09/rocznik-sezonu-2003_2004.pdf#page=29"
+    ],
+    [
+      "Dolnośląski OZTS, Rocznik sezonu 2004/2005, s. 33, klasyfikacja klubów.",
+      "https://dozts.pl/wp-content/uploads/2018/09/rocznik-sezonu-2004_2005.pdf#page=33"
+    ],
+    [
+      "Dolnośląski OZTS, Rocznik sezonu 2005/2006, s. 32, klasyfikacja klubów.",
+      "https://dozts.pl/wp-content/uploads/2018/09/rocznik-sezonu-2005_2006.pdf#page=32"
+    ],
+    [
+      "Dolnośląski OZTS, Rocznik sezonu 2006/2007, s. 40, klasyfikacja klubów.",
+      "https://dozts.pl/wp-content/uploads/2018/09/rocznik-sezonu-2006_2007.pdf#page=40"
+    ],
+    [
+      "Dolnośląski OZTS, Rocznik sezonu 2007/2008, s. 38, klasyfikacja klubów.",
+      "https://dozts.pl/wp-content/uploads/2018/09/rocznik-sezonu-2007_2008.pdf#page=38"
+    ],
+    [
+      "Dolnośląski OZTS, Rocznik sezonu 2008/2009, s. 36, klasyfikacja klubów.",
+      "https://dozts.pl/wp-content/uploads/2018/09/rocznik-sezonu-2008_2009.pdf#page=36"
+    ],
+    [
+      "Dolnośląski OZTS, Rocznik sezonu 2009/2010, s. 58 i 60, klasyfikacja klubów.",
+      "https://dozts.pl/wp-content/uploads/2018/09/rocznik-sezonu-2009_2010.pdf#page=58"
+    ],
+    [
+      "Dolnośląski OZTS, Rocznik sezonu 2010/2011, s. 55 i 56, klasyfikacja klubów.",
+      "https://dozts.pl/wp-content/uploads/2018/09/rocznik-sezonu-2010_2011.pdf#page=55"
+    ],
+    [
+      "Dolnośląski OZTS, Rocznik sezonu 2011/2012, s. 66 i 68, klasyfikacja klubów.",
+      "https://dozts.pl/wp-content/uploads/2018/09/rocznik-sezonu-2011_2012.pdf#page=66"
+    ],
+    [
+      "Dolnośląski OZTS, Rocznik sezonu 2013/2014, s. 122 i 124, klasyfikacja klubów.",
+      "https://dozts.pl/wp-content/uploads/2018/09/rocznik-sezonu-2013_2014.pdf#page=122"
+    ],
+    [
+      "Dolnośląski OZTS, Rocznik sezonu 2014/2015, s. 134 i 136, klasyfikacja klubów.",
+      "https://dozts.pl/wp-content/uploads/2018/09/rocznik-sezonu-2014_2015.pdf#page=134"
+    ],
+    [
+      "Dolnośląski OZTS, Rocznik sezonu 2015/2016, s. 135 i 137, klasyfikacja klubów.",
+      "https://dozts.pl/wp-content/uploads/2018/09/Rocznik-sezonu-2015_2016.pdf#page=135"
+    ],
+    [
+      "Dolnośląski OZTS, Rocznik sezonu 2017/2018, s. 182, klasyfikacja klubów.",
+      "https://dozts.pl/wp-content/uploads/2018/09/rocznik-sezonu-2017_2018.pdf#page=182"
+    ],
+    [
+      "PZTS, klasyfikacja klubów w sezonach od 2018/19 do 2025/26.",
+      "https://rozgrywki.pzts.pl/rozgrywki-indywidualne/standings_club?season=17&order=0"
+    ],
+    [
+      "PZTS, klasyfikacja klubów w sporcie młodzieżowym w sezonach od 2018/19 do 2025/26.",
+      "https://rozgrywki.pzts.pl/rozgrywki-indywidualne/ssm_klubowo?season=17&ac=99&sex=9"
+    ],
+    [
+      "Dolnośląski OZTS, Rocznik sezonu 2002/2003, s. 7, Puchar Polski mężczyzn.",
+      "https://dozts.pl/wp-content/uploads/2018/09/rocznik-sezonu-2002_2003.pdf#page=7"
+    ],
+    [
+      "Pingpong.com.pl, ekstraklasa mężczyzn, pierwsza runda sezonu 2004/05.",
+      "https://pingpong.com.pl/liga-profesjonalna/ekstraklasa-mezczyzn-i-runda-sezonu-2004-2005/"
+    ],
+    [
+      "Pingpong.com.pl, ekstraklasa mężczyzn, druga runda sezonu 2004/05.",
+      "https://pingpong.com.pl/liga-profesjonalna/ekstraklasa-mezczyzn-ii-runda-sezonu-2004-2005/"
+    ],
+    [
+      "Pingpong.com.pl, ekstraklasa kobiet, pierwsza runda sezonu 2004/05.",
+      "https://pingpong.com.pl/liga-profesjonalna/ekstraklasa-kobiet-i-runda-sezonu-2004-2005/"
+    ],
+    [
+      "Pingpong.com.pl, ekstraklasa kobiet, druga runda sezonu 2004/05.",
+      "https://pingpong.com.pl/liga-profesjonalna/ekstraklasa-kobiet-ii-runda-sezonu-2004-2005/"
+    ],
+    [
+      "Dolnośląski OZTS, Rocznik sezonu 2004/2005, s. 2, tabele ekstraklasy kobiet i mężczyzn.",
+      "https://dozts.pl/wp-content/uploads/2018/09/rocznik-sezonu-2004_2005.pdf#page=2"
+    ],
+    [
+      "Pomorski WZTS, II liga kobiet, wyniki pierwszej rundy sezonu 2006/07.",
+      "https://archiwum.pwzts.pl/?id=12&oid=22&down=561"
+    ],
+    [
+      "Pomorski WZTS, II liga kobiet, wyniki pierwszej rundy, 30 XI 2007.",
+      "https://archiwum.pwzts.pl/?id=12&oid=22&down=985"
+    ],
+    [
+      "Pomorski WZTS, II liga kobiet, wyniki drugiej rundy, 5 IV 2008.",
+      "https://archiwum.pwzts.pl/?id=12&oid=22&down=1179"
+    ],
+    [
+      "Pomorski WZTS, II liga mężczyzn, wyniki pierwszej rundy, 18 XII 2007.",
+      "https://archiwum.pwzts.pl/?id=12&oid=22&down=1003"
+    ],
+    [
+      "Pomorski WZTS, II liga mężczyzn, wyniki drugiej rundy, 13 IV 2008.",
+      "https://archiwum.pwzts.pl/?id=12&oid=22&down=1197"
+    ],
+    [
+      "Pomorski WZTS, II liga mężczyzn, ranking zawodników za sezon 2008/09, 24 V 2009.",
+      "https://archiwum.pwzts.pl/?id=12&oid=22&down=1825"
+    ],
+    [
+      "Pomorski WZTS, II liga kobiet, ranking zawodniczek za sezon 2008/09, 30 IV 2009.",
+      "https://archiwum.pwzts.pl/?id=12&oid=22&down=1797"
+    ],
+    [
+      "PZTS, baraże sezonu 2013/14, mecze MRKS z zespołem z Gdowa.",
+      "https://ligi.pzts.pl/play-off-baraze/1/"
+    ],
+    [
+      "Pomorski WZTS, II liga mężczyzn, wyniki pierwszej rundy, 31 I 2015.",
+      "https://archiwum.pwzts.pl/?id=12&oid=22&down=4447"
+    ],
+    [
+      "Pomorski WZTS, II liga mężczyzn, wyniki pierwszej rundy sezonu 2015/16.",
+      "https://www.pwzts.pl/wp-content/uploads/2016/01/WYNIKI-I-RUNDY-II-LIGI-M%C4%98%C5%BBCZYZN.pdf"
+    ],
+    [
+      "Pomorski WZTS, II liga mężczyzn, wyniki drugiej rundy i tabela końcowa sezonu 2015/16.",
+      "https://www.pwzts.pl/wp-content/uploads/2016/05/WYNIKI-II-LM-II-RUNDA-GRUPA-A..pdf"
+    ],
+    [
+      "Pomorski WZTS, II liga mężczyzn, wyniki po trzynastej kolejce sezonu 2016/17.",
+      "https://www.pwzts.pl/wp-content/uploads/2016/12/Wyniki-II-LM-I-runda-sezon-2016-2017-po-XIII-kolejce.pdf"
+    ],
+    [
+      "Pomorski WZTS, klasyfikacja klubów województwa za sezon 2016/17, 29 VIII 2017.",
+      "https://www.pwzts.pl/wp-content/uploads/2017/09/2017_08_29_PODSUMOWANIE_KLUBOWE_SEZON_2016_2017.pdf"
+    ],
+    [
+      "Pomorski WZTS, klasyfikacja klubów województwa za sezon 2017/18, 3 IX 2018.",
+      "https://www.pwzts.pl/wp-content/uploads/2018/09/2018_09_03_PODSUMOWANIE_KLUBOWE_SEZON_2017_2018.pdf"
+    ],
+    [
+      "Pomorski WZTS, II liga mężczyzn, ranking zawodników za sezon 2018/19.",
+      "https://www.pwzts.pl/ii-liga-mezczyzn-sezon-20182019-ranking-i/"
+    ],
+    [
+      "Pomorski WZTS, II liga mężczyzn, wyniki i tabela sezonu 2019/20.",
+      "https://www.pwzts.pl/ii-liga-mezczyzn-sezon-20192020-wyniki/"
+    ],
+    [
+      "Pomorski WZTS, II liga mężczyzn, ranking zawodników, 13 III 2020.",
+      "https://www.pwzts.pl/ii-liga-mezczyzn-ranking-2020-03-13/"
+    ],
+    [
+      "Pomorski WZTS, baraże po II lidze mężczyzn, 11 VII 2021.",
+      "https://www.pwzts.pl/2021/07/11/druzyna-ks-azs-wafis-balta-gdansk-iii-awansowala-do-i-ligi-tenisa-stolowego-mezczyzn/"
+    ],
+    [
+      "Pomorski WZTS, decyzja o zakończeniu II ligi i terminy baraży, 21 V 2021.",
+      "https://www.pwzts.pl/wp-content/uploads/2021/05/2021-05-18_PISMO_DECYZJA_R_P_ZAK_II_L_K_M.pdf"
+    ],
+    [
+      "Pomorski WZTS, II liga mężczyzn, wyniki i tabela końcowa sezonu 2024/25.",
+      "https://www.pwzts.pl/wp-content/uploads/2025/04/Wyniki-i-tabela-na-koniec-sezonu-2024-25.pdf"
+    ],
+    [
+      "Pomorski WZTS, II liga mężczyzn, ranking zawodników za sezon 2024/25.",
+      "https://www.pwzts.pl/wp-content/uploads/2025/04/Ranking-gra-indywidualna-na-koniec-sezonu-2024-25.pdf"
+    ],
+    [
+      "Pomorski WZTS, III liga mężczyzn, ranking zawodników za sezon 2025/26.",
+      "https://www.pwzts.pl/wp-content/uploads/2026/04/Komunikat-16-IIILM-25-26.pdf"
+    ],
+    [
+      "Dolnośląski OZTS, Rocznik sezonu 2012/2013, s. 44, medale mistrzostw Polski.",
+      "https://dozts.pl/wp-content/uploads/2018/09/rocznik-sezonu-2012_2013.pdf#page=44"
     ]
   ],
   "extra39": [
@@ -4460,52 +4648,144 @@ window.MRKS = {
   ],
   "rank": [
     [
-      "Rok lub sezon",
-      "Pozycja"
+      "Sezon",
+      "Wszystkie kategorie",
+      "Młodzież"
     ],
     [
       "2000",
-      "6."
+      "brak danych",
+      "6.[22]"
     ],
     [
       "2000/01",
-      "4."
+      "4.[715]",
+      "4.[22]"
     ],
     [
       "2001/02",
-      "5."
+      "2.[716]",
+      "5.[22]"
     ],
     [
       "2002/03",
-      "4."
+      "2.[717]",
+      "4.[22]"
     ],
     [
       "2003/04",
-      "3."
+      "1.[718]",
+      "3.[22]"
     ],
     [
       "2004/05",
-      "6."
+      "3.[719]",
+      "6.[22]"
     ],
     [
       "2005/06",
-      "7."
+      "3.[720]",
+      "7.[22]"
     ],
     [
       "2006/07",
-      "11."
+      "7. albo 9.[721,22]",
+      "11.[22]"
     ],
     [
       "2007/08",
-      "9."
+      "5. albo 4.[722,22]",
+      "9.[22]"
     ],
     [
       "2008/09",
-      "7."
+      "4.[723]",
+      "7.[22]"
     ],
     [
       "2009/10",
-      "5."
+      "2.[724]",
+      "5. albo 7.[22,724]"
+    ],
+    [
+      "2010/11",
+      "2.[725]",
+      "4.[725]"
+    ],
+    [
+      "2011/12",
+      "5.[726]",
+      "7.[726]"
+    ],
+    [
+      "2012/13",
+      "1.[22]",
+      "brak danych"
+    ],
+    [
+      "2013/14",
+      "1.[727]",
+      "4.[727]"
+    ],
+    [
+      "2014/15",
+      "5.[728]",
+      "4.[728]"
+    ],
+    [
+      "2015/16",
+      "3.[729]",
+      "8.[729]"
+    ],
+    [
+      "2016/17",
+      "brak danych",
+      "brak danych"
+    ],
+    [
+      "2017/18",
+      "5.[730]",
+      "brak danych"
+    ],
+    [
+      "2018/19",
+      "1.[731]",
+      "7.[732]"
+    ],
+    [
+      "2019/20",
+      "7.[731]",
+      "7.[732]"
+    ],
+    [
+      "2020/21",
+      "9.[731]",
+      "4.[732]"
+    ],
+    [
+      "2021/22",
+      "8.[731]",
+      "12.[732]"
+    ],
+    [
+      "2022/23",
+      "11.[731]",
+      "9.[732]"
+    ],
+    [
+      "2023/24",
+      "12.[731]",
+      "10.[732]"
+    ],
+    [
+      "2024/25",
+      "11.[731]",
+      "8.[732]"
+    ],
+    [
+      "2025/26",
+      "13.[731]",
+      "8.[732]"
     ]
   ],
   "league": [
@@ -5932,6 +6212,18 @@ window.MRKS = {
       ],
       "",
       "119"
+    ],
+    [
+      "2013",
+      "mistrzostwa Polski juniorów",
+      "j",
+      "debel",
+      3,
+      [
+        "Agnieszka Kaczmarek"
+      ],
+      "z Adą Jończyk z Wrocławia",
+      "761"
     ],
     [
       "2013",
@@ -7670,7 +7962,8 @@ window.MRKS = {
     [
       "Czerwiński Bartosz",
       [
-        "kronika/10"
+        "kronika/10",
+        "sklady"
       ]
     ],
     [
@@ -7688,13 +7981,15 @@ window.MRKS = {
     [
       "Dudzicz Adam",
       [
-        "kronika/10"
+        "kronika/10",
+        "sklady"
       ]
     ],
     [
       "Dykowski Mateusz",
       [
-        "kronika/9"
+        "kronika/9",
+        "sklady"
       ]
     ],
     [
@@ -7715,13 +8010,15 @@ window.MRKS = {
       [
         "kronika/13",
         "kronika/14",
-        "kronika/15"
+        "kronika/15",
+        "sklady"
       ]
     ],
     [
       "Gajewski Filip",
       [
-        "kronika/9"
+        "kronika/9",
+        "sklady"
       ]
     ],
     [
@@ -7864,13 +8161,15 @@ window.MRKS = {
       "Kreft Krystian",
       [
         "kronika/14",
-        "kronika/15"
+        "kronika/15",
+        "sklady"
       ]
     ],
     [
       "Krzewski Grzegorz",
       [
-        "kronika/15"
+        "kronika/15",
+        "sklady"
       ]
     ],
     [
@@ -8084,7 +8383,8 @@ window.MRKS = {
         "kronika/6",
         "kronika/8",
         "kronika/15",
-        "ludzie/4"
+        "ludzie/4",
+        "sklady"
       ]
     ],
     [
@@ -8188,7 +8488,8 @@ window.MRKS = {
       "Wiśniewski Tomasz",
       [
         "kronika/8",
-        "kronika/9"
+        "kronika/9",
+        "sklady"
       ]
     ],
     [
@@ -8197,7 +8498,8 @@ window.MRKS = {
         "kronika/6",
         "kronika/7",
         "kronika/8",
-        "kronika/9"
+        "kronika/9",
+        "sklady"
       ]
     ],
     [
@@ -8299,11 +8601,15 @@ window.MRKS = {
     ],
     [
       "Ściblak Joanna",
-      []
+      [
+        "sklady"
+      ]
     ],
     [
       "Okoń Paulina",
-      []
+      [
+        "sklady"
+      ]
     ],
     [
       "Dąbrowski Michał",
@@ -8330,13 +8636,15 @@ window.MRKS = {
       [
         "kronika/6",
         "kronika/8",
-        "kronika/14"
+        "kronika/14",
+        "sklady"
       ]
     ],
     [
       "Perzyński Przemysław",
       [
-        "kronika/8"
+        "kronika/8",
+        "sklady"
       ]
     ],
     [
@@ -8581,7 +8889,8 @@ window.MRKS = {
     [
       "Jachimowicz Bartosz",
       [
-        "kronika/6"
+        "kronika/6",
+        "sklady"
       ]
     ],
     [
@@ -8947,7 +9256,8 @@ window.MRKS = {
     [
       "Wołowiecki Robert",
       [
-        "kronika/10"
+        "kronika/10",
+        "sklady"
       ]
     ],
     [
@@ -8984,6 +9294,78 @@ window.MRKS = {
       "Niewczas P.",
       [
         "kronika/5"
+      ]
+    ],
+    [
+      "Detlaf Marta",
+      [
+        "sklady"
+      ]
+    ],
+    [
+      "Ściblak Paulina",
+      [
+        "sklady"
+      ]
+    ],
+    [
+      "Traczyk Mateusz",
+      [
+        "sklady"
+      ]
+    ],
+    [
+      "Wołowiecki Mariusz",
+      [
+        "sklady"
+      ]
+    ],
+    [
+      "Alot Maksymilian",
+      [
+        "sklady"
+      ]
+    ],
+    [
+      "Materek Kacper",
+      [
+        "sklady"
+      ]
+    ],
+    [
+      "Rudo Adam",
+      [
+        "sklady"
+      ]
+    ],
+    [
+      "Liwski Krzysztof",
+      [
+        "sklady"
+      ]
+    ],
+    [
+      "Gajewski Hubert",
+      [
+        "sklady"
+      ]
+    ],
+    [
+      "Biernacki Piotr",
+      [
+        "sklady"
+      ]
+    ],
+    [
+      "Mostovyi Ihor",
+      [
+        "sklady"
+      ]
+    ],
+    [
+      "Lunkowski Adrian",
+      [
+        "sklady"
       ]
     ]
   ],
@@ -10092,6 +10474,18 @@ window.MRKS = {
     ]
   ],
   "news": [
+    [
+      "1 I 2027",
+      "176 meczów z protokołów ligowych",
+      "W wykazie przybyły mecze z lat 2003–2026, głównie drużyny mężczyzn w II i III lidze. Osiem jej sezonów mamy teraz w komplecie. Na stronie ze składami są też bilanse z II i III ligi.[742,748,754,758]",
+      "mecze"
+    ],
+    [
+      "1 I 2027",
+      "Cztery razy pierwsze miejsce w kraju",
+      "W klasyfikacji klubów PZTS MRKS był pierwszy w sezonach 2003/04, 2012/13, 2013/14 i 2018/19. Tabela w rozdziale 9 pokazuje miejsca klubu od 2000 do 2026 roku.[718,22,727,491]",
+      "kronika/9"
+    ],
     [
       "1 I 2027",
       "Sala w Lublinie i tabela z 1961 roku",
@@ -11629,7 +12023,7 @@ window.MRKS = {
     ],
     [
       "2004/05",
-      "ekstraklasa|7. miejsce pod koniec lutego, przegrany baraż, spadek.[577,27]",
+      "ekstraklasa|7. miejsce, przegrany baraż, spadek.[738,27]",
       "ekstraklasa|6. miejsce.[26]",
       8
     ],
@@ -11683,7 +12077,7 @@ window.MRKS = {
     ],
     [
       "2013/14",
-      "I liga|2. miejsce w grupie północnej, awans.[141,153]",
+      "I liga|2. miejsce w grupie północnej, awans po barażu.[141,153,746]",
       "I liga|10. miejsce w grupie północnej, spadek.[152]",
       10
     ],
@@ -11696,19 +12090,19 @@ window.MRKS = {
     [
       "2015/16",
       "I liga|1. miejsce w grupie północnej.[143]",
-      "II liga|1. miejsce, rezygnacja z baraży o I ligę.[368]",
+      "II liga|1. miejsce, rezygnacja z baraży o I ligę.[368,749]",
       10
     ],
     [
       "2016/17",
       "I liga|3. miejsce w grupie północnej.[144]",
-      "II liga|Dwie kolejki przed końcem na miejscach 5–8 wśród ośmiu drużyn.[372]",
+      "II liga|Dwie kolejki przed końcem na miejscach 5–8 wśród ośmiu drużyn. Na koniec prawdopodobnie 8., bo na to wskazują punkty w klasyfikacji klubów.[372,751]",
       10
     ],
     [
       "2017/18",
       "I liga|1. miejsce w grupie północnej, awans.[145]",
-      "II liga|2. miejsce po ośmiu kolejkach.[373]",
+      "II liga|2. miejsce po ośmiu kolejkach. Na koniec prawdopodobnie 3., bo na to wskazują punkty w klasyfikacji klubów.[373,752]",
       10
     ],
     [
@@ -11720,13 +12114,13 @@ window.MRKS = {
     [
       "2019/20",
       "I liga|2. miejsce w grupie północnej.[146]",
-      "II liga|8. miejsce.[230]",
+      "II liga|8. miejsce wśród czternastu drużyn.[230,754]",
       14
     ],
     [
       "2020/21",
       "I liga|1. miejsce w grupie północnej, rezygnacja z baraży.[147,40]",
-      "II liga|Miejsce 5–7.[40]",
+      "II liga|Miejsce 5–7. W czerwcu przegrany mecz barażowy z AZS-AWFiS III 4:6.[40,756]",
       14
     ],
     [
@@ -11750,7 +12144,7 @@ window.MRKS = {
     [
       "2024/25",
       "I liga|5. miejsce w grupie północnej.[151]",
-      "II liga|Spadek do III ligi.[234]",
+      "II liga|9. miejsce wśród dwunastu drużyn, spadek.[758,234]",
       14
     ],
     [
@@ -11838,7 +12232,7 @@ window.MRKS = {
     [
       "2010–2019",
       "Mistrzostwo juniorów i Puchar Polski",
-      "W 2010 roku Tomasz Wiśniewski, Marcin Ściblak i Mateusz Dykowski zdobyli drużynowe mistrzostwo Polski juniorów.[22,108] Dziewięć lat później o Pucharze Polski kobiet rozstrzygnęła siódma gra finału. Wygrała ją Maja Miklaszewska, a MRKS pokonał zespół z Wrocławia 4:3.[31]",
+      "W 2010 roku Tomasz Wiśniewski, Marcin Ściblak i Mateusz Dykowski zdobyli drużynowe mistrzostwo Polski juniorów.[22,108] Dziewięć lat później o Pucharze Polski kobiet rozstrzygnęła siódma gra finału. Wygrała ją Maja Miklaszewska, a MRKS pokonał zespół z Wrocławia 4:3.[31] W klasyfikacji klubów PZTS MRKS był pierwszy w kraju cztery razy, w sezonach 2003/04, 2012/13, 2013/14 i 2018/19.[718,22,727,491]",
       "kronika/11",
       0
     ],
@@ -15870,6 +16264,18 @@ window.MRKS = {
     ],
     [
       "2002/03",
+      "",
+      "m",
+      "Odra Księginice",
+      "",
+      "0:4",
+      "Puchar Polski, szczebel centralny",
+      "733",
+      "",
+      8
+    ],
+    [
+      "2002/03",
       "~2003-04-29",
       "m",
       "TOP Bolesławiec",
@@ -16098,50 +16504,350 @@ window.MRKS = {
     ],
     [
       "2004/05",
-      "~2004-09-13",
+      "2004-09-11",
       "k",
       "GLKS Nadarzyn",
       "w",
       "1:3",
       "ekstraklasa",
-      "574",
+      "574,736",
       "",
       8
     ],
     [
       "2004/05",
-      "~2004-10-12",
+      "2004-09-11",
+      "m",
+      "Olimpia Unia Grudziądz",
+      "d",
+      "3:4",
+      "ekstraklasa",
+      "734",
+      "1. kolejka",
+      8
+    ],
+    [
+      "2004/05",
+      "2004-09-18",
+      "m",
+      "Odra Księginice",
+      "w",
+      "0:4",
+      "ekstraklasa",
+      "734",
+      "2. kolejka",
+      8
+    ],
+    [
+      "2004/05",
+      "2004-09-18",
+      "k",
+      "Bronowianka Kraków",
+      "d",
+      "0:3",
+      "ekstraklasa",
+      "736",
+      "2. kolejka",
+      8
+    ],
+    [
+      "2004/05",
+      "2004-09-28",
+      "k",
+      "AZS Częstochowa",
+      "w",
+      "0:3",
+      "ekstraklasa",
+      "736",
+      "3. kolejka",
+      8
+    ],
+    [
+      "2004/05",
+      "2004-10-09",
       "m",
       "ZKS Zielona Góra",
       "d",
       "4:1",
       "ekstraklasa",
-      "579",
+      "579,734",
       "",
       8
     ],
     [
       "2004/05",
-      "~2004-11-08",
+      "2004-10-23",
+      "m",
+      "Morliny Ostróda",
+      "w",
+      "4:2",
+      "ekstraklasa",
+      "734",
+      "4. kolejka",
+      8
+    ],
+    [
+      "2004/05",
+      "2004-10-23",
+      "k",
+      "Siarka Tarnobrzeg",
+      "d",
+      "0:3",
+      "ekstraklasa",
+      "736",
+      "4. kolejka",
+      8
+    ],
+    [
+      "2004/05",
+      "2004-10-30",
+      "m",
+      "AZS Gliwice",
+      "d",
+      "4:0",
+      "ekstraklasa",
+      "734",
+      "5. kolejka",
+      8
+    ],
+    [
+      "2004/05",
+      "2004-10-30",
+      "k",
+      "Ośrodek PZTS Kraków",
+      "d",
+      "3:1",
+      "ekstraklasa",
+      "736",
+      "5. kolejka",
+      8
+    ],
+    [
+      "2004/05",
+      "2004-11-07",
       "k",
       "Górnik 09 Mysłowice",
       "w",
       "3:2",
       "ekstraklasa",
-      "575",
+      "575,736",
       "",
       8
     ],
     [
       "2004/05",
-      "~2005-02-14",
+      "2004-11-07",
+      "m",
+      "Neckermann Warszawa",
+      "d",
+      "1:4",
+      "ekstraklasa",
+      "734",
+      "6. kolejka",
+      8
+    ],
+    [
+      "2004/05",
+      "2004-11-27",
+      "m",
+      "Pogoń Lębork",
+      "w",
+      "2:4",
+      "ekstraklasa",
+      "734",
+      "7. kolejka",
+      8
+    ],
+    [
+      "2004/05",
+      "2004-11-27",
+      "k",
+      "KU AZS UE Wrocław",
+      "d",
+      "0:3",
+      "ekstraklasa",
+      "736",
+      "7. kolejka, klub nazywał się wtedy AZS AE",
+      8
+    ],
+    [
+      "2004/05",
+      "2004-12-01",
+      "m",
+      "Tęcza Nowa Wieś Lęborska",
+      "d",
+      "3:4",
+      "ekstraklasa",
+      "734",
+      "8. kolejka",
+      8
+    ],
+    [
+      "2004/05",
+      "2004-12-11",
+      "m",
+      "TOP Bolesławiec",
+      "w",
+      "4:0",
+      "ekstraklasa",
+      "734",
+      "9. kolejka",
+      8
+    ],
+    [
+      "2004/05",
+      "2004-12-11",
+      "k",
+      "Siarka Tarnobrzeg",
+      "w",
+      "0:3",
+      "ekstraklasa",
+      "737",
+      "8. kolejka",
+      8
+    ],
+    [
+      "2004/05",
+      "2004-12-15",
+      "k",
+      "AZS Częstochowa",
+      "d",
+      "0:3",
+      "ekstraklasa",
+      "737",
+      "9. kolejka",
+      8
+    ],
+    [
+      "2004/05",
+      "2005-01-08",
+      "m",
+      "Neckermann Warszawa",
+      "w",
+      "3:4",
+      "ekstraklasa",
+      "735",
+      "10. kolejka",
+      8
+    ],
+    [
+      "2004/05",
+      "2005-01-15",
+      "m",
+      "AZS Gliwice",
+      "w",
+      "4:1",
+      "ekstraklasa",
+      "735",
+      "11. kolejka",
+      8
+    ],
+    [
+      "2004/05",
+      "2005-01-22",
+      "m",
+      "Pogoń Lębork",
+      "d",
+      "4:1",
+      "ekstraklasa",
+      "735",
+      "12. kolejka",
+      8
+    ],
+    [
+      "2004/05",
+      "2005-01-29",
+      "m",
+      "Tęcza Nowa Wieś Lęborska",
+      "w",
+      "4:2",
+      "ekstraklasa",
+      "735",
+      "13. kolejka",
+      8
+    ],
+    [
+      "2004/05",
+      "2005-01-29",
+      "k",
+      "Bronowianka Kraków",
+      "w",
+      "0:3",
+      "ekstraklasa",
+      "737",
+      "10. kolejka",
+      8
+    ],
+    [
+      "2004/05",
+      "2005-02-12",
       "k",
       "Ośrodek PZTS Kraków",
       "w",
       "1:3",
       "ekstraklasa",
-      "576",
+      "576,737",
       "",
+      8
+    ],
+    [
+      "2004/05",
+      "2005-02-12",
+      "m",
+      "Odra Księginice",
+      "d",
+      "3:4",
+      "ekstraklasa",
+      "735",
+      "14. kolejka",
+      8
+    ],
+    [
+      "2004/05",
+      "2005-02-19",
+      "m",
+      "Morliny Ostróda",
+      "d",
+      "4:2",
+      "ekstraklasa",
+      "735",
+      "15. kolejka",
+      8
+    ],
+    [
+      "2004/05",
+      "2005-02-19",
+      "k",
+      "GLKS Nadarzyn",
+      "d",
+      "1:3",
+      "ekstraklasa",
+      "737",
+      "12. kolejka",
+      8
+    ],
+    [
+      "2004/05",
+      "2005-02-26",
+      "k",
+      "Górnik 09 Mysłowice",
+      "d",
+      "3:1",
+      "ekstraklasa",
+      "737",
+      "14. kolejka",
+      8
+    ],
+    [
+      "2004/05",
+      "2005-03-09",
+      "m",
+      "ZKS Zielona Góra",
+      "w",
+      "4:3",
+      "ekstraklasa",
+      "735",
+      "17. kolejka",
       8
     ],
     [
@@ -16290,6 +16996,18 @@ window.MRKS = {
     ],
     [
       "2005/06",
+      "",
+      "m",
+      "Morliny Ostróda",
+      "w",
+      "4:3",
+      "ekstraklasa",
+      "https://pingpong.com.pl/liga-profesjonalna/gdansk-lepszy-od-ostrody/",
+      "9. kolejka",
+      8
+    ],
+    [
+      "2005/06",
       "~2005-11-21",
       "k",
       "GLKS II Nadarzyn",
@@ -16314,14 +17032,26 @@ window.MRKS = {
     ],
     [
       "2005/06",
-      "",
-      "m",
-      "Morliny Ostróda",
-      "w",
-      "4:3",
-      "ekstraklasa",
-      "https://pingpong.com.pl/liga-profesjonalna/gdansk-lepszy-od-ostrody/",
+      "~2006-01",
+      "k",
+      "Gorzovia Gorzów",
+      "d",
+      "2:8",
+      "I liga",
+      "https://pingpong.com.pl/liga-profesjonalna/wyniki-i-ligi-kobiet-18986/",
       "9. kolejka",
+      8
+    ],
+    [
+      "2005/06",
+      "~2006-01-01",
+      "k",
+      "Spójnia Warszawa",
+      "d",
+      "4:6",
+      "I liga",
+      "https://archiwum.pwzts.pl/?id=12&oid=21&down=62",
+      "7. kolejka",
       8
     ],
     [
@@ -16362,18 +17092,6 @@ window.MRKS = {
     ],
     [
       "2005/06",
-      "~2006-01",
-      "k",
-      "Gorzovia Gorzów",
-      "d",
-      "2:8",
-      "I liga",
-      "https://pingpong.com.pl/liga-profesjonalna/wyniki-i-ligi-kobiet-18986/",
-      "9. kolejka",
-      8
-    ],
-    [
-      "2005/06",
       "~2006-01-28",
       "k",
       "SKTS Sochaczew",
@@ -16382,6 +17100,18 @@ window.MRKS = {
       "I liga",
       "https://pingpong.com.pl/liga-profesjonalna/pks-rafaello-mlek-pol-kazimierza-wielka-nadal-liderem/",
       "10. kolejka",
+      8
+    ],
+    [
+      "2005/06",
+      "~2006-02-03",
+      "m",
+      "Tur Jaktorów",
+      "d",
+      "4:2",
+      "ekstraklasa",
+      "https://archiwum.pwzts.pl/?id=12&oid=20&down=126",
+      "12. kolejka",
       8
     ],
     [
@@ -16410,6 +17140,30 @@ window.MRKS = {
     ],
     [
       "2005/06",
+      "~2006-03-02",
+      "k",
+      "Stella Gniezno",
+      "d",
+      "1:9",
+      "I liga",
+      "https://archiwum.pwzts.pl/?id=12&oid=21&down=193",
+      "12. kolejka",
+      8
+    ],
+    [
+      "2005/06",
+      "~2006-03-02",
+      "m",
+      "Odra Księginice",
+      "w",
+      "1:4",
+      "ekstraklasa",
+      "https://archiwum.pwzts.pl/?id=12&oid=20&down=191",
+      "14. kolejka",
+      8
+    ],
+    [
+      "2005/06",
       "~2006-03-11",
       "m",
       "Neckermann Warszawa",
@@ -16418,6 +17172,18 @@ window.MRKS = {
       "ekstraklasa",
       "https://pingpong.com.pl/liga-profesjonalna/chodorski-lepszy-od-szotka/",
       "15. kolejka",
+      8
+    ],
+    [
+      "2005/06",
+      "~2006-03-14",
+      "k",
+      "GLKS II Nadarzyn",
+      "w",
+      "2:8",
+      "I liga",
+      "https://archiwum.pwzts.pl/?id=12&oid=21&down=213",
+      "13. kolejka",
       8
     ],
     [
@@ -16479,6 +17245,78 @@ window.MRKS = {
       "90",
       "turniej w Ostródzie",
       9
+    ],
+    [
+      "2006/07",
+      "2006-09-09",
+      "k",
+      "SZS Barcin",
+      "d",
+      "8:0",
+      "II liga",
+      "739",
+      "",
+      8
+    ],
+    [
+      "2006/07",
+      "2006-09-16",
+      "k",
+      "Kusy Laskowice",
+      "w",
+      "8:0",
+      "II liga",
+      "739",
+      "",
+      8
+    ],
+    [
+      "2006/07",
+      "2006-09-23",
+      "k",
+      "LUKS II Chełmno",
+      "d",
+      "8:0",
+      "II liga",
+      "739",
+      "",
+      8
+    ],
+    [
+      "2006/07",
+      "2006-10-07",
+      "k",
+      "Skoczek Sopot",
+      "w",
+      "8:4",
+      "II liga",
+      "739",
+      "",
+      8
+    ],
+    [
+      "2006/07",
+      "2006-11-04",
+      "k",
+      "Noteć II Inowrocław",
+      "w",
+      "8:1",
+      "II liga",
+      "739",
+      "",
+      8
+    ],
+    [
+      "2006/07",
+      "2006-11-11",
+      "k",
+      "Sokół Gniewkowo",
+      "d",
+      "7:7",
+      "II liga",
+      "739",
+      "",
+      8
     ],
     [
       "2006/07",
@@ -16674,6 +17512,342 @@ window.MRKS = {
     ],
     [
       "2007/08",
+      "2007-09-15",
+      "m",
+      "Tenisista Rudno",
+      "d",
+      "8:4",
+      "II liga",
+      "742",
+      "",
+      8
+    ],
+    [
+      "2007/08",
+      "2007-09-15",
+      "k",
+      "Tytan 65 Bydgoszcz",
+      "d",
+      "8:4",
+      "II liga",
+      "740",
+      "",
+      8
+    ],
+    [
+      "2007/08",
+      "2007-09-22",
+      "m",
+      "LUKS Chełmno",
+      "w",
+      "8:4",
+      "II liga",
+      "742",
+      "",
+      8
+    ],
+    [
+      "2007/08",
+      "2007-09-29",
+      "m",
+      "Konradia Gdańsk",
+      "d",
+      "8:3",
+      "II liga",
+      "742",
+      "",
+      8
+    ],
+    [
+      "2007/08",
+      "2007-09-29",
+      "k",
+      "Orzeł Kcynia",
+      "w",
+      "8:0",
+      "II liga",
+      "740",
+      "",
+      8
+    ],
+    [
+      "2007/08",
+      "2007-10-06",
+      "m",
+      "Olimpia Unia III Grudziądz",
+      "w",
+      "8:0",
+      "II liga",
+      "742",
+      "",
+      8
+    ],
+    [
+      "2007/08",
+      "2007-10-06",
+      "k",
+      "LUKS Chełmno",
+      "d",
+      "6:8",
+      "II liga",
+      "740",
+      "",
+      8
+    ],
+    [
+      "2007/08",
+      "2007-10-27",
+      "m",
+      "AZS-AWFiS Gdańsk",
+      "d",
+      "7:7",
+      "II liga",
+      "742",
+      "",
+      8
+    ],
+    [
+      "2007/08",
+      "2007-10-27",
+      "k",
+      "Skoczek Sopot",
+      "w",
+      "5:8",
+      "II liga",
+      "740",
+      "",
+      8
+    ],
+    [
+      "2007/08",
+      "2007-11-03",
+      "m",
+      "Agro-Kociewie Starogard Gdański",
+      "w",
+      "8:2",
+      "II liga",
+      "742",
+      "",
+      8
+    ],
+    [
+      "2007/08",
+      "2007-11-10",
+      "m",
+      "Multaniak Nowy Dwór Gdański",
+      "d",
+      "1:8",
+      "II liga",
+      "742",
+      "",
+      8
+    ],
+    [
+      "2007/08",
+      "2007-11-10",
+      "k",
+      "LUKS II Chełmno",
+      "d",
+      "8:4",
+      "II liga",
+      "740",
+      "",
+      8
+    ],
+    [
+      "2007/08",
+      "2007-11-17",
+      "m",
+      "AZS UMK Toruń",
+      "w",
+      "0:8",
+      "II liga",
+      "742",
+      "",
+      8
+    ],
+    [
+      "2007/08",
+      "2007-11-17",
+      "k",
+      "Noteć II Inowrocław",
+      "d",
+      "4:8",
+      "II liga",
+      "740",
+      "",
+      8
+    ],
+    [
+      "2007/08",
+      "2007-11-24",
+      "m",
+      "Elektryk II Toruń",
+      "d",
+      "3:8",
+      "II liga",
+      "742",
+      "",
+      8
+    ],
+    [
+      "2007/08",
+      "2007-11-24",
+      "k",
+      "Kusy Laskowice",
+      "w",
+      "8:0",
+      "II liga",
+      "740",
+      "data z terminarza, mecz rozegrano później, do 30 listopada",
+      8
+    ],
+    [
+      "2007/08",
+      "2007-12-01",
+      "m",
+      "GTS Suchy Dąb",
+      "d",
+      "7:7",
+      "II liga",
+      "742",
+      "",
+      8
+    ],
+    [
+      "2007/08",
+      "2007-12-15",
+      "m",
+      "Gwiazda Bydgoszcz",
+      "w",
+      "6:8",
+      "II liga",
+      "742",
+      "",
+      8
+    ],
+    [
+      "2007/08",
+      "2008-01-12",
+      "m",
+      "Multaniak Nowy Dwór Gdański",
+      "w",
+      "2:8",
+      "II liga",
+      "743",
+      "",
+      8
+    ],
+    [
+      "2007/08",
+      "2008-01-12",
+      "k",
+      "Tytan 65 Bydgoszcz",
+      "w",
+      "8:2",
+      "II liga",
+      "741",
+      "",
+      8
+    ],
+    [
+      "2007/08",
+      "2008-02-09",
+      "k",
+      "Orzeł Kcynia",
+      "d",
+      "8:0",
+      "II liga",
+      "741",
+      "",
+      8
+    ],
+    [
+      "2007/08",
+      "2008-02-16",
+      "k",
+      "LUKS Chełmno",
+      "w",
+      "5:8",
+      "II liga",
+      "741",
+      "",
+      8
+    ],
+    [
+      "2007/08",
+      "2008-03-01",
+      "m",
+      "AZS UMK Toruń",
+      "d",
+      "7:7",
+      "II liga",
+      "743",
+      "",
+      8
+    ],
+    [
+      "2007/08",
+      "2008-03-01",
+      "k",
+      "Skoczek Sopot",
+      "d",
+      "2:8",
+      "II liga",
+      "741",
+      "",
+      8
+    ],
+    [
+      "2007/08",
+      "2008-03-15",
+      "m",
+      "Gwiazda Bydgoszcz",
+      "d",
+      "5:8",
+      "II liga",
+      "743",
+      "",
+      8
+    ],
+    [
+      "2007/08",
+      "2008-03-15",
+      "k",
+      "LUKS II Chełmno",
+      "w",
+      "7:7",
+      "II liga",
+      "741",
+      "",
+      8
+    ],
+    [
+      "2007/08",
+      "2008-03-29",
+      "m",
+      "Elektryk II Toruń",
+      "w",
+      "3:8",
+      "II liga",
+      "743",
+      "data z terminarza, mecz rozegrano później, do 30 listopada",
+      8
+    ],
+    [
+      "2007/08",
+      "2008-03-29",
+      "k",
+      "Noteć II Inowrocław",
+      "w",
+      "8:2",
+      "II liga",
+      "741",
+      "",
+      8
+    ],
+    [
+      "2007/08",
       "2008-04-05",
       "k",
       "Kusy Laskowice",
@@ -16682,6 +17856,18 @@ window.MRKS = {
       "II liga",
       "355",
       "",
+      8
+    ],
+    [
+      "2007/08",
+      "2008-04-05",
+      "m",
+      "AZS-AWFiS Gdańsk",
+      "w",
+      "7:7",
+      "II liga",
+      "743",
+      "data z terminarza, mecz rozegrano później, do 30 listopada",
       8
     ],
     [
@@ -18870,25 +20056,25 @@ window.MRKS = {
     ],
     [
       "2013/14",
-      "~2014-05-26",
+      "2014-05-24",
       "k",
       "Chomik-Rokicie Gdów",
       "w",
       "5:5",
       "baraż o ekstraklasę",
-      "609,153",
+      "609,153,746",
       "",
       10
     ],
     [
       "2013/14",
-      "~2014-06-02",
+      "2014-05-31",
       "k",
       "Chomik-Rokicie Gdów",
       "d",
       "10:0",
       "baraż o ekstraklasę",
-      "153",
+      "153,746",
       "",
       10
     ],
@@ -18930,6 +20116,30 @@ window.MRKS = {
     ],
     [
       "2014/15",
+      "2014-09-20",
+      "m",
+      "MRKS II Gdańsk",
+      "d",
+      "7:3",
+      "II liga",
+      "747",
+      "derby klubu",
+      10
+    ],
+    [
+      "2014/15",
+      "2014-09-27",
+      "m",
+      "Pogoń II Lębork",
+      "d",
+      "4:6",
+      "II liga",
+      "747",
+      "",
+      10
+    ],
+    [
+      "2014/15",
       "2014-10-04",
       "k",
       "KU AZS UE Wrocław",
@@ -18937,6 +20147,30 @@ window.MRKS = {
       "1:3",
       "ekstraklasa",
       "142,https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=620",
+      "",
+      10
+    ],
+    [
+      "2014/15",
+      "2014-10-04",
+      "m",
+      "Remus Kościerzyna",
+      "w",
+      "7:3",
+      "II liga",
+      "747",
+      "",
+      10
+    ],
+    [
+      "2014/15",
+      "2014-10-11",
+      "m",
+      "Tęcza Nowa Wieś Lęborska",
+      "d",
+      "9:1",
+      "II liga",
+      "747",
       "",
       10
     ],
@@ -18954,6 +20188,18 @@ window.MRKS = {
     ],
     [
       "2014/15",
+      "2014-10-18",
+      "m",
+      "UKS Pelplin",
+      "w",
+      "6:4",
+      "II liga",
+      "747",
+      "",
+      10
+    ],
+    [
+      "2014/15",
       "2014-10-25",
       "k",
       "Galaxy Białystok",
@@ -18961,6 +20207,18 @@ window.MRKS = {
       "1:3",
       "ekstraklasa",
       "142,https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=632",
+      "",
+      10
+    ],
+    [
+      "2014/15",
+      "2014-10-25",
+      "m",
+      "LUKS Chełmno",
+      "d",
+      "8:2",
+      "II liga",
+      "747",
       "",
       10
     ],
@@ -18978,6 +20236,30 @@ window.MRKS = {
     ],
     [
       "2014/15",
+      "2014-11-08",
+      "m",
+      "Lis Sierakowice",
+      "w",
+      "6:4",
+      "II liga",
+      "747",
+      "",
+      10
+    ],
+    [
+      "2014/15",
+      "2014-11-15",
+      "m",
+      "Piast Kruszwica",
+      "d",
+      "7:3",
+      "II liga",
+      "747",
+      "",
+      10
+    ],
+    [
+      "2014/15",
       "2014-11-22",
       "k",
       "SKTS Sochaczew",
@@ -18985,6 +20267,18 @@ window.MRKS = {
       "0:3",
       "ekstraklasa",
       "142,https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=641",
+      "",
+      10
+    ],
+    [
+      "2014/15",
+      "2014-11-22",
+      "m",
+      "Energa Manekin III Toruń",
+      "w",
+      "10:0",
+      "II liga",
+      "747",
       "",
       10
     ],
@@ -19002,6 +20296,30 @@ window.MRKS = {
     ],
     [
       "2014/15",
+      "2014-12-06",
+      "m",
+      "Kusy Laskowice",
+      "w",
+      "9:1",
+      "II liga",
+      "747",
+      "",
+      10
+    ],
+    [
+      "2014/15",
+      "2014-12-20",
+      "m",
+      "Ebrogym Gniew",
+      "d",
+      "7:3",
+      "II liga",
+      "747",
+      "",
+      10
+    ],
+    [
+      "2014/15",
       "2015-01-10",
       "k",
       "GLKS Nadarzyn",
@@ -19009,6 +20327,18 @@ window.MRKS = {
       "0:3",
       "ekstraklasa",
       "142,https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=834",
+      "",
+      10
+    ],
+    [
+      "2014/15",
+      "2015-01-10",
+      "m",
+      "LUKS Straszyn",
+      "w",
+      "8:2",
+      "II liga",
+      "747",
       "",
       10
     ],
@@ -19026,6 +20356,18 @@ window.MRKS = {
     ],
     [
       "2014/15",
+      "2015-01-17",
+      "m",
+      "Gwiazda II Bydgoszcz",
+      "d",
+      "7:3",
+      "II liga",
+      "747",
+      "",
+      10
+    ],
+    [
+      "2014/15",
       "2015-01-21",
       "k",
       "Bronowianka Kraków",
@@ -19033,6 +20375,18 @@ window.MRKS = {
       "0:3",
       "ekstraklasa",
       "142,https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=844",
+      "",
+      10
+    ],
+    [
+      "2014/15",
+      "2015-01-31",
+      "m",
+      "Olimpia Unia II Grudziądz",
+      "w",
+      "4:6",
+      "II liga",
+      "747",
       "",
       10
     ],
@@ -19133,6 +20487,18 @@ window.MRKS = {
       10
     ],
     [
+      "2014/15",
+      "2015-05-09",
+      "m",
+      "Lis Sierakowice",
+      "d",
+      "0:10",
+      "II liga",
+      "https://archiwum.pwzts.pl/?id=12&oid=22&down=4587",
+      "ostatnia kolejka",
+      10
+    ],
+    [
       "2015/16",
       "2015-09-12",
       "k",
@@ -19142,6 +20508,18 @@ window.MRKS = {
       "I liga",
       "143,https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=1286",
       "",
+      10
+    ],
+    [
+      "2015/16",
+      "2015-09-12",
+      "m",
+      "MRKS II Gdańsk",
+      "d",
+      "9:1",
+      "II liga",
+      "748",
+      "derby klubu",
       10
     ],
     [
@@ -19170,6 +20548,18 @@ window.MRKS = {
     ],
     [
       "2015/16",
+      "2015-09-26",
+      "m",
+      "Szaniec Świecie",
+      "d",
+      "7:3",
+      "II liga",
+      "748",
+      "",
+      10
+    ],
+    [
+      "2015/16",
       "2015-10-03",
       "k",
       "ATS Białystok",
@@ -19177,6 +20567,54 @@ window.MRKS = {
       "5:5",
       "I liga",
       "143,https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=1301",
+      "",
+      10
+    ],
+    [
+      "2015/16",
+      "2015-10-03",
+      "m",
+      "TOP Solec Kujawski",
+      "w",
+      "6:4",
+      "II liga",
+      "748",
+      "",
+      10
+    ],
+    [
+      "2015/16",
+      "2015-10-10",
+      "m",
+      "ATS Rumia",
+      "d",
+      "6:4",
+      "II liga",
+      "748",
+      "",
+      10
+    ],
+    [
+      "2015/16",
+      "2015-10-17",
+      "m",
+      "Ebrogym Gniew",
+      "w",
+      "7:3",
+      "II liga",
+      "748",
+      "",
+      10
+    ],
+    [
+      "2015/16",
+      "2015-10-24",
+      "m",
+      "LUKS Straszyn",
+      "d",
+      "6:4",
+      "II liga",
+      "748",
       "",
       10
     ],
@@ -19206,6 +20644,30 @@ window.MRKS = {
     ],
     [
       "2015/16",
+      "2015-11-07",
+      "m",
+      "Kusy Laskowice",
+      "w",
+      "9:1",
+      "II liga",
+      "748",
+      "",
+      10
+    ],
+    [
+      "2015/16",
+      "2015-11-14",
+      "m",
+      "UKS Pelplin",
+      "d",
+      "8:2",
+      "II liga",
+      "748",
+      "",
+      10
+    ],
+    [
+      "2015/16",
       "2015-11-15",
       "k",
       "Chrobry Międzyzdroje",
@@ -19230,6 +20692,30 @@ window.MRKS = {
     ],
     [
       "2015/16",
+      "2015-11-21",
+      "m",
+      "Piast Kruszwica",
+      "w",
+      "9:1",
+      "II liga",
+      "748",
+      "",
+      10
+    ],
+    [
+      "2015/16",
+      "2015-11-28",
+      "m",
+      "Remus Kościerzyna",
+      "d",
+      "5:5",
+      "II liga",
+      "748",
+      "",
+      10
+    ],
+    [
+      "2015/16",
       "2015-12-05",
       "k",
       "Galaxy Białystok",
@@ -19237,6 +20723,42 @@ window.MRKS = {
       "7:3",
       "I liga",
       "143,https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=1325",
+      "",
+      10
+    ],
+    [
+      "2015/16",
+      "2015-12-05",
+      "m",
+      "LUKS Chełmno",
+      "w",
+      "9:1",
+      "II liga",
+      "748",
+      "",
+      10
+    ],
+    [
+      "2015/16",
+      "2015-12-12",
+      "m",
+      "Gwiazda II Bydgoszcz",
+      "d",
+      "6:4",
+      "II liga",
+      "748",
+      "",
+      10
+    ],
+    [
+      "2015/16",
+      "2015-12-19",
+      "m",
+      "Tęcza Nowa Wieś Lęborska",
+      "w",
+      "6:4",
+      "II liga",
+      "748",
       "",
       10
     ],
@@ -19254,6 +20776,18 @@ window.MRKS = {
     ],
     [
       "2015/16",
+      "2016-01-09",
+      "m",
+      "Energa Manekin III Toruń",
+      "d",
+      "7:3",
+      "II liga",
+      "748",
+      "",
+      10
+    ],
+    [
+      "2015/16",
       "2016-02-06",
       "k",
       "Noteć Inowrocław",
@@ -19266,6 +20800,18 @@ window.MRKS = {
     ],
     [
       "2015/16",
+      "2016-02-06",
+      "m",
+      "LUKS Straszyn",
+      "w",
+      "9:1",
+      "II liga",
+      "749",
+      "",
+      10
+    ],
+    [
+      "2015/16",
       "2016-02-13",
       "k",
       "Galaxy Białystok",
@@ -19273,6 +20819,18 @@ window.MRKS = {
       "6:4",
       "I liga",
       "143,https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=1586",
+      "",
+      10
+    ],
+    [
+      "2015/16",
+      "2016-02-13",
+      "m",
+      "Szaniec Świecie",
+      "w",
+      "10:0",
+      "II liga",
+      "749",
       "",
       10
     ],
@@ -19302,6 +20860,18 @@ window.MRKS = {
     ],
     [
       "2015/16",
+      "2016-03-05",
+      "m",
+      "Energa Manekin III Toruń",
+      "w",
+      "8:2",
+      "II liga",
+      "749",
+      "",
+      10
+    ],
+    [
+      "2015/16",
       "2016-03-11",
       "k",
       "Chrobry Międzyzdroje",
@@ -19321,6 +20891,54 @@ window.MRKS = {
       "7:3",
       "I liga",
       "143,https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=1606",
+      "",
+      10
+    ],
+    [
+      "2015/16",
+      "2016-03-12",
+      "m",
+      "Gwiazda II Bydgoszcz",
+      "w",
+      "6:4",
+      "II liga",
+      "749",
+      "",
+      10
+    ],
+    [
+      "2015/16",
+      "2016-04-02",
+      "m",
+      "Tęcza Nowa Wieś Lęborska",
+      "d",
+      "6:4",
+      "II liga",
+      "749",
+      "",
+      10
+    ],
+    [
+      "2015/16",
+      "2016-04-09",
+      "m",
+      "ATS Rumia",
+      "w",
+      "4:6",
+      "II liga",
+      "749",
+      "",
+      10
+    ],
+    [
+      "2015/16",
+      "2016-04-16",
+      "m",
+      "Remus Kościerzyna",
+      "w",
+      "6:4",
+      "II liga",
+      "749",
       "",
       10
     ],
@@ -19386,6 +21004,30 @@ window.MRKS = {
     ],
     [
       "2016/17",
+      "2016-09-24",
+      "m",
+      "Kusy Laskowice",
+      "w",
+      "8:2",
+      "II liga",
+      "750",
+      "",
+      10
+    ],
+    [
+      "2016/17",
+      "2016-10-01",
+      "m",
+      "AZS-AWFiS III Gdańsk",
+      "d",
+      "4:6",
+      "II liga",
+      "750",
+      "",
+      10
+    ],
+    [
+      "2016/17",
       "2016-10-07",
       "k",
       "GLKS II Nadarzyn",
@@ -19405,6 +21047,54 @@ window.MRKS = {
       "9:1",
       "I liga",
       "144,https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=1888",
+      "",
+      10
+    ],
+    [
+      "2016/17",
+      "2016-10-08",
+      "m",
+      "Emdek Bydgoszcz",
+      "w",
+      "3:7",
+      "II liga",
+      "750",
+      "",
+      10
+    ],
+    [
+      "2016/17",
+      "2016-10-15",
+      "m",
+      "LUKS Chełmno",
+      "d",
+      "5:5",
+      "II liga",
+      "750",
+      "",
+      10
+    ],
+    [
+      "2016/17",
+      "2016-10-22",
+      "m",
+      "Ebrogym Gniew",
+      "w",
+      "5:5",
+      "II liga",
+      "750",
+      "",
+      10
+    ],
+    [
+      "2016/17",
+      "2016-11-05",
+      "m",
+      "UKS Pelplin",
+      "d",
+      "5:5",
+      "II liga",
+      "750",
       "",
       10
     ],
@@ -19446,6 +21136,42 @@ window.MRKS = {
     ],
     [
       "2016/17",
+      "2016-11-19",
+      "m",
+      "TOP Solec Kujawski",
+      "d",
+      "5:5",
+      "II liga",
+      "750",
+      "",
+      10
+    ],
+    [
+      "2016/17",
+      "2016-11-26",
+      "m",
+      "LUKS Straszyn",
+      "w",
+      "6:4",
+      "II liga",
+      "750",
+      "",
+      10
+    ],
+    [
+      "2016/17",
+      "2016-12-03",
+      "m",
+      "Szaniec Świecie",
+      "d",
+      "6:4",
+      "II liga",
+      "750",
+      "",
+      10
+    ],
+    [
+      "2016/17",
       "2016-12-10",
       "k",
       "LUKS Chełmno",
@@ -19453,6 +21179,18 @@ window.MRKS = {
       "5:5",
       "I liga",
       "144,https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=1912",
+      "",
+      10
+    ],
+    [
+      "2016/17",
+      "2016-12-10",
+      "m",
+      "Energa Manekin III Toruń",
+      "w",
+      "3:7",
+      "II liga",
+      "750",
       "",
       10
     ],
@@ -19561,6 +21299,18 @@ window.MRKS = {
       "2:8",
       "II liga",
       "372",
+      "",
+      10
+    ],
+    [
+      "2016/17",
+      "~2017-03-17",
+      "k",
+      "AZS-AWFiS Gdańsk",
+      "",
+      "4:0",
+      "finał wojewódzkich eliminacji Pucharu Polski",
+      "https://www.pwzts.pl/2017/03/17/mrks-gdansk-kobiety-i-poltarex-pogon-lebork-mezczyzni-wygrali-eliminacje-wojewodzkie-druzynowego-pucharu-polski/",
       "",
       10
     ],
@@ -20298,6 +22048,30 @@ window.MRKS = {
     ],
     [
       "2018/19",
+      "2019-03-05",
+      "k",
+      "GOSRiT Luzino",
+      "d",
+      "4:3",
+      "finał wojewódzkich eliminacji Pucharu Polski",
+      "https://www.pwzts.pl/wp-content/uploads/2019/03/2019-03-05_WYNIKI_PUCHAR_POLSKI.pdf",
+      "",
+      11
+    ],
+    [
+      "2018/19",
+      "2019-03-05",
+      "m",
+      "Pogoń Lębork",
+      "d",
+      "0:4",
+      "finał wojewódzkich eliminacji Pucharu Polski",
+      "https://www.pwzts.pl/wp-content/uploads/2019/03/2019-03-05_WYNIKI_PUCHAR_POLSKI.pdf",
+      "",
+      11
+    ],
+    [
+      "2018/19",
       "2019-03-13",
       "k",
       "GLKS Nadarzyn",
@@ -20394,18 +22168,6 @@ window.MRKS = {
     ],
     [
       "2018/19",
-      "2019-05-21",
-      "k",
-      "KU AZS UE Wrocław",
-      "n",
-      "4:3",
-      "Puchar Polski, finał",
-      "31,581",
-      "",
-      11
-    ],
-    [
-      "2018/19",
       "2019-05",
       "k",
       "Dojlidy Białystok",
@@ -20413,6 +22175,18 @@ window.MRKS = {
       "4:1",
       "Puchar Polski, półfinał",
       "31",
+      "",
+      11
+    ],
+    [
+      "2018/19",
+      "2019-05-21",
+      "k",
+      "KU AZS UE Wrocław",
+      "n",
+      "4:3",
+      "Puchar Polski, finał",
+      "31,581",
       "",
       11
     ],
@@ -20454,6 +22228,18 @@ window.MRKS = {
     ],
     [
       "2019/20",
+      "2019-09-13",
+      "m",
+      "LUKS Straszyn",
+      "w",
+      "6:4",
+      "II liga",
+      "https://www.pwzts.pl/joomsport_match/gts-luks-fortus-i-straszyn-vs-mrks-gdansk/",
+      "",
+      14
+    ],
+    [
+      "2019/20",
       "2019-09-14",
       "k",
       "Start II Nadarzyn",
@@ -20461,6 +22247,30 @@ window.MRKS = {
       "3:7",
       "I liga",
       "146,https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=3667",
+      "",
+      14
+    ],
+    [
+      "2019/20",
+      "2019-09-21",
+      "m",
+      "Olimpia Gniew",
+      "d",
+      "8:2",
+      "II liga",
+      "https://www.pwzts.pl/joomsport_match/mrks-gdansk-vs-uks-olimpia-gniew/",
+      "",
+      14
+    ],
+    [
+      "2019/20",
+      "2019-10-03",
+      "m",
+      "LUKS Chełmno",
+      "w",
+      "4:6",
+      "II liga",
+      "https://www.pwzts.pl/joomsport_match/jaroslaw-brus-catering-luks-chelmno-vs-mrks-gdansk/",
       "",
       14
     ],
@@ -20478,6 +22288,18 @@ window.MRKS = {
     ],
     [
       "2019/20",
+      "2019-10-19",
+      "m",
+      "UKS Pelplin",
+      "w",
+      "4:6",
+      "II liga",
+      "https://www.pwzts.pl/joomsport_match/uks-pelplin-vs-mrks-gdansk/",
+      "",
+      14
+    ],
+    [
+      "2019/20",
       "2019-10-26",
       "k",
       "LKTS Luboń",
@@ -20490,6 +22312,30 @@ window.MRKS = {
     ],
     [
       "2019/20",
+      "2019-10-26",
+      "m",
+      "Szaniec Świecie",
+      "d",
+      "7:3",
+      "II liga",
+      "https://www.pwzts.pl/joomsport_match/mrks-gdansk-vs-uks-szaniec-swiecie-nad-osa/",
+      "",
+      14
+    ],
+    [
+      "2019/20",
+      "2019-10-27",
+      "m",
+      "TOP Solec Kujawski",
+      "d",
+      "7:3",
+      "II liga",
+      "https://www.pwzts.pl/joomsport_match/mrks-gdansk-vs-uks-top-solec-kujawski/",
+      "",
+      14
+    ],
+    [
+      "2019/20",
       "2019-11-09",
       "k",
       "LUKS Chełmno",
@@ -20497,6 +22343,18 @@ window.MRKS = {
       "3:7",
       "I liga",
       "146,https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=3683",
+      "",
+      14
+    ],
+    [
+      "2019/20",
+      "2019-11-09",
+      "m",
+      "AZS-AWFiS III Gdańsk",
+      "w",
+      "4:6",
+      "II liga",
+      "https://www.pwzts.pl/joomsport_match/ks-azs-awfis-iii-gdansk-vs-mrks-gdansk/",
       "",
       14
     ],
@@ -20526,6 +22384,30 @@ window.MRKS = {
     ],
     [
       "2019/20",
+      "2019-11-23",
+      "m",
+      "Pogoń Mogilno",
+      "d",
+      "3:7",
+      "II liga",
+      "https://www.pwzts.pl/joomsport_match/mrks-gdansk-vs-ks-pogon-mogilno/",
+      "",
+      14
+    ],
+    [
+      "2019/20",
+      "2019-12-12",
+      "m",
+      "ATS Małe Trójmiasto Reda",
+      "w",
+      "3:7",
+      "II liga",
+      "https://www.pwzts.pl/joomsport_match/ats-male-trojmiasto-reda-vs-mrks-gdansk/",
+      "",
+      14
+    ],
+    [
+      "2019/20",
       "2019-12-14",
       "k",
       "LKTS II Luboń",
@@ -20533,6 +22415,30 @@ window.MRKS = {
       "8:2",
       "I liga",
       "146,https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=3695",
+      "",
+      14
+    ],
+    [
+      "2019/20",
+      "2020-01-04",
+      "m",
+      "Remus Kościerzyna",
+      "w",
+      "5:5",
+      "II liga",
+      "https://www.pwzts.pl/joomsport_match/kuks-remus-koscierzyna-vs-mrks-gdansk/",
+      "",
+      14
+    ],
+    [
+      "2019/20",
+      "2020-01-06",
+      "m",
+      "Lis Sierakowice",
+      "w",
+      "4:6",
+      "II liga",
+      "https://www.pwzts.pl/joomsport_match/uks-lis-sierakowice-vs-mrks-gdansk/",
       "",
       14
     ],
@@ -20586,6 +22492,30 @@ window.MRKS = {
     ],
     [
       "2019/20",
+      "2020-02-22",
+      "m",
+      "Tęcza Nowa Wieś Lęborska",
+      "d",
+      "5:5",
+      "II liga",
+      "https://www.pwzts.pl/joomsport_match/mrks-gdansk-vs-gks-tecza-nowa-wies-leborska/",
+      "",
+      14
+    ],
+    [
+      "2019/20",
+      "2020-02-29",
+      "m",
+      "OSiR Brodnica",
+      "d",
+      "7:3",
+      "II liga",
+      "https://www.pwzts.pl/joomsport_match/mrks-gdansk-vs-uks-osir-brodnica/",
+      "",
+      14
+    ],
+    [
+      "2019/20",
       "2020-03-07",
       "k",
       "LUKS Chełmno",
@@ -20622,6 +22552,54 @@ window.MRKS = {
     ],
     [
       "2020/21",
+      "2020-09-19",
+      "m",
+      "Remus Kościerzyna",
+      "d",
+      "6:4",
+      "II liga",
+      "https://www.pwzts.pl/joomsport_match/mrks-gdansk-vs-kuks-remus-koscierzyna-2/",
+      "",
+      14
+    ],
+    [
+      "2020/21",
+      "2020-09-26",
+      "m",
+      "Gwiazda II Bydgoszcz",
+      "w",
+      "4:6",
+      "II liga",
+      "https://www.pwzts.pl/joomsport_match/ks-gwiazda-ii-bydgoszcz-vs-mrks-gdansk/",
+      "",
+      14
+    ],
+    [
+      "2020/21",
+      "2020-10-03",
+      "m",
+      "LUKS II Straszyn",
+      "d",
+      "10:0",
+      "II liga",
+      "https://www.pwzts.pl/joomsport_match/mrks-gdansk-vs-gts-fortus-ii-straszyn/",
+      "",
+      14
+    ],
+    [
+      "2020/21",
+      "2020-10-24",
+      "m",
+      "Olimpia Gniew",
+      "w",
+      "8:2",
+      "II liga",
+      "https://www.pwzts.pl/joomsport_match/uks-olimpia-gniew-vs-mrks-gdansk-2/",
+      "",
+      14
+    ],
+    [
+      "2020/21",
       "2020-10-31",
       "k",
       "Chrobry Międzyzdroje",
@@ -20629,6 +22607,18 @@ window.MRKS = {
       "8:2",
       "I liga",
       "147,https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=4271",
+      "",
+      14
+    ],
+    [
+      "2020/21",
+      "2020-11-11",
+      "m",
+      "Lis Sierakowice",
+      "d",
+      "5:5",
+      "II liga",
+      "https://www.pwzts.pl/joomsport_match/mrks-gdansk-vs-uks-lis-sierakowice/",
       "",
       14
     ],
@@ -20730,6 +22720,30 @@ window.MRKS = {
     ],
     [
       "2020/21",
+      "2021-02-21",
+      "m",
+      "AZS-AWFiS III Gdańsk",
+      "w",
+      "5:5",
+      "II liga",
+      "https://www.pwzts.pl/joomsport_match/ks-azs-awfis-iii-balta-gdansk-vs-mrks-gdansk/",
+      "",
+      14
+    ],
+    [
+      "2020/21",
+      "2021-02-28",
+      "m",
+      "OSiR Brodnica",
+      "d",
+      "7:3",
+      "II liga",
+      "https://www.pwzts.pl/joomsport_match/mrks-gdansk-vs-uks-osir-brodnica-2/",
+      "",
+      14
+    ],
+    [
+      "2020/21",
       "2021-03-13",
       "k",
       "Chrobry Międzyzdroje",
@@ -20810,6 +22824,18 @@ window.MRKS = {
       "I liga",
       "147,https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=4637",
       "",
+      14
+    ],
+    [
+      "2020/21",
+      "2021-06-05",
+      "m",
+      "AZS-AWFiS III Gdańsk",
+      "d",
+      "4:6",
+      "baraż o pierwsze miejsce w II lidze",
+      "756,757",
+      "dzień i hala według zapowiedzi związku",
       14
     ],
     [
@@ -21498,6 +23524,18 @@ window.MRKS = {
     ],
     [
       "2024/25",
+      "2024-09-28",
+      "m",
+      "Maximus Broker Toruń",
+      "w",
+      "2:8",
+      "II liga",
+      "758",
+      "",
+      14
+    ],
+    [
+      "2024/25",
       "2024-10-05",
       "k",
       "Emdek Bydgoszcz",
@@ -21505,6 +23543,18 @@ window.MRKS = {
       "4:6",
       "I liga",
       "151,https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=6816",
+      "",
+      14
+    ],
+    [
+      "2024/25",
+      "2024-10-05",
+      "m",
+      "Nowa Era Toruń",
+      "d",
+      "3:7",
+      "II liga",
+      "758",
       "",
       14
     ],
@@ -21522,6 +23572,18 @@ window.MRKS = {
     ],
     [
       "2024/25",
+      "2024-10-19",
+      "m",
+      "TS Chojnice",
+      "w",
+      "6:4",
+      "II liga",
+      "758",
+      "",
+      14
+    ],
+    [
+      "2024/25",
       "2024-10-26",
       "k",
       "Dojlidy Białystok",
@@ -21529,6 +23591,18 @@ window.MRKS = {
       "6:4",
       "I liga",
       "151,https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=6824",
+      "",
+      14
+    ],
+    [
+      "2024/25",
+      "2024-10-26",
+      "m",
+      "AZS-AWFiS III Gdańsk",
+      "w",
+      "4:6",
+      "II liga",
+      "758",
       "",
       14
     ],
@@ -21558,6 +23632,18 @@ window.MRKS = {
     ],
     [
       "2024/25",
+      "2024-11-09",
+      "m",
+      "LUKS Chełmno",
+      "w",
+      "3:7",
+      "II liga",
+      "758",
+      "",
+      14
+    ],
+    [
+      "2024/25",
       "2024-11-16",
       "k",
       "Bogoria Grodzisk Mazowiecki",
@@ -21582,6 +23668,18 @@ window.MRKS = {
     ],
     [
       "2024/25",
+      "2024-11-23",
+      "m",
+      "Beniaminek 03 Starogard Gdański",
+      "d",
+      "8:2",
+      "II liga",
+      "758",
+      "",
+      14
+    ],
+    [
+      "2024/25",
       "2024-11-30",
       "k",
       "GOSRiT Luzino",
@@ -21594,6 +23692,42 @@ window.MRKS = {
     ],
     [
       "2024/25",
+      "2024-11-30",
+      "m",
+      "Tęcza Nowa Wieś Lęborska",
+      "d",
+      "3:7",
+      "II liga",
+      "758",
+      "",
+      14
+    ],
+    [
+      "2024/25",
+      "2024-12-14",
+      "m",
+      "ATS Rumia",
+      "w",
+      "5:5",
+      "II liga",
+      "758",
+      "",
+      14
+    ],
+    [
+      "2024/25",
+      "2025-01-11",
+      "m",
+      "Remus Kościerzyna",
+      "d",
+      "5:5",
+      "II liga",
+      "758",
+      "",
+      14
+    ],
+    [
+      "2024/25",
       "2025-01-18",
       "k",
       "Energa Manekin Toruń",
@@ -21601,6 +23735,18 @@ window.MRKS = {
       "7:3",
       "I liga",
       "151,https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=7084",
+      "",
+      14
+    ],
+    [
+      "2024/25",
+      "2025-01-18",
+      "m",
+      "Kusy Laskowice",
+      "d",
+      "9:1",
+      "II liga",
+      "758",
       "",
       14
     ],
@@ -21642,6 +23788,18 @@ window.MRKS = {
     ],
     [
       "2024/25",
+      "2025-02-08",
+      "m",
+      "AZS-AWFiS IV Gdańsk",
+      "w",
+      "3:7",
+      "II liga",
+      "758",
+      "",
+      14
+    ],
+    [
+      "2024/25",
       "2025-02-15",
       "k",
       "AZS UWM II Olsztyn",
@@ -21666,6 +23824,18 @@ window.MRKS = {
     ],
     [
       "2024/25",
+      "2025-03-08",
+      "m",
+      "TS Chojnice",
+      "d",
+      "8:2",
+      "II liga",
+      "758",
+      "",
+      14
+    ],
+    [
+      "2024/25",
       "2025-03-15",
       "k",
       "Bogoria Grodzisk Mazowiecki",
@@ -21673,6 +23843,30 @@ window.MRKS = {
       "4:6",
       "I liga",
       "151,https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=7113",
+      "",
+      14
+    ],
+    [
+      "2024/25",
+      "2025-03-15",
+      "m",
+      "Kusy Laskowice",
+      "w",
+      "4:6",
+      "II liga",
+      "758",
+      "",
+      14
+    ],
+    [
+      "2024/25",
+      "2025-03-29",
+      "m",
+      "LUKS Chełmno",
+      "d",
+      "5:5",
+      "II liga",
+      "758",
       "",
       14
     ],
@@ -21690,6 +23884,18 @@ window.MRKS = {
     ],
     [
       "2024/25",
+      "2025-04-05",
+      "m",
+      "Remus Kościerzyna",
+      "w",
+      "5:5",
+      "II liga",
+      "758",
+      "",
+      14
+    ],
+    [
+      "2024/25",
       "2025-04-12",
       "k",
       "GOSRiT Luzino",
@@ -21697,6 +23903,18 @@ window.MRKS = {
       "8:2",
       "I liga",
       "151,https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=7124",
+      "",
+      14
+    ],
+    [
+      "2024/25",
+      "2025-04-12",
+      "m",
+      "Beniaminek 03 Starogard Gdański",
+      "w",
+      "6:4",
+      "II liga",
+      "758",
       "",
       14
     ],
@@ -21714,6 +23932,18 @@ window.MRKS = {
     ],
     [
       "2025/26",
+      "2025-09-13",
+      "m",
+      "Olimpia Gniew",
+      "d",
+      "2:8",
+      "III liga",
+      "https://www.pwzts.pl/joomsport_match/iii-liga-mezczyzn-2025-2026-iii-liga-mezczyzn-mrks-gdansk-uks-olimpia-klever-gniew/",
+      "",
+      14
+    ],
+    [
+      "2025/26",
       "2025-09-20",
       "k",
       "Stella Gniezno",
@@ -21726,6 +23956,30 @@ window.MRKS = {
     ],
     [
       "2025/26",
+      "2025-10-18",
+      "m",
+      "AZS-AWFiS III Gdańsk",
+      "w",
+      "9:1",
+      "III liga",
+      "https://www.pwzts.pl/joomsport_match/iii-liga-mezczyzn-2025-2026-iii-liga-mezczyzn-balta-azs-awfis-iii-gdansk-mrks-gdansk/",
+      "",
+      14
+    ],
+    [
+      "2025/26",
+      "2025-11-06",
+      "m",
+      "TS Chojnice II",
+      "d",
+      "10:0",
+      "III liga",
+      "https://www.pwzts.pl/joomsport_match/iii-liga-mezczyzn-2025-2026-iii-liga-mezczyzn-mrks-gdansk-ts-chojnice-ii/",
+      "",
+      14
+    ],
+    [
+      "2025/26",
       "2025-11-08",
       "k",
       "GOSRiT Luzino",
@@ -21733,6 +23987,18 @@ window.MRKS = {
       "6:4",
       "I liga",
       "41,https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=7420",
+      "",
+      14
+    ],
+    [
+      "2025/26",
+      "2025-11-08",
+      "m",
+      "TTS Skarszewy",
+      "w",
+      "8:2",
+      "III liga",
+      "https://www.pwzts.pl/joomsport_match/iii-liga-mezczyzn-2025-2026-iii-liga-mezczyzn-tts-skarszewy-mrks-gdansk/",
       "",
       14
     ],
@@ -21774,6 +24040,54 @@ window.MRKS = {
     ],
     [
       "2025/26",
+      "2025-11-25",
+      "m",
+      "Remus Kościerzyna",
+      "d",
+      "10:0",
+      "III liga",
+      "https://www.pwzts.pl/joomsport_match/iii-liga-mezczyzn-2025-2026-iii-liga-mezczyzn-mrks-gdansk-kuks-remus-juvenia-koscierzyna/",
+      "",
+      14
+    ],
+    [
+      "2025/26",
+      "2025-11-27",
+      "m",
+      "ATS Małe Trójmiasto III Rumia",
+      "w",
+      "7:3",
+      "III liga",
+      "https://www.pwzts.pl/joomsport_match/iii-liga-mezczyzn-2025-2026-iii-liga-mezczyzn-ats-mt-iii-rumia-mrks-gdansk/",
+      "",
+      14
+    ],
+    [
+      "2025/26",
+      "2025-12-07",
+      "m",
+      "LUKS Straszyn",
+      "w",
+      "5:5",
+      "III liga",
+      "https://www.pwzts.pl/joomsport_match/iii-liga-mezczyzn-2025-2026-iii-liga-mezczyzn-luks-straszyn-mrks-gdansk/",
+      "",
+      14
+    ],
+    [
+      "2025/26",
+      "2025-12-12",
+      "m",
+      "Tęcza Łupawa",
+      "d",
+      "8:2",
+      "III liga",
+      "https://www.pwzts.pl/joomsport_match/iii-liga-mezczyzn-2025-2026-iii-liga-mezczyzn-mrks-gdansk-uks-tecza-lupawa/",
+      "",
+      14
+    ],
+    [
+      "2025/26",
       "2025-12-13",
       "k",
       "Energa Manekin Toruń",
@@ -21793,6 +24107,18 @@ window.MRKS = {
       "5:5",
       "I liga",
       "41,https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=7411",
+      "",
+      14
+    ],
+    [
+      "2025/26",
+      "2026-01-09",
+      "m",
+      "3STS Starogard Gdański",
+      "w",
+      "6:4",
+      "III liga",
+      "https://www.pwzts.pl/joomsport_match/iii-liga-mezczyzn-2025-2026-iii-liga-mezczyzn-3sts-starogard-gdanski-mrks-gdansk/",
       "",
       14
     ],
@@ -21870,6 +24196,42 @@ window.MRKS = {
     ],
     [
       "2025/26",
+      "2026-02-19",
+      "m",
+      "TS Chojnice",
+      "d",
+      "5:5",
+      "III liga",
+      "https://www.pwzts.pl/joomsport_match/iii-liga-mezczyzn-2025-2026-iii-liga-mezczyzn-mrks-gdansk-ts-chojnice/",
+      "",
+      14
+    ],
+    [
+      "2025/26",
+      "2026-02-21",
+      "m",
+      "Beniaminek 03 Starogard Gdański",
+      "w",
+      "1:9",
+      "III liga",
+      "https://www.pwzts.pl/joomsport_match/iii-liga-mezczyzn-2025-2026-iii-liga-mezczyzn-ks-beniaminek-03-starogard-gdanski-mrks-gdansk/",
+      "",
+      14
+    ],
+    [
+      "2025/26",
+      "2026-02-26",
+      "m",
+      "TS Chojnice",
+      "w",
+      "4:6",
+      "III liga",
+      "https://www.pwzts.pl/joomsport_match/iii-liga-mezczyzn-2025-2026-iii-liga-mezczyzn-ts-chojnice-mrks-gdansk/",
+      "",
+      14
+    ],
+    [
+      "2025/26",
       "2026-03-07",
       "k",
       "AZS UWM Olsztyn",
@@ -21877,6 +24239,18 @@ window.MRKS = {
       "7:3",
       "I liga",
       "41,https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=7696",
+      "",
+      14
+    ],
+    [
+      "2025/26",
+      "2026-03-10",
+      "m",
+      "LUKS Straszyn",
+      "d",
+      "6:4",
+      "III liga",
+      "https://www.pwzts.pl/joomsport_match/iii-liga-mezczyzn-2025-2026-iii-liga-mezczyzn-mrks-gdansk-luks-straszyn/",
       "",
       14
     ],
@@ -21894,6 +24268,30 @@ window.MRKS = {
     ],
     [
       "2025/26",
+      "2026-03-28",
+      "m",
+      "Olimpia Gniew",
+      "w",
+      "4:6",
+      "III liga",
+      "https://www.pwzts.pl/joomsport_match/iii-liga-mezczyzn-2025-2026-iii-liga-mezczyzn-uks-olimpia-klever-gniew-mrks-gdansk/",
+      "",
+      14
+    ],
+    [
+      "2025/26",
+      "2026-04-03",
+      "m",
+      "Beniaminek 03 Starogard Gdański",
+      "d",
+      "3:7",
+      "III liga",
+      "https://www.pwzts.pl/joomsport_match/iii-liga-mezczyzn-2025-2026-iii-liga-mezczyzn-mrks-gdansk-ks-beniaminek-03-starogard-gdanski/",
+      "",
+      14
+    ],
+    [
+      "2025/26",
       "2026-04-11",
       "k",
       "Bogoria Grodzisk Mazowiecki",
@@ -21901,6 +24299,18 @@ window.MRKS = {
       "6:4",
       "I liga",
       "41,https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=7708",
+      "",
+      14
+    ],
+    [
+      "2025/26",
+      "2026-04-14",
+      "m",
+      "3STS Starogard Gdański",
+      "d",
+      "7:3",
+      "III liga",
+      "https://www.pwzts.pl/joomsport_match/iii-liga-mezczyzn-2025-2026-iii-liga-mezczyzn-mrks-gdansk-3sts-starogard-gdanski/",
       "",
       14
     ],
@@ -21915,18 +24325,6 @@ window.MRKS = {
       "41,https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=7712",
       "",
       14
-    ],
-    [
-      "2025/26",
-      "2026-05-14",
-      "j",
-      "Bronowianka Kraków",
-      "d",
-      "3:2",
-      "młodzieżowe mistrzostwa Polski, półfinał",
-      "180",
-      "",
-      13
     ],
     [
       "2025/26",
@@ -21948,6 +24346,18 @@ window.MRKS = {
       "d",
       "0:3",
       "młodzieżowe mistrzostwa Polski, finał",
+      "180",
+      "",
+      13
+    ],
+    [
+      "2025/26",
+      "2026-05-14",
+      "j",
+      "Bronowianka Kraków",
+      "d",
+      "3:2",
+      "młodzieżowe mistrzostwa Polski, półfinał",
       "180",
       "",
       13
@@ -21986,6 +24396,18 @@ window.MRKS = {
       "I liga",
       "83,https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=7992",
       "druga drużyna MRKS",
+      14
+    ],
+    [
+      "2026/27",
+      "2026-09-26",
+      "m",
+      "LUKS Straszyn",
+      "w",
+      "9:1",
+      "III liga",
+      "https://liga.pwzts.pl/index.php?action=match&id=77&id2=2",
+      "",
       14
     ],
     [
@@ -22033,6 +24455,30 @@ window.MRKS = {
       "5:5",
       "I liga",
       "83,https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=8002",
+      "",
+      14
+    ],
+    [
+      "2026/27",
+      "2026-10-08",
+      "m",
+      "3STS Starogard Gdański",
+      "d",
+      "9:1",
+      "III liga",
+      "https://liga.pwzts.pl/index.php?action=match&id=83&id2=2",
+      "",
+      14
+    ],
+    [
+      "2026/27",
+      "2026-10-15",
+      "m",
+      "Tęcza Łupawa",
+      "d",
+      "9:1",
+      "III liga",
+      "https://liga.pwzts.pl/index.php?action=match&id=71&id2=2",
       "",
       14
     ],
@@ -22086,6 +24532,54 @@ window.MRKS = {
     ],
     [
       "2026/27",
+      "2026-10-22",
+      "m",
+      "ATS Małe Trójmiasto III Rumia",
+      "d",
+      "10:0",
+      "III liga",
+      "https://liga.pwzts.pl/index.php?action=match&id=89&id2=2",
+      "",
+      14
+    ],
+    [
+      "2026/27",
+      "2026-11-21",
+      "m",
+      "Olimpia Gniew",
+      "d",
+      "10:0",
+      "III liga",
+      "https://liga.pwzts.pl/index.php?action=match&id=99&id2=2",
+      "walkower",
+      14
+    ],
+    [
+      "2026/27",
+      "2026-11-22",
+      "m",
+      "TS Chojnice",
+      "w",
+      "5:5",
+      "III liga",
+      "https://liga.pwzts.pl/index.php?action=match&id=94&id2=2",
+      "",
+      14
+    ],
+    [
+      "2026/27",
+      "2026-11-26",
+      "m",
+      "ATS Małe Trójmiasto II Rumia",
+      "d",
+      "6:4",
+      "III liga",
+      "https://liga.pwzts.pl/index.php?action=match&id=109&id2=2",
+      "",
+      14
+    ],
+    [
+      "2026/27",
       "2026-11-28",
       "k",
       "LKTS Luboń",
@@ -22094,6 +24588,18 @@ window.MRKS = {
       "I liga",
       "83,https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=8016",
       "druga drużyna MRKS",
+      14
+    ],
+    [
+      "2026/27",
+      "2026-11-28",
+      "m",
+      "Bytovia Bytów",
+      "w",
+      "4:6",
+      "III liga",
+      "https://liga.pwzts.pl/index.php?action=match&id=104&id2=2",
+      "",
       14
     ],
     [
@@ -22157,8 +24663,96 @@ window.MRKS = {
       14
     ]
   ],
-  "matchNote": "Pierwsza liczba w wyniku to punkty MRKS, a do 1969 roku punkty Motławy. Od sezonu 2013/14 mamy wszystkie ligowe mecze pierwszej drużyny kobiet. U mężczyzn kompletne są sezony 2008/09, 2013/14 i 2018/19. Z pozostałych lat wpisaliśmy spotkania opisane w prasie, sprawozdaniach i komunikatach, więc bilans pokazuje tylko to, co udało się odnaleźć. Sezon 2026/27 kończy się tu na meczach z 13 grudnia.",
+  "matchNote": "Pierwsza liczba w wyniku to punkty MRKS, a do 1969 roku punkty Motławy. Komplet meczów ligowych pierwszej drużyny kobiet mamy z sezonów 2006/07 i 2007/08 oraz od 2013/14. U mężczyzn kompletne są sezony 2007/08, 2008/09, 2013/14, 2015/16, 2018/19, 2019/20, 2024/25 i 2025/26. Z pozostałych lat wpisaliśmy spotkania opisane w prasie, sprawozdaniach i komunikatach, więc bilans pokazuje tylko to, co udało się odnaleźć. Sezon 2026/27 kończy się tu na meczach z 13 grudnia.",
   "lineups": [
+    [
+      "2008/09",
+      "k",
+      "II liga",
+      "745",
+      "https://archiwum.pwzts.pl/?id=12&oid=22&down=1797",
+      [
+        [
+          "Marta Detlaf",
+          22,
+          2
+        ],
+        [
+          "Paulina Ściblak",
+          20,
+          0
+        ],
+        [
+          "Marta Szymańska",
+          17,
+          3
+        ],
+        [
+          "Agnieszka Kaczmarek",
+          15,
+          4
+        ],
+        [
+          "Joanna Ściblak",
+          8,
+          1
+        ],
+        [
+          "Paulina Okoń",
+          4,
+          0
+        ],
+        [
+          "Daria Kędzior",
+          1,
+          3
+        ]
+      ]
+    ],
+    [
+      "2008/09",
+      "m",
+      "II liga",
+      "744",
+      "https://archiwum.pwzts.pl/?id=12&oid=22&down=1825",
+      [
+        [
+          "Karol Skolimowski",
+          43,
+          1
+        ],
+        [
+          "Tomasz Wiśniewski",
+          25,
+          4
+        ],
+        [
+          "Przemysław Perzyński",
+          23,
+          9
+        ],
+        [
+          "Paweł Lemański",
+          21,
+          7
+        ],
+        [
+          "Marcin Ściblak",
+          12,
+          13
+        ],
+        [
+          "Bartosz Jachimowicz",
+          6,
+          11
+        ],
+        [
+          "Filip Gajewski",
+          0,
+          3
+        ]
+      ]
+    ],
     [
       "2013/14",
       "k",
@@ -22438,6 +25032,50 @@ window.MRKS = {
       ]
     ],
     [
+      "2018/19",
+      "m",
+      "II liga",
+      "753",
+      "https://www.pwzts.pl/ii-liga-mezczyzn-sezon-20182019-ranking-i/",
+      [
+        [
+          "Mateusz Dykowski",
+          33,
+          3
+        ],
+        [
+          "Bartosz Czerwiński",
+          26,
+          7
+        ],
+        [
+          "Adam Dudzicz",
+          23,
+          13
+        ],
+        [
+          "Mateusz Traczyk",
+          10,
+          17
+        ],
+        [
+          "Krystian Kreft",
+          6,
+          2
+        ],
+        [
+          "Robert Wołowiecki",
+          2,
+          0
+        ],
+        [
+          "Mariusz Wołowiecki",
+          1,
+          1
+        ]
+      ]
+    ],
+    [
       "2019/20",
       "k",
       "I liga",
@@ -22478,6 +25116,60 @@ window.MRKS = {
           "Beata Traczyk-Kępa",
           1,
           4
+        ]
+      ]
+    ],
+    [
+      "2019/20",
+      "m",
+      "II liga",
+      "755",
+      "https://www.pwzts.pl/ii-liga-mezczyzn-ranking-2020-03-13/",
+      [
+        [
+          "Mateusz Dykowski",
+          26,
+          0
+        ],
+        [
+          "Krystian Kreft",
+          9,
+          9
+        ],
+        [
+          "Maksymilian Alot",
+          7,
+          11
+        ],
+        [
+          "Mateusz Traczyk",
+          6,
+          16
+        ],
+        [
+          "Rafał Formela",
+          3,
+          3
+        ],
+        [
+          "Karol Skolimowski",
+          1,
+          1
+        ],
+        [
+          "Robert Wołowiecki",
+          1,
+          3
+        ],
+        [
+          "Kacper Materek",
+          1,
+          3
+        ],
+        [
+          "Adam Rudo",
+          1,
+          3
         ]
       ]
     ],
@@ -22717,6 +25409,60 @@ window.MRKS = {
       ]
     ],
     [
+      "2024/25",
+      "m",
+      "II liga",
+      "759",
+      "https://www.pwzts.pl/wp-content/uploads/2025/04/Ranking-gra-indywidualna-na-koniec-sezonu-2024-25.pdf",
+      [
+        [
+          "Marcin Ściblak",
+          20,
+          8
+        ],
+        [
+          "Paweł Lemański",
+          16,
+          6
+        ],
+        [
+          "Krzysztof Liwski",
+          8,
+          8
+        ],
+        [
+          "Krystian Kreft",
+          8,
+          15
+        ],
+        [
+          "Alan Woś",
+          7,
+          3
+        ],
+        [
+          "Hubert Gajewski",
+          5,
+          18
+        ],
+        [
+          "Karol Skolimowski",
+          2,
+          0
+        ],
+        [
+          "Julia Witkowska",
+          0,
+          2
+        ],
+        [
+          "Sylwia Rajkowska",
+          0,
+          2
+        ]
+      ]
+    ],
+    [
       "2025/26",
       "k",
       "I liga",
@@ -22764,9 +25510,43 @@ window.MRKS = {
           0
         ]
       ]
+    ],
+    [
+      "2025/26",
+      "m",
+      "III liga",
+      "760",
+      "https://www.pwzts.pl/wp-content/uploads/2026/04/Komunikat-16-IIILM-25-26.pdf",
+      [
+        [
+          "Piotr Biernacki",
+          24,
+          6
+        ],
+        [
+          "Ihor Mostovyi",
+          23,
+          9
+        ],
+        [
+          "Hubert Gajewski",
+          20,
+          12
+        ],
+        [
+          "Grzegorz Krzewski",
+          15,
+          17
+        ],
+        [
+          "Adrian Lunkowski",
+          1,
+          1
+        ]
+      ]
     ]
   ],
-  "lineupNote": "Od sezonu 2013/14 PZTS publikuje statystyki każdej zawodniczki i każdego zawodnika ekstraklasy i I ligi. Zestawiliśmy z nich składy MRKS. Liczby oznaczają wygrane i przegrane pojedynki singlowe w sezonie zasadniczym, bez baraży i pucharów. Mężczyźni grali w tym czasie na tym szczeblu tylko przez jeden sezon.",
+  "lineupNote": "Składy zestawiliśmy z oficjalnych rankingów ligowych. Od sezonu 2013/14 PZTS publikuje je dla ekstraklasy i I ligi. Rankingi niższych lig, w których grali mężczyźni, prowadzi pomorski związek. Mamy też oba rankingi II ligi z sezonu 2008/09. Liczby oznaczają wygrane i przegrane pojedynki singlowe w sezonie zasadniczym, bez baraży i pucharów.",
   "heads": [
     [
       4,

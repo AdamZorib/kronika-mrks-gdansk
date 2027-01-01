@@ -251,6 +251,7 @@
 2001/02;relacja z 10 IV 2002;mężczyźni;Tęcza Nowa Wieś Lęborska;; 3:4;Puchar Polski, eliminacje w województwie;;189;;8
 2001/02;IV 2002;mężczyźni;Olimpia Unia Grudziądz;u siebie; 0:4;ekstraklasa;;190;;8
 2001/02;relacja z 22 IV 2002;kobiety;AZS Kielce;u siebie; 1:9;baraż o ekstraklasę;;567;;7
+2002/03;;mężczyźni;Odra Księginice;; 0:4;Puchar Polski, szczebel centralny;;733;;8
 2002/03;relacja z 29 IV 2003;mężczyźni;TOP Bolesławiec;u siebie; 7:3;baraż o ekstraklasę;;204;;8
 2002/03;relacja z 29 IV 2003;mężczyźni;TOP Bolesławiec;na wyjeździe; 5:5;baraż o ekstraklasę;;204;;8
 2003/04;IX 2003;mężczyźni;Erjot Triada Oława;u siebie; 4:3;ekstraklasa;;192;;8
@@ -270,10 +271,35 @@
 2003/04;IV 2004;kobiety;Elta Łódź;na wyjeździe; 5:5;baraż o ekstraklasę;;206;;8
 2003/04;relacja z 19 IV 2004;mężczyźni;AZS PW Wrocław;na wyjeździe; 2:4;ekstraklasa;MRKS formalnie jako gość, grano w Gdańsku;573, 206;;8
 2003/04;2 V 2004;kobiety;Elta Łódź;u siebie; 6:4;baraż o ekstraklasę;;206, 207;;8
-2004/05;relacja z 13 IX 2004;kobiety;GLKS Nadarzyn;na wyjeździe; 1:3;ekstraklasa;;574;;8
-2004/05;relacja z 12 X 2004;mężczyźni;ZKS Zielona Góra;u siebie; 4:1;ekstraklasa;;579;;8
-2004/05;relacja z 8 XI 2004;kobiety;Górnik 09 Mysłowice;na wyjeździe; 3:2;ekstraklasa;;575;;8
-2004/05;relacja z 14 II 2005;kobiety;Ośrodek PZTS Kraków;na wyjeździe; 1:3;ekstraklasa;;576;;8
+2004/05;11 IX 2004;kobiety;GLKS Nadarzyn;na wyjeździe; 1:3;ekstraklasa;;574, 736;;8
+2004/05;11 IX 2004;mężczyźni;Olimpia Unia Grudziądz;u siebie; 3:4;ekstraklasa;1. kolejka;734;;8
+2004/05;18 IX 2004;mężczyźni;Odra Księginice;na wyjeździe; 0:4;ekstraklasa;2. kolejka;734;;8
+2004/05;18 IX 2004;kobiety;Bronowianka Kraków;u siebie; 0:3;ekstraklasa;2. kolejka;736;;8
+2004/05;28 IX 2004;kobiety;AZS Częstochowa;na wyjeździe; 0:3;ekstraklasa;3. kolejka;736;;8
+2004/05;9 X 2004;mężczyźni;ZKS Zielona Góra;u siebie; 4:1;ekstraklasa;;579, 734;;8
+2004/05;23 X 2004;mężczyźni;Morliny Ostróda;na wyjeździe; 4:2;ekstraklasa;4. kolejka;734;;8
+2004/05;23 X 2004;kobiety;Siarka Tarnobrzeg;u siebie; 0:3;ekstraklasa;4. kolejka;736;;8
+2004/05;30 X 2004;mężczyźni;AZS Gliwice;u siebie; 4:0;ekstraklasa;5. kolejka;734;;8
+2004/05;30 X 2004;kobiety;Ośrodek PZTS Kraków;u siebie; 3:1;ekstraklasa;5. kolejka;736;;8
+2004/05;7 XI 2004;kobiety;Górnik 09 Mysłowice;na wyjeździe; 3:2;ekstraklasa;;575, 736;;8
+2004/05;7 XI 2004;mężczyźni;Neckermann Warszawa;u siebie; 1:4;ekstraklasa;6. kolejka;734;;8
+2004/05;27 XI 2004;mężczyźni;Pogoń Lębork;na wyjeździe; 2:4;ekstraklasa;7. kolejka;734;;8
+2004/05;27 XI 2004;kobiety;KU AZS UE Wrocław;u siebie; 0:3;ekstraklasa;7. kolejka, klub nazywał się wtedy AZS AE;736;;8
+2004/05;1 XII 2004;mężczyźni;Tęcza Nowa Wieś Lęborska;u siebie; 3:4;ekstraklasa;8. kolejka;734;;8
+2004/05;11 XII 2004;mężczyźni;TOP Bolesławiec;na wyjeździe; 4:0;ekstraklasa;9. kolejka;734;;8
+2004/05;11 XII 2004;kobiety;Siarka Tarnobrzeg;na wyjeździe; 0:3;ekstraklasa;8. kolejka;737;;8
+2004/05;15 XII 2004;kobiety;AZS Częstochowa;u siebie; 0:3;ekstraklasa;9. kolejka;737;;8
+2004/05;8 I 2005;mężczyźni;Neckermann Warszawa;na wyjeździe; 3:4;ekstraklasa;10. kolejka;735;;8
+2004/05;15 I 2005;mężczyźni;AZS Gliwice;na wyjeździe; 4:1;ekstraklasa;11. kolejka;735;;8
+2004/05;22 I 2005;mężczyźni;Pogoń Lębork;u siebie; 4:1;ekstraklasa;12. kolejka;735;;8
+2004/05;29 I 2005;mężczyźni;Tęcza Nowa Wieś Lęborska;na wyjeździe; 4:2;ekstraklasa;13. kolejka;735;;8
+2004/05;29 I 2005;kobiety;Bronowianka Kraków;na wyjeździe; 0:3;ekstraklasa;10. kolejka;737;;8
+2004/05;12 II 2005;kobiety;Ośrodek PZTS Kraków;na wyjeździe; 1:3;ekstraklasa;;576, 737;;8
+2004/05;12 II 2005;mężczyźni;Odra Księginice;u siebie; 3:4;ekstraklasa;14. kolejka;735;;8
+2004/05;19 II 2005;mężczyźni;Morliny Ostróda;u siebie; 4:2;ekstraklasa;15. kolejka;735;;8
+2004/05;19 II 2005;kobiety;GLKS Nadarzyn;u siebie; 1:3;ekstraklasa;12. kolejka;737;;8
+2004/05;26 II 2005;kobiety;Górnik 09 Mysłowice;u siebie; 3:1;ekstraklasa;14. kolejka;737;;8
+2004/05;9 III 2005;mężczyźni;ZKS Zielona Góra;na wyjeździe; 4:3;ekstraklasa;17. kolejka;735;;8
 2004/05;IV 2005;mężczyźni;Olimpia Unia Grudziądz;na wyjeździe; 0:4;ekstraklasa;;26;;8
 2004/05;relacja z 13 VI 2005;kobiety;Górnik Polkowice;na wyjeździe; 1:3;baraż o utrzymanie w ekstraklasie;;27;;8
 2004/05;relacja z 13 VI 2005;kobiety;Górnik Polkowice;u siebie; 3:2;baraż o utrzymanie w ekstraklasie;;27;;8
@@ -286,22 +312,33 @@
 2005/06;;mężczyźni;Tur Jaktorów;na wyjeździe; 1:4;ekstraklasa;5. kolejka;;https://pingpong.com.pl/liga-profesjonalna/wyniki-v-kolejki-ekstraklasy-kobiet-i-mezczyzn/;8
 2005/06;;kobiety;Stella Gniezno;na wyjeździe; 1:9;I liga;3. kolejka;;https://pingpong.com.pl/liga-profesjonalna/wyniki-3-kolejki-i-ligi-kobiet/;8
 2005/06;;kobiety;Noteć Inowrocław;u siebie; 1:9;I liga;4. kolejka;;https://pingpong.com.pl/liga-profesjonalna/czwarta-kolejka-i-ligi-kobiet/;8
+2005/06;;mężczyźni;Morliny Ostróda;na wyjeździe; 4:3;ekstraklasa;9. kolejka;;https://pingpong.com.pl/liga-profesjonalna/gdansk-lepszy-od-ostrody/;8
 2005/06;relacja z 21 XI 2005;kobiety;GLKS II Nadarzyn;u siebie; 3:7;I liga;;;https://pingpong.com.pl/liga-profesjonalna/nadarzyn-lepszy-od-gdanska/;8
 2005/06;relacja z 26 XI 2005;mężczyźni;ZKS Zielona Góra;na wyjeździe; 4:1;ekstraklasa;;;https://pingpong.com.pl/liga-profesjonalna/gdansk-lepszy-od-zielonej-gory/;8
-2005/06;;mężczyźni;Morliny Ostróda;na wyjeździe; 4:3;ekstraklasa;9. kolejka;;https://pingpong.com.pl/liga-profesjonalna/gdansk-lepszy-od-ostrody/;8
+2005/06;relacja z I 2006;kobiety;Gorzovia Gorzów;u siebie; 2:8;I liga;9. kolejka;;https://pingpong.com.pl/liga-profesjonalna/wyniki-i-ligi-kobiet-18986/;8
+2005/06;relacja z 1 I 2006;kobiety;Spójnia Warszawa;u siebie; 4:6;I liga;7. kolejka;;https://archiwum.pwzts.pl/?id=12&oid=21&down=62;8
 2005/06;relacja z 7 I 2006;mężczyźni;Tęcza Nowa Wieś Lęborska;na wyjeździe; 0:4;ekstraklasa;;;https://pingpong.com.pl/liga-profesjonalna/chodorski-lepszy-od-puszkariowa/;8
 2005/06;relacja z 7 I 2006;kobiety;LUKS Stawiguda;u siebie; 3:7;I liga;;;https://pingpong.com.pl/liga-profesjonalna/stawiguda-nadal-liderem/;8
 2005/06;relacja z 14 I 2006;mężczyźni;Pogoń Lębork;na wyjeździe; 4:0;ekstraklasa;11. kolejka;;https://pingpong.com.pl/liga-profesjonalna/11-kolejka-ekstraklasy-mezczyzn/;8
-2005/06;relacja z I 2006;kobiety;Gorzovia Gorzów;u siebie; 2:8;I liga;9. kolejka;;https://pingpong.com.pl/liga-profesjonalna/wyniki-i-ligi-kobiet-18986/;8
 2005/06;relacja z 28 I 2006;kobiety;SKTS Sochaczew;na wyjeździe; 1:9;I liga;10. kolejka;;https://pingpong.com.pl/liga-profesjonalna/pks-rafaello-mlek-pol-kazimierza-wielka-nadal-liderem/;8
+2005/06;relacja z 3 II 2006;mężczyźni;Tur Jaktorów;u siebie; 4:2;ekstraklasa;12. kolejka;;https://archiwum.pwzts.pl/?id=12&oid=20&down=126;8
 2005/06;relacja z 11 II 2006;kobiety;Noteć Inowrocław;na wyjeździe; 2:8;I liga;11. kolejka;;https://pingpong.com.pl/liga-profesjonalna/pierwsza-porazka-dong-rui-fang/;8
 2005/06;relacja z 11 II 2006;mężczyźni;Olimpia Unia Grudziądz;u siebie; 0:4;ekstraklasa;13. kolejka;;https://pingpong.com.pl/liga-profesjonalna/grudziadz-lepszy-do-gdanska/;8
+2005/06;relacja z 2 III 2006;kobiety;Stella Gniezno;u siebie; 1:9;I liga;12. kolejka;;https://archiwum.pwzts.pl/?id=12&oid=21&down=193;8
+2005/06;relacja z 2 III 2006;mężczyźni;Odra Księginice;na wyjeździe; 1:4;ekstraklasa;14. kolejka;;https://archiwum.pwzts.pl/?id=12&oid=20&down=191;8
 2005/06;relacja z 11 III 2006;mężczyźni;Neckermann Warszawa;u siebie; 4:0;ekstraklasa;15. kolejka;;https://pingpong.com.pl/liga-profesjonalna/chodorski-lepszy-od-szotka/;8
+2005/06;relacja z 14 III 2006;kobiety;GLKS II Nadarzyn;na wyjeździe; 2:8;I liga;13. kolejka;;https://archiwum.pwzts.pl/?id=12&oid=21&down=213;8
 2005/06;relacja z 25 III 2006;mężczyźni;ZKS Zielona Góra;u siebie; 4:1;ekstraklasa;16. kolejka;;https://pingpong.com.pl/liga-profesjonalna/odra-nie-do-zatrzymania/;8
 2005/06;relacja z 1 IV 2006;kobiety;Spójnia Warszawa;na wyjeździe; 3:7;I liga;;;https://pingpong.com.pl/liga-profesjonalna/stawiguda-lepsza-od-gorzowa/;8
 2005/06;relacja z 1 IV 2006;mężczyźni;Morliny Ostróda;u siebie; 4:1;ekstraklasa;17. kolejka;;https://pingpong.com.pl/liga-profesjonalna/pewna-wygrana-odry/;8
 2005/06;relacja z 8 IV 2006;mężczyźni;Trasko Ostrzeszów;na wyjeździe; 4:3;ekstraklasa;18. kolejka;;https://pingpong.com.pl/liga-profesjonalna/gdansk-lepszy-od-ostrzeszowa/;8
 2005/06;V 2006;młodzież;GLKS Nadarzyn;; 1:3;Ogólnopolska Olimpiada Młodzieży, finał kadetek;turniej w Ostródzie;90;;9
+2006/07;9 IX 2006;kobiety;SZS Barcin;u siebie; 8:0;II liga;;739;;8
+2006/07;16 IX 2006;kobiety;Kusy Laskowice;na wyjeździe; 8:0;II liga;;739;;8
+2006/07;23 IX 2006;kobiety;LUKS II Chełmno;u siebie; 8:0;II liga;;739;;8
+2006/07;7 X 2006;kobiety;Skoczek Sopot;na wyjeździe; 8:4;II liga;;739;;8
+2006/07;4 XI 2006;kobiety;Noteć II Inowrocław;na wyjeździe; 8:1;II liga;;739;;8
+2006/07;11 XI 2006;kobiety;Sokół Gniewkowo;u siebie; 7:7;II liga;;739;;8
 2006/07;6 I 2007;mężczyźni;AZS UMK Toruń;na wyjeździe; 4:8;II liga;;353;;8
 2006/07;13 I 2007;mężczyźni;Multaniak Nowy Dwór Gdański;u siebie; 0:8;II liga;;353;;8
 2006/07;13 I 2007;kobiety;SZS Barcin;na wyjeździe; 8:0;II liga;;354;;8
@@ -318,7 +355,36 @@
 2006/07;10 III 2007;mężczyźni;AZS-AWFiS II Gdańsk;na wyjeździe; 8:2;II liga;;353;;8
 2006/07;17 III 2007;mężczyźni;Gwiazda Bydgoszcz;u siebie; 8:3;II liga;;353;;8
 2006/07;17 III 2007;kobiety;Sokół Gniewkowo;na wyjeździe; 2:8;II liga;;354;;8
+2007/08;15 IX 2007;mężczyźni;Tenisista Rudno;u siebie; 8:4;II liga;;742;;8
+2007/08;15 IX 2007;kobiety;Tytan 65 Bydgoszcz;u siebie; 8:4;II liga;;740;;8
+2007/08;22 IX 2007;mężczyźni;LUKS Chełmno;na wyjeździe; 8:4;II liga;;742;;8
+2007/08;29 IX 2007;mężczyźni;Konradia Gdańsk;u siebie; 8:3;II liga;;742;;8
+2007/08;29 IX 2007;kobiety;Orzeł Kcynia;na wyjeździe; 8:0;II liga;;740;;8
+2007/08;6 X 2007;mężczyźni;Olimpia Unia III Grudziądz;na wyjeździe; 8:0;II liga;;742;;8
+2007/08;6 X 2007;kobiety;LUKS Chełmno;u siebie; 6:8;II liga;;740;;8
+2007/08;27 X 2007;mężczyźni;AZS-AWFiS Gdańsk;u siebie; 7:7;II liga;;742;;8
+2007/08;27 X 2007;kobiety;Skoczek Sopot;na wyjeździe; 5:8;II liga;;740;;8
+2007/08;3 XI 2007;mężczyźni;Agro-Kociewie Starogard Gdański;na wyjeździe; 8:2;II liga;;742;;8
+2007/08;10 XI 2007;mężczyźni;Multaniak Nowy Dwór Gdański;u siebie; 1:8;II liga;;742;;8
+2007/08;10 XI 2007;kobiety;LUKS II Chełmno;u siebie; 8:4;II liga;;740;;8
+2007/08;17 XI 2007;mężczyźni;AZS UMK Toruń;na wyjeździe; 0:8;II liga;;742;;8
+2007/08;17 XI 2007;kobiety;Noteć II Inowrocław;u siebie; 4:8;II liga;;740;;8
+2007/08;24 XI 2007;mężczyźni;Elektryk II Toruń;u siebie; 3:8;II liga;;742;;8
+2007/08;24 XI 2007;kobiety;Kusy Laskowice;na wyjeździe; 8:0;II liga;data z terminarza, mecz rozegrano później, do 30 listopada;740;;8
+2007/08;1 XII 2007;mężczyźni;GTS Suchy Dąb;u siebie; 7:7;II liga;;742;;8
+2007/08;15 XII 2007;mężczyźni;Gwiazda Bydgoszcz;na wyjeździe; 6:8;II liga;;742;;8
+2007/08;12 I 2008;mężczyźni;Multaniak Nowy Dwór Gdański;na wyjeździe; 2:8;II liga;;743;;8
+2007/08;12 I 2008;kobiety;Tytan 65 Bydgoszcz;na wyjeździe; 8:2;II liga;;741;;8
+2007/08;9 II 2008;kobiety;Orzeł Kcynia;u siebie; 8:0;II liga;;741;;8
+2007/08;16 II 2008;kobiety;LUKS Chełmno;na wyjeździe; 5:8;II liga;;741;;8
+2007/08;1 III 2008;mężczyźni;AZS UMK Toruń;u siebie; 7:7;II liga;;743;;8
+2007/08;1 III 2008;kobiety;Skoczek Sopot;u siebie; 2:8;II liga;;741;;8
+2007/08;15 III 2008;mężczyźni;Gwiazda Bydgoszcz;u siebie; 5:8;II liga;;743;;8
+2007/08;15 III 2008;kobiety;LUKS II Chełmno;na wyjeździe; 7:7;II liga;;741;;8
+2007/08;29 III 2008;mężczyźni;Elektryk II Toruń;na wyjeździe; 3:8;II liga;data z terminarza, mecz rozegrano później, do 30 listopada;743;;8
+2007/08;29 III 2008;kobiety;Noteć II Inowrocław;na wyjeździe; 8:2;II liga;;741;;8
 2007/08;5 IV 2008;kobiety;Kusy Laskowice;u siebie; 8:0;II liga;;355;;8
+2007/08;5 IV 2008;mężczyźni;AZS-AWFiS Gdańsk;na wyjeździe; 7:7;II liga;data z terminarza, mecz rozegrano później, do 30 listopada;743;;8
 2007/08;V 2008;młodzież;Bogoria Grodzisk Mazowiecki;; 1:3;Puchar Polski młodzików, finał;;102;;9
 2008/09;20 IX 2008;mężczyźni;Olimpia Unia II Grudziądz;na wyjeździe; 8:2;II liga;;358;;8
 2008/09;27 IX 2008;mężczyźni;LUKS Chełmno;u siebie; 8:2;II liga;;358;;8
@@ -501,20 +567,34 @@
 2013/14;6 IV 2014;mężczyźni;Spójnia Warszawa;na wyjeździe; 3:7;I liga;;152;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=399;10
 2013/14;26 IV 2014;kobiety;Galaxy Białystok;u siebie; 2:8;I liga;;141;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=516;10
 2013/14;3 V 2014;mężczyźni;Warta Kostrzyn;u siebie; 5:5;I liga;;152;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=404;10
-2013/14;relacja z 26 V 2014;kobiety;Chomik-Rokicie Gdów;na wyjeździe; 5:5;baraż o ekstraklasę;;609, 153;;10
-2013/14;relacja z 2 VI 2014;kobiety;Chomik-Rokicie Gdów;u siebie; 10:0;baraż o ekstraklasę;;153;;10
+2013/14;24 V 2014;kobiety;Chomik-Rokicie Gdów;na wyjeździe; 5:5;baraż o ekstraklasę;;609, 153, 746;;10
+2013/14;31 V 2014;kobiety;Chomik-Rokicie Gdów;u siebie; 10:0;baraż o ekstraklasę;;153, 746;;10
 2014/15;6 IX 2014;kobiety;GLKS Nadarzyn;na wyjeździe; 0:3;ekstraklasa;;142;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=604;10
 2014/15;14 IX 2014;kobiety;Siarka Tarnobrzeg;na wyjeździe; 0:3;ekstraklasa;;142;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=608;10
 2014/15;19 IX 2014;kobiety;Bronowianka Kraków;u siebie; 0:3;ekstraklasa;;142;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=614;10
+2014/15;20 IX 2014;mężczyźni;MRKS II Gdańsk;u siebie; 7:3;II liga;derby klubu;747;;10
+2014/15;27 IX 2014;mężczyźni;Pogoń II Lębork;u siebie; 4:6;II liga;;747;;10
 2014/15;4 X 2014;kobiety;KU AZS UE Wrocław;na wyjeździe; 1:3;ekstraklasa;;142;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=620;10
+2014/15;4 X 2014;mężczyźni;Remus Kościerzyna;na wyjeździe; 7:3;II liga;;747;;10
+2014/15;11 X 2014;mężczyźni;Tęcza Nowa Wieś Lęborska;u siebie; 9:1;II liga;;747;;10
 2014/15;15 X 2014;kobiety;Polmlek Lidzbark Warmiński;u siebie; 0:3;ekstraklasa;;142;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=626;10
+2014/15;18 X 2014;mężczyźni;UKS Pelplin;na wyjeździe; 6:4;II liga;;747;;10
 2014/15;25 X 2014;kobiety;Galaxy Białystok;na wyjeździe; 1:3;ekstraklasa;;142;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=632;10
+2014/15;25 X 2014;mężczyźni;LUKS Chełmno;u siebie; 8:2;II liga;;747;;10
 2014/15;8 XI 2014;kobiety;MKS Polkowice;u siebie; 2:3;ekstraklasa;;142;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=637;10
+2014/15;8 XI 2014;mężczyźni;Lis Sierakowice;na wyjeździe; 6:4;II liga;;747;;10
+2014/15;15 XI 2014;mężczyźni;Piast Kruszwica;u siebie; 7:3;II liga;;747;;10
 2014/15;22 XI 2014;kobiety;SKTS Sochaczew;na wyjeździe; 0:3;ekstraklasa;;142;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=641;10
+2014/15;22 XI 2014;mężczyźni;Energa Manekin III Toruń;na wyjeździe; 10:0;II liga;;747;;10
 2014/15;6 XII 2014;kobiety;AZS Częstochowa;u siebie; 0:3;ekstraklasa;;142;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=645;10
+2014/15;6 XII 2014;mężczyźni;Kusy Laskowice;na wyjeździe; 9:1;II liga;;747;;10
+2014/15;20 XII 2014;mężczyźni;Ebrogym Gniew;u siebie; 7:3;II liga;;747;;10
 2014/15;10 I 2015;kobiety;GLKS Nadarzyn;u siebie; 0:3;ekstraklasa;;142;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=834;10
+2014/15;10 I 2015;mężczyźni;LUKS Straszyn;na wyjeździe; 8:2;II liga;;747;;10
 2014/15;11 I 2015;kobiety;Siarka Tarnobrzeg;u siebie; 0:3;ekstraklasa;;142;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=838;10
+2014/15;17 I 2015;mężczyźni;Gwiazda II Bydgoszcz;u siebie; 7:3;II liga;;747;;10
 2014/15;21 I 2015;kobiety;Bronowianka Kraków;na wyjeździe; 0:3;ekstraklasa;;142;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=844;10
+2014/15;31 I 2015;mężczyźni;Olimpia Unia II Grudziądz;na wyjeździe; 4:6;II liga;;747;;10
 2014/15;7 II 2015;kobiety;KU AZS UE Wrocław;u siebie; 0:3;ekstraklasa;;142;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=850;10
 2014/15;11 II 2015;kobiety;Galaxy Białystok;u siebie; 1:3;ekstraklasa;;142;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=862;10
 2014/15;14 II 2015;kobiety;Polmlek Lidzbark Warmiński;na wyjeździe; 0:3;ekstraklasa;;142;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=856;10
@@ -523,33 +603,65 @@
 2014/15;8 IV 2015;kobiety;AZS Częstochowa;na wyjeździe; 2:3;ekstraklasa;;142;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=877;10
 2014/15;relacja z 12 IV 2015;kobiety;Optima Lublin;u siebie; 0:4;Puchar Polski, półfinał;;367;;10
 2014/15;relacja z 12 IV 2015;kobiety;LUKS Chełmno;u siebie; 4:3;Puchar Polski, mecz o 3. miejsce;;367;;10
+2014/15;9 V 2015;mężczyźni;Lis Sierakowice;u siebie; 0:10;II liga;ostatnia kolejka;;https://archiwum.pwzts.pl/?id=12&oid=22&down=4587;10
 2015/16;12 IX 2015;kobiety;Champion Police;na wyjeździe; 10:0;I liga;;143;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=1286;10
+2015/16;12 IX 2015;mężczyźni;MRKS II Gdańsk;u siebie; 9:1;II liga;derby klubu;748;;10
 2015/16;19 IX 2015;kobiety;Noteć Inowrocław;u siebie; 9:1;I liga;;143;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=1291;10
 2015/16;26 IX 2015;kobiety;GLKS II Nadarzyn;na wyjeździe; 6:4;I liga;;143;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=1296;10
+2015/16;26 IX 2015;mężczyźni;Szaniec Świecie;u siebie; 7:3;II liga;;748;;10
 2015/16;3 X 2015;kobiety;ATS Białystok;u siebie; 5:5;I liga;;143;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=1301;10
+2015/16;3 X 2015;mężczyźni;TOP Solec Kujawski;na wyjeździe; 6:4;II liga;;748;;10
+2015/16;10 X 2015;mężczyźni;ATS Rumia;u siebie; 6:4;II liga;;748;;10
+2015/16;17 X 2015;mężczyźni;Ebrogym Gniew;na wyjeździe; 7:3;II liga;;748;;10
+2015/16;24 X 2015;mężczyźni;LUKS Straszyn;u siebie; 6:4;II liga;;748;;10
 2015/16;31 X 2015;kobiety;Stella Gniezno;na wyjeździe; 8:2;I liga;;143;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=1306;10
 2015/16;7 XI 2015;kobiety;AZS PWSiP Łomża;u siebie; 7:3;I liga;;143;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=1311;10
+2015/16;7 XI 2015;mężczyźni;Kusy Laskowice;na wyjeździe; 9:1;II liga;;748;;10
+2015/16;14 XI 2015;mężczyźni;UKS Pelplin;u siebie; 8:2;II liga;;748;;10
 2015/16;15 XI 2015;kobiety;Chrobry Międzyzdroje;na wyjeździe; 6:4;I liga;;143;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=1316;10
 2015/16;21 XI 2015;kobiety;Hals Warszawa;na wyjeździe; 5:5;I liga;;143;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=1321;10
+2015/16;21 XI 2015;mężczyźni;Piast Kruszwica;na wyjeździe; 9:1;II liga;;748;;10
+2015/16;28 XI 2015;mężczyźni;Remus Kościerzyna;u siebie; 5:5;II liga;;748;;10
 2015/16;5 XII 2015;kobiety;Galaxy Białystok;u siebie; 7:3;I liga;;143;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=1325;10
+2015/16;5 XII 2015;mężczyźni;LUKS Chełmno;na wyjeździe; 9:1;II liga;;748;;10
+2015/16;12 XII 2015;mężczyźni;Gwiazda II Bydgoszcz;u siebie; 6:4;II liga;;748;;10
+2015/16;19 XII 2015;mężczyźni;Tęcza Nowa Wieś Lęborska;na wyjeździe; 6:4;II liga;;748;;10
 2015/16;9 I 2016;kobiety;Champion Police;u siebie; 9:1;I liga;;143;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=1581;10
+2015/16;9 I 2016;mężczyźni;Energa Manekin III Toruń;u siebie; 7:3;II liga;;748;;10
 2015/16;6 II 2016;kobiety;Noteć Inowrocław;na wyjeździe; 7:3;I liga;;143;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=1591;10
+2015/16;6 II 2016;mężczyźni;LUKS Straszyn;na wyjeździe; 9:1;II liga;;749;;10
 2015/16;13 II 2016;kobiety;Galaxy Białystok;na wyjeździe; 6:4;I liga;;143;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=1586;10
+2015/16;13 II 2016;mężczyźni;Szaniec Świecie;na wyjeździe; 10:0;II liga;;749;;10
 2015/16;14 II 2016;kobiety;AZS PWSiP Łomża;na wyjeździe; 7:3;I liga;;143;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=1596;10
 2015/16;5 III 2016;kobiety;Stella Gniezno;u siebie; 7:3;I liga;;143;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=1601;10
+2015/16;5 III 2016;mężczyźni;Energa Manekin III Toruń;na wyjeździe; 8:2;II liga;;749;;10
 2015/16;11 III 2016;kobiety;Chrobry Międzyzdroje;u siebie; 4:6;I liga;;143;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=1611;10
 2015/16;12 III 2016;kobiety;GLKS II Nadarzyn;u siebie; 7:3;I liga;;143;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=1606;10
+2015/16;12 III 2016;mężczyźni;Gwiazda II Bydgoszcz;na wyjeździe; 6:4;II liga;;749;;10
+2015/16;2 IV 2016;mężczyźni;Tęcza Nowa Wieś Lęborska;u siebie; 6:4;II liga;;749;;10
+2015/16;9 IV 2016;mężczyźni;ATS Rumia;na wyjeździe; 4:6;II liga;;749;;10
+2015/16;16 IV 2016;mężczyźni;Remus Kościerzyna;na wyjeździe; 6:4;II liga;;749;;10
 2015/16;8 V 2016;kobiety;Hals Warszawa;u siebie; 5:5;I liga;;143;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=1616;10
 2015/16;21 V 2016;kobiety;ATS Białystok;na wyjeździe; 6:4;I liga;;143;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=1621;10
 2016/17;10 IX 2016;kobiety;Noteć Inowrocław;na wyjeździe; 9:1;I liga;;144;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=1873;10
 2016/17;17 IX 2016;kobiety;Galaxy Białystok;u siebie; 9:1;I liga;;144;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=1878;10
 2016/17;24 IX 2016;kobiety;Stella Gniezno;na wyjeździe; 6:4;I liga;;144;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=1883;10
+2016/17;24 IX 2016;mężczyźni;Kusy Laskowice;na wyjeździe; 8:2;II liga;;750;;10
+2016/17;1 X 2016;mężczyźni;AZS-AWFiS III Gdańsk;u siebie; 4:6;II liga;;750;;10
 2016/17;7 X 2016;kobiety;GLKS II Nadarzyn;na wyjeździe; 6:4;I liga;;144;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=1893;10
 2016/17;8 X 2016;kobiety;AZS PWSiP Łomża;u siebie; 9:1;I liga;;144;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=1888;10
+2016/17;8 X 2016;mężczyźni;Emdek Bydgoszcz;na wyjeździe; 3:7;II liga;;750;;10
+2016/17;15 X 2016;mężczyźni;LUKS Chełmno;u siebie; 5:5;II liga;;750;;10
+2016/17;22 X 2016;mężczyźni;Ebrogym Gniew;na wyjeździe; 5:5;II liga;;750;;10
+2016/17;5 XI 2016;mężczyźni;UKS Pelplin;u siebie; 5:5;II liga;;750;;10
 2016/17;6 XI 2016;kobiety;Hals Warszawa;u siebie; 4:6;I liga;;144;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=1898;10
 2016/17;12 XI 2016;kobiety;ATS Białystok;na wyjeździe; 8:2;I liga;;144;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=1903;10
 2016/17;19 XI 2016;kobiety;Emdek Bydgoszcz;na wyjeździe; 9:1;I liga;;144;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=1908;10
+2016/17;19 XI 2016;mężczyźni;TOP Solec Kujawski;u siebie; 5:5;II liga;;750;;10
+2016/17;26 XI 2016;mężczyźni;LUKS Straszyn;na wyjeździe; 6:4;II liga;;750;;10
+2016/17;3 XII 2016;mężczyźni;Szaniec Świecie;u siebie; 6:4;II liga;;750;;10
 2016/17;10 XII 2016;kobiety;LUKS Chełmno;u siebie; 5:5;I liga;;144;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=1912;10
+2016/17;10 XII 2016;mężczyźni;Energa Manekin III Toruń;na wyjeździe; 3:7;II liga;;750;;10
 2016/17;7 I 2017;kobiety;Emdek Bydgoszcz;u siebie; 7:3;I liga;;144;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=2098;10
 2016/17;14 I 2017;kobiety;Stella Gniezno;u siebie; 8:2;I liga;;144;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=2103;10
 2016/17;4 II 2017;kobiety;Galaxy Białystok;na wyjeździe; 10:0;I liga;;144;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=2108;10
@@ -559,6 +671,7 @@
 2016/17;25 II 2017;mężczyźni;Energa Manekin III Toruń;u siebie; 8:2;II liga;;372;;10
 2016/17;11 III 2017;kobiety;LUKS Chełmno;na wyjeździe; 4:6;I liga;;144;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=2123;10
 2016/17;11 III 2017;mężczyźni;Tęcza Nowa Wieś Lęborska;u siebie; 2:8;II liga;;372;;10
+2016/17;relacja z 17 III 2017;kobiety;AZS-AWFiS Gdańsk;; 4:0;finał wojewódzkich eliminacji Pucharu Polski;;;https://www.pwzts.pl/2017/03/17/mrks-gdansk-kobiety-i-poltarex-pogon-lebork-mezczyzni-wygrali-eliminacje-wojewodzkie-druzynowego-pucharu-polski/;10
 2016/17;18 III 2017;mężczyźni;Gwiazda II Bydgoszcz;na wyjeździe; 3:7;II liga;;372;;10
 2016/17;25 III 2017;kobiety;GLKS II Nadarzyn;u siebie; 6:4;I liga;;144;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=2128;10
 2016/17;25 III 2017;mężczyźni;AZS-AWFiS III Gdańsk;na wyjeździe; 7:3;II liga;;372;;10
@@ -620,6 +733,8 @@
 2018/19;9 II 2019;kobiety;ATS Białystok;na wyjeździe; 0:3;ekstraklasa;;77;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=3195;11
 2018/19;23 II 2019;kobiety;Bronowianka Kraków;na wyjeździe; 1:3;ekstraklasa;;77;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=3200;11
 2018/19;3 III 2019;mężczyźni;Pogoń Mogilno;na wyjeździe; 6:4;II liga;;462;;11
+2018/19;5 III 2019;kobiety;GOSRiT Luzino;u siebie; 4:3;finał wojewódzkich eliminacji Pucharu Polski;;;https://www.pwzts.pl/wp-content/uploads/2019/03/2019-03-05_WYNIKI_PUCHAR_POLSKI.pdf;11
+2018/19;5 III 2019;mężczyźni;Pogoń Lębork;u siebie; 0:4;finał wojewódzkich eliminacji Pucharu Polski;;;https://www.pwzts.pl/wp-content/uploads/2019/03/2019-03-05_WYNIKI_PUCHAR_POLSKI.pdf;11
 2018/19;13 III 2019;kobiety;GLKS Nadarzyn;u siebie; 0:3;ekstraklasa;;77;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=3204;11
 2018/19;14 III 2019;mężczyźni;AZS-AWFiS III Gdańsk;na wyjeździe; 5:5;II liga;;462;;11
 2018/19;16 III 2019;kobiety;SKTS Sochaczew;na wyjeździe; 3:2;ekstraklasa;;77;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=3209;11
@@ -628,26 +743,44 @@
 2018/19;31 III 2019;mężczyźni;Lis Sierakowice;u siebie; 5:5;II liga;;462;;11
 2018/19;6 IV 2019;mężczyźni;Tęcza Nowa Wieś Lęborska;u siebie; 8:2;II liga;;462;;11
 2018/19;8 IV 2019;mężczyźni;ATS Małe Trójmiasto Reda;u siebie; 9:1;II liga;;462;;11
-2018/19;21 V 2019;kobiety;KU AZS UE Wrocław;; 4:3;Puchar Polski, finał;;31, 581;;11
 2018/19;V 2019;kobiety;Dojlidy Białystok;; 4:1;Puchar Polski, półfinał;;31;;11
+2018/19;21 V 2019;kobiety;KU AZS UE Wrocław;; 4:3;Puchar Polski, finał;;31, 581;;11
 2018/19;1 VI 2019;kobiety;LKTS II Luboń;na wyjeździe; 7:3;baraż o I ligę;druga drużyna MRKS;466;;10
 2018/19;5 VI 2019;kobiety;LKTS II Luboń;u siebie; 8:2;baraż o I ligę;druga drużyna MRKS;466;;10
 2019/20;6 IX 2019;kobiety;Chrobry Międzyzdroje;na wyjeździe; 5:5;I liga;;146;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=3671;14
+2019/20;13 IX 2019;mężczyźni;LUKS Straszyn;na wyjeździe; 6:4;II liga;;;https://www.pwzts.pl/joomsport_match/gts-luks-fortus-i-straszyn-vs-mrks-gdansk/;14
 2019/20;14 IX 2019;kobiety;Start II Nadarzyn;u siebie; 3:7;I liga;;146;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=3667;14
+2019/20;21 IX 2019;mężczyźni;Olimpia Gniew;u siebie; 8:2;II liga;;;https://www.pwzts.pl/joomsport_match/mrks-gdansk-vs-uks-olimpia-gniew/;14
+2019/20;3 X 2019;mężczyźni;LUKS Chełmno;na wyjeździe; 4:6;II liga;;;https://www.pwzts.pl/joomsport_match/jaroslaw-brus-catering-luks-chelmno-vs-mrks-gdansk/;14
 2019/20;5 X 2019;kobiety;Galaxy Białystok;u siebie; 6:4;I liga;;146;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=3675;14
+2019/20;19 X 2019;mężczyźni;UKS Pelplin;na wyjeździe; 4:6;II liga;;;https://www.pwzts.pl/joomsport_match/uks-pelplin-vs-mrks-gdansk/;14
 2019/20;26 X 2019;kobiety;LKTS Luboń;na wyjeździe; 6:4;I liga;;146;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=3679;14
+2019/20;26 X 2019;mężczyźni;Szaniec Świecie;u siebie; 7:3;II liga;;;https://www.pwzts.pl/joomsport_match/mrks-gdansk-vs-uks-szaniec-swiecie-nad-osa/;14
+2019/20;27 X 2019;mężczyźni;TOP Solec Kujawski;u siebie; 7:3;II liga;;;https://www.pwzts.pl/joomsport_match/mrks-gdansk-vs-uks-top-solec-kujawski/;14
 2019/20;9 XI 2019;kobiety;LUKS Chełmno;u siebie; 3:7;I liga;;146;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=3683;14
+2019/20;9 XI 2019;mężczyźni;AZS-AWFiS III Gdańsk;na wyjeździe; 4:6;II liga;;;https://www.pwzts.pl/joomsport_match/ks-azs-awfis-iii-gdansk-vs-mrks-gdansk/;14
 2019/20;16 XI 2019;kobiety;Dwójka Rawa Mazowiecka;na wyjeździe; 6:4;I liga;;146;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=3687;14
 2019/20;17 XI 2019;kobiety;GOSRiT Luzino;u siebie; 5:5;I liga;;146;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=3691;14
+2019/20;23 XI 2019;mężczyźni;Pogoń Mogilno;u siebie; 3:7;II liga;;;https://www.pwzts.pl/joomsport_match/mrks-gdansk-vs-ks-pogon-mogilno/;14
+2019/20;12 XII 2019;mężczyźni;ATS Małe Trójmiasto Reda;na wyjeździe; 3:7;II liga;;;https://www.pwzts.pl/joomsport_match/ats-male-trojmiasto-reda-vs-mrks-gdansk/;14
 2019/20;14 XII 2019;kobiety;LKTS II Luboń;na wyjeździe; 8:2;I liga;;146;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=3695;14
+2019/20;4 I 2020;mężczyźni;Remus Kościerzyna;na wyjeździe; 5:5;II liga;;;https://www.pwzts.pl/joomsport_match/kuks-remus-koscierzyna-vs-mrks-gdansk/;14
+2019/20;6 I 2020;mężczyźni;Lis Sierakowice;na wyjeździe; 4:6;II liga;;;https://www.pwzts.pl/joomsport_match/uks-lis-sierakowice-vs-mrks-gdansk/;14
 2019/20;11 I 2020;kobiety;Start II Nadarzyn;na wyjeździe; 6:4;I liga;;146;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=3949;14
 2019/20;25 I 2020;kobiety;Chrobry Międzyzdroje;u siebie; 5:5;I liga;;146;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=3953;14
 2019/20;1 II 2020;kobiety;Galaxy Białystok;na wyjeździe; 6:4;I liga;;146;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=3957;14
 2019/20;15 II 2020;kobiety;LKTS Luboń;u siebie; 8:2;I liga;;146;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=3961;14
+2019/20;22 II 2020;mężczyźni;Tęcza Nowa Wieś Lęborska;u siebie; 5:5;II liga;;;https://www.pwzts.pl/joomsport_match/mrks-gdansk-vs-gks-tecza-nowa-wies-leborska/;14
+2019/20;29 II 2020;mężczyźni;OSiR Brodnica;u siebie; 7:3;II liga;;;https://www.pwzts.pl/joomsport_match/mrks-gdansk-vs-uks-osir-brodnica/;14
 2019/20;7 III 2020;kobiety;LUKS Chełmno;na wyjeździe; 6:4;I liga;;146;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=3965;14
 2020/21;12 IX 2020;kobiety;Bogoria Grodzisk Mazowiecki;u siebie; 2:8;I liga;;147;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=4255;14
 2020/21;19 IX 2020;kobiety;Stella Gniezno;u siebie; 7:3;I liga;;147;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=4351;14
+2020/21;19 IX 2020;mężczyźni;Remus Kościerzyna;u siebie; 6:4;II liga;;;https://www.pwzts.pl/joomsport_match/mrks-gdansk-vs-kuks-remus-koscierzyna-2/;14
+2020/21;26 IX 2020;mężczyźni;Gwiazda II Bydgoszcz;na wyjeździe; 4:6;II liga;;;https://www.pwzts.pl/joomsport_match/ks-gwiazda-ii-bydgoszcz-vs-mrks-gdansk/;14
+2020/21;3 X 2020;mężczyźni;LUKS II Straszyn;u siebie; 10:0;II liga;;;https://www.pwzts.pl/joomsport_match/mrks-gdansk-vs-gts-fortus-ii-straszyn/;14
+2020/21;24 X 2020;mężczyźni;Olimpia Gniew;na wyjeździe; 8:2;II liga;;;https://www.pwzts.pl/joomsport_match/uks-olimpia-gniew-vs-mrks-gdansk-2/;14
 2020/21;31 X 2020;kobiety;Chrobry Międzyzdroje;u siebie; 8:2;I liga;;147;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=4271;14
+2020/21;11 XI 2020;mężczyźni;Lis Sierakowice;u siebie; 5:5;II liga;;;https://www.pwzts.pl/joomsport_match/mrks-gdansk-vs-uks-lis-sierakowice/;14
 2020/21;14 XI 2020;kobiety;Dwójka Rawa Mazowiecka;u siebie; 3:7;I liga;;147;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=4281;14
 2020/21;28 XI 2020;kobiety;Energa Manekin Toruń;na wyjeździe; 6:4;I liga;;147;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=4347;14
 2020/21;5 XII 2020;kobiety;LKTS Luboń;u siebie; 8:2;I liga;;147;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=4291;14
@@ -656,6 +789,8 @@
 2020/21;6 II 2021;kobiety;Jedynka Łódź;na wyjeździe; 9:1;I liga;;147;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=4342;14
 2020/21;6 II 2021;kobiety;Jedynka Łódź;u siebie; 9:1;I liga;;147;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=4485;14
 2020/21;13 II 2021;kobiety;ATS Białystok;u siebie; 6:4;I liga;;147;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=4489;14
+2020/21;21 II 2021;mężczyźni;AZS-AWFiS III Gdańsk;na wyjeździe; 5:5;II liga;;;https://www.pwzts.pl/joomsport_match/ks-azs-awfis-iii-balta-gdansk-vs-mrks-gdansk/;14
+2020/21;28 II 2021;mężczyźni;OSiR Brodnica;u siebie; 7:3;II liga;;;https://www.pwzts.pl/joomsport_match/mrks-gdansk-vs-uks-osir-brodnica-2/;14
 2020/21;13 III 2021;kobiety;Chrobry Międzyzdroje;na wyjeździe; 7:3;I liga;;147;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=4612;14
 2020/21;20 III 2021;kobiety;LUKS Chełmno;u siebie; 8:2;I liga;;147;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=4617;14
 2020/21;24 IV 2021;kobiety;LKTS Luboń;na wyjeździe; 7:3;I liga;;147;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=4627;14
@@ -663,6 +798,7 @@
 2020/21;9 V 2021;kobiety;Dwójka Rawa Mazowiecka;na wyjeździe; 10:0;I liga;;147;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=4622;14
 2020/21;15 V 2021;kobiety;Energa Manekin Toruń;u siebie; 7:3;I liga;;147;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=4632;14
 2020/21;22 V 2021;kobiety;Stella Gniezno;na wyjeździe; 8:2;I liga;;147;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=4637;14
+2020/21;5 VI 2021;mężczyźni;AZS-AWFiS III Gdańsk;u siebie; 4:6;baraż o pierwsze miejsce w II lidze;dzień i hala według zapowiedzi związku;756, 757;;14
 2021/22;11 IX 2021;kobiety;Energa Manekin Toruń;u siebie; 8:2;I liga;;148;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=4979;14
 2021/22;9 X 2021;kobiety;LKTS Luboń;na wyjeździe; 4:6;I liga;;148;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=4985;14
 2021/22;16 X 2021;kobiety;Polmlek Lidzbark Warmiński;u siebie; 5:5;I liga;;148;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=4988;14
@@ -720,56 +856,96 @@
 2023/24;13 IV 2024;kobiety;Dobry Wiązar Dąbcze;na wyjeździe; 5:5;I liga;;150;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=6474;14
 2023/24;20 IV 2024;kobiety;LKTS Luboń;u siebie; 6:4;I liga;;150;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=6479;14
 2024/25;14 IX 2024;kobiety;Energa Manekin Toruń;u siebie; 7:3;I liga;;151;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=6810;14
+2024/25;28 IX 2024;mężczyźni;Maximus Broker Toruń;na wyjeździe; 2:8;II liga;;758;;14
 2024/25;5 X 2024;kobiety;Emdek Bydgoszcz;na wyjeździe; 4:6;I liga;;151;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=6816;14
+2024/25;5 X 2024;mężczyźni;Nowa Era Toruń;u siebie; 3:7;II liga;;758;;14
 2024/25;19 X 2024;kobiety;KTS Toruń;u siebie; 4:6;I liga;;151;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=6819;14
+2024/25;19 X 2024;mężczyźni;TS Chojnice;na wyjeździe; 6:4;II liga;;758;;14
 2024/25;26 X 2024;kobiety;Dojlidy Białystok;na wyjeździe; 6:4;I liga;;151;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=6824;14
+2024/25;26 X 2024;mężczyźni;AZS-AWFiS III Gdańsk;na wyjeździe; 4:6;II liga;;758;;14
 2024/25;2 XI 2024;kobiety;AZS UWM II Olsztyn;u siebie; 4:6;I liga;;151;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=6828;14
 2024/25;9 XI 2024;kobiety;LUKS Chełmno;u siebie; 4:6;I liga;;151;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=6835;14
+2024/25;9 XI 2024;mężczyźni;LUKS Chełmno;na wyjeździe; 3:7;II liga;;758;;14
 2024/25;16 XI 2024;kobiety;Bogoria Grodzisk Mazowiecki;na wyjeździe; 4:6;I liga;;151;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=6839;14
 2024/25;23 XI 2024;kobiety;KTS Nowy Dwór Mazowiecki;u siebie; 4:6;I liga;;151;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=6845;14
+2024/25;23 XI 2024;mężczyźni;Beniaminek 03 Starogard Gdański;u siebie; 8:2;II liga;;758;;14
 2024/25;30 XI 2024;kobiety;GOSRiT Luzino;na wyjeździe; 7:3;I liga;;151;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=6850;14
+2024/25;30 XI 2024;mężczyźni;Tęcza Nowa Wieś Lęborska;u siebie; 3:7;II liga;;758;;14
+2024/25;14 XII 2024;mężczyźni;ATS Rumia;na wyjeździe; 5:5;II liga;;758;;14
+2024/25;11 I 2025;mężczyźni;Remus Kościerzyna;u siebie; 5:5;II liga;;758;;14
 2024/25;18 I 2025;kobiety;Energa Manekin Toruń;na wyjeździe; 7:3;I liga;;151;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=7084;14
+2024/25;18 I 2025;mężczyźni;Kusy Laskowice;u siebie; 9:1;II liga;;758;;14
 2024/25;19 I 2025;kobiety;Dojlidy Białystok;u siebie; 5:5;I liga;;151;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=7098;14
 2024/25;25 I 2025;kobiety;Emdek Bydgoszcz;u siebie; 9:1;I liga;;151;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=7090;14
 2024/25;1 II 2025;kobiety;KTS Toruń;na wyjeździe; 7:3;I liga;;151;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=7093;14
+2024/25;8 II 2025;mężczyźni;AZS-AWFiS IV Gdańsk;na wyjeździe; 3:7;II liga;;758;;14
 2024/25;15 II 2025;kobiety;AZS UWM II Olsztyn;na wyjeździe; 8:2;I liga;;151;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=7102;14
 2024/25;8 III 2025;kobiety;LUKS Chełmno;na wyjeździe; 3:7;I liga;;151;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=7109;14
+2024/25;8 III 2025;mężczyźni;TS Chojnice;u siebie; 8:2;II liga;;758;;14
 2024/25;15 III 2025;kobiety;Bogoria Grodzisk Mazowiecki;u siebie; 4:6;I liga;;151;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=7113;14
+2024/25;15 III 2025;mężczyźni;Kusy Laskowice;na wyjeździe; 4:6;II liga;;758;;14
+2024/25;29 III 2025;mężczyźni;LUKS Chełmno;u siebie; 5:5;II liga;;758;;14
 2024/25;5 IV 2025;kobiety;KTS Nowy Dwór Mazowiecki;na wyjeździe; 2:8;I liga;;151;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=7119;14
+2024/25;5 IV 2025;mężczyźni;Remus Kościerzyna;na wyjeździe; 5:5;II liga;;758;;14
 2024/25;12 IV 2025;kobiety;GOSRiT Luzino;u siebie; 8:2;I liga;;151;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=7124;14
+2024/25;12 IV 2025;mężczyźni;Beniaminek 03 Starogard Gdański;na wyjeździe; 6:4;II liga;;758;;14
 2025/26;13 IX 2025;kobiety;LUKS Chełmno;na wyjeździe; 4:6;I liga;;41;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=7401;14
+2025/26;13 IX 2025;mężczyźni;Olimpia Gniew;u siebie; 2:8;III liga;;;https://www.pwzts.pl/joomsport_match/iii-liga-mezczyzn-2025-2026-iii-liga-mezczyzn-mrks-gdansk-uks-olimpia-klever-gniew/;14
 2025/26;20 IX 2025;kobiety;Stella Gniezno;na wyjeździe; 10:0;I liga;;41;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=7406;14
+2025/26;18 X 2025;mężczyźni;AZS-AWFiS III Gdańsk;na wyjeździe; 9:1;III liga;;;https://www.pwzts.pl/joomsport_match/iii-liga-mezczyzn-2025-2026-iii-liga-mezczyzn-balta-azs-awfis-iii-gdansk-mrks-gdansk/;14
+2025/26;6 XI 2025;mężczyźni;TS Chojnice II;u siebie; 10:0;III liga;;;https://www.pwzts.pl/joomsport_match/iii-liga-mezczyzn-2025-2026-iii-liga-mezczyzn-mrks-gdansk-ts-chojnice-ii/;14
 2025/26;8 XI 2025;kobiety;GOSRiT Luzino;na wyjeździe; 6:4;I liga;;41;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=7420;14
+2025/26;8 XI 2025;mężczyźni;TTS Skarszewy;na wyjeździe; 8:2;III liga;;;https://www.pwzts.pl/joomsport_match/iii-liga-mezczyzn-2025-2026-iii-liga-mezczyzn-tts-skarszewy-mrks-gdansk/;14
 2025/26;16 XI 2025;kobiety;Bogoria Grodzisk Mazowiecki;na wyjeździe; 6:4;I liga;;41;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=7434;14
 2025/26;22 XI 2025;kobiety;KTS Nowy Dwór Mazowiecki;u siebie; 4:6;I liga;;41;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=7429;14
 2025/26;23 XI 2025;kobiety;AZS UWM Olsztyn;na wyjeździe; 5:5;I liga;;41;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=7422;14
+2025/26;25 XI 2025;mężczyźni;Remus Kościerzyna;u siebie; 10:0;III liga;;;https://www.pwzts.pl/joomsport_match/iii-liga-mezczyzn-2025-2026-iii-liga-mezczyzn-mrks-gdansk-kuks-remus-juvenia-koscierzyna/;14
+2025/26;27 XI 2025;mężczyźni;ATS Małe Trójmiasto III Rumia;na wyjeździe; 7:3;III liga;;;https://www.pwzts.pl/joomsport_match/iii-liga-mezczyzn-2025-2026-iii-liga-mezczyzn-ats-mt-iii-rumia-mrks-gdansk/;14
+2025/26;7 XII 2025;mężczyźni;LUKS Straszyn;na wyjeździe; 5:5;III liga;;;https://www.pwzts.pl/joomsport_match/iii-liga-mezczyzn-2025-2026-iii-liga-mezczyzn-luks-straszyn-mrks-gdansk/;14
+2025/26;12 XII 2025;mężczyźni;Tęcza Łupawa;u siebie; 8:2;III liga;;;https://www.pwzts.pl/joomsport_match/iii-liga-mezczyzn-2025-2026-iii-liga-mezczyzn-mrks-gdansk-uks-tecza-lupawa/;14
 2025/26;13 XII 2025;kobiety;Energa Manekin Toruń;na wyjeździe; 2:8;I liga;;41;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=7414;14
 2025/26;14 XII 2025;kobiety;AZS-AWFiS Gdańsk;u siebie; 5:5;I liga;;41;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=7411;14
+2025/26;9 I 2026;mężczyźni;3STS Starogard Gdański;na wyjeździe; 6:4;III liga;;;https://www.pwzts.pl/joomsport_match/iii-liga-mezczyzn-2025-2026-iii-liga-mezczyzn-3sts-starogard-gdanski-mrks-gdansk/;14
 2025/26;16 I 2026;kobiety;Dojlidy Białystok;u siebie; 8:2;I liga;;41;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=7438;14
 2025/26;17 I 2026;kobiety;LUKS Chełmno;u siebie; 7:3;I liga;;41;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=7675;14
 2025/26;24 I 2026;kobiety;Stella Gniezno;u siebie; 10:0;I liga;;41;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=7680;14
 2025/26;31 I 2026;kobiety;AZS-AWFiS Gdańsk;na wyjeździe; 2:8;I liga;;41;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=7685;14
 2025/26;7 II 2026;kobiety;Energa Manekin Toruń;u siebie; 7:3;I liga;;41;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=7688;14
 2025/26;14 II 2026;kobiety;GOSRiT Luzino;u siebie; 10:0;I liga;;41;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=7694;14
+2025/26;19 II 2026;mężczyźni;TS Chojnice;u siebie; 5:5;III liga;;;https://www.pwzts.pl/joomsport_match/iii-liga-mezczyzn-2025-2026-iii-liga-mezczyzn-mrks-gdansk-ts-chojnice/;14
+2025/26;21 II 2026;mężczyźni;Beniaminek 03 Starogard Gdański;na wyjeździe; 1:9;III liga;;;https://www.pwzts.pl/joomsport_match/iii-liga-mezczyzn-2025-2026-iii-liga-mezczyzn-ks-beniaminek-03-starogard-gdanski-mrks-gdansk/;14
+2025/26;26 II 2026;mężczyźni;TS Chojnice;na wyjeździe; 4:6;III liga;;;https://www.pwzts.pl/joomsport_match/iii-liga-mezczyzn-2025-2026-iii-liga-mezczyzn-ts-chojnice-mrks-gdansk/;14
 2025/26;7 III 2026;kobiety;AZS UWM Olsztyn;u siebie; 7:3;I liga;;41;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=7696;14
+2025/26;10 III 2026;mężczyźni;LUKS Straszyn;u siebie; 6:4;III liga;;;https://www.pwzts.pl/joomsport_match/iii-liga-mezczyzn-2025-2026-iii-liga-mezczyzn-mrks-gdansk-luks-straszyn/;14
 2025/26;14 III 2026;kobiety;KTS Nowy Dwór Mazowiecki;na wyjeździe; 7:3;I liga;;41;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=7703;14
+2025/26;28 III 2026;mężczyźni;Olimpia Gniew;na wyjeździe; 4:6;III liga;;;https://www.pwzts.pl/joomsport_match/iii-liga-mezczyzn-2025-2026-iii-liga-mezczyzn-uks-olimpia-klever-gniew-mrks-gdansk/;14
+2025/26;3 IV 2026;mężczyźni;Beniaminek 03 Starogard Gdański;u siebie; 3:7;III liga;;;https://www.pwzts.pl/joomsport_match/iii-liga-mezczyzn-2025-2026-iii-liga-mezczyzn-mrks-gdansk-ks-beniaminek-03-starogard-gdanski/;14
 2025/26;11 IV 2026;kobiety;Bogoria Grodzisk Mazowiecki;u siebie; 6:4;I liga;;41;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=7708;14
+2025/26;14 IV 2026;mężczyźni;3STS Starogard Gdański;u siebie; 7:3;III liga;;;https://www.pwzts.pl/joomsport_match/iii-liga-mezczyzn-2025-2026-iii-liga-mezczyzn-mrks-gdansk-3sts-starogard-gdanski/;14
 2025/26;18 IV 2026;kobiety;Dojlidy Białystok;na wyjeździe; 6:4;I liga;;41;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=7712;14
-2025/26;14 V 2026;młodzież;Bronowianka Kraków;u siebie; 3:2;młodzieżowe mistrzostwa Polski, półfinał;;180;;13
 2025/26;V 2026;młodzież;AZS Wrocław;u siebie; 3:0;młodzieżowe mistrzostwa Polski, ćwierćfinał;;180;;13
 2025/26;V 2026;młodzież;Politechnika Rzeszów;u siebie; 0:3;młodzieżowe mistrzostwa Polski, finał;;180;;13
+2025/26;14 V 2026;młodzież;Bronowianka Kraków;u siebie; 3:2;młodzieżowe mistrzostwa Polski, półfinał;;180;;13
 2026/27;19 IX 2026;kobiety;MRKS II Gdańsk;na wyjeździe; 8:2;I liga;derby klubu;42, 83;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=7987;14
 2026/27;20 IX 2026;kobiety;AZS UWM II Olsztyn;na wyjeździe; 7:3;I liga;;83;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=7991;14
 2026/27;20 IX 2026;kobiety;AZS-AWFiS Gdańsk;u siebie; 2:8;I liga;druga drużyna MRKS;83;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=7992;14
+2026/27;26 IX 2026;mężczyźni;LUKS Straszyn;na wyjeździe; 9:1;III liga;;;https://liga.pwzts.pl/index.php?action=match&id=77&id2=2;14
 2026/27;3 X 2026;kobiety;Energa Manekin Toruń;na wyjeździe; 5:5;I liga;druga drużyna MRKS;83;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=7995;14
 2026/27;3 X 2026;kobiety;LUKS Chełmno;u siebie; 9:1;I liga;;83;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=7997;14
 2026/27;4 X 2026;kobiety;KTS Nowy Dwór Mazowiecki;na wyjeździe; 2:8;I liga;druga drużyna MRKS;83;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=8001;14
 2026/27;4 X 2026;kobiety;LKTS Luboń;u siebie; 5:5;I liga;;83;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=8002;14
+2026/27;8 X 2026;mężczyźni;3STS Starogard Gdański;u siebie; 9:1;III liga;;;https://liga.pwzts.pl/index.php?action=match&id=83&id2=2;14
+2026/27;15 X 2026;mężczyźni;Tęcza Łupawa;u siebie; 9:1;III liga;;;https://liga.pwzts.pl/index.php?action=match&id=71&id2=2;14
 2026/27;17 X 2026;kobiety;ATS Nadarzyn;na wyjeździe; 10:0;I liga;;83;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=8006;14
 2026/27;17 X 2026;kobiety;AZS UWM II Olsztyn;na wyjeździe; 1:9;I liga;druga drużyna MRKS;83;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=8008;14
 2026/27;18 X 2026;kobiety;Dojlidy Białystok;na wyjeździe; 4:6;I liga;;83;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=8012;14
 2026/27;22 X 2026;kobiety;AZS-AWFiS Gdańsk;u siebie; 2:8;I liga;;83;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=8017;14
+2026/27;22 X 2026;mężczyźni;ATS Małe Trójmiasto III Rumia;u siebie; 10:0;III liga;;;https://liga.pwzts.pl/index.php?action=match&id=89&id2=2;14
+2026/27;21 XI 2026;mężczyźni;Olimpia Gniew;u siebie; 10:0;III liga;walkower;;https://liga.pwzts.pl/index.php?action=match&id=99&id2=2;14
+2026/27;22 XI 2026;mężczyźni;TS Chojnice;na wyjeździe; 5:5;III liga;;;https://liga.pwzts.pl/index.php?action=match&id=94&id2=2;14
+2026/27;26 XI 2026;mężczyźni;ATS Małe Trójmiasto II Rumia;u siebie; 6:4;III liga;;;https://liga.pwzts.pl/index.php?action=match&id=109&id2=2;14
 2026/27;28 XI 2026;kobiety;LKTS Luboń;na wyjeździe; 1:9;I liga;druga drużyna MRKS;83;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=8016;14
+2026/27;28 XI 2026;mężczyźni;Bytovia Bytów;na wyjeździe; 4:6;III liga;;;https://liga.pwzts.pl/index.php?action=match&id=104&id2=2;14
 2026/27;29 XI 2026;kobiety;LUKS Chełmno;na wyjeździe; 2:8;I liga;druga drużyna MRKS;83;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=8021;14
 2026/27;12 XII 2026;kobiety;ATS Nadarzyn;na wyjeździe; 5:5;I liga;druga drużyna MRKS;83;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=8022;14
 2026/27;12 XII 2026;kobiety;KTS Nowy Dwór Mazowiecki;u siebie; 4:6;I liga;;83;https://www.pzts.pl/rozgrywki-ligowe/mecz/?id=8024;14

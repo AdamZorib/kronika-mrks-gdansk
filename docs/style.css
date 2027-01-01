@@ -162,6 +162,7 @@ table{width:100%;border-collapse:collapse;font-size:17px;text-align:left}
 caption{text-align:left;font:700 26px/1.14 var(--title);margin-bottom:16px}
 td,th{padding:10px;border-bottom:1px solid var(--line)}
 td:last-child{font-weight:700}
+.rank td:last-child{font-weight:400}
 th{background:var(--ink);color:var(--paper)}
 tr:nth-child(even) td{background:#ede6d7}
 .sources{max-width:960px}
