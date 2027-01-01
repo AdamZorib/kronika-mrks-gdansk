@@ -50,7 +50,7 @@ window.MRKS = {
         "W niedzielę 27 stycznia 1974 roku w sali gdyńskiego Startu reprezentacje juniorskie Polski i NRD rozegrały dwa mecze. Z pięciorga polskich zawodników czworo reprezentowało MRKS.[6]",
         "Teresa Zamiela i Grażyna Mioduszewska wygrały 3:0. Jacek Mielewczyk i Tadeusz Klimkowski z MRKS zagrali z Leszkiem Kucharskim, który reprezentował już SZS-AZS. Czternastoletni Polacy pokonali starszych o dwa i trzy lata przeciwników 5:4.[6,8,13]",
         "W sobotę 16 lutego 1974 roku MRKS pokonał AZS Gdańsk 9:2, a nazajutrz przegrał rewanż 5:6. W marcu dwa razy wygrał ze Ślęzą Wrocław, 6:5 i 7:4. Wiosną przywiózł dwa zwycięstwa z Chodzieży, 7:4 i 8:3. W Gorzowie po porażce z Wartą 4:7 wygrał rewanż 8:3.[270,271,272,273]",
-        "W kwietniu 1975 roku tenisistki MRKS zdobyły w Lubinie drużynowe wicemistrzostwo Polski. W turnieju grało 28 drużyn. Gdańszczanki wyprzedziła tylko Spójnia Warszawa, a trzecie miejsce zajęło Zagłębie Lubin, w którym grały Alicja Skrzypicka i Danuta Mania. Składu MRKS gazeta nie podała.[382,383,453]",
+        "W kwietniu 1975 roku tenisistki MRKS zdobyły drużynowe wicemistrzostwo Polski. W turnieju grało 28 drużyn. Gdańszczanki wyprzedziła tylko Spójnia Warszawa, a trzecie miejsce zajęło Zagłębie Lubin, w którym grały Alicja Skrzypicka i Danuta Mania. Składu MRKS gazety nie podały.[382,383,453,454] Niejasne jest też miejsce zawodów. 14 kwietnia „Dziennik Bałtycki” napisał, że odbyły się w Lubinie, a „Gazeta Krakowska”, że w Lublinie.[382,454] Rok później w Słupsku tytuł odebrał Spójni ROW Rybnik. W relacji z tego turnieju „Nowiny” wymieniły AZS Gdańsk, a o MRKS nie wspomniały.[455]",
         "Jeszcze w kwietniu 1975 roku w Gliwicach Teresa Zamiela z MRKS i piętnastoletnia Jolanta Szatko z krakowskiej Wandy zdobyły brązowy medal mistrzostw Polski seniorek w deblu.[435,436,444] Prasa zapowiadała te zawody na 25–27 kwietnia. Wiesław Pięta, autor książek o tenisie stołowym, wspominał sześć stołów marki Tajfun i pełne trybuny.[449,450,451]",
         "W maju 1975 roku Zamiela zdobyła w Gdyni dwa tytuły mistrzyni Polski juniorek. W czwartek 29 maja w sali Startu wygrała finał singla 2:0, a w deblu zwyciężyła razem z Szatko.[436,437,438] W lipcu obie znalazły się w składzie reprezentacji Polski na mistrzostwa Europy juniorów w Zagrzebiu.[439]",
         "Wiosną 1976 roku MRKS walczył we Włocławku o wejście do I ligi. Awansował GKS Jastrzębie, który uległ miejscowemu Startowi 7:11, ale pokonał gdańszczan. Wyniku tego meczu rybnickie „Nowiny” nie podały. Ta sama gazeta zapowiedziała, że od nowego sezonu drużyny męskie i żeńskie będą grać w I i II lidze osobno.[440]",
@@ -2451,6 +2451,22 @@ window.MRKS = {
     [
       "„Wiadomości Lubińskie”, 21 V 2020, nr 627, s. 19, Mariusz Babicz, Historia tenisa stołowego w Lubinie – część 2.",
       "https://bibliotekamiedziowa.pl/Content/3176/01_WIADOMOSCI_LUBINSKIE_2020_NR_627.pdf#page=19"
+    ],
+    [
+      "„Gazeta Krakowska”, 14 IV 1975, nr 85, s. 8, Mistrzostwa Polski w tenisie stołowym.",
+      "https://old.mbc.malopolska.pl/Content/117462/gazeta_krakowska_1975_085.pdf#page=8"
+    ],
+    [
+      "„Nowiny”, 2 VI 1976, nr 22 (975), s. 6, Rybniczanki mistrzyniami Polski.",
+      "https://sbc.org.pl/Content/548930/PDF/Nowiny_1976_22.pdf#page=6"
+    ],
+    [
+      "„Nowiny”, 17 IX 1975, nr 38 (938), s. 6, W sobotę pierwsze mecze.",
+      "https://sbc.org.pl/Content/547339/PDF/Nowiny_1975_38.pdf#page=6"
+    ],
+    [
+      "„Nowiny”, 17 XII 1975, nr 51 (951), s. 6, Puchar Zagłębia Miedziowego dla rybniczan.",
+      "https://sbc.org.pl/Content/548113/PDF/Nowiny_1975_51.pdf#page=6"
     ]
   ],
   "extra39": [
@@ -3506,15 +3522,15 @@ window.MRKS = {
   "medals": [
     [
       "1975",
-      "drużynowe mistrzostwa Polski kobiet, Lubin",
+      "drużynowe mistrzostwa Polski kobiet",
       "s",
       "drużyna",
       2,
       [
         "MRKS Gdańsk"
       ],
-      "gazeta nie podała nazwisk",
-      "382"
+      "gazety nie podały nazwisk",
+      "382,454"
     ],
     [
       "1975",
@@ -5865,7 +5881,7 @@ window.MRKS = {
     ],
     [
       "IV 1975",
-      "Tenisistki MRKS zdobywają w Lubinie drużynowe wicemistrzostwo Polski.[382]",
+      "Tenisistki MRKS zdobywają drużynowe wicemistrzostwo Polski.[382,454]",
       "kronika/4"
     ],
     [
@@ -6227,7 +6243,7 @@ window.MRKS = {
     ],
     [
       "Kto zdobył wicemistrzostwo Polski w 1975 roku?",
-      "„Dziennik Bałtycki” podał tylko kolejność drużyn. W tym samym roku dla MRKS grała Teresa Zamiela, ale jej udziału w tym turnieju nic nie potwierdza. Szukamy protokołu, programu z nazwiskami albo podpisanego zdjęcia.[382,435,437]",
+      "Gazety z 14 kwietnia podały tylko kolejność drużyn. Według „Dziennika Bałtyckiego” grano w Lubinie, według „Gazety Krakowskiej” w Lublinie.[382,454] W tym samym roku dla MRKS grała Teresa Zamiela, ale jej udziału w tym turnieju nic nie potwierdza. Szukamy protokołu, programu z nazwiskami albo podpisanego zdjęcia.[435,437] Sam podpis „Lubin 1975” nie wystarczy. W grudniu tego roku „Nowiny” pisały o innych zawodach w Lubinie, o Puchar Zagłębia Miedziowego.[457]",
       "kronika/4"
     ],
     [
@@ -8465,6 +8481,12 @@ window.MRKS = {
   ],
   "news": [
     [
+      "1 I 2027",
+      "Lubin czy Lublin?",
+      "Dwie gazety z 14 kwietnia 1975 roku podały różne miasta, w których tenisistki MRKS zdobyły wicemistrzostwo Polski. W gdańskiej jest Lubin, w krakowskiej Lublin. Dotąd znaliśmy tylko pierwszą relację. Składu drużyny nadal szukamy.[382,454]",
+      "kronika/4"
+    ],
+    [
       "31 XII 2026",
       "Z MRKS do Zagłębia Lubin",
       "Teresa Zamiela i Grażyna Mioduszewska w styczniu 1974 roku grały razem dla MRKS. We wrześniu 1976 roku były już w drużynie Zagłębia Lubin, która awansowała do I ligi. Kiedy zmieniły klub, jeszcze nie wiemy.[7,452]",
@@ -8485,7 +8507,7 @@ window.MRKS = {
     [
       "31 XII 2026",
       "Wicemistrzostwo Polski z 1975 roku",
-      "W „Dzienniku Bałtyckim” z 14 kwietnia 1975 roku znaleźliśmy nieznany nam wcześniej sukces. Drużyna kobiet MRKS zajęła drugie miejsce w mistrzostwach Polski w Lubinie. To najstarszy medal w zestawieniu.[382]",
+      "W „Dzienniku Bałtyckim” z 14 kwietnia 1975 roku znaleźliśmy nieznany nam wcześniej sukces. Drużyna kobiet MRKS zajęła drugie miejsce w drużynowych mistrzostwach Polski. To najstarszy medal w zestawieniu.[382]",
       "kronika/4"
     ],
     [
@@ -8961,9 +8983,69 @@ window.MRKS = {
           "14–19"
         ]
       ]
+    ],
+    [
+      "„Głos Słupski”",
+      [
+        [
+          "1975",
+          15,
+          "84–95, 99/100, 101–102"
+        ]
+      ]
+    ],
+    [
+      "„Głos Nowej Huty”",
+      [
+        [
+          "1975",
+          51,
+          "1–50, 51/52"
+        ]
+      ]
+    ],
+    [
+      "„Nowiny” (Rybnik)",
+      [
+        [
+          "1975",
+          50,
+          "1–14, 16–29, 31–33, 35–53"
+        ]
+      ]
+    ],
+    [
+      "„Trybuna Robotnicza”",
+      [
+        [
+          "1975",
+          4,
+          "84–87"
+        ]
+      ]
+    ],
+    [
+      "„Echo Dnia”",
+      [
+        [
+          "1975",
+          7,
+          "84–90"
+        ]
+      ]
+    ],
+    [
+      "„Gazeta Krakowska”",
+      [
+        [
+          "1975",
+          1,
+          "85"
+        ]
+      ]
     ]
   ],
-  "seasonNote": "Jeszcze w pierwszej połowie lat siedemdziesiątych w jednej drużynie mogli grać kobiety i mężczyźni. W listopadzie 1967 roku punkt dla Wisły Tczew zdobyła para Padarewska–Janusz. W kwietniu 1972 roku w drugoligowej drużynie MRKS punktowała Teresa Zamiela. W maju 1976 roku „Nowiny” zapowiedziały, że od nowego sezonu drużyny męskie i żeńskie będą grać w I i II lidze osobno. Wyniki z lat 1965–1976 wpisujemy w kolumnie mężczyzn także wtedy, gdy skład był mieszany.[262,269,440]",
+  "seasonNote": "Jeszcze w pierwszej połowie lat siedemdziesiątych w jednej drużynie mogli grać kobiety i mężczyźni. W listopadzie 1967 roku punkt dla Wisły Tczew zdobyła para Padarewska–Janusz. W kwietniu 1972 roku w drugoligowej drużynie MRKS punktowała Teresa Zamiela. W ekstraklasie zespół tworzyło trzech zawodników i jedna zawodniczka, a od jesieni 1975 roku czterech mężczyzn i dwie kobiety. W maju 1976 roku „Nowiny” zapowiedziały, że od nowego sezonu drużyny męskie i żeńskie będą grać w I i II lidze osobno. Wyniki z lat 1965–1976 wpisujemy w kolumnie mężczyzn także wtedy, gdy skład był mieszany.[262,269,440,456]",
   "seasons": [
     [
       "1965/66",
@@ -9015,7 +9097,7 @@ window.MRKS = {
     ],
     [
       "1974/75",
-      "|Wicemistrzostwo Polski w turnieju 28 drużyn.[382]",
+      "|Wicemistrzostwo Polski w turnieju 28 drużyn.[382,454]",
       "",
       4
     ],
@@ -9436,7 +9518,7 @@ window.MRKS = {
     ],
     "382": [
       "Wicemistrzostwo Polski kobiet dla MRKS Gdańsk",
-      "W Lubinie rywalizowało 28 drużyn. Przed MRKS znalazła się Spójnia Warszawa, za nim Zagłębie Lubin. Kolejne miejsca zajęły Siarka Tarnobrzeg, ROW Rybnik i Wanda Nowa Huta. Brakuje nazwisk wicemistrzyń, wyników ich spotkań oraz fotografii zespołu."
+      "Według gdańskiej gazety 28 drużyn rywalizowało w Lubinie. „Gazeta Krakowska” z tego samego dnia podała Lublin. Przed MRKS znalazła się Spójnia Warszawa, za nim Zagłębie Lubin. Kolejne miejsca zajęły Siarka Tarnobrzeg, ROW Rybnik i Wanda Nowa Huta. Brakuje nazwisk wicemistrzyń, wyników ich spotkań oraz fotografii zespołu."
     ],
     "402": [
       "Sala ZKS Motława",
@@ -9629,6 +9711,22 @@ window.MRKS = {
     "453": [
       "Kto zdobył brąz dla Lubina w 1975 roku",
       "Mariusz Babicz opisał historię tenisa stołowego w Lubinie. W 1975 roku brąz drużynowych mistrzostw Polski zdobyły dla Zagłębia Alicja Skrzypicka i Danuta Mania. Teresa Zamiela i Grażyna Mioduszewska są w składzie ligowym z lat 1977–1978."
+    ],
+    "454": [
+      "Wicemistrzostwo MRKS w krakowskiej gazecie",
+      "Notatka podaje tę samą liczbę drużyn i tę samą pierwszą szóstkę co „Dziennik Bałtycki”. Różni się miejscem zawodów. Tutaj jest to Lublin, w gdańskiej gazecie Lubin. Nazwisk zawodniczek nie ma."
+    ],
+    "455": [
+      "Mistrzostwa Polski kobiet rok po srebrze MRKS",
+      "W Słupsku zagrało 20 drużyn. ROW Rybnik pokonał Zagłębie Lubin 3:2 i broniącą tytułu Spójnię Warszawa 3:1. W grupie rybniczanki wygrały z AZS Gdańsk 3:0. O MRKS gazeta nie wspomniała."
+    ],
+    "456": [
+      "Dwie kobiety w ligowej drużynie",
+      "Przed sezonem 1975/76 zmienił się skład drużyn ligowych. Wcześniej zespół ekstraklasy tworzyło trzech zawodników i jedna zawodniczka, teraz czterech mężczyzn i dwie kobiety. Mecz rozgrywano równolegle na dwóch stołach."
+    ],
+    "457": [
+      "Inne zawody w Lubinie w 1975 roku",
+      "Przy turnieju klasyfikacyjnym w Lubinie rozegrano drużynowy Puchar Zagłębia Miedziowego. Wygrał go ROW Rybnik. Daty zawodów gazeta nie podała. Zdjęcie z podpisem „Lubin 1975” może więc pochodzić z tej imprezy."
     ]
   }
 };
