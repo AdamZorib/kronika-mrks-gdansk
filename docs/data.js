@@ -108,6 +108,8 @@ window.MRKS = {
         "W styczniu 1992 roku Pogoń Lębork wygrała u siebie z MRKS 10:4. Na półmetku II ligi gdańszczanie byli trzeci.[430,431] Dwa miesiące później wygrali rewanż z Pogonią 10:2. Dariusz Kich zdobył 3,5 punktu, Piotr Szapski 3, Andrzej Truszczyński 2,5, a R. Sak 1. W tej samej relacji „Głos Słupski” odnotował porażkę z Mlexerem Elbląg 7:10. W czołowej czwórce został do rozegrania już tylko mecz Pogoni z Elektrykiem Toruń, a MRKS był trzeci.[432]",
         "Andrzej Truszczyński zaczynał w MKS Gdynia. W MRKS trenowali go Aleksander i Jacek Mielewczykowie oraz Ryszard Weisbrodt. „Dziennik Bałtycki” napisał po latach, że do Niemiec wyjechał w 1991 roku. Mecz z Pogonią opisany w marcu 1992 roku pokazuje, że punktował jeszcze wtedy dla Gdańska.[539,432] W maju 2014 roku w Auckland zdobył srebro mistrzostw świata weteranów. Grał w deblu z Krzysztofem Piotrowskim, a finał przegrali z parą chińską 2:3.[538]",
         "W kwietniu 1992 roku mistrzami Wybrzeża juniorów zostali Anna Smykowska i Piotr Szapski. Wojewnik zajęła drugie miejsce.[389] Dariusz Kich przeszedł potem do AZS AWF. W listopadzie zdobywał już dla niego punkty w I lidze.[521] W maju 1993 roku znalazł się wśród sportowców, którym Gdańsk przyznał stypendia.[390]",
+        "W 1992 roku Dariusz Kich zdobył w Topolczanach dwa brązowe medale mistrzostw Europy kadetów, w deblu z Jackiem Baranowskim i w mikście z Wiolettą Matus. Źródło nie podaje, w którym klubie wtedy grał. Z Euromirexem Radom Dariusz Kich zdobywał potem złote medale ekstraklasy, a z Morlinami Ostróda awansował w 2001 roku do finału Pucharu Europy. Występował też w hiszpańskiej ekstraklasie.[584] Na mistrzostwach Polski seniorów Dariusz Kich dwa razy był z Matus trzeci w mikście, w 1998 i 1999 roku. W 2000 roku zdobył brąz w deblu z Grzegorzem Adamiakiem.[585,586]",
+        "Krzysztof Piński zdobył w 2013 roku w Krakowie dwa złote medale mistrzostw Polski weteranów, w singlu i w deblu z Ryszardem Grzelakiem z Elbląga.[595] W singlu był najlepszy także w 2021 i 2023 roku, a w maju 2026 roku w Ostródzie wygrał kategorię 55–59 lat.[596,597,598] Gdański trener Zbigniew Stefański wspominał, że Piński, Anna Smykowska i Dariusz Kich to wychowankowie MRKS.[583]",
         "Przed sezonem 1992/93 w obiektach MRKS trenowała sekcja AZS WSP Częstochowa.[536] Jesienią 1992 roku MRKS wygrał rundę wstępną w grupie B II ligi strefy pomorskiej. Z bilansem punktów 7:1 zakwalifikował się do dalszej gry o I ligę B.[433]"
       ]
     },
@@ -141,7 +143,8 @@ window.MRKS = {
         "W 1999 roku cykl wygrał pięćdziesięciopięcioletni Eugeniusz Górecki, który najdłużej grał właśnie w MRKS. „Młodzi grają szybko, ale są niecierpliwi”, mówił gazecie.[300] W sezonie 1999/2000 sklasyfikowano 245 zawodników.[225] Wśród starszych zwyciężył Zbigniew Kucharski, który w 1969 roku jako junior MRKS wygrał zawody w Malborku.[47] Najlepszy z młodszych, Radosław Miklaszewski, pierwsze treningi odbył w MRKS, ale grał już w Konradii Gdańsk.[299] W maju 2005 roku skończyła się dwunasta edycja. Ostatni turniej w grupie do 40 lat wygrała Agnieszka Chrząszcz.[226]",
         "W kwietniu 2000 roku Marta Smętek zdobyła cztery tytuły w mistrzostwach województwa młodzików i kadetów. Wygrała singla, debla i turniej drużynowy w parze z Sandrą Partyką oraz miksta z Piotrem Lahmannem. Paweł Dzierżek był drugi w singlu.[336] Mężczyźni zremisowali na początku miesiąca w I lidze z Jeziorakiem w Międzychodzie 5:5.[335]",
         "Wiosną 2000 roku Skolimowski, Wańkowicz i Alan Woś doszli do finału Pucharu Polski jako drużyna z I ligi. Wcześniej wygrali z AZS AWF Gdańsk 4:1, z PTS Pabianice 4:3 i z drużyną z Wysokiego Mazowieckiego 4:0.[208] Przed półfinałem z mistrzem Polski, Warriorem Ostróda, Zygmanowski mówił, że wygrana graniczyłaby z cudem. 24 maja na Zaspie gdańszczanie wygrali 4:0. Ostródzianie przyjechali bez trzech podstawowych zawodników. Woś i Skolimowski przegrali pierwsze sety swoich pojedynków, a potem obaj wygrali po 2:1. Wańkowicz pokonał Zbigniewa Prużanina 2:0. O awansie zdecydował debel Skolimowskiego i Wosia. Zwyciężyli 21:19 i 21:13.[208,423] W czerwcu przegrali na wyjeździe z Odrą Księginice 1:4. Woś był chory, a jedyny punkt zdobył Skolimowski.[208,209,210]",
-        "W maju tego samego roku Woś, Filip Szymański i Paweł Lemański zostali drużynowymi wicemistrzami Polski juniorów. Tenisistki MRKS wróciły do I ligi. W barażu w Wierzbięcinie Agnieszka Chrząszcz, Marta Bastrzyk, Marta Smętek i Katarzyna Piastowska wygrały z miejscowym klubem 8:3.[208,209]"
+        "W maju tego samego roku Woś, Filip Szymański i Paweł Lemański zostali drużynowymi wicemistrzami Polski juniorów. Tenisistki MRKS wróciły do I ligi. W barażu w Wierzbięcinie Agnieszka Chrząszcz, Marta Bastrzyk, Marta Smętek i Katarzyna Piastowska wygrały z miejscowym klubem 8:3.[208,209]",
+        "W 2005 roku Anna Smykowska, wtedy zawodniczka KTS Tarnobrzeg, została w Gdańsku mistrzynią Polski seniorek w deblu. Grała z Darią Łuczakowską. Srebro zdobyła wtedy inna dawna zawodniczka MRKS, Marta Smętek, w parze z Xu Jie. Smykowska była wcześniej druga w deblu w 2000 i 2001 roku, a w 2004 roku trzecia w singlu.[586] W Pucharze Europy grała w zespole z Częstochowy, a zarazem go trenowała.[588]"
       ]
     },
     {
@@ -172,7 +175,9 @@ window.MRKS = {
         "W sezonie 2005/06 kobiety przegrały wszystkie czternaście meczów i spadły z I ligi.[352,354] Mężczyźni zajęli w ekstraklasie piąte miejsce, ale w czerwcu 2006 roku klub wycofał drużynę z rozgrywek.[464,93] Jesienią obie drużyny grały w II lidze. Pierwszy sezon kobiety skończyły na drugim miejscu, a mężczyźni na czwartym.[354,353]",
         "Wiosną 2009 roku obie drużyny, pod nazwą Budros-MRKS, wygrały swoje grupy II ligi. Kobiety z czternastu meczów wygrały trzynaście, a jeden zremisowały. Mężczyźni wygrali wszystkie dwadzieścia.[357,358] W barażu o I ligę dwa razy pokonali rezerwy Trasko Ostrzeszów, 8:2 i 7:3. W obu meczach wystąpili Skolimowski, Tomasz Wiśniewski, Paweł Lemański i Przemysław Perzyński.[106,140]",
         "W następnym sezonie obie drużyny grały w I lidze. Mężczyźni zajęli w grupie północnej piąte miejsce.[360] W ogólnej klasyfikacji klubów PZTS za ten sezon MRKS był drugi w kraju, za Nadarzynem, a w młodzieżowej piąty.[492,22] Kobiety utrzymały się po barażu z drużyną Rafaello z Kazimierzy Wielkiej, wygranym 8:2 i 9:1.[359]",
-        "Latem 2010 roku do II ligi awansowała druga drużyna mężczyzn. W barażach w Laskowicach pokonała Echo Biesowice 8:1 i gospodarzy 8:0.[534]"
+        "Latem 2010 roku do II ligi awansowała druga drużyna mężczyzn. W barażach w Laskowicach pokonała Echo Biesowice 8:1 i gospodarzy 8:0.[534]",
+        "Filipa Szymańskiego wypatrzył na zawodach szkolnych Aleksander Mielewczyk i zaprosił do klubu.[589] Po odejściu z MRKS Szymański grał między innymi w Niemczech. W 2009 roku Szymański został z Moniką Pietkiewicz mistrzem Polski seniorów w mikście. Srebro w tym samym finale zdobył Alan Woś z Antoniną Szymańską. Rok później Szymański i Szymon Malicki wygrali debla.[586,587] W styczniu 2024 roku w Meksyku Szymański zdobył brąz mistrzostw świata w ping-pongu, w konkurencji, w której zawodnik sam wybiera rakietkę.[590] W grudniu 2026 roku w Da Nang Szymański pięć razy stanął na podium Pucharu Świata w grze rakietkami bez profesjonalnych okładzin.[591]",
+        "Piotr Kołaciński i Alan Woś zostali trenerami. Kołaciński przez dziesięć lat prowadził Dekorglass Działdowo. W 2018 roku odszedł jako trener zdobywców Pucharu ETTU.[600] W 2025 roku razem ze Skolimowskim wszedł do zarządu pomorskiego związku.[601] Reprezentacja Polski juniorek, którą trenował Woś, zdobyła w lipcu 2024 roku w Szwecji brązowy medal drużynowych mistrzostw Europy.[599]"
       ]
     },
     {
@@ -210,7 +215,8 @@ window.MRKS = {
       "body": [
         "Przy stanie 3:3 Maja Miklaszewska wyszła do stołu przeciwko Zuzannie Gaworskiej. Zwyciężczyni tego pojedynku miała rozstrzygnąć, czy Drużynowy Puchar Polski kobiet zostanie w Gdańsku, czy pojedzie do Wrocławia.[31]",
         "W półfinale MRKS pokonał Dojlidy Białystok 4:1. W finale z KU AZS UE Wrocław zagrały Agnieszka Kaczmarek, Aleksandra Michalak i Miklaszewska. Po czterech grach był remis 2:2. W piątej Michalak przegrała dwa pierwsze sety z Anną Węgrzyn 4:11 i 9:11. Wygrała trzy kolejne 11:9, 11:8 i 11:6.[31]",
-        "Katarzyna Węgrzyn wyrównała, pokonując Kaczmarek. Została ostatnia gra. Miklaszewska zwyciężyła 3:0. Ona i Michalak zdobyły w finale po dwa punkty, wszystkie w singlach. MRKS wygrał 4:3 i zdobył Puchar Polski. „Gazeta Gdańska” podała, że klub po raz piąty wystąpił w finałach tych rozgrywek.[31] W klasyfikacji klubów PZTS za sezon 2018/19 MRKS zajął pierwsze miejsce w kraju. Zebrał 28 174 punkty, o 260 więcej niż druga Zielona Góra.[491]"
+        "Katarzyna Węgrzyn wyrównała, pokonując Kaczmarek. Została ostatnia gra. Miklaszewska zwyciężyła 3:0. Ona i Michalak zdobyły w finale po dwa punkty, wszystkie w singlach. MRKS wygrał 4:3 i zdobył Puchar Polski. „Gazeta Gdańska” podała, że klub po raz piąty wystąpił w finałach tych rozgrywek.[31] W klasyfikacji klubów PZTS za sezon 2018/19 MRKS zajął pierwsze miejsce w kraju. Zebrał 28 174 punkty, o 260 więcej niż druga Zielona Góra.[491]",
+        "W maju 2021 roku Maja Miklaszewska i Aleksandra Michalak zdobyły razem srebro młodzieżowych mistrzostw Polski w deblu. Miklaszewska grała już w Luzinie, a Michalak w Lidzbarku Warmińskim. W singlu Miklaszewska miała brąz.[602] W następnym sezonie występowała w czeskiej ekstralidze.[603] W kwietniu 2026 roku wygrała z Uniwersytetem Warszawskim drużynowe akademickie mistrzostwa Polski, rozegrane w Gdańsku.[604]"
       ]
     },
     {
@@ -242,6 +248,7 @@ window.MRKS = {
         "Sezon 2019/20 przerwała pandemia. PZTS ułożył końcową tabelę według stosunku punktów do rozegranych meczów i MRKS zajął w grupie północnej I ligi kobiet drugie miejsce.[146] Klubowe sprawozdanie podaje trzecie.[230] Rok później tę grupę wygrał. Wiktoria Wróbel zwyciężyła w 34 z 36 pojedynków.[147,155] Klub zrezygnował jednak z baraży o ekstraklasę. W sprawozdaniu wyjaśnił, że Wróbel planowała występy w innej drużynie w najwyższej klasie rozgrywkowej.[40]",
         "Przez dwa następne sezony gdańszczanki zajmowały czwarte miejsce, a w sezonie 2023/24 trzecie.[148,149,150] Rok później były piąte. Klubowe sprawozdanie podaje za ten sezon trzecie miejsce, ale przyjęliśmy końcową tabelę PZTS.[151,234] W sezonie 2025/26 wróciły na trzecią pozycję. Z osiemnastu meczów wygrały dwanaście, zremisowały dwa, a cztery przegrały. Agnieszka Kaczmarek grała w pierwszej drużynie w każdym z trzynastu sezonów od 2013/14 do 2025/26. W ekstraklasie i I lidze wygrała w tym czasie 242 z 377 pojedynków. Jej wyniki z każdego sezonu są na stronie „Kto grał w lidze”.[141,41]",
         "Mężczyźni grali w tych latach w II lidze. W sezonie 2019/20, zakończonym z powodu pandemii po pierwszej rundzie, byli ósmi wśród czternastu drużyn. W sezonach 2021/22 i 2022/23 zajęli piąte miejsce, a w następnym czwarte. W sezonie 2024/25 spadli do III ligi.[230,231,232,233,234] Rok później zajęli w niej czwarte miejsce.[375]",
+        "Krystian Kreft z trzecioligowej drużyny MRKS zdobył w styczniu 2026 roku srebro mistrzostw świata w ping-pongu, czyli w grze rakietkami bez profesjonalnych okładzin. W Brazylii przegrał finał jednej z konkurencji 1:2 z Francuzem Xavierem Raynalem. Paweł Lemański, który trenował wtedy w MRKS, był trzeci wśród zawodników po czterdziestce.[593,594] W 2019 roku w Budapeszcie obaj wywalczyli drużynowy brąz mistrzostw Europy.[592]",
         "19 września 2026 roku przy dwóch stołach stanęły naprzeciwko siebie pierwsza i druga drużyna kobiet MRKS. W pierwszej kolejce I ligi Julia Czaja z drugiej drużyny pokonała Agnieszkę Kaczmarek 3:1. Drugi punkt dla rezerw zdobyła Karolina Białk, wygrywając z Sylwią Rajkowską piątego seta 13:11. Pierwszy zespół wygrał cały mecz 8:2.[42]",
         "Druga drużyna awansowała do I ligi w poprzednim sezonie. Kapitanką została Julia Witkowska, a do składu dołączyła na stałe Martyna Stosio z GKTS Gdańsk. Dzień po derbach pierwszy zespół wygrał w Olsztynie z rezerwami AZS UWM 7:3. Drugi przegrał z AZS-AWFiS Gdańsk 2:8.[80,83] Jesienią Wiktoria Wróbel i Rafał Formela doszli do ćwierćfinałów turniejów Grand Prix Polski.[497]"
       ]
@@ -250,7 +257,7 @@ window.MRKS = {
       "date": "Ludzie sekcji",
       "title": "Od zawodnika do trenera",
       "body": [
-        "Ryszard Weisbrodt wspominał, że na początku pracy w pomorskim związku wspólnie z Aleksandrem Mielewczykiem chciał przyciągnąć do stołów młodszych graczy. Jednym ze sposobów było organizowanie turniejów dla różnych grup wiekowych. Sam łączył wtedy grę z pracą organizatora.[43] W 1998 roku „Dziennik Bałtycki” przedstawił go jako wieloletniego prezesa okręgowego związku. Od 1985 roku kierował też Radą Okręgowych Związków Sportowych w Gdańsku.[394] We wrześniu 2016 roku wybrano go na kolejną kadencję prezesa. W sierpniu 2020 roku PZTS przyznał mu tytuł członka honorowego. W listopadzie 2026 roku Weisbrodt i Karol Skolimowski odebrali medale z okazji 95-lecia związku.[496,495,497]",
+        "Ryszard Weisbrodt wspominał, że na początku pracy w pomorskim związku wspólnie z Aleksandrem Mielewczykiem chciał przyciągnąć do stołów młodszych graczy. Jednym ze sposobów było organizowanie turniejów dla różnych grup wiekowych. Sam łączył wtedy grę z pracą organizatora.[43] W 1998 roku „Dziennik Bałtycki” przedstawił go jako wieloletniego prezesa okręgowego związku. Od 1985 roku kierował też Radą Okręgowych Związków Sportowych w Gdańsku.[394] Na początku stycznia 2011 roku, po rezygnacji Andrzeja Kawy, objął obowiązki prezesa PZTS.[605] We wrześniu 2016 roku wybrano go na kolejną kadencję prezesa. W sierpniu 2020 roku PZTS przyznał mu tytuł członka honorowego. W listopadzie 2026 roku Weisbrodt i Karol Skolimowski odebrali medale z okazji 95-lecia związku.[496,495,497]",
         "Sprawozdanie MRKS za sezon 2022/23 wymienia Weisbrodta jako koordynatora sekcji. Treningi prowadzili też Karol Skolimowski, Krystian Kreft, Bronisław Zygmanowski i Agnieszka Kaczmarek. Sprawozdanie za sezon 2019/20 wymienia również Martę Krajewską, która pracowała z grupą w programie „Sportowe Marzenia”.[33,36]",
         "W czerwcu 2023 roku na liście wyróżnionych podczas Gdańskiej Gali Sportu Młodzieżowego znaleźli się Rafał Formela, Adrianna Licbarska i Wiktoria Wróbel. Był na niej także trener Karol Skolimowski.[44]",
         "W sobotę 21 listopada 2026 roku w turnieju OMIDA OPEN na Zaspie zagrały 53 osoby. Wygrał Grzegorz Krzewski, a w kategorii powyżej 60 lat Bogdan Kwidziński. Od poniedziałku do piątku na treningi przy Meissnera 1 można przyprowadzić dzieci w wieku od sześciu do dwunastu lat.[14,45,46]"
@@ -2979,6 +2986,98 @@ window.MRKS = {
     [
       "ETTU, European Teams Shine Amid Fierce Competition at ITTF World Youth Championships 2024, 2024.",
       "https://www.ettu.org/european-teams-shine-amid-fierce-competition-at-ittf-world-youth-championships-2024"
+    ],
+    [
+      "Time-out.pl, Zbigniew Stefański, „Gdański kompleks”, felieton o szkoleniu w Gdańsku.",
+      "http://time-out.pl/gdanski-kompleks-z-cyklu-z-archiwum/"
+    ],
+    [
+      "PZTS, rozmowa z Dariuszem Kichem, 24 III 2020.",
+      "https://www.pzts.pl/aktualnosci/medalista-me-kadetow-dariusz-kich-bardzo-trudna-sytuacja-w-hiszpanii/"
+    ],
+    [
+      "PZTS, medaliści mistrzostw Polski seniorów, 1990–1999.",
+      "https://archiwum.pzts.pl/archiwum-wynikow/indywidualne-mistrzostwa-polski/seniorzy/1990-1999"
+    ],
+    [
+      "PZTS, medaliści mistrzostw Polski seniorów, 2000–2009.",
+      "https://web.archive.org/web/20190104222848/http://www.pzts.pl/archiwum-wynikow/indywidualne-mistrzostwa-polski/seniorzy/2000-2009"
+    ],
+    [
+      "PZTS, medaliści mistrzostw Polski seniorów, 2010–2018.",
+      "https://web.archive.org/web/20181201101210/http://www.pzts.pl/archiwum-wynikow/indywidualne-mistrzostwa-polski/seniorzy/2010-2019"
+    ],
+    [
+      "Pingpong.com.pl, Puchar Europy, AZS Częstochowa – STK Prijedor 3:0.",
+      "https://pingpong.com.pl/turnieje-za-granica/pe-ajd-print-cycero-rolnik-azs-czestochowa-8211-stk-prijedor-3-0/"
+    ],
+    [
+      "Pingpong.com.pl, rozmowa z Filipem Szymańskim, 27 IV 2008.",
+      "https://pingpong.com.pl/artykuly/filip-szymanski-nie-testowalem-jeszcze-okladzin-do-gry-bez-kleju/"
+    ],
+    [
+      "PZTS, brąz Filipa Szymańskiego w mistrzostwach świata w ping-pongu, 8 I 2024.",
+      "https://www.pzts.pl/aktualnosci/ms-w-ping-pongu-filip-szymanski-z-brazem-w-choice/"
+    ],
+    [
+      "WP SportoweFakty, Polacy na podium Pucharu Świata w Da Nang, 29 XII 2026.",
+      "https://sportowefakty.wp.pl/tenis-stolowy/1291404/polacy-na-podium-pucharu-swiata"
+    ],
+    [
+      "PZTS, Lemański i Kreft z brązem mistrzostw Europy w ping-pongu, 3 XII 2019.",
+      "https://www.pzts.pl/aktualnosci/lemanski-i-kreft-brazowymi-medalistami-mistrzostw-europy/"
+    ],
+    [
+      "WP SportoweFakty, medale Krefta i Lemańskiego w mistrzostwach świata w ping-pongu, 28 I 2026.",
+      "https://sportowefakty.wp.pl/tenis-stolowy/1231614/polacy-z-medalami-mistrzostw-swiata"
+    ],
+    [
+      "WP SportoweFakty, Polacy przed mistrzostwami świata w ping-pongu, 9 I 2026.",
+      "https://sportowefakty.wp.pl/tenis-stolowy/1228664/polish-fighters-zagraja-w-ms"
+    ],
+    [
+      "Pogoń Lębork, złote medale mistrzostw Polski weteranów, 19 VI 2013.",
+      "http://www.pogonlebork-ts.pl/?p=3303"
+    ],
+    [
+      "Gmina Nowa Wieś Lęborska, mistrzostwa Polski weteranów w Gliwicach, 2021.",
+      "https://www.nwl.pl/sport-i-turystyka/aktualnosci-sport/tenisista-stolowy-z-nwl-najlepszy-w-polsce/"
+    ],
+    [
+      "PZTS, medaliści mistrzostw Polski weteranów, 19 VI 2023.",
+      "https://www.pzts.pl/aktualnosci/imp-weteranow-kijok-tebecio-paluch-pinski-wsrod-zlotych-medalistow/"
+    ],
+    [
+      "PZTS, mistrzostwa Polski masters w Ostródzie, 25 V 2026.",
+      "https://www.pzts.pl/aktualnosci/indywidualne-mistrzostwa-polski-masters-krzysztof-placek-i-emilia-kijok-z-trzema-zlotymi-medalami/"
+    ],
+    [
+      "PZTS, medale drużynowych mistrzostw Europy kadetek i juniorek, 16 VII 2024.",
+      "https://www.pzts.pl/aktualnosci/polki-wicemistrzyniami-europy-kadetek/"
+    ],
+    [
+      "Radio Olsztyn, Piotr Kołaciński odchodzi z Dekorglassu Działdowo, 3 VII 2018.",
+      "https://radioolsztyn.pl/dekorglass-dzialdowo-nie-przedluzyl-kontraktu-z-piotrem-kolacinskim-czas-ktory-spedzilem-w-klubie-oceniam-bardzo-pozytywnie/01402065"
+    ],
+    [
+      "PZTS, nowy zarząd pomorskiego związku, 8 X 2025.",
+      "https://www.pzts.pl/aktualnosci/mariusz-schaefer-prezesem-pwzts/"
+    ],
+    [
+      "Pomorski WZTS, medale Mai Miklaszewskiej w młodzieżowych mistrzostwach Polski, 31 V 2021.",
+      "https://www.pwzts.pl/2021/05/31/dwa-medale-mai-miklaszewskiej-ktsk-gosrit-luzino-na-mlodziezowych-mistrzostwach-polski-w-gliwicach/"
+    ],
+    [
+      "PZTS, rozmowa z Mają Miklaszewską, 29 XII 2021.",
+      "https://www.pzts.pl/aktualnosci/maja-miklaszewska-ciesze-sie-kazdym-zwyciestwem-w-czechach/"
+    ],
+    [
+      "AZS, akademickie mistrzostwa Polski w Gdańsku, wyniki finału, 26–28 IV 2026.",
+      "https://www.azs.pl/Uploads/Dokumenty/amp/2526/wyniki/2526_tenis_stolowy_final_wyniki.pdf"
+    ],
+    [
+      "Pingpong.com.pl, Ryszard Weisbrodt pełniącym obowiązki prezesa PZTS, 6 I 2011.",
+      "https://pingpong.com.pl/inne-wiadomosci/ryszard-weisbrodt-p-o-prezesa-pzts/"
     ]
   ],
   "extra39": [
@@ -4682,7 +4781,7 @@ window.MRKS = {
     ],
     [
       "2005",
-      "Ogólnopolska Olimpiada Młodzieży, Tomaszów Lubelski",
+      "Ogólnopolska Olimpiada Młodzieży",
       "j",
       "singiel",
       2,
@@ -4694,7 +4793,7 @@ window.MRKS = {
     ],
     [
       "2005",
-      "Ogólnopolska Olimpiada Młodzieży, Tomaszów Lubelski",
+      "Ogólnopolska Olimpiada Młodzieży",
       "j",
       "debel",
       3,
@@ -6815,6 +6914,11 @@ window.MRKS = {
       "kronika/13"
     ],
     [
+      "I 2026",
+      "Krystian Kreft z MRKS zdobywa w Brazylii srebro mistrzostw świata w ping-pongu.[593]",
+      "kronika/14"
+    ],
+    [
       "III 2026",
       "Rafał Formela i Natalia Bogdanowicz zdobywają w Szczecinie srebro mistrzostw Polski seniorów w mikście.[78,79]",
       "kronika/13"
@@ -7019,6 +7123,7 @@ window.MRKS = {
       "Formela Rafał",
       [
         "kronika/13",
+        "kronika/14",
         "kronika/15"
       ]
     ],
@@ -7165,6 +7270,7 @@ window.MRKS = {
     [
       "Kreft Krystian",
       [
+        "kronika/14",
         "kronika/15"
       ]
     ],
@@ -7271,6 +7377,7 @@ window.MRKS = {
         "kronika/5",
         "kronika/6",
         "kronika/7",
+        "kronika/8",
         "kronika/15",
         "ludzie/6"
       ]
@@ -7628,7 +7735,8 @@ window.MRKS = {
       "Lemański Paweł",
       [
         "kronika/6",
-        "kronika/8"
+        "kronika/8",
+        "kronika/14"
       ]
     ],
     [
@@ -7982,6 +8090,7 @@ window.MRKS = {
     [
       "Makowski Andrzej",
       [
+        "kronika/8",
         "kronika/13"
       ]
     ],
@@ -8042,7 +8151,8 @@ window.MRKS = {
     [
       "Pawelczuk Aleksandra",
       [
-        "kronika/6"
+        "kronika/6",
+        "kronika/8"
       ]
     ],
     [
@@ -8176,7 +8286,8 @@ window.MRKS = {
     [
       "Krawczyk Renata",
       [
-        "kronika/6"
+        "kronika/6",
+        "kronika/9"
       ]
     ],
     [
@@ -8490,7 +8601,7 @@ window.MRKS = {
       "page": "https://www.mrks.pl/2026/09/24/inauguracja-sezonu-ligowego-historyczny-start-naszych-dwoch-druzyn-i-ligowych/",
       "at": [
         14,
-        5
+        6
       ],
       "edit": ""
     }
@@ -9127,6 +9238,12 @@ window.MRKS = {
     ]
   ],
   "news": [
+    [
+      "1 I 2027",
+      "Co robili po odejściu z MRKS",
+      "Dariusz Kich grał w finale Pucharu Europy, Piotr Kołaciński poprowadził do pucharu drużynę z Działdowa, a Krzysztof Piński do dziś wygrywa wśród weteranów. Kronika podaje też późniejsze medale Anny Smykowskiej, Filipa Szymańskiego i Mai Miklaszewskiej. Krystian Kreft, który gra w MRKS, został w 2026 roku wicemistrzem świata w ping-pongu.[584,593,598,600]",
+      "kronika/8"
+    ],
     [
       "1 I 2027",
       "Trzydzieści meczów ligowych z lat 1995–2005",
