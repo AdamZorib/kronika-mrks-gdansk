@@ -61,20 +61,24 @@ window.MRKS = {
         "Klimkowski po latach wspominał dwa starty w mistrzostwach Europy juniorów, w austriackim Mödling w 1976 roku i we francuskim Vichy rok później. Najtrudniej było mu wytrzymać napięcie w ćwierćfinałach, kiedy do medalu brakowało jednego zwycięstwa.[8] We wrześniu 1977 roku „Dziennik Bałtycki” napisał, że Klimkowski i Jacek Mielewczyk wzmocnili AZS WSWF Gdańsk, późniejszy AZS AWF. Obaj należeli do kadry narodowej juniorów.[528] W sezonie 1978/79 akademicy, których trenował Giersz, zostali drużynowymi mistrzami Polski.[339]",
         "W sezonie 1976/77 MRKS miał w II lidze dwóch rywali z Trójmiasta, Arkę Gdynia i Konradię Gdańsk. Jesienią przegrał w Szczecinie ze Stalą Stocznią 8:10. Mielewczyk i Klimkowski zdobyli po trzy punkty, a Weisbrodt jeden.[507] Gdańszczanie przegrali też z Elektrykiem Toruń. Na ostatni mecz pierwszej rundy Odra Wrocław przyjechała do Gdańska, ale się na nim nie stawiła.[289] W styczniu 1977 roku MRKS pokonał Burzę Wrocław i Olimpię Grudziądz, oba razy 15:3, oraz Ślęzę Wrocław 11:7. Po pierwszej rundzie był czwarty wśród dziesięciu drużyn.[288,289]",
         "Drugą rundę MRKS zaczął 6 lutego 1977 roku od wygranej z Konradią 13:5.[508] W tym samym miesiącu zakończył serię pięciu zwycięstw Arki, wygrywając z nią 12:6. Ryszard Weisbrodt i Jacek Mielewczyk zdobyli po cztery punkty. Gdynian prowadził Bogdan Niedziałkowski, kilka lat wcześniej zawodnik MRKS.[290] Na początku marca MRKS uległ liderowi, Stali Stoczni Szczecin, 7:11.[327] W kwietniu, po wygranej z Burzą 11:7, gdańszczanie zajmowali trzecie miejsce.[291] Na dwa mecze przed końcem byli czwarci, za Stalą Stocznią, Elektrykiem Toruń i Ślęzą Wrocław. Końcowej tabeli nie znaleźliśmy.[509]",
-        "Kobiety grały wtedy po raz pierwszy w osobnych ligach. We wrześniu 1976 roku na turniej eliminacyjny do Gdańska przyjechało 70 drużyn. Dziesięć weszło do I ligi, a trzydzieści do trzech grup II ligi. „Życie Radomskie” wymieniło pierwszoligowców i MRKS wśród nich nie ma. Czy klub wystawił drużynę, nie wiemy.[501]",
+        "Kobiety grały wtedy po raz pierwszy w osobnych ligach. We wrześniu 1976 roku na turniej eliminacyjny do Gdańska przyjechało 70 drużyn. Dziesięć weszło do I ligi, a trzydzieści do trzech grup II ligi. „Życie Radomskie” wymieniło pierwszoligowców i MRKS wśród nich nie ma.[501] Według „Dziennika Bałtyckiego” z Gdańska i okolic wystartowała tylko drużyna SZS-AZS, więc tenisistki MRKS nie próbowały wejść do żadnej z tych lig.[618]",
         "W styczniu 1977 roku Mielewczyk i Klimkowski byli też najlepsi w wojewódzkim turnieju klasyfikacyjnym. Wśród seniorek druga była Magdalena Kucharska, wtedy zawodniczka AZS Gdańsk.[288]",
         "W lutym w Oliwie rozegrano mistrzostwa Wybrzeża seniorów. Klimkowski zajął w mikście drugie miejsce z Hanną Piotrowską z Kociewia Starogard, a w deblu z Mielewczykiem trzecie. Trzecie w deblu były też siostry Małgorzata i Marlena Kolbusz. Małgorzata doszła do półfinału singla.[529]",
         "W 1977 roku juniorzy MRKS znów zagrali o mistrzostwo Polski. W Nysie dotarli do finału turnieju drużynowego i przegrali z AZS WSWF. Gazeta nie podała składu ani wyniku.[525]",
+        "W lipcu 1977 roku na V Ogólnopolskiej Spartakiadzie Młodzieży w Łodzi Tadeusz Klimkowski i Andrzej Jakubowicz zajęli trzecie miejsce w deblu juniorów.[619] O dwóch następnych sezonach wiemy bardzo mało. We wrześniu 1978 roku na Wybrzeże przyjechał Trud Krasnodar z ZSRR. Jego mecz z MRKS zapowiedziano na 19 września w sali gdyńskiego Startu. Wyniku nie znaleźliśmy.[620]",
         "W sezonie 1976/77 Teresa Zamiela i Grażyna Mioduszewska grały już w Zagłębiu Lubin. We wrześniu 1976 roku „Konkrety” podały, że razem z Przygodą wywalczyły dla tego klubu awans do I ligi kobiet. W lutym 1977 roku obie zdobywały punkty w meczach z Odrą Wrocław.[442,452,453]",
         "Wiosną 1979 roku w Starogardzie Gdańskim Małgorzata Kolbusz i Marlena Kolbusz zajęły drugie i trzecie miejsce w singlu seniorek w mistrzostwach okręgu. Razem zdobyły srebro w deblu. W maju ze Strzelina nadeszła wiadomość o tytule mistrzyń Polski juniorek młodszych dla MRKS. Wywalczyły go Marlena Kolbusz i Małgorzata Kattan.[9,10] W mistrzostwach województwa juniorów ta sama para wygrała debla. Małgorzata Kolbusz zwyciężyła w singlu i razem z Jackiem Maksoniem w mikście.[527] Aleksander Mielewczyk kierował tej wiosny polską ekipą na mistrzostwach świata w Phenianie.[531]",
+        "W lipcu 1979 roku Marlena Kolbusz wygrała w Toruniu singla juniorek młodszych na VI Ogólnopolskiej Spartakiadzie Młodzieży. Był to jedyny medal województwa gdańskiego w tenisie stołowym. Małgorzata Kolbusz zajęła ósme miejsce w singlu juniorek, a w deblu z Jolantą Sołodkowicz czwarte.[621] W klasyfikacji klubów pingpongiści MRKS byli na tej spartakiadzie szóści w kraju.[622]",
         "W lutym 1980 roku odbyły się w Gdańsku mistrzostwa Wybrzeża juniorów młodszych. Tomasz Gajewski z MRKS był drugi, a jego klubowy kolega Sylwin Paszyński trzeci. Gazeta zapisała jego imię jako Sylwiusz. Wśród dziewcząt całe podium zajęły zawodniczki AZS WSWF. Wygrała Małgorzata Kucharska przed Ewą Góralską i Karoliną Kubiak.[266]",
         "W sezonie 1979/80 tenisistki MRKS debiutowały w II lidze i zajęły piąte miejsce. Mężczyźni zaczęli te rozgrywki w całkiem nowym składzie, a skończyli na siódmym miejscu. W maju 1980 roku „Wieczór Wybrzeża” pisał też, że Marlena Kolbusz zdobyła w rozgrywkach juniorów tytuł mistrzyni Polski, a jej drużyna wygrała drużynowe mistrzostwa Polski. Nie podał daty zawodów.[310]",
         "W tym samym miesiącu MRKS wygrał trzy z czterech kategorii drużynowych mistrzostw juniorów i juniorów młodszych. Wśród juniorek zajął dwa pierwsze miejsca, a druga drużyna wyprzedziła pierwszą. Grano w sali Zasadniczej Szkoły Budowy Okrętów. Bez porażki skończyli turniej Małgorzata i Marlena Kolbusz, Jacek Maksoń, Zbigniew Matuszak i Tomasz Gajewski.[318]",
         "W czerwcu 1980 roku juniorki MRKS zajęły we Wrocławiu trzecie miejsce w drużynowych mistrzostwach Polski. Wyprzedziły je Budowlani Poznań i Wanda Kraków. Żaden inny zespół z Wybrzeża nie zdobył tam medalu.[526]",
-        "Sezon 1980/81 mężczyźni spędzili w II lidze, w grupie dziesięciu zespołów. Na początku listopada zremisowali w Jeleniej Górze z Karkonoszami 9:9, a następnego dnia przegrali 6:12.[606] Po pierwszej rundzie grali w sześciozespołowej grupie o utrzymanie, między innymi ze Stalą Stocznią Szczecin i Elektrykiem Toruń.[607] Na koniec rozgrywek dwa razy pokonali u siebie Karkonosze, 12:6 i 11:7. Końcowej tabeli nie znaleźliśmy.[608]",
+        "W sierpniu 1980 roku „Dziennik Bałtycki” obejrzał cały MRKS. Klub miał około 500 zawodniczek i zawodników w pięciu sekcjach. Żeby odwiedzić wszystkie jego obiekty, trzeba było pokonać 54 kilometry. Obie drużyny tenisa stołowego grały w II lidze, kobiety na wyższym miejscu. Trenowały w sali ZSBO we Wrzeszczu, która robiła się już za ciasna. Aleksander Mielewczyk był wiceprezesem urzędującym klubu. Piłkarzy prowadził Bronisław Zygmanowski, zapewne ten sam, który później trenował tenisistów stołowych.[623]",
+        "Sezon 1980/81 mężczyźni spędzili w II lidze, w grupie dziesięciu zespołów. Na początku listopada zremisowali w Jeleniej Górze z Karkonoszami 9:9, a następnego dnia przegrali 6:12.[606] Po pierwszej rundzie grali w sześciozespołowej grupie o utrzymanie, między innymi ze Stalą Stocznią Szczecin i Elektrykiem Toruń.[607] Na koniec rozgrywek dwa razy pokonali u siebie Karkonosze, 12:6 i 11:7. Końcowej tabeli nie znaleźliśmy.[608] W sierpniu 1981 roku drużyna była już w lidze międzywojewódzkiej.[624]",
         "W styczniu 1981 roku w mistrzostwach województwa w Starogardzie Gdańskim Jacek Maksoń i Sławomir Borkowski wygrali debla. W singlu Borkowski był drugi, a Maksoń trzeci. Wśród kobiet Marlena Kolbusz zajęła drugie miejsce, za Urszulą Bober z AZS.[254] Trzecie miejsca w deblach zajęły inne pary MRKS: Matuszak z Kucharskim oraz Kattan z Kobylarz. „Dziennik Bałtycki” podał, że partnerką Kattan była Kolbusz. W mikście Marlena Kolbusz i Maksoń byli drudzy, a Małgorzata Kolbusz i Borkowski trzeci.[254,329] „Wieczór Wybrzeża” wymienił wśród medalistek z AZS Teresę Zamielę. Na tych samych miejscach „Dziennik Bałtycki” ma Teresę Skibę. Prawdopodobnie to jedna osoba.[254,329]",
         "Wiosną 1981 roku Marlena Kolbusz została mistrzynią województwa juniorek, a Maksoń wygrał wśród juniorów. W deblach najlepsze były pary MRKS, Marlena Kolbusz z Kattan i Maksoń z Paszyńskim. Kolbusz i Maksoń zwyciężyli też w mikście.[530] W młodszej grupie drugie miejsce zajęła Karolina Kubiak, już jako zawodniczka MRKS. Wyprzedziła ją Małgorzata Kucharska z AZS WSWF Gdańsk.[255,256] Dziewczęta MRKS wygrały też w Gdyni turniej drużynowy juniorek młodszych.[319]",
-        "W maju 1981 roku na Politechnice Gdańskiej spotkało się 110 delegatów z klubów Polski północnej. Przez dwa dni słuchali referatów i oglądali filmy szkoleniowe. Ryszard Weisbrodt mówił o planowaniu treningu, a Aleksander Mielewczyk o topspinie.[320] W sierpniu Weisbrodt wszedł do komisji rewizyjnej nowej Rady Porozumiewawczej Okręgowych Związków Sportowych.[532]"
+        "W maju 1981 roku na Politechnice Gdańskiej spotkało się 110 delegatów z klubów Polski północnej. Przez dwa dni słuchali referatów i oglądali filmy szkoleniowe. Ryszard Weisbrodt mówił o planowaniu treningu, a Aleksander Mielewczyk o topspinie.[320] W sierpniu Weisbrodt wszedł do komisji rewizyjnej nowej Rady Porozumiewawczej Okręgowych Związków Sportowych.[532]",
+        "Pod koniec sierpnia 1981 roku „Dziennik Bałtycki” pisał o kłopotach MRKS. Skończyły się pieniądze ze związków zawodowych, klub miał 600 tysięcy złotych długu, zwolnił kilku szkoleniowców i zlikwidował siatkówkę kobiet. Sekcję tenisa stołowego utrzymywała dotacja władz wojewódzkich. Mielewczyk chciał postawić na stadionie przy Załogowej „pawilonik do tenisa stołowego” i wynajmować go na turnieje.[624]"
       ]
     },
     {
@@ -3133,6 +3137,34 @@ window.MRKS = {
     [
       "J. Strawiński, Analiza efektywności funkcjonowania PWZTS, AWFiS 2025, s. 66, archiwum związku.",
       "https://awf.gdansk.sisco.info/uploaded_files/serwis_files/attachments/bip/435/c5514c4f72480a51.pdf#page=66"
+    ],
+    [
+      "„Dziennik Bałtycki”, 8 IX 1976, nr 204, s. 2, Gdański maraton o wejście do I ligi tenisa stołowego kobiet.",
+      "https://bibliotekacyfrowa.eu/Content/42307/outimg-0001.pdf#page=2"
+    ],
+    [
+      "„Dziennik Bałtycki”, 20 VII 1977, nr 163, s. 2, 3 x »złoto« Andrzeja Grubby.",
+      "https://bibliotekacyfrowa.eu/Content/42117/outimg-0001.pdf#page=2"
+    ],
+    [
+      "„Dziennik Bałtycki”, 15 IX 1978, nr 210, s. 2, Arka – Trud w tenisie stołowym.",
+      "https://bibliotekacyfrowa.eu/Content/41595/outimg-0001.pdf#page=2"
+    ],
+    [
+      "„Dziennik Bałtycki”, 11 VII 1979, nr 154, s. 2, VI OSM. Tylko jeden medal w tenisie stołowym.",
+      "https://bibliotekacyfrowa.eu/Content/42818/outimg-0001.pdf#page=2"
+    ],
+    [
+      "„Dziennik Bałtycki”, 6 VIII 1979, nr 174, s. 6, Awans Gdańska w sporcie młodzieżowym.",
+      "https://bibliotekacyfrowa.eu/Content/44329/39886.pdf#page=6"
+    ],
+    [
+      "„Dziennik Bałtycki”, 25 VIII 1980, nr 183, s. 6, Wędrówki po klubach. Na przestrzeni 54 kilometrów.",
+      "https://bibliotekacyfrowa.eu/Content/46285/40621.pdf#page=6"
+    ],
+    [
+      "„Dziennik Bałtycki”, 31 VIII 1981, nr 171, s. 6, Wędrówki po klubach. MRKS Gdańsk na poziomie TKKF.",
+      "https://bibliotekacyfrowa.eu/Content/44648/outimg-0001.pdf#page=6"
     ]
   ],
   "extra39": [
@@ -4296,6 +4328,18 @@ window.MRKS = {
       ],
       "",
       "10"
+    ],
+    [
+      "1979",
+      "VI Ogólnopolska Spartakiada Młodzieży, Toruń",
+      "j",
+      "singiel",
+      1,
+      [
+        "Marlena Kolbusz"
+      ],
+      "w reprezentacji województwa gdańskiego",
+      "621"
     ],
     [
       "1980",
@@ -7268,6 +7312,7 @@ window.MRKS = {
     [
       "Jakubowicz Andrzej",
       [
+        "kronika/4",
         "ludzie/1"
       ]
     ],
@@ -7730,6 +7775,7 @@ window.MRKS = {
     [
       "Zygmanowski Bronisław",
       [
+        "kronika/4",
         "kronika/6",
         "kronika/7",
         "kronika/8",
@@ -9308,13 +9354,13 @@ window.MRKS = {
     [
       "1980–1983",
       "Szkoła przy Karola Marksa we Wrzeszczu",
-      "W lutym 1981 roku „Wieczór Wybrzeża” zapraszał na turniej klasyfikacyjny juniorów „w sali sportowej MRKS, przy ul. K. Marksa we Wrzeszczu (ZSBO)”.[305] Skrót oznaczał Zespół Szkół Budownictwa Okrętowego Stoczni Gdańskiej. Szkoła miała adres Karola Marksa 16/18.[304] Dziś to aleja Hallera.[309]\nW listopadzie 1982 roku zapowiedziano tu mecze I ligi kobiet między MRKS i AZS Gliwice. W tej samej sali rozgrywano mistrzostwa okręgu i turnieje klasyfikacyjne. Najwcześniejszy znany nam turniej, klasyfikacyjny dla juniorów, zapowiedziano na 13 i 14 kwietnia 1980 roku.[328] W maju w sali Zasadniczej Szkoły Budowy Okrętów odbyły się drużynowe mistrzostwa juniorów. Prawdopodobnie chodziło o tę samą szkołę. Ostatni znany nam turniej zapowiedziano na marzec 1983 roku.[318,311,301,302,303]\nTę salę zapamiętał dziennikarz Radia Gdańsk. Chodził tu na mecze Jacka Mielewczyka.[13]",
+      "W lutym 1981 roku „Wieczór Wybrzeża” zapraszał na turniej klasyfikacyjny juniorów „w sali sportowej MRKS, przy ul. K. Marksa we Wrzeszczu (ZSBO)”.[305] Skrót oznaczał Zespół Szkół Budownictwa Okrętowego Stoczni Gdańskiej. Szkoła miała adres Karola Marksa 16/18.[304] Dziś to aleja Hallera.[309]\nW listopadzie 1982 roku zapowiedziano tu mecze I ligi kobiet między MRKS i AZS Gliwice. W tej samej sali rozgrywano mistrzostwa okręgu i turnieje klasyfikacyjne. Najwcześniejszy znany nam turniej, klasyfikacyjny dla juniorów, zapowiedziano na 13 i 14 kwietnia 1980 roku.[328] W maju w sali Zasadniczej Szkoły Budowy Okrętów odbyły się drużynowe mistrzostwa juniorów. Prawdopodobnie chodziło o tę samą szkołę. Ostatni znany nam turniej zapowiedziano na marzec 1983 roku.[318,311,301,302,303]\nW sierpniu 1980 roku „Dziennik Bałtycki” napisał, że z sali ZSBO korzystają tenisiści stołowi MRKS i że jest dla nich „trochę za ciasna”.[623] Tę salę zapamiętał dziennikarz Radia Gdańsk. Chodził tu na mecze Jacka Mielewczyka.[13]",
       0
     ],
     [
-      "1982",
+      "1981–1982",
       "Pawilon przy Załogowej",
-      "Klub chciał postawić na swoim terenie przy Załogowej mały pawilon tylko dla pingpongistów. Pisał o tym „Wieczór Wybrzeża” w maju 1982 roku.[11] Śladu budowy nie znaleźliśmy.",
+      "Klub chciał postawić na swoim terenie przy Załogowej mały pawilon tylko dla pingpongistów. W sierpniu 1981 roku mówił o tym Aleksander Mielewczyk, a w maju następnego roku pisał „Wieczór Wybrzeża”.[624,11] Śladu budowy nie znaleźliśmy.",
       0
     ],
     [
@@ -9325,6 +9371,12 @@ window.MRKS = {
     ]
   ],
   "news": [
+    [
+      "1 I 2027",
+      "MRKS między 1976 a 1981 rokiem",
+      "Dwa reportaże „Dziennika Bałtyckiego” pokazują klub z pięcioma sekcjami, a rok później z długiem i planem małego pawilonu do tenisa stołowego. Doszło też złoto Marleny Kolbusz ze spartakiady w 1979 roku i ligi z sezonów 1980/81 i 1981/82.[621,623,624]",
+      "kronika/4"
+    ],
     [
       "1 I 2027",
       "Wicemistrzostwo z 1975 roku: najpewniej Lubin",
@@ -10490,7 +10542,7 @@ window.MRKS = {
     ],
     [
       "1976/77",
-      "",
+      "|Bez drużyny w turnieju o wejście do I i II ligi.[618]",
       "II liga|4. miejsce na dwa mecze przed końcem. Wygrane derby z Arką Gdynia i Konradią.[509,290,508]",
       4
     ],
@@ -10502,14 +10554,14 @@ window.MRKS = {
     ],
     [
       "1980/81",
-      "",
+      "II liga|Latem 1980 i latem 1981 roku na tym szczeblu. Miejsca nie znamy.[623,624]",
       "II liga|Po pierwszej rundzie w grupie walczącej o utrzymanie. Z Karkonoszami Jelenia Góra 9:9, 6:12, 12:6 i 11:7.[606,607,608]",
       4
     ],
     [
       "1981/82",
       "II liga|1. miejsce w grupie północnej, awans po barażu.[11,239]",
-      "",
+      "liga międzywojewódzka|Według gazety z sierpnia 1981 roku.[624]",
       5
     ],
     [
@@ -11470,6 +11522,34 @@ window.MRKS = {
     "615": [
       "„Dziś i jutro w Lubinie”",
       "Sobotnia zapowiedź drużynowych mistrzostw Polski kobiet na 12 i 13 kwietnia 1975 roku. Redakcja wymieniła łódzkie drużyny: Włókniarza, AZS, ŁKS, Energetyka i LZS Załęcze. O MRKS nie pisała. Notatka powstała przed turniejem, więc miejsce nie pochodzi z depeszy o wynikach."
+    ],
+    "618": [
+      "Siedemdziesiąt drużyn we Wrzeszczu",
+      "Turniej o wejście do I i II ligi kobiet trwał trzy dni i zgromadził blisko 400 zawodniczek. Organizowały go PZTS i SZS-AZS Gdańsk. Z Gdańska i okolic zagrała tylko drużyna SZS-AZS, która weszła do II ligi."
+    ],
+    "619": [
+      "Klimkowski trzeci na spartakiadzie",
+      "Wyniki V Ogólnopolskiej Spartakiady Młodzieży w Łodzi. Andrzej Grubba zdobył trzy złote medale. Klimkowski i Andrzej Jakubowicz zajęli trzecie miejsce w deblu juniorów. Klubu Klimkowskiego gazeta nie podała."
+    ],
+    "620": [
+      "Goście z Krasnodaru",
+      "Na Wybrzeże przyjechała dwunastoosobowa ekipa radzieckiego Trudu. Mecz z MRKS zapowiedziano na wtorek 19 września w sali Startu w Gdyni. Wyniku w następnych numerach nie ma."
+    ],
+    "621": [
+      "Złoto Marleny Kolbusz w Toruniu",
+      "Marlena Kolbusz wygrała singla juniorek młodszych VI Ogólnopolskiej Spartakiady Młodzieży. Był to jedyny medal województwa gdańskiego w tej dyscyplinie. Małgorzata Kolbusz zajęła ósme miejsce w singlu juniorek i czwarte w deblu z Jolantą Sołodkowicz."
+    ],
+    "622": [
+      "MRKS szósty w kraju",
+      "Podsumowanie startu gdańskich klubów na spartakiadzie młodzieży. W krajowej klasyfikacji klubów tenisiści stołowi MRKS zajęli szóste miejsce."
+    ],
+    "623": [
+      "Klub rozrzucony na 54 kilometrach",
+      "Paweł Kowalski opisał pięć sekcji MRKS i ich obiekty. Obie drużyny tenisa stołowego grały w II lidze, a trenowały w sali ZSBO we Wrzeszczu. Trenerem pierwszej drużyny piłkarzy był Bronisław Zygmanowski."
+    ],
+    "624": [
+      "Rok później: długi i cztery sekcje",
+      "Ten sam autor wrócił do MRKS po roku. Zabrakło pieniędzy ze związków zawodowych, klub miał 600 tysięcy złotych długu i zlikwidował siatkówkę kobiet. Tenisistki stołowe były w II lidze, tenisiści w międzywojewódzkiej. Aleksander Mielewczyk planował przy Załogowej „pawilonik do tenisa stołowego”."
     ]
   },
   "matches": [
@@ -20764,7 +20844,7 @@ window.MRKS = {
     ],
     [
       4,
-      28,
+      29,
       "Nowy skład, 1979–1981"
     ],
     [
