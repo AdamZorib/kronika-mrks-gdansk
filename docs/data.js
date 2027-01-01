@@ -9242,57 +9242,86 @@ window.MRKS = {
     [
       "Kiedy powstała sekcja?",
       "Nie odnaleźliśmy uchwały o jej powołaniu ani wzmianki o pierwszym treningu. Najwcześniejszy ślad to wynik juniorów Motławy z sezonu 1965/66. Seniorów w tabeli ligi okręgowej z marca 1966 roku jeszcze nie ma.[3,265] W ponad sześciuset numerach „Dziennika Bałtyckiego” z lat 1957–1965 nie znaleźliśmy żadnej wzmianki o sekcji.",
-      "poczatki"
+      "poczatki",
+      "poczatek-sekcji",
+      "Szukamy uchwały o powołaniu sekcji, legitymacji zawodniczej albo zdjęcia z pierwszych lat."
     ],
     [
       "Kto grał dla Motławy w sezonie 1965/66?",
-      "Kronika Startu Elbląg podaje wynik meczu juniorów i nazwiska elblążan. Składu gdańszczan ani daty spotkania w niej nie ma.[3,445]",
-      "apel"
+      "Kronika Startu Elbląg podaje wynik meczu juniorów i nazwiska elblążan. Motława przegrała 1:5. Składu gdańszczan ani daty spotkania w niej nie ma.[3,445]",
+      "kronika/2",
+      "motlawa-1965",
+      "Szukamy nazwisk juniorów, którzy grali ze Startem Elbląg, i daty tego meczu. Mogły się zachować na podpisanym zdjęciu, w legitymacji, na dyplomie albo w protokole."
     ],
     [
       "Jak naprawdę nazywał się Wan-Te?",
       "Wietnamski inżynier na praktyce w Stoczni Gdańskiej zdobył w Koszalinie trzy punkty. Jego nazwisko znamy tylko z zapisu w gazecie.[4]",
-      "kronika/2"
+      "kronika/2",
+      "wan-te",
+      "Szukamy imienia i nazwiska praktykanta z Wietnamu, który w latach sześćdziesiątych grał w Motławie."
     ],
     [
       "Kim był Biuk?",
       "Tak „Głos Słupski” zapisał nazwisko zawodnika Motławy, który zdobył w Koszalinie jeden punkt. Prawdopodobnie chodziło o Janusza Bilika.[4,47]",
-      "kronika/2"
+      "kronika/2",
+      "biuk",
+      "Szukamy składu Motławy z meczu w Koszalinie albo kogoś, kto pamięta tego zawodnika."
     ],
     [
       "Kto zdobył wicemistrzostwo Polski w 1975 roku?",
-      "Trzy gazety z 14 kwietnia podały kolejność drużyn, ale bez nazwisk gdańszczanek. Turniej zapowiedziano na 12 i 13 kwietnia w Lubinie. Dwie z tych gazet napisały „w Lublinie”, zapewne przez pomyłkę.[382,454,458,615] Przy Siarce Tarnobrzeg i Zagłębiu Lubin źródła wymieniają po dwie zawodniczki, więc drużyna MRKS mogła być równie mała.[453,458] W tym samym roku dla MRKS grała Teresa Zamiela, ale jej udziału w tym turnieju nic nie potwierdza. Szukamy protokołu, programu z nazwiskami albo podpisanego zdjęcia.[435,437] Sam podpis „Lubin 1975” na zdjęciu nie wystarczy. W grudniu tego roku „Nowiny” pisały o innych zawodach w Lubinie, o Puchar Zagłębia Miedziowego.[457]",
-      "kronika/4"
+      "Trzy gazety z 14 kwietnia podały kolejność drużyn, ale bez nazwisk gdańszczanek. Turniej zapowiedziano na 12 i 13 kwietnia w Lubinie. Dwie z tych gazet napisały „w Lublinie”, zapewne przez pomyłkę.[382,454,458,615] Przy Siarce Tarnobrzeg i Zagłębiu Lubin źródła wymieniają po dwie zawodniczki, więc drużyna MRKS mogła być równie mała.[453,458] W tym samym roku dla MRKS grała Teresa Zamiela, ale jej udziału w tym turnieju nic nie potwierdza.[435,437] Sam podpis „Lubin 1975” na zdjęciu nie wystarczy. W grudniu tego roku „Nowiny” pisały o innych zawodach w Lubinie, o Puchar Zagłębia Miedziowego.[457]",
+      "kronika/4",
+      "srebro-1975",
+      "Szukamy nazwisk tenisistek MRKS. Pomoże protokół, program zawodów albo podpisane zdjęcie z kwietnia 1975 roku."
     ],
     [
-      "Kto grał w młodzieżowych drużynach z lat 1973–1980?",
-      "W czerwcu 1973 roku juniorki i juniorzy MRKS zdobyli w Lublinie drużynowe mistrzostwo Polski.[688] „Kurier Lubelski” napisał o rozpoczęciu turnieju, ale na stronach sportowych do 3 lipca nie podał wyników.[713] Relacja mogła trafić do kronik lubelskiego sportu Lucjana Piątka. Większość z nich jest dostępna w czytelni Instytutu Historii UMCS w Lublinie.[987] Nie czytaliśmy też „Głosu Wybrzeża” z przełomu czerwca i lipca 1973 roku, który biblioteka udostępnia tylko w sieci Uniwersytetu Gdańskiego. Rok później w Kielcach juniorki zajęły pierwsze lub drugie miejsce w drużynowych mistrzostwach Polski.[611,661] Wyniki mogło podać kieleckie „Słowo Ludu”. Juniorzy MRKS zdobyli drużynowe wicemistrzostwo Polski w Łomży w 1976 roku i w Nysie rok później. Juniorki były trzecie we Wrocławiu w 1980 roku. Gazety podały tylko kolejność drużyn. Szukamy nazwisk, dyplomów i zdjęć.[469,525,526]",
-      "kronika/4"
+      "Kto zdobył dla MRKS dwa złota w Lublinie w 1973 roku?",
+      "Pod koniec czerwca 1973 roku juniorki i juniorzy MRKS zdobyli w Lublinie drużynowe mistrzostwo Polski. Juniorki wygrały finał z Siarką Tarnobrzeg 3:1, a juniorzy z Karpatami Krosno 5:2. „Nowiny Rzeszowskie” podały nazwiska rywali, ale nie gdańszczan.[688] „Kurier Lubelski” napisał o rozpoczęciu turnieju, ale na stronach sportowych do 3 lipca nie podał wyników.[713] Relacja mogła trafić do kronik lubelskiego sportu Lucjana Piątka. Większość z nich jest dostępna w czytelni Instytutu Historii UMCS w Lublinie.[987] Nie czytaliśmy też „Głosu Wybrzeża” z przełomu czerwca i lipca 1973 roku, który biblioteka udostępnia tylko w sieci Uniwersytetu Gdańskiego.",
+      "kronika/4",
+      "zloto-lublin-1973",
+      "Szukamy nazwisk juniorek i juniorów, którzy grali w tych finałach. Pomoże dyplom, protokół albo podpisane zdjęcie."
+    ],
+    [
+      "Kto grał w młodzieżowych drużynach z lat 1974–1980?",
+      "W czerwcu 1974 roku w Kielcach juniorki zajęły pierwsze lub drugie miejsce w drużynowych mistrzostwach Polski.[611,661] Wyniki mogło podać kieleckie „Słowo Ludu”. Juniorzy MRKS zdobyli drużynowe wicemistrzostwo Polski w Łomży w 1976 roku i w Nysie rok później. Juniorki były trzecie we Wrocławiu w 1980 roku. Gazety podały tylko kolejność drużyn.[469,525,526]",
+      "kronika/4",
+      "mlodziez-1974-1980",
+      "Szukamy nazwisk, dyplomów i zdjęć z mistrzostw w Kielcach, Łomży, Nysie i we Wrocławiu."
     ],
     [
       "Jakie były końcowe wyniki w latach 1987–1993?",
-      "Mężczyźni skończyli sezon 1991/92 na trzecim, a 1992/93 na piątym miejscu w finałach II ligi.[708,710] Brakuje ich końcowych tabel z czterech wcześniejszych sezonów. Kobiety w sezonach 1990/91 i 1991/92 były po pierwszej rundzie trzecie. Końcowych tabel kobiet z tych lat też szukamy.[520,646,647]",
-      "sezony"
+      "Mężczyźni skończyli sezon 1991/92 na trzecim, a 1992/93 na piątym miejscu w finałach II ligi.[708,710] Brakuje ich końcowych tabel z czterech wcześniejszych sezonów. Kobiety w sezonach 1990/91 i 1991/92 były po pierwszej rundzie trzecie. Końcowych tabel kobiet z tych lat też nie mamy.[520,646,647]",
+      "sezony",
+      "tabele-1987-1993",
+      "Szukamy końcowych tabel lig, w których grały drużyny MRKS. Mogą być w komunikatach związku albo w klubowych notatkach."
     ],
     [
       "Jak wypadły tenisistki w barażach we Wrocławiu w 1998 roku?",
       "Jesienią MRKS I nadal grał w II lidze. Brakuje wyników majowego turnieju.[201,418]",
-      "kronika/6"
+      "kronika/6",
+      "baraze-1998",
+      "Szukamy wyników i składów z turnieju rozegranego w maju 1998 roku."
     ],
     [
       "Których medali młodzieżowych jeszcze brakuje?",
-      "Medale z lat 2000–2013 znamy głównie z relacji, które często wymieniają tylko finalistów. Szukamy pełnych komunikatów z zawodów, dyplomów i list wyników.[22,84]",
-      "medale"
+      "Medale z lat 2000–2013 znamy głównie z relacji, które często wymieniają tylko finalistów.[22,84]",
+      "medale",
+      "medale-mlodziezy",
+      "Szukamy pełnych komunikatów z zawodów, dyplomów i list wyników z lat 2000–2013."
     ],
     [
       "Dlaczego w 2016 roku kobiety nie wróciły do ekstraklasy?",
       "W sezonie 2015/16 wygrały grupę północną I ligi. W barażu o ekstraklasę grał jednak Chrobry Międzyzdroje, drugi w tabeli, i to on awansował. Dlaczego zastąpił MRKS, nie wiemy.[143,144,369]",
-      "kronika/10"
+      "kronika/10",
+      "baraz-2016",
+      "Szukamy kogoś, kto pamięta decyzję klubu lub związku z wiosny 2016 roku."
     ],
     [
       "Jak wyglądały treningi przed 1984 rokiem?",
       "Sekcja korzystała ze szkolnych sal, a w latach 1971–1973 grała mecze ligowe w sali Gdańskiej Stoczni Remontowej na Ostrowiu. Na początku lat osiemdziesiątych miała salę w szkole przy Karola Marksa we Wrzeszczu. Gdzie grała między 1974 a 1980 rokiem, nie wiemy. Nie mamy żadnego zdjęcia drużyny Motławy ani treningów MRKS z tamtych lat.[11,258,276,280,305]",
-      "sale"
+      "sale",
+      "treningi-przed-1984",
+      "Szukamy zdjęć i wspomnień z treningów. Chcemy też ustalić, gdzie sekcja grała w latach 1974–1980."
     ]
   ],
   "people": [
@@ -11967,11 +11996,6 @@ window.MRKS = {
     }
   ],
   "appeal": {
-    "title": "Kto grał dla Motławy przeciwko Startowi Elbląg?",
-    "body": [
-      "Znamy wynik meczu juniorów z sezonu 1965/66. Motława przegrała 1:5. Kronika elbląskiego klubu podaje nazwiska zawodników Startu, ale nie wymienia gdańszczan.[3]",
-      "Może w rodzinnym albumie jest zdjęcie drużyny z podpisami na odwrocie. Mogła też zachować się legitymacja zawodnicza, dyplom albo protokół."
-    ],
     "steps": [
       "Sfotografuj obie strony pamiątki. Telefon wystarczy.",
       "Napisz, skąd pochodzi i kogo rozpoznajesz. Zaznacz nazwiska, co do których masz wątpliwości.",
@@ -12015,7 +12039,7 @@ window.MRKS = {
       "1 I 2027",
       "Trzecie miejsce w II lidze 1973/74",
       "Znamy końcową tabelę i osiem nowych wyników. MRKS wygrał 18 z 28 spotkań i był trzeci, za Startem Włocławek i Ślęzą Wrocław. Brakuje jeszcze sześciu meczów z jesieni 1973 roku, z AZS Gdańsk, Polonią Chodzież i Wartą Gorzów.[992,991,989]",
-      "mecze"
+      "sezon/1973"
     ],
     [
       "1 I 2027",
@@ -12027,7 +12051,7 @@ window.MRKS = {
       "1 I 2027",
       "Komplet meczów z sezonu 1995/96",
       "Z porównania tabel w „Dzienniku Bałtyckim” wyszedł brakujący wynik tenisistek MRKS, 2:8 we Wrocławiu. Mamy już wszystkie szesnaście meczów z ostatniego sezonu przed spadkiem.[483,292]",
-      "mecze"
+      "sezon/1995"
     ],
     [
       "1 I 2027",
@@ -28920,6 +28944,7 @@ window.MRKS = {
     ]
   ],
   "lineupNote": "Składy zestawiliśmy z oficjalnych rankingów ligowych. Od sezonu 2013/14 PZTS publikuje je dla ekstraklasy i I ligi. Rankingi niższych lig, w których grali mężczyźni, prowadzi pomorski związek. Mamy też oba rankingi II ligi z sezonu 2008/09. Liczby oznaczają wygrane i przegrane pojedynki singlowe w sezonie zasadniczym, bez baraży i pucharów.",
+  "ask": "zloto-lublin-1973",
   "heads": [
     [
       4,

@@ -52,6 +52,9 @@ function home(){
  <nav class="timeline" aria-label="Oś czasu"><div class="wrap">
    ${eras.map(([y,t,i])=>`<a href="#kronika/${i}"><strong>${y}</strong><i></i><span>${t}</span></a>`).join('')}
  </div></nav>
+ <section class="wrap fresh"><div><div class="shelf"><h2>Co nowego</h2><a href="#nowosci">Wszystkie zmiany ${arrow}</a></div>
+ <ul>${D.news.slice(0,3).map(([when,title,,path])=>`<li><a href="#${path}"><span class="meta">${esc(when)}</span><b>${tidy(title)} ${arrow}</b></a></li>`).join('')}</ul></div>
+ ${asked(D.ask)?`<aside><span class="meta">Szukamy odpowiedzi</span><h2>${tidy(asked(D.ask)[0])}</h2>${para(asked(D.ask)[4])}<div class="cta"><a class="btn" href="#pytania/${D.ask}">Zobacz, co już wiemy ${arrow}</a><a class="dl" href="#pytania">Wszystkie pytania</a></div></aside>`:''}</section>
  <section class="wrap picks"><div class="shelf"><h2>Z archiwum</h2><a href="#archiwum">Archiwum prasy ${arrow}</a></div>
  <div class="cards">
   ${feature('poczatki','Początki sekcji','Co wiadomo o pierwszej drużynie Motławy?','1965/66','akwen.png','Wycinek z zapowiedzią walnego zebrania Victorii')}
@@ -68,6 +71,8 @@ function home(){
  <aside class="call"><div class="wrap"><div><div class="meta">Kwerenda prasowa &nbsp; / &nbsp; 1953–${lastScan}</div><h2>${checked.toLocaleString('pl-PL')} przejrzanych numerów gazet i biuletynów</h2></div><a class="btn" href="#roczniki">Zobacz wykaz numerów ${arrow}</a></div></aside>`;
 }
 const key=path=>path.split('/')[0];
+// Pytanie ma stały adres #pytania/skrót, więc można je komuś wysłać.
+const asked=s=>D.questions.find(q=>q[3]===s);
 // Wybór z lat 1953–1965 i roczniki przeszukane automatycznie.
 const checked=D.issues.length+D.scanned.reduce((s,[,years])=>s+years.reduce((a,r)=>a+r[1],0),0);
 const lastScan=Math.max(...D.scanned.flatMap(([,years])=>years.map(r=>+r[0])));
@@ -191,7 +196,7 @@ uses('sezony',D.seasonNote,...D.seasons.flatMap(s=>[s[1],s[2]]));
 uses('sale',...D.halls.map(h=>h[2]));
 uses('mecze',...D.matches.map(r=>`[${r[7].split(',').filter(n=>/^\d+$/.test(n))}]`));
 uses('sklady',...D.lineups.map(r=>`[${r[3]}]`));
-uses('pytania',...D.questions.map(q=>q[1]));
+D.questions.forEach(q=>uses('pytania/'+q[3],q[1]));
 // grupa wynika z początku opisu bibliograficznego
 const shelves=[['','Wszystkie',/./],['gazety','Gazety',/„(Dziennik Bałtycki|Głos Słupski|Wieczór Wybrzeża|Gazeta Gdańska|Przegląd Sportowy|Głos Pomorza|Głos Wybrzeża|Głos Koszaliński \/ Głos Słupski|Nowiny|Głos Nowej Huty|Dziennik Popularny|Dziennik Łódzki|Konkrety|Życie Radomskie|Wiadomości Lubińskie|Gazeta Krakowska|Gazeta Lubuska|Gazeta Zielonogórska|Nowiny Gliwickie|Dziennik Polski|Nowiny Rzeszowskie|Nowiny \(Rzeszów\)|Nowiny Jeleniogórskie|Trybuna Robotnicza|Trybuna Śląska|Echo Krakowa|Kurier Szczeciński|Kurier Lubelski|Głos Koszaliński)”/],['archiwa','Biuletyny i archiwa',/^(WKKF|AP w|Archiwum)/],['pzts','PZTS',/^PZTS/],['pwzts','Pomorski związek',/^Pomorski/],['pingpong','Pingpong.com.pl',/^Pingpong/],['trojmiasto','Trojmiasto.pl',/^Trojmiasto/],['klub','Klub',/^MRKS/],['inne','Pozostałe',/^/]];
 const shelf=label=>shelves.slice(1).find(([,,re])=>re.test(label))[0];
@@ -362,9 +367,9 @@ function leagueRecord(full){
  const w=rows.reduce((s,r)=>s+r[2],0),l=rows.reduce((s,r)=>s+r[3],0);
  return `<h2 class="gap">W ekstraklasie i I lidze od 2013 roku</h2>${scoreTable(['Sezon','Liga','Wygrane','Przegrane'],[...rows,...(rows.length>1?[['Razem','',w,l]]:[])],'Bilans ligowy')}<p class="note">Pojedynki singlowe w barwach MRKS. <a class="more" href="#sklady">Zobacz całą drużynę ${arrow}</a></p>`;
 }
-const kinds={mecze:'Mecze',sklady:'Składy',archiwum:'Archiwum prasy',skrot:'Skrót',osoby:'Indeks osób',sezony:'Sezony',sale:'Sale',medale:'Medale',kalendarium:'Kalendarium',pytania:'Pytania',kronika:'Rozdział',ludzie:'Portret',zdjecia:'Fotografia',prasa:'Wycinki',poczatki:'Początki'};
-const titleOf=path=>{const [k,n]=path.split('/');return k==='kronika'?D.chapters[n-1].title:k==='ludzie'?names[n-1]:k==='zdjecia'?D.gallery[n-1].title:k==='prasa'?D.papers[n-1].title:({skrot:'Historia w trzy minuty',mecze:'Mecz po meczu',sklady:'Kto grał w lidze',sezony:'Sezon po sezonie',sale:'Gdzie grała sekcja',medale:'Medale i tytuły',kalendarium:'Kalendarium',pytania:'Czego jeszcze nie wiemy'})[k]||'Kiedy powstała sekcja?';};
-const mentions=paths=>paths.map(p=>{const [k,n]=p.split('/');return `<a href="#${p}" title="${esc(titleOf(p))}">${kinds[k]}${n?' '+n:''}</a>`;}).join('');
+const kinds={mecze:'Mecze',sklady:'Składy',archiwum:'Archiwum prasy',skrot:'Skrót',osoby:'Indeks osób',sezony:'Sezony',sale:'Sale',medale:'Medale',kalendarium:'Kalendarium',pytania:'Pytania',sezon:'Sezon',kronika:'Rozdział',ludzie:'Portret',zdjecia:'Fotografia',prasa:'Wycinki',poczatki:'Początki'};
+const titleOf=path=>{const [k,n]=path.split('/');return k==='kronika'?D.chapters[n-1].title:k==='ludzie'?names[n-1]:k==='zdjecia'?D.gallery[n-1].title:k==='prasa'?D.papers[n-1].title:k==='pytania'&&asked(n)?asked(n)[0]:({skrot:'Historia w trzy minuty',mecze:'Mecz po meczu',sklady:'Kto grał w lidze',sezony:'Sezon po sezonie',sale:'Gdzie grała sekcja',medale:'Medale i tytuły',kalendarium:'Kalendarium',pytania:'Czego jeszcze nie wiemy'})[k]||'Kiedy powstała sekcja?';};
+const mentions=paths=>paths.map(p=>{const [k,n]=p.split('/');return `<a href="#${p}" title="${esc(titleOf(p))}">${k==='pytania'&&n?'Pytanie':kinds[k]+(n?' '+n:'')}</a>`;}).join('');
 // Zdania o osobie. Nazwiska odmieniamy, a rodzeństwo rozróżniamy po imieniu w akapicie.
 const L='a-ząćęłńóśźżA-ZĄĆĘŁŃÓŚŹŻ';
 const bend=(w,given)=>{ // wzór odmiany nazwiska albo imienia
@@ -476,7 +481,7 @@ function human(n){
 }
 main.addEventListener('click',async e=>{
  const b=e.target.closest('[data-copy]');if(!b)return;
- const p=b.closest('details').querySelector('p');
+ const p=b.closest('details,.share').querySelector('p');
  try{await navigator.clipboard.writeText(p.textContent);b.textContent='Skopiowano';}
  catch{getSelection().selectAllChildren(p);b.textContent='Zaznaczono, skopiuj ręcznie';}
 });
@@ -664,28 +669,31 @@ main.addEventListener('click',e=>{
  const h=[...main.querySelectorAll('.people h2')].find(x=>x.textContent===b.dataset.letter);
  h.tabIndex=-1;h.focus({preventScroll:true});h.scrollIntoView({block:'start'});
 });
-function appeal(){
- const a=D.appeal;
+function question([q,a,path,mark,seek]){
+ const next=D.questions[(D.questions.findIndex(x=>x[3]===mark)+1)%D.questions.length];
  return `<article class="reader"><div class="crumb"><a href="#pytania">← Czego jeszcze nie wiemy</a></div>
- ${section('Sezon 1965/66 • apel',a.title)}
- <div class="prose">${a.body.map(para).join('')}<h2>Jak możesz pomóc</h2><ol>${a.steps.map(t=>`<li>${tidy(t)}</li>`).join('')}</ol></div>
+ ${section('Szukamy odpowiedzi',q,seek)}
+ <div class="prose"><h2>Co już wiemy</h2>${para(a)}<p><a class="more" href="#${path}">${path==='medale'?'Zobacz zestawienie medali':path==='poczatki'?'Sprawdź, co już ustalono':path==='sale'?'Zobacz, gdzie grała sekcja':path==='sezony'?'Zobacz sezon po sezonie':'Przeczytaj rozdział '+path.split('/')[1]} ${arrow}</a></p>
+ <h2>Jak możesz pomóc</h2><ol>${D.appeal.steps.map(t=>`<li>${tidy(t)}</li>`).join('')}</ol>
  <div class="cta">${link('https://www.mrks.pl/kontakt/','Skontaktuj się z klubem','btn')}</div>
- <a class="related" href="#kronika/2"><span class="meta">Kronika</span>${esc(D.chapters[1].title)} ${arrow}</a></article>`;
+ <h2>Znasz kogoś, kto może pamiętać?</h2><p>Wyślij tej osobie pytanie z linkiem do tej strony.</p>
+ <div class="share"><p>${esc(q)} ${esc(seek)} ${esc(address+'#pytania/'+mark)}</p><button type="button" class="copy" data-copy>Skopiuj wiadomość</button></div></div>
+ <a class="related" href="#pytania/${next[3]}"><span class="meta">Następne pytanie</span>${tidy(next[0])} ${arrow}</a></article>`;
 }
 function news(){
  return `<section class="wrap content sources"><a class="back" href="#start">← Strona główna</a>
  ${section('Uzupełnienia i poprawki','Co nowego w kronice','Zapisujemy, co się zmieniło, i podajemy źródła.')}
- <ol class="calendar news">${D.news.map(([when,title,what,path])=>`<li><b>${esc(when)}</b><div><h2>${esc(title)}</h2>${para(what)}</div><a href="#${path}">${kinds[key(path)]} ${path.split('/')[1]||''} ${arrow}</a></li>`).join('')}</ol></section>`;
+ <ol class="calendar news">${D.news.map(([when,title,what,path])=>`<li><b>${esc(when)}</b><div><h2>${esc(title)}</h2>${para(what)}</div><a href="#${path}">${key(path)==='sezon'?D.seasons.find(r=>r[0].startsWith(path.slice(6)))[0].replace(/^/,'Sezon '):kinds[key(path)]+' '+(path.split('/')[1]||'')} ${arrow}</a></li>`).join('')}</ol></section>`;
 }
 function questions(){
  return `<article class="reader"><div class="crumb"><a href="#kronika">← Kronika</a></div>
- ${section('Kwerenda trwa','Czego jeszcze nie wiemy','Odpowiedzi na te pytania nie znaleźliśmy dotąd ani w gazetach, ani w sprawozdaniach klubu. Może pomóc rodzinny album, legitymacja albo czyjaś pamięć.')}
+ ${section('Kwerenda trwa','Czego jeszcze nie wiemy','Odpowiedzi na te pytania nie znaleźliśmy dotąd ani w gazetach, ani w sprawozdaniach klubu. Może pomóc rodzinny album, legitymacja albo czyjaś pamięć. Każde pytanie ma własną stronę. Link do niej możesz wysłać komuś, kto pamięta tamte lata.')}
  <div class="prose"><h2>Masz zdjęcie lub dokument?</h2><p>Zgłoś się do klubu. Przy fotografii zapisz nazwiska, przybliżoną datę i autora. Dodaj, czy zgadzasz się na publikację. Oryginał zachowaj. Na początek wystarczy skan albo zdjęcie zrobione telefonem.</p>
  <div class="cta">${link('https://www.mrks.pl/kontakt/','Skontaktuj się z klubem','btn')}</div>
- ${D.questions.map(([q,a,path])=>`<h2>${esc(q)}</h2>${para(a)}<p><a class="more" href="#${path}">${path==='medale'?'Zobacz zestawienie medali':path==='apel'?'Zobacz, czego szukamy':path==='poczatki'?'Sprawdź, co już ustalono':path==='sale'?'Zobacz, gdzie grała sekcja':'Przeczytaj rozdział '+path.split('/')[1]} ${arrow}</a></p>`).join('')}</div></article>`;
+ ${D.questions.map(([q,,,mark,seek])=>`<h2 class="asks"><a href="#pytania/${mark}">${tidy(q)} ${arrow}</a></h2>${para(seek)}`).join('')}</div></article>`;
 }
 const routes = {
- medale:[medals,human,D.people.length],kalendarium:[calendar],sezony:[seasons,seasons,2100],sezon:[seasons,season,2100],sale:[halls],mecze:[results,results,2100],sklady:[lineups],osoby:[persons,human,D.people.length],pytania:[questions],skrot:[brief],apel:[appeal],nowosci:[news],
+ medale:[medals,human,D.people.length],kalendarium:[calendar],sezony:[seasons,seasons,2100],sezon:[seasons,season,2100],sale:[halls],mecze:[results,results,2100],sklady:[lineups],osoby:[persons,human,D.people.length],pytania:[questions],skrot:[brief],apel:[()=>asked('motlawa-1965')?question(asked('motlawa-1965')):questions()],nowosci:[news],
  start:[home],kronika:[chapters,chapter,D.chapters.length],ludzie:[people,person,D.photos.length],
  zdjecia:[gallery,gallery,views.length],prasa:[press,paper,D.papers.length],zrodla:[sources,sources,D.sources.length-1],
  archiwum:[pressArchive,archiveDetail,D.sources.length-1],roczniki:[issues],poczatki:[origins]
@@ -707,9 +715,10 @@ function route(){
  const [page,detail,max]=routes[k];
  const n=(detail&&Number.isInteger(+id)&&+id>0&&+id<=max)?+id:0;
  const foe=k==='mecze'&&!n&&rivals.get(slug(rest));
- const body=n?detail(n):'';
+ const ask=k==='pytania'&&asked(slug(rest));
+ const body=n?detail(n):ask?question(ask):'';
  main.innerHTML=body||page();
- if(key&&k!==key&&key!=='tresc'&&key!=='gora'||id&&!body||!id&&!foe&&/[^/]/.test(rest))main.insertAdjacentHTML('afterbegin','<p class="wrap lost">Nie ma strony o takim adresie. Skorzystaj z tej albo z wyszukiwarki.</p>');
+ if(key&&k!==key&&key!=='tresc'&&key!=='gora'||id&&!body||!id&&!foe&&!ask&&/[^/]/.test(rest))main.insertAdjacentHTML('afterbegin','<p class="wrap lost">Nie ma strony o takim adresie. Skorzystaj z tej albo z wyszukiwarki.</p>');
  document.title=(foe?foe+' • ':'')+(k==='start'?'Od Motławy do MRKS • Tenis stołowy w Gdańsku':main.querySelector('h1').textContent+' • MRKS Gdańsk');
  nav.querySelectorAll('a').forEach(a=>{
   const active=({poczatki:'kronika',skrot:'kronika',kalendarium:'kronika',sezony:'kronika',sezon:'kronika',mecze:'kronika',sklady:'kronika',sale:'kronika',pytania:'kronika',apel:'kronika',osoby:'ludzie',roczniki:'archiwum',prasa:'archiwum'})[k]||k;
@@ -880,7 +889,7 @@ function pressArchive(){
  <div class="archive-tools"><div><label><input type="checkbox" name="cut"> Z wycinkiem</label><label><input type="checkbox" name="match"> Gra po grze</label></div>
  <button type="reset">Wyczyść filtry</button></div></form>
  <div class="archive-summary"><span class="meta" role="status" id="archive-count"></span><a href="dane/prasa.csv" download>Pobierz katalog CSV ↓</a></div>
- <div id="archive-list"></div><a class="related" href="#gora">Wróć do filtrów ↑</a></section>`;
+ <div id="archive-list"></div><div id="archive-more" class="cta"></div><a class="related" href="#gora">Wróć do filtrów ↑</a></section>`;
 }
 function archiveDetail(id){
  const r=archiveById.get(id);
@@ -909,6 +918,9 @@ function loadArchive(saved){
   if(e.type==='checkbox')e.checked=!!saved[e.name];
   else if(saved[e.name]!==undefined)e.value=saved[e.name];
  }
+ // Najpierw 25 opisów. Liczba odsłoniętych wraca razem z filtrami po powrocie z artykułu.
+ const step=25;let limit=saved?.shown||step;
+ const state=()=>({archive:{...Object.fromEntries(new FormData(form)),shown:limit}});
  const draw=()=>{
   const values=Object.fromEntries(new FormData(form)), terms=patterns(values.words);
   const hits=archiveIndex.filter(r=>(!values.cut||r.cuts.length)&&(!values.match||r.gameIndex>=0)
@@ -916,12 +928,19 @@ function loadArchive(saved){
    &&every(terms,'loose',r.words));
   hits.sort((a,b)=>values.sort==='added'?b.id-a.id:!a.order||!b.order?Number(!a.order)-Number(!b.order):(a.order-b.order||a.id-b.id)*(values.sort==='asc'?1:-1));
   $('#archive-count').textContent='Pozycje • '+hits.length+' z '+archiveIndex.length;
-  $('#archive-list').innerHTML=hits.map(r=>`<article class="archive-row"><div><time>${esc(r.date)}</time><p>${esc(r.journal)} • ${esc(r.loc)}</p></div>
+  const left=hits.length-limit;
+  $('#archive-more').innerHTML=left>0?`<button type="button" class="copy" data-more="${limit+step}">Pokaż ${left>step?'kolejne '+step:'pozostałe'}</button><button type="button" class="copy" data-more="${archiveIndex.length}">Pokaż wszystkie (${hits.length})</button>`:'';
+  $('#archive-list').innerHTML=hits.slice(0,limit).map(r=>`<article class="archive-row"><div><time>${esc(r.date)}</time><p>${esc(r.journal)} • ${esc(r.loc)}</p></div>
    <div><h2><a href="#archiwum/${r.id}">${tidy(r.lead)}</a></h2>${r.desc?para(r.desc):''}
    <div class="archive-links"><a href="#archiwum/${r.id}">${r.gameIndex>=0?'Gra po grze':r.cuts.length?'Wycinek i odpis':'Opis i przypisy'} ${arrow}</a>${link(r.url,'Oryginał').replace('<a ',`<a aria-label="Oryginał, ${esc(r.journal)}, ${esc(r.date)}, ${esc(r.lead)}" `)}</div></div></article>`).join('')||'<p class="archive-empty">Brak wyników. Spróbuj podać krótszy fragment nazwiska lub wyczyść filtry.</p>';
  };
  form.addEventListener('submit',e=>e.preventDefault());
- form.addEventListener('input',()=>{draw();keep({archive:Object.fromEntries(new FormData(form))});});
+ form.addEventListener('input',()=>{limit=step;draw();keep(state());});
+ $('#archive-more').addEventListener('click',e=>{
+  const b=e.target.closest('[data-more]');if(!b)return;
+  const first=limit;limit=+b.dataset.more;draw();keep(state());
+  $('#archive-list').children[first]?.querySelector('h2 a').focus({preventScroll:true});
+ });
  form.addEventListener('reset',e=>{
   e.preventDefault();
   for(const field of form.querySelectorAll('input,select')){
@@ -929,7 +948,7 @@ function loadArchive(saved){
    else if(field.tagName==='SELECT')field.selectedIndex=0;
    else field.value='';
   }
-  draw();keep({archive:null});fields.words.focus();
+  limit=step;draw();keep({archive:null});fields.words.focus();
  });
  draw();
 }
@@ -952,8 +971,8 @@ entry('mecze','Kronika','Mecz po meczu',D.matches.map(r=>`${squadName(r[2])}, ${
 [...rivals].map(([s,name])=>[s,name,D.matches.filter(r=>r[3]===name)]).sort((a,b)=>b[2].length-a[2].length).forEach(([s,name,rows])=>entry('mecze/'+s,'Rywal • '+games(rows.length),name,[`${name}: ${balance(rows)}`,...rows.map(r=>`${name} ${r[5]}, ${squadName(r[2])}, ${matchLine(r,true).join(', ')}`).reverse()],'MRKS mecze wyniki bilans'));
 entry('sklady','Kronika','Kto grał w lidze',D.lineups.map(r=>`${r[0]}, ${r[2]}, ${squadName(r[1])}: ${r[5].map(p=>p[0]).join(', ')}`),'składy drużyn i bilanse zawodników');
 entry('sale','Kronika','Gdzie grała sekcja',D.halls.map(([a,b,c])=>`${b}, ${a}. ${c}`));
-entry('pytania','Kwerenda','Czego jeszcze nie wiemy',D.questions.flatMap(([a,b])=>[a,b]),'kontakt zgłoś wyślij oddać przekazać podarować udostępnić zdjęcie fotografia album dokument pamiątka dyplom skan wspomnienie adres mail email e-mail telefon');
-entry('apel','Kwerenda',D.appeal.title,[...D.appeal.body,...D.appeal.steps]);
+entry('pytania','Kwerenda','Czego jeszcze nie wiemy',D.questions.map(q=>q[0]),'kontakt zgłoś wyślij oddać przekazać podarować udostępnić zdjęcie fotografia album dokument pamiątka dyplom skan wspomnienie adres mail email e-mail telefon');
+D.questions.forEach(([q,a,,mark,seek])=>entry('pytania/'+mark,'Pytanie',q,[seek,a]));
 entry('nowosci','Kronika','Co nowego w kronice',D.news.flatMap(([a,b,c])=>[a+' '+b,c]));
 entry('osoby','Ludzie','Indeks osób',['Nazwiska od A do Z, zawodnicy i trenerzy']);
 entry('roczniki','Źródła','Przejrzane numery gazet i biuletynów',['Roczniki, które gazety już przeszukaliśmy i czego brakuje w kwerendzie',...D.issues.map(([k,y,n])=>(k==='db'?'Dziennik Bałtycki':'Biuletyn Urzędowy WKKF')+' '+y+' nr '+n)]);
