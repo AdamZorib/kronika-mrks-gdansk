@@ -8,7 +8,8 @@ window.MRKS = {
         "W 1953 roku przy stoczni powstało Koło Sportowe „Kolejarz-Ostrów”. Jego radzie przewodniczył inżynier Jerzy Perko. Cztery lata później, 25 lutego 1957 roku, 21 członków koła przyjęło statut Klubu Sportowego „Victoria”. Pierwszym prezesem został Perko, a wiceprezesami Antoni Czarnowski i Henryk Dąbrowski.[1] Nowa nazwa nie przyjęła się od razu. W styczniu 1958 roku „Dziennik Bałtycki” zapowiedział towarzyski mecz hokeistów Kolejarza Ostrów ze Stocznią Północną.[965]",
         "Najstarszy wynik drużyny z Ostrowia, jaki znaleźliśmy, pochodzi z boksu. W listopadzie 1955 roku w świetlicy Stoczni Remontowej Kolejarz-Ostrów wygrał ze Stalą Gdańsk 12:8 w meczu klasy B. „Głos Wybrzeża” podał wyniki wszystkich walk. Za najładniejszą uznał zwycięstwo Madejskiego z Kolejarza nad Piernickim.[307]",
         "W niedzielę 21 lutego 1965 roku na godz. 10 zwołano walne zebranie Victorii w klubie „Akwen” przy Wałach Piastowskich 24. Członkowie wybrali nową nazwę. Od 1 maja wszyscy zawodnicy Victorii reprezentowali już Motławę. Siedziba pozostała na Ostrowiu. Na czele klubu stanął Stanisław Arasimowicz.[1,2,73]",
-        "Nie wiadomo, czy tenisiści stołowi grali już w Kolejarzu-Ostrowie lub Victorii. Tabela klasy wojewódzkiej z grudnia 1953 roku obejmuje sześć drużyn, ale koła z Ostrowia wśród nich nie ma.[306] Potem dyscyplina w województwie podupadła. Między 1957 a 1961 rokiem liczba sekcji spadła ze 129 do 15.[690] Pod koniec 1961 roku w III lidze okręgu grało dwanaście drużyn. Tyle samo było ich w klasie okręgowej w styczniu 1964 roku. Victorii nie ma w żadnej z tych tabel.[714,656] Przeszukaliśmy też automatycznie ponad sześćset numerów „Dziennika Bałtyckiego” z lat 1957–1965. Na wzmiankę o tenisie stołowym w klubie z Ostrowia nie trafiliśmy. W sezonie 1965/66 Motława miała drużynę juniorów. Dokładnej daty powołania sekcji nie znamy.[1,3,62]"
+        "Najwcześniejszy ślad tenisa stołowego w klubie z Ostrowia pochodzi z 25 lutego 1961 roku. „Dziennik Bałtycki” wydrukował wtedy końcową tabelę klasy A. Victoria Gdańsk zajęła ósme miejsce wśród dziesięciu drużyn. W dziewięciu meczach zdobyła cztery punkty i wygrała 12 z 54 gier. Pierwsze były rezerwy Konradii, drugą była Wisła Tczew. Nazwisk zawodników gazeta nie podała.[1008] Nie dopisała też, że chodzi o klub stoczniowy, ale tak samo nazywała jego piłkarzy.[72] Wiosną 1961 roku wymieniała Victorię Gdańsk także wśród kajakarzy i łuczników.[1009,1010] Innego klubu o tej nazwie w mieście nie znaleźliśmy.",
+        "Nie wiemy, kiedy ta drużyna zaczęła grać ani jak długo istniała. W tabeli klasy wojewódzkiej z grudnia 1953 roku jest sześć drużyn, ale koła z Ostrowia wśród nich nie ma.[306] Między 1957 a 1961 rokiem liczba sekcji w województwie spadła ze 129 do 15.[690] Pod koniec 1961 roku w III lidze okręgu grało dwanaście drużyn. Tyle samo było ich w klasie okręgowej w styczniu 1964 roku. Victorii nie ma w żadnej z tych tabel.[714,656] W sezonie 1965/66 Motława miała drużynę juniorów. Dokładnej daty powołania sekcji nie znamy.[1,3,62]"
       ]
     },
     {
@@ -41,7 +42,7 @@ window.MRKS = {
       "body": [
         "Już w listopadzie 1969 roku w Malborku zawodnicy MRKS wygrali obie konkurencje seniorskie. Wśród kobiet zwyciężyła Magdalena Skuratowicz-Kucharska, wśród mężczyzn Ryszard Weisbrodt. Najlepszym juniorem był syn Magdaleny, Zbigniew. W maju tego roku gazeta przedstawiała go jako wicemistrza Polski młodzików i lidera ogólnopolskiej listy w tej kategorii.[264] Młodszy syn Magdaleny, Leszek, reprezentował MRKS od 1969 do 1973 roku. W tenisa stołowego grała też ich siostra Małgorzata.[47,48]",
         "W Malborku w 1969 roku grało 131 zawodniczek i zawodników. Grażyna Mioduszewska wystąpiła w trzech grupach. Wśród dziewcząt wygrała przed klubową koleżanką Teresą Zamielą, a wśród juniorek i seniorek zajęła trzecie miejsca. Janusz Bilik był drugi w turnieju seniorów. Wśród młodzików Jacek Mielewczyk, Leszek Kucharski i Tadeusz Klimkowski zajęli miejsca od drugiego do czwartego. Gazeta przekręciła wszystkie trzy nazwiska. Wydrukowała „Milewczyk”, „Kuchowski” i „Klimowski”.[47] W styczniu 1970 roku Kucharska jako jedyna reprezentowała tenis stołowy wśród kandydatów w plebiscycie „Dziennika Bałtyckiego” na najlepszych sportowców Wybrzeża.[257] W kwietniu Leszek zajął czwarte miejsce wśród młodzików w ogólnopolskich zawodach w Szczecinie.[638]",
-        "Magdalena Kucharska była trzykrotną indywidualną mistrzynią Polski z lat pięćdziesiątych. Zestawienie mistrzów podaje lata 1955, 1958 i 1959.[958] Pod koniec 1955 roku, jeszcze jako Skuratowicz, grała w kole Kolejarza przy gdańskim Przedsiębiorstwie Robót Drogowych.[308] W marcu 1957 roku reprezentowała Gedanię, która w drużynowych mistrzostwach Polski zajęła trzecie miejsce. Nie przegrała wtedy żadnej gry.[939] Jesienią 1958 roku wygrała ogólnopolski turniej w Lublinie, a w styczniu 1959 roku zdobyła dla Gedanii dwa tytuły mistrzyni Polski, w singlu i w mikście z Waldemarem Roslanem. Gazeta pisała już o niej Skuratowicz-Kucharska.[940,941,958] Kilkanaście dni później zwyciężyła w mistrzostwach Wybrzeża. Najlepszy wśród mężczyzn był Niedziałkowski, najpewniej ten sam, który w latach siedemdziesiątych grał w MRKS.[942] W lutym 1963 roku oboje grali w pierwszoligowym Starcie Gdynia i zdobyli po punkcie w wygranym 6:1 meczu z Drukarzem Warszawa.[964] W styczniu 1965 roku M. Kucharska ze Startu Gdynia, najpewniej właśnie ona, wygrała mistrzostwa okręgu, a w czerwcu zdobyła z drużyną okręgu wicemistrzostwo Polski.[943,658] Jesienią Skuratowicz-Kucharska wywalczyła prawo startu w międzynarodowych mistrzostwach Polski w Krakowie.[944] Jej syn Leszek został później olimpijczykiem, a w 1987 roku w parze z Andrzejem Grubbą zdobył brąz mistrzostw świata.[47,48,26] W maju 1982 roku Magdalena, już jako trenerka, odebrała w gdańskim Ratuszu Głównomiejskim Złoty Krzyż Zasługi. W imieniu wyróżnionych działaczy, trenerów i sportowców dziękował Weisbrodt.[236] W 1986 roku Kucharska wygrała wojewódzki finał turnieju amatorów.[321]",
+        "Magdalena Kucharska była trzykrotną indywidualną mistrzynią Polski z lat pięćdziesiątych. Zestawienie mistrzów podaje lata 1955, 1958 i 1959.[958] Pod koniec 1955 roku, jeszcze jako Skuratowicz, grała w kole Kolejarza przy gdańskim Przedsiębiorstwie Robót Drogowych.[308] W marcu 1957 roku reprezentowała Gedanię, która w drużynowych mistrzostwach Polski zajęła trzecie miejsce. Nie przegrała wtedy żadnej gry.[939] Jesienią 1958 roku wygrała ogólnopolski turniej w Lublinie, a w styczniu 1959 roku zdobyła dla Gedanii dwa tytuły mistrzyni Polski, w singlu i w mikście z Waldemarem Roslanem. Gazeta pisała już o niej Skuratowicz-Kucharska.[940,941,958] Kilkanaście dni później zwyciężyła w mistrzostwach Wybrzeża. Najlepszy wśród mężczyzn był Niedziałkowski, najpewniej ten sam, który w latach siedemdziesiątych grał w MRKS.[942] W lutym 1963 roku oboje grali w pierwszoligowym Starcie Gdynia i zdobyli po punkcie w wygranym 6:1 meczu z Drukarzem Warszawa.[964] W styczniu 1965 roku M. Kucharska ze Startu Gdynia, najpewniej właśnie ona, wygrała mistrzostwa okręgu, a w czerwcu zdobyła z drużyną okręgu wicemistrzostwo Polski.[943,658] Jesienią Skuratowicz-Kucharska wywalczyła prawo startu w międzynarodowych mistrzostwach Polski w Krakowie.[944] Jej syn Leszek został później olimpijczykiem, a w 1987 roku w parze z Andrzejem Grubbą zdobył brąz mistrzostw świata.[47,48,26] W maju 1982 roku Magdalena, już jako trenerka, odebrała w gdańskim Ratuszu Głównomiejskim Złoty Krzyż Zasługi. W imieniu wyróżnionych działaczy, trenerów i sportowców dziękował Weisbrodt.[236] We wrześniu 1985 roku „Dziennik Bałtycki” zapisał ją jako zawodniczkę MRKS. Zajęła wtedy drugie miejsce w wojewódzkim turnieju seniorek.[1005] Rok później wygrała wojewódzki finał turnieju amatorów.[321]",
         "W sezonie 1970/71 MRKS grał w II lidze i przyjmował rywali w sali Gdańskiej Stoczni Remontowej na Ostrowiu. W styczniu pokonał tam Energetyka Łódź 8:3. W lutym gazeta zapowiadała w tym samym miejscu mecz z Elektrykiem Toruń, ale jego wyniku nie znaleźliśmy. Na początku maja drużyna wygrała 10:1 z AZS Białystok.[258,259,260,261] W sierpniu „Głos Nowej Huty” wymienił MRKS wśród ośmiu zespołów, które miały zagrać w barażach o ekstraklasę.[614] We wrześniowym turnieju w Stalowej Woli grało jednak tylko sześć drużyn, bez MRKS. Dlaczego gdańszczan zabrakło, nie wiemy.[663] W następnym sezonie nadal byli w II lidze.[269,664]",
         "W marcu 1972 roku MRKS wygrał obie konkurencje na mistrzostwach okręgu seniorów w Lęborku. Mistrzynią została trzynastoletnia Teresa Zamiela, a drugie miejsce zajęła jej klubowa koleżanka, czternastoletnia Grażyna Mioduszewska. Wśród mężczyzn zwyciężył Bogdan Niedziałkowski.[267] Pod koniec kwietnia drużyna MRKS przegrała w sali stoczni remontowej mecz II ligi z Polonią Warszawa 4:7. Dwa punkty zdobył Niedziałkowski, po jednym Zamiela i Weisbrodt. Kobiety i mężczyźni grali więc w jednym zespole.[268,269] W tym samym roku Zamiela grała z Małgorzatą Urbańską w reprezentacji Polski na mistrzostwach Europy kadetek w Vejle. Lista PZTS podaje brązowy medal drużyny, a Urbańska wspominała czwarte miejsce.[887,888]",
         "Jesienią 1972 roku MRKS wygrał cztery mecze II ligi. Na początku października pokonał Hutnika Warszawa 9:2 i 10:1, a w listopadzie dwa razy po 8:3 AZS Białystok. Zimą i wiosną gazeta zapowiadała w Gdańsku mecze z Tęczą i Eltą z Łodzi oraz z Neptunem Starogard Gdański. Ich wyników nie znaleźliśmy. W czerwcu 1973 roku MRKS wygrał oba spotkania z Elektrykiem Poznań, 7:4 i 8:3.[277,283,274,278,279,281] Końcowej tabeli nie mamy. W maju „Nowiny Rzeszowskie” i „Nowiny Gliwickie” zaliczyły MRKS do mistrzów grup, którzy powalczą o I ligę. W czerwcowym turnieju zagrał jednak Start Włocławek, a awans wywalczyły Stal Stalowa Wola i AZS Gliwice.[665,666,701,882] W marcu 1973 roku Ryszard Weisbrodt znalazł się wśród dziesięciorga trenerów i wychowawców wyróżnionych w województwie przez Związek Młodzieży Socjalistycznej. Klubów gazeta nie wymieniła.[275]",
@@ -87,20 +88,20 @@ window.MRKS = {
       "date": "1982–1992",
       "title": "Zanim otwarto halę",
       "body": [
-        "W maju 1982 roku „Wieczór Wybrzeża” podliczył, że w sekcji grało 87 osób. O dostępności sal decydowali dyrektorzy szkół, gospodarze obiektów, a czasem nawet woźni. W tych warunkach zawodniczki MRKS wygrały grupę północną II ligi i szykowały się do walki o awans.[11] Jesienią 1981 roku przywiozły z Koszalina zwycięstwo 6:4 i remis 5:5 ze Spółdzielcą. W grudniu obie drużyny miały po 19 punktów i prowadziły w grupie.[683,684]",
+        "W maju 1982 roku „Wieczór Wybrzeża” podliczył, że w sekcji grało 87 osób. O dostępności sal decydowali dyrektorzy szkół, gospodarze obiektów, a czasem nawet woźni. W tych warunkach zawodniczki MRKS wygrały grupę północną II ligi i szykowały się do walki o awans.[11] Jesienią 1981 roku przywiozły z Koszalina zwycięstwo 6:4 i remis 5:5 ze Spółdzielcą. W grudniu obie drużyny miały po 19 punktów i prowadziły w grupie.[683,684] W lutym 1982 roku MRKS dwa razy wygrał 7:3 z Budowlanymi Poznań. Marlena Kolbusz zdobyła w tych meczach sześć punktów w singlu, a Małgorzata Kolbusz pięć.[995] Miesiąc później dwa razy po 10:0 pokonał LZS Giżyce. Na kolejkę przed końcem rundy prowadził przed Spółdzielcą. Cztery najlepsze drużyny czekały jeszcze mecze o miejsca 1–4.[996]",
         "Na początku maja MRKS wygrał we Włocławku ze Startem 8:2 i prowadził w grupie finałowej. Najskuteczniej grały Marlena Kolbusz i debiutująca w klubie Małgorzata Kucharska. O awansie rozstrzygnął turniej barażowy, w którym zagrały Marlena i Małgorzata Kolbusz oraz Kucharska. Zapowiadano go na 12 i 13 czerwca, z AZS Gliwice i Solą Radom. Drużynę trenowali Ryszard Weisbrodt i Aleksander Mielewczyk.[11,237,239] Kucharska wygrała też w maju mistrzostwa okręgu juniorek przed klubową koleżanką Karoliną Kubiak. Kubiak zwyciężyła w młodszej grupie, a trzecia była tam Ewa Kobylarz.[238]",
-        "Jesienią grały już w I lidze. Pierwsze cztery mecze tenisistki MRKS przegrały, dwa z Włókniarzem Łódź po 2:8 i dwa ze Spójnią Warszawa, 3:7 i 1:9.[474,475] W dwóch następnych, z Pogonią Siedlce, zremisowały 5:5 i zwyciężyły 7:3. Marlena Kolbusz zdobyła w tych spotkaniach pięć punktów w singlu. Małgorzata Kolbusz dołożyła trzy punkty, Małgorzata Kucharska dwa, a Małgorzata Kattan jeden. Jeden punkt przyniosła też wygrana Kucharskiej i Marleny Kolbusz w deblu.[12] W połowie października w Tarnobrzegu uległy Siarce 3:7 i 2:8. Kucharska pokonała dwa razy Bożenę Świetlicką i wygrała oba deble w parze z M. Kolbusz. Gazeta nie podała, czy chodzi o Marlenę, czy o Małgorzatę. Rzeszowskie „Nowiny” przedstawiły Kucharską jako szesnastoletnią siostrę Leszka Kucharskiego.[473]",
+        "Jesienią grały już w I lidze. Zaczęły 4 i 5 września w Łodzi od dwóch porażek 2:8 z Włókniarzem.[475,997] Potem przegrały ze Spójnią Warszawa 3:7 i 1:9.[474] W dwóch następnych, z Pogonią Siedlce, zremisowały 5:5 i zwyciężyły 7:3. Marlena Kolbusz zdobyła w tych spotkaniach pięć punktów w singlu. Małgorzata Kolbusz dołożyła trzy punkty, Małgorzata Kucharska dwa, a Małgorzata Kattan jeden. Jeden punkt przyniosła też wygrana Kucharskiej i Marleny Kolbusz w deblu.[12] W połowie października w Tarnobrzegu uległy Siarce 3:7 i 2:8. Kucharska pokonała dwa razy Bożenę Świetlicką i wygrała oba deble w parze z M. Kolbusz. Gazeta nie podała, czy chodzi o Marlenę, czy o Małgorzatę. Rzeszowskie „Nowiny” przedstawiły Kucharską jako szesnastoletnią siostrę Leszka Kucharskiego.[473] Po ośmiu meczach MRKS był szósty, przed AZS Gliwice i Pogonią.[998]",
         "Pod koniec listopada MRKS przegrał z AZS Gliwice 1:9 i 2:8, a w grudniu dwa razy uległ u siebie 2:8 Motorowi Lublin. Po dwunastu meczach miał trzy punkty, wszystkie ze spotkań z Pogonią. W styczniu przegrał jeszcze w Jastrzębiu dwa razy po 1:9 z miejscowym GKS.[500] Rybnickie „Nowiny” podały wyniki 1:9 i 2:8, ale ich własna tabela pasuje do dwóch porażek po 1:9.[871] W tabeli wyprzedzał tylko drużynę z Siedlec i trafił do grupy walczącej o utrzymanie.[12,240,241,242,244]",
         "O miejscach w tej grupie miały rozstrzygnąć cztery turnieje. Pierwszy odbył się w lutym 1983 roku w Siedlcach. MRKS przegrał z Siarką Tarnobrzeg 2:8 i z AZS Gliwice, ale wyniku drugiego meczu gazeta nie podała.[610] Z tabel wynika, że pokonał wtedy Pogoń Siedlce.[247,500] W marcu, w turnieju w Gdańsku, przegrał 1:9 z AZS Gliwice i 3:7 z Siarką Tarnobrzeg, a Pogoń pokonał 8:2. Gazeta uznała wtedy spadek MRKS i Pogoni za przesądzony. Pod koniec miesiąca w Gliwicach padły dokładnie te same wyniki. W kwietniu, w ostatnim turnieju w Tarnobrzegu, gdańszczanki jeszcze raz wygrały z drużyną z Siedlec, tym razem 7:3. Skończyły sezon na siódmym miejscu.[247,248,471,472]",
         "Jesienią 1983 roku tenisistki wróciły do II ligi. W listopadzie „Głos Pomorza” opisał dwa mecze w Gdańsku ze Spółdzielcą Koszalin. Po remisie 5:5 MRKS wygrał 8:2.[403] W lutym 1984 roku gdańszczanki były trzecie wśród sześciu drużyn, za Startem Włocławek i Wartą Gorzów.[685] W marcu przywiozły z Koszalina remis 5:5 i zwycięstwo 7:3.[686] Skończyły sezon na trzecim miejscu, z 21 punktami. Do I ligi awansował Start.[687]",
-        "W regionie te same zawodniczki należały do czołówki. W styczniu 1983 roku wojewódzki turniej klasyfikacyjny wygrała Kucharska przed Marleną Kolbusz i Kattan. Wśród mężczyzn wygrał Jacek Maksoń, a drugi był Sylwin Paszyński, także z MRKS. Trzy tygodnie później Marlena Kolbusz była najlepsza w turnieju strefowym. W mistrzostwach województwa w Starogardzie Gdańskim Kucharska zdobyła złoto w mikście ze Zbigniewem Kucharskim z AZS AWF, srebro w deblu z Kattan i brąz w singlu. Kattan była w singlu druga.[243,245,246]",
-        "Rok później, znów w Starogardzie, Ewa Kobylarz wygrała miksta z Janem Łowieckim z AZS AWF. Karolina Kubiak była w singlu druga, a Kattan trzecia. Razem zajęły trzecie miejsce w deblu.[249] W kwietniu 1984 roku wojewódzki turniej juniorek wygrała Izabella Korycka, wcześniej zawodniczka AZS AWF. Wśród juniorek młodszych Izabela Kotarba była druga, a Katarzyna Mielewczyk trzecia.[246,250]",
+        "W regionie te same zawodniczki należały do czołówki. W styczniu 1982 roku Marlena i Małgorzata Kolbusz zajęły dwa pierwsze miejsca w wojewódzkim turnieju klasyfikacyjnym seniorek. Trzecia była Małgorzata Kucharska, wtedy jeszcze bez klubu. Jacek Maksoń zajął drugie miejsce wśród seniorów. Juniorki młodsze wygrała Karolina Kubiak, a Ewa Kobylarz była trzecia.[994] W turnieju juniorów trzecie miejsce zajął T. Gajewski, najpewniej Tomasz.[993] W styczniu 1983 roku wojewódzki turniej klasyfikacyjny wygrała Kucharska przed Marleną Kolbusz i Kattan. Wśród mężczyzn wygrał Jacek Maksoń, a drugi był Sylwin Paszyński, także z MRKS. Trzy tygodnie później Marlena Kolbusz była najlepsza w turnieju strefowym. W mistrzostwach województwa w Starogardzie Gdańskim Kucharska zdobyła złoto w mikście ze Zbigniewem Kucharskim z AZS AWF, srebro w deblu z Kattan i brąz w singlu. Kattan była w singlu druga.[243,245,246]",
+        "Rok później, znów w Starogardzie, Ewa Kobylarz wygrała miksta z Janem Łowieckim z AZS AWF. Karolina Kubiak była w singlu druga, a Kattan trzecia. Razem zajęły trzecie miejsce w deblu.[249] W kwietniu 1984 roku wojewódzki turniej juniorek wygrała Izabella Korycka, wcześniej zawodniczka AZS AWF. Wśród juniorek młodszych Izabela Kotarba była druga, a Katarzyna Mielewczyk trzecia.[246,250] W maju Kotarba i Zbigniew Matuszak wygrali swoje grupy na turnieju w Wejherowie. MRKS zajął tam drugie miejsce wśród 24 zespołów.[1000]",
         "Jedną z sal tamtego czasu zapamiętał dziennikarz Radia Gdańsk. Na mecze Jacka Mielewczyka, syna trenera Aleksandra i podstawowego zawodnika trzecioligowej drużyny, chodził do sali ZSBO przy ówczesnej ulicy Karola Marksa.[13,24] Był to Zespół Szkół Budownictwa Okrętowego we Wrzeszczu.[304] W 1981 roku „Wieczór Wybrzeża” nazwał tę salę „salą sportową MRKS”, a w listopadzie 1982 roku zapowiedziano tam ligowe mecze z AZS Gliwice.[305,302]",
-        "W prasie pojawiał się pomysł wybudowania pawilonu przy Załogowej. Ostatecznie sekcja trafiła na Zaspę. W 1984 roku dzięki pomocy Gdańskiej Stoczni Remontowej przystosowano do gry halę przy Meissnera. Najwcześniejszy ślad zawodów w tym miejscu, jaki znaleźliśmy, pochodzi z 7 kwietnia. „Dziennik Bałtycki” zapowiadał wtedy w „hali MRKS na Zaspie” wojewódzki turniej klasyfikacyjny. W maju w sali klubu odbyły się drużynowe mistrzostwa okręgu z udziałem 42 zespołów. MRKS wygrał wśród juniorek młodszych i juniorów młodszych, a wśród juniorów był drugi.[251,252] Jesienią tego roku mężczyźni rozpoczęli walkę o II ligę od wyjazdowego zwycięstwa 10:5 nad Gwiazdą Bydgoszcz.[11,14,15]",
-        "W Bydgoszczy Jacek Mielewczyk wygrał cztery single, a Jacek Maksoń i Krzysztof Piński po dwa. Po trzech kolejkach tylko MRKS miał w strefie pomorskiej komplet punktów. W kwietniu 1985 roku skończył ligę międzywojewódzką na drugim miejscu. Wygrała druga drużyna AZS AWF Gdańsk i to ona zapewniła sobie udział w barażach o II ligę.[15,217,253] Kobiety zaczęły sezon 1984/85 w II lidze od dwóch derbów z AZS AWF. Oba mecze przegrały 1:9, a punkty dla MRKS zdobyła Małgorzata Kattan.[216] W listopadzie przegrały ze Spółdzielcą Koszalin 2:8, a w rewanżu zremisowały 5:5.[691] W czerwcu 1985 roku MRKS był na liście sześciu drużyn zgłoszonych do barażu o ligę międzywojewódzką kobiet w Słupsku. Gazeta nie podała, czy chodzi o pierwszy, czy o drugi zespół. Wyniku nie znaleźliśmy.[692]",
-        "We wrześniu 1984 roku Katarzyna Mielewczyk wygrała wojewódzki turniej klasyfikacyjny juniorek młodszych, a Izabela Kotarba była druga. Te same miejsca zajęły potem w turnieju makroregionu „Pomorze”, w którym grało 128 zawodniczek i zawodników.[214,215] W mistrzostwach województwa seniorów na 1985 rok debla wygrali Jacek Mielewczyk i Maksoń.[218] W marcu MRKS miał trzech juniorów w pierwszej czwórce turnieju klasyfikacyjnego. Zwyciężył Andrzej Truszczyński, trzeci był Grzegorz Rutkowski, a czwarty Piński. Juniorki młodsze wygrały drużynowo wojewódzką spartakiadę.[219,220]",
-        "W lutym 1985 roku stoczniowe ognisko TKKF „Wyspa” zaprosiło amatorów na Grand Prix Gdańska. Zapowiedź w „Dzienniku Bałtyckim” wymieniała już dwanaście stołów w hali na Zaspie.[49]",
-        "W maju tenisistki pojechały do Płocka na turniej trzech drużyn II ligi, ale Spółdzielca z Koszalina nie przyjechał. W sobotę po pierwszym secie meczu z WLKS Płock kierownik gdańszczanek przerwał grę. Nie zgadzał się na zmianę kolejności spotkań i powiedział, że zespół zagra dopiero w niedzielę. Sędzia przekonywał go przez pół godziny, a potem przyznał gospodyniom walkower. „Dziennik Bałtycki” przedrukował ostrą depeszę PAP „bez naszego komentarza”.[211] Jesienią drużyna przegrała dwa ligowe mecze z AZS AWF, 4:6 i 3:7. Gazeta umieściła je w III lidze. Kattan zdobyła w nich cztery punkty, a Ewa Kobylarz trzy.[221]",
+        "W prasie pojawiał się pomysł wybudowania pawilonu przy Załogowej. Ostatecznie sekcja trafiła na Zaspę. W 1984 roku dzięki pomocy Gdańskiej Stoczni Remontowej przystosowano do gry halę przy Meissnera. Najwcześniejszy ślad zawodów w tym miejscu, jaki znaleźliśmy, pochodzi z 7 kwietnia. „Dziennik Bałtycki” zapowiadał wtedy w „hali MRKS na Zaspie” wojewódzki turniej klasyfikacyjny. W maju w sali klubu odbyły się drużynowe mistrzostwa okręgu z udziałem 42 zespołów. MRKS wygrał wśród juniorek młodszych i juniorów młodszych, a wśród juniorów był drugi.[251,252] W połowie miesiąca 96 osób grało tam o indywidualne mistrzostwo okręgu. Ewa Kobylarz wygrała singla juniorek i miksta z R. Zientarą. W młodszej kategorii debla wygrały Katarzyna Mielewczyk i Izabela Kotarba, a wśród chłopców Grzegorz Rutkowski i Krzysztof Piński. Mielewczyk i Rutkowski byli też najlepsi w mikście.[999] Jesienią tego roku mężczyźni rozpoczęli walkę o II ligę od wyjazdowego zwycięstwa 10:5 nad Gwiazdą Bydgoszcz.[11,14,15]",
+        "W Bydgoszczy Jacek Mielewczyk wygrał cztery single, a Jacek Maksoń i Krzysztof Piński po dwa. Po trzech kolejkach tylko MRKS miał w strefie pomorskiej komplet punktów. W kwietniu 1985 roku skończył ligę międzywojewódzką na drugim miejscu. Wygrała druga drużyna AZS AWF Gdańsk i to ona zapewniła sobie udział w barażach o II ligę.[15,217,253] Kobiety zaczęły sezon 1984/85 w II lidze od dwóch derbów z AZS AWF. Oba mecze przegrały 1:9, a punkty dla MRKS zdobyła Małgorzata Kattan.[216] W listopadzie przegrały ze Spółdzielcą Koszalin 2:8, a w rewanżu zremisowały 5:5.[691] W czerwcu 1985 roku MRKS był na liście sześciu drużyn zgłoszonych do barażu o ligę międzywojewódzką kobiet w Słupsku. Gazeta nie podała, który to zespół. Prawdopodobnie ten, który wygrał wtedy gdańską ligę okręgową, 18:2 w punktach. Wyniku barażu nie znaleźliśmy. Mężczyźni zajęli w lidze okręgowej trzecie miejsce w swojej grupie.[692,1002]",
+        "We wrześniu 1984 roku Katarzyna Mielewczyk wygrała wojewódzki turniej klasyfikacyjny juniorek młodszych, a Izabela Kotarba była druga. Te same miejsca zajęły potem w turnieju makroregionu „Pomorze”, w którym grało 128 zawodniczek i zawodników.[214,215] W mistrzostwach województwa seniorów na 1985 rok debla wygrali Jacek Mielewczyk i Maksoń.[218] W marcu Mielewczyk zwyciężył w strefowym turnieju seniorów w Gdańsku, a Kobylarz była czwarta wśród seniorek.[1001] W tym samym miesiącu MRKS miał trzech juniorów w pierwszej czwórce turnieju klasyfikacyjnego. Zwyciężył Andrzej Truszczyński, trzeci był Grzegorz Rutkowski, a czwarty Piński. Juniorki młodsze wygrały drużynowo wojewódzką spartakiadę.[219,220]",
+        "W lutym 1985 roku stoczniowe ognisko TKKF „Wyspa” zaprosiło amatorów na Grand Prix Gdańska. Zapowiedź w „Dzienniku Bałtyckim” wymieniała już dwanaście stołów w hali na Zaspie.[49] W lipcu w „specjalistycznej hali MRKS”, jak nazwała ją gazeta, spotkały się reprezentacje okręgów Gdańska i Rostocku. Kobiety z Gdańska przegrały 7:11, a mężczyźni wygrali 12:6. W turnieju indywidualnym Magdalena Kucharska-Skuratowicz zajęła trzecie miejsce wśród kobiet. Wśród mężczyzn drugi był Andrzej Truszczyński, piąty Piński, a szósty Rutkowski.[1003,1004]",
+        "W maju tenisistki pojechały do Płocka na turniej trzech drużyn II ligi, ale Spółdzielca z Koszalina nie przyjechał. W sobotę po pierwszym secie meczu z WLKS Płock kierownik gdańszczanek przerwał grę. Nie zgadzał się na zmianę kolejności spotkań i powiedział, że zespół zagra dopiero w niedzielę. Sędzia przekonywał go przez pół godziny, a potem przyznał gospodyniom walkower. „Dziennik Bałtycki” przedrukował ostrą depeszę PAP „bez naszego komentarza”.[211] Jesienią drużyna przegrała dwa ligowe mecze z AZS AWF, 4:6 i 3:7. Gazeta umieściła je w III lidze. Kattan zdobyła w nich cztery punkty, a Ewa Kobylarz trzy.[221] We wrześniu Jacek Mielewczyk wygrał wojewódzki turniej klasyfikacyjny seniorów, a Kucharska-Skuratowicz była druga wśród seniorek.[1005] W strefowym turnieju juniorów dwa pierwsze miejsca zajęli Rutkowski i Truszczyński.[1006] Pod koniec miesiąca w sali MRKS Katarzyna Mielewczyk, Piński i Piotr Sikora byli drudzy w swoich kategoriach turnieju wojewódzkiego.[1007]",
         "W sezonie 1985/86 mężczyźni wygrali wszystkie mecze pierwszej rundy ligi międzywojewódzkiej. Na początku marca 1986 roku prowadzili w tabeli z 18 punktami i bilansem gier 90:30, przed Mlexerem Elbląg. Druga drużyna kobiet była na tym szczeblu piąta.[331] Klub miał też zespoły w lidze okręgowej. Po pierwszej rundzie kobiety były tam trzecie, a mężczyźni drudzy w swojej grupie. Końcowych tabel nie znaleźliśmy.[313,315] Wiosną MRKS próbował odzyskać swojego wychowanka Tadeusza Klimkowskiego. Grał on w Pogoni Lębork, która właśnie spadła z ekstraklasy, i według „Głosu Pomorza” był w niej najlepszy. Klimkowski kończył wtedy studia na gdańskiej AWF i chciał zostać w Lęborku jeszcze przez sezon.[693] Później przez wiele lat trenował młodzież we Francji i napisał książkę „Szansa na sukces”.[889]",
         "W styczniu 1986 roku Kobylarz i Truszczyński zajęli trzecie miejsca w wojewódzkim turnieju klasyfikacyjnym, a Piński był czwarty. W strefowym turnieju seniorów Piński zajął drugie miejsce, a Kobylarz czwarte.[330] Miesiąc później w eliminacjach do mistrzostw Polski seniorów Izabela Kubicka i Piński zajęli drugie miejsca. Truszczyński wygrał debla w parze z Piotrem Frąckowiakiem z AZS AWF. W marcowym turnieju młodzieży K. Pułaski był najlepszy wśród juniorów i wśród juniorów młodszych. W strefowym turnieju młodzieży w Gdańsku drugie miejsca zajęli I. Olczak wśród juniorek młodszych i Rutkowski wśród juniorów.[312,314,316,321] W maju juniorzy MRKS zajęli czwarte miejsce w drużynowych mistrzostwach Polski, tuż za AZS AWF Gdańsk.[932]",
         "Na początku 1987 roku wojewódzki turniej klasyfikacyjny seniorów wygrał Zbigniew Stefański z AZS AWF. Za nim byli trzej zawodnicy MRKS, Truszczyński, Rutkowski i Piński.[643] W lutym Janusz Woźniak przedstawił klub w „Dzienniku Bałtyckim”. W pięciu sekcjach trenowało 507 osób pod opieką 23 trenerów i instruktorów. Siedmiu z nich miało pełne etaty. Pieniądze dawały Morski Port Handlowy i Gdańska Stocznia Remontowa. Według gazety najstarszy zawodnik sekcji tenisa stołowego miał 17 lat, a najstarsza zawodniczka 16. Kobiety grały w tym czasie w lidze międzywojewódzkiej.[642] Jesienią 1986 roku przegrały w Słupsku z tamtejszym MKS 6:10, a w ósmej kolejce z MKS Lębork 5:10.[694,696]",
@@ -4648,6 +4649,78 @@ window.MRKS = {
     [
       "„Przegląd Sportowy”, 14 V 1974, nr 94 (6113), s. 5, Drugi front zakończył rozgrywki.",
       "https://mbc.cyfrowemazowsze.pl/Content/134301/00144717_-_Przeglad-Sportowy-1974-nr-94-6113-14-V-_P-703.pdf#page=5"
+    ],
+    [
+      "„Dziennik Bałtycki”, 27 I 1982, s. 8, turnieje klasyfikacyjne juniorów. Wspólne wydanie „Głosu Wybrzeża”, „Dziennika Bałtyckiego” i „Wieczoru Wybrzeża”.",
+      "https://bibliotekacyfrowa.eu/Content/44535/outimg-0001.pdf#page=8"
+    ],
+    [
+      "„Dziennik Bałtycki”, 1 II 1982, s. 8, Turnieje tenisa stołowego. Wspólne wydanie „Głosu Wybrzeża”, „Dziennika Bałtyckiego” i „Wieczoru Wybrzeża”.",
+      "https://bibliotekacyfrowa.eu/Content/44538/outimg-0001.pdf#page=8"
+    ],
+    [
+      "„Dziennik Bałtycki”, 22 II 1982, s. 6, W II lidze tenisa stołowego kobiet.",
+      "https://bibliotekacyfrowa.eu/Content/44553/outimg-0001.pdf#page=6"
+    ],
+    [
+      "„Dziennik Bałtycki”, 24 III 1982, s. 2, MRKS na czele II ligi.",
+      "https://bibliotekacyfrowa.eu/Content/44597/outimg-0001.pdf#page=2"
+    ],
+    [
+      "„Dziennik Bałtycki”, 6 IX 1982, s. 6, Na inaugurację I ligi tenisa stołowego.",
+      "https://bibliotekacyfrowa.eu/Content/45330/outimg-0001.pdf#page=6"
+    ],
+    [
+      "„Dziennik Bałtycki”, 18 X 1982, s. 6, tabela I ligi kobiet.",
+      "https://bibliotekacyfrowa.eu/Content/45356/outimg-0001.pdf#page=6"
+    ],
+    [
+      "„Dziennik Bałtycki”, 15 V 1984, s. 2, mistrzostwa okręgu juniorów w hali MRKS.",
+      "https://bibliotekacyfrowa.eu/Content/46720/outimg-0001.pdf#page=2"
+    ],
+    [
+      "„Dziennik Bałtycki”, 16 V 1984, s. 2, turniej w Wejherowie.",
+      "https://bibliotekacyfrowa.eu/Content/46721/outimg-0001.pdf#page=2"
+    ],
+    [
+      "„Dziennik Bałtycki”, 26 III 1985, s. 2, Strefowy turniej tenisa stołowego.",
+      "https://bibliotekacyfrowa.eu/dlibra/publication/edition/48271"
+    ],
+    [
+      "„Dziennik Bałtycki”, 3 VII 1985, s. 2, końcowe tabele gdańskiej ligi okręgowej.",
+      "https://bibliotekacyfrowa.eu/Content/48348/outimg-0001.pdf#page=2"
+    ],
+    [
+      "„Dziennik Bałtycki”, 8 VII 1985, s. 6, zapowiedź meczu Gdańsk – Rostock.",
+      "https://bibliotekacyfrowa.eu/Content/48351/outimg-0001.pdf#page=6"
+    ],
+    [
+      "„Dziennik Bałtycki”, 12–14 VII 1985, s. 2, Gdańsk – Rostock w tenisie stołowym.",
+      "https://bibliotekacyfrowa.eu/Content/48355/outimg-0001.pdf#page=2"
+    ],
+    [
+      "„Dziennik Bałtycki”, 3 IX 1985, s. 2, wojewódzki turniej klasyfikacyjny seniorów.",
+      "https://bibliotekacyfrowa.eu/Content/48389/outimg-0001.pdf#page=2"
+    ],
+    [
+      "„Dziennik Bałtycki”, 18 IX 1985, s. 2, strefowy turniej klasyfikacyjny juniorów.",
+      "https://bibliotekacyfrowa.eu/Content/48402/outimg-0001.pdf#page=2"
+    ],
+    [
+      "„Dziennik Bałtycki”, 2 X 1985, s. 2, wojewódzki turniej klasyfikacyjny w sali MRKS.",
+      "https://bibliotekacyfrowa.eu/Content/48414/outimg-0001.pdf#page=2"
+    ],
+    [
+      "„Dziennik Bałtycki”, 25 II 1961, nr 48, s. 3, Rezerwy Konradii na czele A klasy ping-ponga.",
+      "https://bibliotekacyfrowa.eu/Content/20996/PDF/22757-0001.pdf#page=3"
+    ],
+    [
+      "„Dziennik Bałtycki”, 29 IV – 1 V 1961, nr 102, s. 2, zapowiedź kajakowego czwórmeczu w Elblągu.",
+      "https://bibliotekacyfrowa.eu/Content/21147/PDF/22821-0001.pdf#page=2"
+    ],
+    [
+      "„Dziennik Bałtycki”, 6 V 1961, nr 108, s. 3, zawody łucznicze na stadionie Victorii.",
+      "https://bibliotekacyfrowa.eu/Content/21161/PDF/22917-0001.pdf#page=3"
     ]
   ],
   "extra39": [
@@ -4660,8 +4733,12 @@ window.MRKS = {
       "„Głos Wybrzeża” wydrukował tabelę klasy wojewódzkiej w tenisie stołowym. Było w niej sześć drużyn z Gdańska, Gdyni, Kościerzyny i Starogardu. Koła „Kolejarz-Ostrów”, założonego w tym samym roku, wśród nich nie ma.[1,306]"
     ],
     [
+      "25 lutego 1961",
+      "„Dziennik Bałtycki” wydrukował końcową tabelę klasy A w tenisie stołowym. Victoria Gdańsk była ósma wśród dziesięciu drużyn. Zdobyła cztery punkty w dziewięciu meczach i miała w grach bilans 12:42. To najwcześniejszy znany nam ślad tenisa stołowego w klubie z Ostrowia. Nazwisk zawodników gazeta nie podała.[1008]"
+    ],
+    [
       "9 września 1961",
-      "Okręgowy związek zebrał się po raz pierwszy od 1957 roku. Walne zebranie zwołano do świetlicy Gdańskiego Przedsiębiorstwa Robót Drogowych przy ulicy Długiej 81/83.[883] Z referatu, który przytoczył w październiku „Dziennik Bałtycki”, wynika, że w województwie ze 129 sekcji zostało 15, a z 2017 zawodników 200. Nie wiemy, czy wśród tych piętnastu była Victoria. Mógłby to wyjaśnić protokół zebrania albo załącznik do referatu.[690]"
+      "Okręgowy związek zebrał się po raz pierwszy od 1957 roku. Walne zebranie zwołano do świetlicy Gdańskiego Przedsiębiorstwa Robót Drogowych przy ulicy Długiej 81/83.[883] Z referatu, który przytoczył w październiku „Dziennik Bałtycki”, wynika, że w województwie ze 129 sekcji zostało 15, a z 2017 zawodników 200. Victoria skończyła w lutym rozgrywki klasy A, ale nie wiemy, czy była wśród tych piętnastu. Mógłby to wyjaśnić protokół zebrania albo załącznik do referatu.[690]"
     ],
     [
       "20 października 1961",
@@ -4720,7 +4797,7 @@ window.MRKS = {
       "Do nowego MRKS Motława wniosła drużynę, która właśnie wywalczyła awans do II ligi.[1,3]"
     ]
   ],
-  "originLead": "Juniorzy Motławy grali w lidze już w sezonie 1965/66. Daty powołania sekcji nie znamy.",
+  "originLead": "Victoria, poprzedniczka Motławy, grała w klasie A w sezonie 1960/61. Juniorzy Motławy pojawiają się w wynikach pięć lat później. Daty powołania sekcji nie znamy.",
   "notes": [
     "W katalogu Archiwum Państwowego w Gdańsku figurują akta klubu pod nazwą „Viktoria Klub Sportowy Gdańsk – Ostrów” z lat 1957–1969. Protokoły zebrań i sprawozdania za lata 1964–1965 mogłyby wyjaśnić, kiedy pojawiła się sekcja. W katalogu brak skanów.[59,75]",
     "W inwentarzu Prezydium Wojewódzkiej Rady Narodowej w Gdańsku figurują sprawozdania za lata 1957–1965 oraz materiały z imprez sportowych. Razem z aktami Victorii to siedem jednostek, które mogą pomóc ustalić, kiedy powstała sekcja.[59,75,76]",
@@ -8743,6 +8820,11 @@ window.MRKS = {
       "kronika/1"
     ],
     [
+      "25 II 1961",
+      "Gazeta drukuje końcową tabelę klasy A w tenisie stołowym. Victoria Gdańsk jest ósma wśród dziesięciu drużyn.[1008]",
+      "poczatki"
+    ],
+    [
       "21 II 1965",
       "Walne zebranie Victorii w „Akwenie” wybiera nazwę Motława.[1,73]",
       "kronika/1"
@@ -8754,7 +8836,7 @@ window.MRKS = {
     ],
     [
       "1965/66",
-      "Juniorzy Motławy przegrywają ze Startem Elbląg 1:5. To najwcześniejszy odnaleziony wynik klubu w tenisie stołowym.[3]",
+      "Juniorzy Motławy przegrywają ze Startem Elbląg 1:5. To najwcześniejszy odnaleziony wynik meczu Motławy w tenisie stołowym.[3]",
       "kronika/2"
     ],
     [
@@ -8918,6 +9000,11 @@ window.MRKS = {
       "kronika/5"
     ],
     [
+      "4 IX 1982",
+      "Tenisistki MRKS debiutują w I lidze. W Łodzi przegrywają z Włókniarzem 2:8.[475,997]",
+      "kronika/5"
+    ],
+    [
       "III 1983",
       "Po turnieju w Gdańsku MRKS jest siódmy w I lidze kobiet i nie ma już szans na utrzymanie.[247]",
       "kronika/5"
@@ -8940,6 +9027,11 @@ window.MRKS = {
     [
       "V 1985",
       "Mecz II ligi kobiet w Płocku zostaje przerwany po pierwszym secie. MRKS przegrywa walkowerem.[211]",
+      "kronika/5"
+    ],
+    [
+      "VII 1985",
+      "W hali MRKS na Zaspie grają reprezentacje okręgów Gdańska i Rostocku.[1004]",
       "kronika/5"
     ],
     [
@@ -9241,10 +9333,10 @@ window.MRKS = {
   "questions": [
     [
       "Kiedy powstała sekcja?",
-      "Nie odnaleźliśmy uchwały o jej powołaniu ani wzmianki o pierwszym treningu. Najwcześniejszy ślad to wynik juniorów Motławy z sezonu 1965/66. Seniorów w tabeli ligi okręgowej z marca 1966 roku jeszcze nie ma.[3,265] W ponad sześciuset numerach „Dziennika Bałtyckiego” z lat 1957–1965 nie znaleźliśmy żadnej wzmianki o sekcji.",
+      "Nie odnaleźliśmy uchwały o jej powołaniu ani wzmianki o pierwszym treningu. Najwcześniejszy ślad to końcowa tabela klasy A z lutego 1961 roku. Victoria, poprzedniczka Motławy, zajęła w niej ósme miejsce wśród dziesięciu drużyn.[1008] Jesienią 1961 roku i zimą 1964 roku w tabelach okręgu już jej nie było.[714,656] Następny ślad to wynik juniorów Motławy z sezonu 1965/66.[3] Nie wiemy, czy sekcja działała przez cały ten czas.",
       "poczatki",
       "poczatek-sekcji",
-      "Szukamy uchwały o powołaniu sekcji, legitymacji zawodniczej albo zdjęcia z pierwszych lat."
+      "Szukamy nazwisk tenisistów stołowych Victorii, uchwały o powołaniu sekcji, legitymacji zawodniczej albo zdjęcia z pierwszych lat."
     ],
     [
       "Kto grał dla Motławy w sezonie 1965/66?",
@@ -9825,7 +9917,8 @@ window.MRKS = {
     [
       "Skuratowicz-Kucharska Magdalena",
       [
-        "kronika/4"
+        "kronika/4",
+        "kronika/5"
       ]
     ],
     [
@@ -10506,7 +10599,8 @@ window.MRKS = {
     [
       "Gajewski Tomasz",
       [
-        "kronika/4"
+        "kronika/4",
+        "kronika/5"
       ]
     ],
     [
@@ -10531,7 +10625,8 @@ window.MRKS = {
     [
       "Matuszak Zbigniew",
       [
-        "kronika/4"
+        "kronika/4",
+        "kronika/5"
       ]
     ],
     [
@@ -12030,11 +12125,23 @@ window.MRKS = {
     [
       "Od 1984 roku",
       "Hala przy Meissnera 1 na Zaspie",
-      "Halę przystosowano do gry w 1984 roku z pomocą Gdańskiej Stoczni Remontowej.[14] Najwcześniejsza znana nam zapowiedź turnieju pochodzi z 7 kwietnia, a w maju w sali klubu grały już 42 zespoły w drużynowych mistrzostwach okręgu.[251,252]\nW lutym 1985 roku stało tu dwanaście stołów, a latem 1993 roku szesnaście. Tyle samo klub podaje dziś.[49,668,14] W maju 1997 roku w odnowionej hali odbył się turniej Ogólnopolskiej Olimpiady Młodzieży.[224] Drużyna kobiet wywalczyła tu 2 maja 2004 roku awans do ekstraklasy.[207]",
+      "Halę przystosowano do gry w 1984 roku z pomocą Gdańskiej Stoczni Remontowej.[14] Najwcześniejsza znana nam zapowiedź turnieju pochodzi z 7 kwietnia, a w maju w sali klubu grały już 42 zespoły w drużynowych mistrzostwach okręgu.[251,252] W lipcu 1985 roku rozegrano tu mecz reprezentacji okręgów Gdańska i Rostocku.[1004]\nW lutym 1985 roku stało tu dwanaście stołów, a latem 1993 roku szesnaście. Tyle samo klub podaje dziś.[49,668,14] W maju 1997 roku w odnowionej hali odbył się turniej Ogólnopolskiej Olimpiady Młodzieży.[224] Drużyna kobiet wywalczyła tu 2 maja 2004 roku awans do ekstraklasy.[207]",
       6
     ]
   ],
   "news": [
+    [
+      "2 I 2027",
+      "Victoria grała w tenisa stołowego w 1961 roku",
+      "Znaleźliśmy tabelę klasy A z lutego 1961 roku. Jest w niej Victoria Gdańsk, czyli klub, który cztery lata później przyjął nazwę Motława. To najwcześniejszy ślad tenisa stołowego w klubie z Ostrowia. Szukamy nazwisk zawodników.[1008]",
+      "poczatki"
+    ],
+    [
+      "2 I 2027",
+      "Nowe wyniki z lat 1982–1985",
+      "Przeczytaliśmy następne numery „Dziennika Bałtyckiego”. Znamy cztery nowe wyniki z sezonu awansu do I ligi, dzień debiutu w Łodzi i medalistów mistrzostw okręgu z maja 1984 roku. W lipcu 1985 roku w hali MRKS grały reprezentacje Gdańska i Rostocku.[996,997,999,1004]",
+      "kronika/5"
+    ],
     [
       "1 I 2027",
       "Trzecie miejsce w II lidze 1973/74",
@@ -12580,8 +12687,8 @@ window.MRKS = {
         ],
         [
           "1979",
-          287,
-          "1–61, 67–292"
+          292,
+          "1–292"
         ],
         [
           "1980",
@@ -12595,13 +12702,13 @@ window.MRKS = {
         ],
         [
           "1982",
-          118,
-          "60–67, 69–71, 73–78, 80–130, 205–207, 209–210, 212–215, 217–257"
+          244,
+          "1–14, 16–25, 27–29, 32–41, 43–67, 69–71, 73–78, 80–161, 163–167, 169–207, 209–210, 212–215, 217–257"
         ],
         [
           "1983",
-          172,
-          "1–8, 10–14, 16–17, 19–46, 48–61, 63–64, 66–67, 69–96, 98–100, 102–105, 107–110, 201–272"
+          272,
+          "1–14, 16–61, 63–274"
         ],
         [
           "1984",
@@ -12610,8 +12717,8 @@ window.MRKS = {
         ],
         [
           "1985",
-          188,
-          "1–33, 35–71, 74–113, 115–127, 129, 216–233, 235–252, 254–263, 265–282"
+          274,
+          "1–135, 137–155, 157–159, 161–167, 169–173, 175–179, 181–186, 188–203, 205–282"
         ],
         [
           "1986",
@@ -13476,7 +13583,7 @@ window.MRKS = {
       ]
     ]
   ],
-  "seasonNote": "Jeszcze w pierwszej połowie lat siedemdziesiątych w jednej drużynie mogli grać kobiety i mężczyźni. W listopadzie 1967 roku w lidze międzywojewódzkiej, w której grała też Motława, punkt dla Wisły Tczew zdobyła para Padarewska i Janusz. W kwietniu 1972 roku w drugoligowej drużynie MRKS punktowała Teresa Zamiela. W ekstraklasie zespół tworzyło trzech zawodników i jedna zawodniczka, a od jesieni 1975 roku czterech mężczyzn i dwie kobiety. W maju 1976 roku „Nowiny” zapowiedziały, że od nowego sezonu drużyny męskie i żeńskie będą grać w I i II lidze osobno. Wyniki z lat 1965–1976 wpisujemy w kolumnie mężczyzn także wtedy, gdy skład był mieszany.[262,269,440,456]",
+  "seasonNote": "Tabela zaczyna się od Motławy. Wcześniej, w sezonie 1960/61, Victoria zajęła ósme miejsce w klasie A.[1008] Jeszcze w pierwszej połowie lat siedemdziesiątych w jednej drużynie mogli grać kobiety i mężczyźni. W listopadzie 1967 roku w lidze międzywojewódzkiej, w której grała też Motława, punkt dla Wisły Tczew zdobyła para Padarewska i Janusz. W kwietniu 1972 roku w drugoligowej drużynie MRKS punktowała Teresa Zamiela. W ekstraklasie zespół tworzyło trzech zawodników i jedna zawodniczka, a od jesieni 1975 roku czterech mężczyzn i dwie kobiety. W maju 1976 roku „Nowiny” zapowiedziały, że od nowego sezonu drużyny męskie i żeńskie będą grać w I i II lidze osobno. Wyniki z lat 1965–1976 wpisujemy w kolumnie mężczyzn także wtedy, gdy skład był mieszany.[262,269,440,456]",
   "seasons": [
     [
       "1965/66",
@@ -13863,7 +13970,7 @@ window.MRKS = {
     [
       "1953–1966",
       "Klub stoczniowców",
-      "W 1953 roku przy stoczni na Ostrowiu powstało Koło Sportowe „Kolejarz-Ostrów”. Cztery lata później jego członkowie przyjęli statut klubu Victoria, a od 1 maja 1965 roku klub występował jako Motława.[1,2] Nie wiemy, kiedy dokładnie powstała w nim sekcja tenisa stołowego. Najstarszy znany wynik pochodzi z sezonu 1965/66. Juniorzy Motławy przegrali wtedy ze Startem Elbląg 1:5.[3]",
+      "W 1953 roku przy stoczni na Ostrowiu powstało Koło Sportowe „Kolejarz-Ostrów”. Cztery lata później jego członkowie przyjęli statut klubu Victoria, a od 1 maja 1965 roku klub występował jako Motława.[1,2] Nie wiemy, kiedy dokładnie powstała w nim sekcja tenisa stołowego. W lutym 1961 roku Victoria była ósma w klasie A.[1008] Najstarszy znany wynik meczu pochodzi z sezonu 1965/66. Juniorzy Motławy przegrali wtedy ze Startem Elbląg 1:5.[3]",
       "kronika/1",
       1
     ],
@@ -15396,6 +15503,78 @@ window.MRKS = {
     "992": [
       "Końcowa tabela II ligi 1973/74",
       "MRKS zajął trzecie miejsce w grupie C. Wygrał 18 z 28 spotkań, a bilans gier miał 186:122. Przy wynikach ze Startem gazeta zapisała klub jako „MPKS”."
+    ],
+    "993": [
+      "Trzecie miejsce Gajewskiego",
+      "T. Gajewski z MRKS był trzeci w turnieju klasyfikacyjnym juniorów. Wśród juniorek wygrała M. Kucharska, wtedy jeszcze bez klubu."
+    ],
+    "994": [
+      "Siostry Kolbusz na czele",
+      "Marlena i Małgorzata Kolbusz zajęły dwa pierwsze miejsca w wojewódzkim turnieju seniorek. Jacek Maksoń był drugi, a Karolina Kubiak wygrała wśród juniorek młodszych."
+    ],
+    "995": [
+      "Dwa razy 7:3 z Budowlanymi",
+      "Tenisistki MRKS prowadziły w II lidze i dwa razy wygrały z Budowlanymi Poznań 7:3. Punkty zdobyły siostry Kolbusz i Kattan."
+    ],
+    "996": [
+      "MRKS na czele II ligi",
+      "MRKS pokonał LZS Giżyce dwa razy po 10:0. Na kolejkę przed końcem rundy wyprzedzał Spółdzielcę Koszalin i Stoczniowca Barlinek."
+    ],
+    "997": [
+      "Debiut w I lidze",
+      "Tenisistki MRKS zaczęły sezon w Łodzi. Włókniarz pokonał beniaminka dwa razy 8:2."
+    ],
+    "998": [
+      "Szóste miejsce w październiku",
+      "Po ośmiu meczach I ligi MRKS miał trzy punkty i bilans gier 25:55. Był szósty, przed AZS Gliwice i Pogonią Siedlce."
+    ],
+    "999": [
+      "Mistrzostwa okręgu na Zaspie",
+      "W hali MRKS grało 96 juniorek i juniorów. Ewa Kobylarz zdobyła dwa tytuły, a młodsi zawodnicy MRKS wygrali oba deble i miksta."
+    ],
+    "1000": [
+      "Drugie miejsce w Wejherowie",
+      "W turnieju o puchar spółdzielni „Zryw” grało 81 osób z 24 zespołów. MRKS był drugi, a Izabela Kotarba i Zbigniew Matuszak wygrali swoje grupy."
+    ],
+    "1001": [
+      "Mielewczyk wygrywa strefę",
+      "J. Mielewczyk z MRKS zwyciężył w strefowym turnieju seniorów. Ewa Kobylarz zajęła czwarte miejsce wśród seniorek."
+    ],
+    "1002": [
+      "MRKS wygrywa ligę okręgową",
+      "Tenisistki MRKS skończyły ligę okręgową na pierwszym miejscu, przed AZS AWF Gdańsk. Mężczyźni byli w swojej grupie trzeci."
+    ],
+    "1003": [
+      "Rostock przyjeżdża na Zaspę",
+      "Gazeta zapowiedziała na 9 i 10 lipca turniej i mecz okręgów Gdańska i Rostocku w hali MRKS przy Meissnera."
+    ],
+    "1004": [
+      "Gdańsk – Rostock w hali MRKS",
+      "Kobiety z Gdańska przegrały z Rostockiem 7:11, a mężczyźni wygrali 12:6. W turnieju indywidualnym grali też Truszczyński, Piński i Rutkowski."
+    ],
+    "1005": [
+      "Mielewczyk pierwszy, Kucharska druga",
+      "J. Mielewczyk wygrał wojewódzki turniej seniorów. Wśród seniorek druga była M. Kucharska-Skuratowicz, zapisana jako zawodniczka MRKS."
+    ],
+    "1006": [
+      "Dwóch juniorów MRKS na czele strefy",
+      "W gdańskim turnieju strefowym grało 128 osób. Wśród juniorów wygrał Rutkowski przed Truszczyńskim."
+    ],
+    "1007": [
+      "Dwa dni turnieju na Zaspie",
+      "Katarzyna Mielewczyk, Krzysztof Piński i P. Sikora zajęli drugie miejsca w wojewódzkim turnieju klasyfikacyjnym juniorów i juniorów młodszych."
+    ],
+    "1009": [
+      "Kajakarze Victorii w Elblągu",
+      "Zapowiedź czwórmeczu kajakarzy Polonii i Victorii z Gdańska, Zatoki Puck i Pirata Elbląg."
+    ],
+    "1010": [
+      "Łucznicy na stadionie Victorii",
+      "W zawodach w Oliwie startowało 85 łuczników. Wśród juniorów wygrał Romuald Borowik z Victorii."
+    ],
+    "1008": [
+      "Victoria w klasie A",
+      "Końcowa tabela klasy A w tenisie stołowym. Victoria Gdańsk zajęła ósme miejsce wśród dziesięciu drużyn. Wygrały rezerwy Konradii przed Wisłą Tczew."
     ]
   },
   "matches": [
@@ -16181,6 +16360,54 @@ window.MRKS = {
     ],
     [
       "1981/82",
+      "~1982-02-22",
+      "k",
+      "Budowlani Poznań",
+      "",
+      "7:3",
+      "II liga",
+      "995",
+      "",
+      5
+    ],
+    [
+      "1981/82",
+      "~1982-02-22",
+      "k",
+      "Budowlani Poznań",
+      "",
+      "7:3",
+      "II liga",
+      "995",
+      "",
+      5
+    ],
+    [
+      "1981/82",
+      "~1982-03-24",
+      "k",
+      "LZS Giżyce",
+      "",
+      "10:0",
+      "II liga",
+      "996",
+      "",
+      5
+    ],
+    [
+      "1981/82",
+      "~1982-03-24",
+      "k",
+      "LZS Giżyce",
+      "",
+      "10:0",
+      "II liga",
+      "996",
+      "",
+      5
+    ],
+    [
+      "1981/82",
       "1982-05",
       "k",
       "Start Włocławek",
@@ -16193,25 +16420,25 @@ window.MRKS = {
     ],
     [
       "1982/83",
-      "1982-09",
+      "1982-09-04",
       "k",
       "Włókniarz Łódź",
-      "",
+      "w",
       "2:8",
       "I liga",
-      "475",
+      "475,997",
       "",
       5
     ],
     [
       "1982/83",
-      "1982-09",
+      "1982-09-05",
       "k",
       "Włókniarz Łódź",
-      "",
+      "w",
       "2:8",
       "I liga",
-      "475",
+      "475,997",
       "",
       5
     ],
