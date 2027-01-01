@@ -8,7 +8,7 @@ window.MRKS = {
         "W 1953 roku przy stoczni powstało Koło Sportowe „Kolejarz-Ostrów”. Jego radzie przewodniczył inżynier Jerzy Perko. Cztery lata później, 25 lutego 1957 roku, 21 członków koła przyjęło statut Klubu Sportowego „Victoria”. Pierwszym prezesem został Perko, a wiceprezesami Antoni Czarnowski i Henryk Dąbrowski.[1]",
         "Najstarszy wynik drużyny z Ostrowia, jaki znaleźliśmy, pochodzi z boksu. W listopadzie 1955 roku w świetlicy Stoczni Remontowej Kolejarz-Ostrów wygrał ze Stalą Gdańsk 12:8 w meczu klasy B. „Głos Wybrzeża” podał wyniki wszystkich walk. Za najładniejszą uznał zwycięstwo Madejskiego z Kolejarza nad Piernickim.[307]",
         "W niedzielę 21 lutego 1965 roku na godz. 10 zwołano walne zebranie Victorii w klubie „Akwen” przy Wałach Piastowskich 24. Członkowie wybrali nową nazwę. Od 1 maja wszyscy zawodnicy Victorii reprezentowali już Motławę. Siedziba pozostała na Ostrowiu. Na czele klubu stanął Stanisław Arasimowicz.[1,2,73]",
-        "Nie wiadomo, czy tenisiści stołowi grali już w Kolejarzu-Ostrowie lub Victorii. Tabela klasy wojewódzkiej z grudnia 1953 roku obejmuje sześć drużyn, ale koła z Ostrowia wśród nich nie ma.[306] Potem dyscyplina w województwie podupadła. Między 1957 a 1961 rokiem liczba sekcji spadła ze 129 do 15.[690] W styczniu 1964 roku w klasie okręgowej grało dwanaście drużyn. Victorii też tam nie było.[656] W sezonie 1965/66 Motława miała drużynę juniorów. Dokładnej daty powołania sekcji nie znamy.[1,3,62]"
+        "Nie wiadomo, czy tenisiści stołowi grali już w Kolejarzu-Ostrowie lub Victorii. Tabela klasy wojewódzkiej z grudnia 1953 roku obejmuje sześć drużyn, ale koła z Ostrowia wśród nich nie ma.[306] Potem dyscyplina w województwie podupadła. Między 1957 a 1961 rokiem liczba sekcji spadła ze 129 do 15.[690] Pod koniec 1961 roku w III lidze okręgu grało dwanaście drużyn. Tyle samo było ich w klasie okręgowej w styczniu 1964 roku. Victorii nie ma w żadnej z tych tabel.[714,656] W sezonie 1965/66 Motława miała drużynę juniorów. Dokładnej daty powołania sekcji nie znamy.[1,3,62]"
       ]
     },
     {
@@ -45,7 +45,7 @@ window.MRKS = {
         "W sezonie 1970/71 MRKS grał w II lidze i przyjmował rywali w sali Gdańskiej Stoczni Remontowej na Ostrowiu. W styczniu pokonał tam Energetyka Łódź 8:3. W lutym gazeta zapowiadała w tym samym miejscu mecz z Elektrykiem Toruń, ale jego wyniku nie znaleźliśmy. Na początku maja drużyna wygrała 10:1 z AZS Białystok.[258,259,260,261] W sierpniu „Głos Nowej Huty” wymienił MRKS wśród ośmiu zespołów, które miały zagrać w barażach o ekstraklasę.[614] We wrześniowym turnieju w Stalowej Woli grało jednak tylko sześć drużyn, bez MRKS. Dlaczego gdańszczan zabrakło, nie wiemy.[663] W następnym sezonie nadal byli w II lidze.[269,664]",
         "W marcu 1972 roku MRKS wygrał obie konkurencje na mistrzostwach okręgu seniorów w Lęborku. Mistrzynią została trzynastoletnia Teresa Zamiela, a drugie miejsce zajęła jej klubowa koleżanka, czternastoletnia Grażyna Mioduszewska. Wśród mężczyzn zwyciężył Bogdan Niedziałkowski.[267] Pod koniec kwietnia drużyna MRKS przegrała w sali stoczni remontowej mecz II ligi z Polonią Warszawa 4:7. Dwa punkty zdobył Niedziałkowski, po jednym Zamiela i Weisbrodt. Kobiety i mężczyźni grali więc w jednym zespole.[268,269]",
         "Jesienią 1972 roku MRKS wygrał cztery mecze II ligi. Na początku października pokonał Hutnika Warszawa 9:2 i 10:1, a w listopadzie dwa razy po 8:3 AZS Białystok. Zimą i wiosną gazeta zapowiadała w Gdańsku mecze z Tęczą i Eltą z Łodzi oraz z Neptunem Starogard Gdański. Ich wyników nie znaleźliśmy. W czerwcu 1973 roku MRKS wygrał oba spotkania z Elektrykiem Poznań, 7:4 i 8:3.[277,283,274,278,279,281] Końcowej tabeli nie mamy. W maju „Nowiny Rzeszowskie” i „Nowiny Gliwickie” zaliczyły MRKS do mistrzów grup, którzy powalczą o I ligę. W czerwcowym turnieju zagrał jednak Start Włocławek.[665,666,701] W marcu 1973 roku Ryszard Weisbrodt znalazł się wśród dziesięciorga trenerów i wychowawców wyróżnionych w województwie przez Związek Młodzieży Socjalistycznej. Klubów gazeta nie wymieniła.[275]",
-        "Pod koniec czerwca 1973 roku juniorki i juniorzy MRKS zdobyli w Lublinie drużynowe mistrzostwo Polski. Startowało 35 drużyn. W meczu o pierwsze miejsce juniorki wygrały 3:1 z Siarką Tarnobrzeg, w której grały siostry Ewa i Bożena Olek. Juniorzy pokonali w swoim finale Karpaty Krosno 5:2. Wyniki podały „Nowiny Rzeszowskie”. Wymieniły zawodników obu pokonanych drużyn, ale nie gdańszczan.[688] Miesiąc wcześniej, na mistrzostwach Polski w Gliwicach, Tadeusz Klimkowski zajął drugie miejsce w singlu młodzików. Finał przegrał 11:21 i 19:21 ze Stefanem Dryszlem z miejscowego AZS. Debla Dryszel wygrał w parze z Leszkiem Kucharskim, którego gazeta zapisała już jako zawodnika AZS Gdańsk.[702]",
+        "Pod koniec czerwca 1973 roku juniorki i juniorzy MRKS zdobyli w Lublinie drużynowe mistrzostwo Polski. Turniej zaczął się w czwartek 28 czerwca rano, w sali gimnastycznej Szkoły Podstawowej nr 18 przy alei Długosza.[713] Startowało 35 drużyn. W meczu o pierwsze miejsce juniorki wygrały 3:1 z Siarką Tarnobrzeg, w której grały siostry Ewa i Bożena Olek. Juniorzy pokonali w swoim finale Karpaty Krosno 5:2. Wyniki podały „Nowiny Rzeszowskie”. Wymieniły zawodników obu pokonanych drużyn, ale nie gdańszczan.[688] Miesiąc wcześniej, na mistrzostwach Polski w Gliwicach, Tadeusz Klimkowski zajął drugie miejsce w singlu młodzików. Finał przegrał 11:21 i 19:21 ze Stefanem Dryszlem z miejscowego AZS. Debla Dryszel wygrał w parze z Leszkiem Kucharskim, którego gazeta zapisała już jako zawodnika AZS Gdańsk.[702]",
         "W lipcu w hali Wandy w Nowej Hucie odbyły się finały tenisa stołowego III Ogólnopolskiej Spartakiady Młodzieży. Grażyna Mioduszewska wygrała singla dziewcząt. W finale pokonała 2:1 Ewę Olek.[612,662,689] Jacek Mielewczyk i Tadeusz Klimkowski przegrali finał debla 1:2, a ostatniego seta 21:23. W mikście Mielewczyk i Teresa Zamiela zajęli drugie miejsce, po finale przegranym 1:2. „Gazeta Krakowska” pomyliła nazwisko gdańszczanki, podał je „Głos Nowej Huty”. Cała czwórka występowała jako reprezentacja Gdańska, bez nazw klubów.[612,662] Na pierwszej stronie tego samego numeru jest zdjęcie gdańskiego debla w czasie gry.[613]",
         "Pierwsza drużyna MRKS nadal grała w II lidze. We wrześniu 1973 roku wygrała w Starogardzie z Neptunem 8:3 i 10:1, a w listopadzie w Szczecinie dwa razy po 8:3 z Czarnymi. Pod koniec miesiąca dwukrotnie uległa rezerwom Startu Włocławek, 4:7 i 3:8.[284,285,286] W grudniu Bogdan Niedziałkowski był już zawodnikiem Arki Gdynia, która prowadziła w lidze okręgowej.[287]",
         "W styczniu 1974 roku Teresa Zamiela i Grażyna Mioduszewska wystąpiły w Lubinie w 42. indywidualnych mistrzostwach Polski. Razem zajęły piąte miejsce w deblu, a Zamiela była siódma w singlu. W mikście Mioduszewska i Marek Skibiński z Włocławka zajęli piąte miejsce, a Zamiela i Adam Pade ze Szczecina szóste. Magdalena Kucharska, wtedy już zawodniczka AZS Gdańsk, była szósta w deblu.[7] W mikście wystąpiła z synem Leszkiem.[451]",
@@ -3528,6 +3528,14 @@ window.MRKS = {
     [
       "„Głos Pomorza”, 6 III 1989, nr 55, s. 7, Mecze Pogoni i Spółdzielcy.",
       "https://bibliotekacyfrowa.eu/Content/3933/Image001.pdf#page=7"
+    ],
+    [
+      "„Kurier Lubelski”, 28 VI 1973, nr 150, s. 2, Dziś w Lublinie.",
+      "https://biblioteka.teatrnn.pl/Content/79020/kl_1973_17_150.pdf?handler=pdf#page=2"
+    ],
+    [
+      "„Dziennik Bałtycki”, 10–11 XII 1961, nr 295, s. 7, W III lidze tenisa stołowego.",
+      "https://bibliotekacyfrowa.eu/Content/22613/PDF/23218-0001.pdf#page=7"
     ]
   ],
   "extra39": [
@@ -3542,6 +3550,14 @@ window.MRKS = {
     [
       "9 września 1961",
       "Okręgowy związek zebrał się po raz pierwszy od 1957 roku. Z referatu, który przytoczył w październiku „Dziennik Bałtycki”, wynika, że w województwie ze 129 sekcji zostało 15, a z 2017 zawodników 200. Nie wiemy, czy wśród tych piętnastu była Victoria. Mógłby to wyjaśnić protokół zebrania albo załącznik do referatu.[690]"
+    ],
+    [
+      "20 października 1961",
+      "Plenum Wojewódzkiego Komitetu Kultury Fizycznej i Turystyki przyjęło uchwałę o rozwoju sportu w województwie gdańskim w latach 1962–1965. Wiceprzewodniczący komitetu Wacław Jurkiewicz omówił w referacie 22 dyscypliny. „Dziennik Bałtycki” szeroko streścił referat, ale postanowień uchwały nie podał.[690]"
+    ],
+    [
+      "10–11 grudnia 1961",
+      "„Dziennik Bałtycki” wydrukował tabelę III ligi okręgu po pierwszej rundzie. Prowadziła Polonia Gdańsk przed rezerwami Startu Gdynia i Conradią Gdańsk. Wśród dwunastu drużyn nie ma Victorii.[714]"
     ],
     [
       "16 stycznia 1964",
@@ -7105,7 +7121,7 @@ window.MRKS = {
     ],
     [
       "VI 1973",
-      "Juniorki i juniorzy MRKS zdobywają w Lublinie drużynowe mistrzostwo Polski. Juniorki wygrywają w finale z Siarką Tarnobrzeg 3:1, juniorzy z Karpatami Krosno 5:2.[688]",
+      "Juniorki i juniorzy MRKS zdobywają w Lublinie drużynowe mistrzostwo Polski. Turniej zaczyna się 28 czerwca w sali Szkoły Podstawowej nr 18.[713] Juniorki wygrywają w finale z Siarką Tarnobrzeg 3:1, juniorzy z Karpatami Krosno 5:2.[688]",
       "kronika/4"
     ],
     [
@@ -7547,7 +7563,7 @@ window.MRKS = {
     ],
     [
       "Kto grał w młodzieżowych drużynach z lat 1973–1980?",
-      "W czerwcu 1973 roku juniorki i juniorzy MRKS zdobyli w Lublinie drużynowe mistrzostwo Polski.[688] Rok później w Kielcach juniorki zajęły pierwsze lub drugie miejsce w drużynowych mistrzostwach Polski.[611,661] Wyniki mogło podać kieleckie „Słowo Ludu”. Juniorzy MRKS zdobyli drużynowe wicemistrzostwo Polski w Łomży w 1976 roku i w Nysie rok później. Juniorki były trzecie we Wrocławiu w 1980 roku. Gazety podały tylko kolejność drużyn. Szukamy nazwisk, dyplomów i zdjęć.[469,525,526]",
+      "W czerwcu 1973 roku juniorki i juniorzy MRKS zdobyli w Lublinie drużynowe mistrzostwo Polski.[688] „Kurier Lubelski” napisał o rozpoczęciu turnieju, ale na stronach sportowych do 3 lipca nie podał wyników.[713] Rok później w Kielcach juniorki zajęły pierwsze lub drugie miejsce w drużynowych mistrzostwach Polski.[611,661] Wyniki mogło podać kieleckie „Słowo Ludu”. Juniorzy MRKS zdobyli drużynowe wicemistrzostwo Polski w Łomży w 1976 roku i w Nysie rok później. Juniorki były trzecie we Wrocławiu w 1980 roku. Gazety podały tylko kolejność drużyn. Szukamy nazwisk, dyplomów i zdjęć.[469,525,526]",
       "kronika/4"
     ],
     [
@@ -10076,6 +10092,12 @@ window.MRKS = {
     ]
   ],
   "news": [
+    [
+      "1 I 2027",
+      "Sala w Lublinie i tabela z 1961 roku",
+      "Wiemy już, kiedy i gdzie zaczęły się mistrzostwa, z których juniorki i juniorzy MRKS przywieźli w 1973 roku dwa złota. Na stronie o początkach sekcji przybyły dwa wpisy z 1961 roku: plenum wojewódzkiego komitetu i tabela III ligi.[713,714,690]",
+      "kronika/4"
+    ],
     [
       "1 I 2027",
       "Zawodniczki MRKS na zdjęciu",
@@ -12722,7 +12744,7 @@ window.MRKS = {
     ],
     "690": [
       "Ze 129 sekcji zostało 15",
-      "Fragment referatu o stanie tenisa stołowego w województwie gdańskim. W 1957 roku związek miał 129 sekcji i 2017 zawodników, cztery lata później 15 sekcji i 200 zawodników. Klubów gazeta nie wymieniła."
+      "Fragment referatu o stanie tenisa stołowego w województwie gdańskim. W 1957 roku związek miał 129 sekcji i 2017 zawodników, cztery lata później 15 sekcji i 200 zawodników. Klubów gazeta nie wymieniła. Na tej samej stronie jest relacja z plenum, które przyjęło uchwałę o rozwoju sportu w latach 1962–1965."
     ],
     "691": [
       "Porażka i remis ze Spółdzielcą",
@@ -12811,6 +12833,14 @@ window.MRKS = {
     "712": [
       "Pogoń wygrywa z MRKS 10:7",
       "Ostatnie mecze pierwszej części II ligi. Pogoń Lębork pokonała MRKS i rezerwy AZS AWF i weszła do turniejów o miejsca 1–4."
+    ],
+    "713": [
+      "Pierwszy dzień mistrzostw w Lublinie",
+      "Krótka notatka o drużynowych mistrzostwach Polski juniorek i juniorów. Zaczęły się tego dnia rano w sali gimnastycznej Szkoły Podstawowej nr 18 przy alei Długosza. W piątek grano od dziewiątej. Drużyn gazeta nie wymieniła."
+    ],
+    "714": [
+      "III liga po pierwszej rundzie",
+      "Tabela dwunastu drużyn z województwa gdańskiego. Pierwsza była Polonia Gdańsk z 20 punktami, ostatni Start Elbląg z dwoma. Victorii w tabeli nie ma."
     ]
   },
   "matches": [
