@@ -511,6 +511,10 @@ mark{background:#f6dfae;color:inherit;padding:0 1px}
 .ranges .none{color:var(--muted)}
 .copy{border:1px solid var(--ink);min-height:44px;padding:0 16px;margin:4px 0 22px;font:700 18px/1 var(--title)}
 .copy:hover{background:#efe8d6}
+.send{margin:26px 0 8px}
+.send .copy{margin:0}
+.send p{overflow-wrap:anywhere}
+.send+.related{margin-top:22px}
 .ranges>div>div{display:block}
 
 .brief h2 .meta{display:block;margin:0 0 6px;font-weight:400}
@@ -684,4 +688,4 @@ noscript a{text-decoration:underline}
 #archive-more:empty{display:none}
 #archive-more .copy{margin:0}
 @media(max-width:880px){.fresh{grid-template-columns:1fr;padding-top:34px;gap:26px}.fresh aside .cta{gap:8px 20px}}
-@media print{.share,#archive-more{display:none!important}}
+@media print{.share,.send,#archive-more{display:none!important}}

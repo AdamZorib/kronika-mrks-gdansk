@@ -105,6 +105,8 @@ function table(data,cap,refs,kind=''){
 }
 const address=$('meta[property="og:url"]').content;
 const quote=(path,title,what='tę stronę')=>`<details class="quote"><summary>Zacytuj ${what}</summary><p>„${esc(title)}”, w: „Od Motławy do MRKS. Kronika sekcji tenisa stołowego”, ${esc(address+'#'+path)}, dostęp ${new Date().toLocaleDateString('pl-PL',{day:'numeric',month:'long',year:'numeric'})}.</p><button type="button" class="copy" data-copy>Skopiuj opis</button></details>`;
+// Link prowadzi do osobnego pliku, przy którym komunikator pokaże tytuł i opis.
+const send=(file,what)=>`<div class="send"><button type="button" class="copy" data-send="${esc(address+file+'.html')}">${navigator.share?'Wyślij link do '+what:'Skopiuj link do '+what}</button></div>`;
 function chapter(n){
  const c=num(D.chapters,n),heads=D.heads.filter(h=>h[0]===n);
  const related=D.photos.map((ph,i)=>ph.chapter===n+2?`<a class="related" href="#ludzie/${i+1}"><span class="meta">Ludzie</span>${esc(ph.head)} ${arrow}</a>`:'').join('');
@@ -117,7 +119,7 @@ function chapter(n){
  ${D.finals.map((f,i)=>f.chapter===n?scoreboard(f,i)+table(f.rows,f.caption,f.refs):'').join('')}
  ${n===9?table(D.rank,'Miejsce MRKS w klasyfikacji klubów PZTS','','rank'):''}
  ${n===14?table(D.league,'Drużyna kobiet MRKS w ekstraklasie i I lidze • mecze: zwycięstwa, remisy, porażki','','seasons'):''}
- ${cast('kronika/'+n)}${quote('kronika/'+n,c.title,'ten rozdział')}
+ ${cast('kronika/'+n)}${quote('kronika/'+n,c.title,'ten rozdział')}${send('kronika/'+n,'rozdziału')}
  ${paths[n]?`<a class="related" href="#${paths[n][0]}"><span class="meta">Zobacz też</span>${paths[n][1]} ${arrow}</a>`:''}
  ${related}${pager('kronika',n,D.chapters,'Rozdziały')}</article>`;
 }
@@ -486,6 +488,13 @@ main.addEventListener('click',async e=>{
  try{await navigator.clipboard.writeText(p.textContent);b.textContent='Skopiowano';}
  catch{getSelection().selectAllChildren(p);b.textContent='Zaznaczono, skopiuj ręcznie';}
 });
+main.addEventListener('click',async e=>{
+ const b=e.target.closest('[data-send]');if(!b)return;
+ const url=b.dataset.send;
+ if(navigator.share)try{return await navigator.share({title:main.querySelector('h1').textContent,url});}catch(x){if(x.name==='AbortError')return;}
+ try{await navigator.clipboard.writeText(url);b.textContent='Skopiowano link';}
+ catch{let p=b.parentNode.querySelector('p');if(!p){p=document.createElement('p');p.textContent=url;b.before(p);}getSelection().selectAllChildren(p);b.textContent='Zaznaczono, skopiuj ręcznie';}
+});
 // Osoby z jednego rozdziału, w kolejności alfabetycznej.
 function cast(path){
  const list=D.people.map(([n,paths],i)=>[n,paths,i+1]).filter(p=>p[1].includes(path)).sort((a,b)=>a[0].localeCompare(b[0],'pl'));
@@ -650,6 +659,7 @@ function season(y){
  ${told.length?`<h2 class="gap">W kronice</h2><div class="told">${told.map(([i,t])=>`<section><div><span class="meta">Rozdział ${i}</span><a class="more" href="#kronika/${i}">${esc(D.chapters[i-1].title)} ${arrow}</a></div><div>${t.map(para).join('')}</div></section>`).join('')}</div>`:''}
  ${press.length?`<aside class="archive-cross"><h2>W prasie</h2>${press.map(r=>`<a href="#archiwum/${r.id}"><span class="meta">${esc(r.date)}</span><span>${tidy(r.lead)} ${arrow}</span></a>`).join('')}</aside>`:''}
  ${won.length?`<h2 class="gap">Medale z lat ${y} i ${y+1}</h2><p class="note">Przy medalach zapisaliśmy rok zawodów. Część mogła przypaść na sąsiedni sezon.</p><div class="medals">${medalList(won)}</div>`:''}
+ ${send('sezon/'+y,'sezonu')}
  <a class="related" href="#kronika/${n}"><span class="meta">Kronika</span>${esc(D.chapters[n-1].title)} ${arrow}</a>
  <nav class="pager" aria-label="Poprzedni i następny sezon">${step(D.seasons[at-1],'← Wcześniej')}${step(D.seasons[at+1],'Później →')}</nav></section>`;
 }
