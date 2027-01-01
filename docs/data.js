@@ -86,12 +86,12 @@ window.MRKS = {
       "date": "1982–1992",
       "title": "Zanim otwarto halę",
       "body": [
-        "W maju 1982 roku „Wieczór Wybrzeża” podliczył, że w sekcji grało 87 osób. O dostępności sal decydowali dyrektorzy szkół, gospodarze obiektów, a czasem nawet woźni. W tych warunkach zawodniczki MRKS wygrały grupę północną II ligi i szykowały się do walki o awans.[11]",
+        "W maju 1982 roku „Wieczór Wybrzeża” podliczył, że w sekcji grało 87 osób. O dostępności sal decydowali dyrektorzy szkół, gospodarze obiektów, a czasem nawet woźni. W tych warunkach zawodniczki MRKS wygrały grupę północną II ligi i szykowały się do walki o awans.[11] Jesienią 1981 roku przywiozły z Koszalina zwycięstwo 6:4 i remis 5:5 ze Spółdzielcą. W grudniu obie drużyny miały po 19 punktów i prowadziły w grupie.[683,684]",
         "Na początku maja MRKS wygrał we Włocławku ze Startem 8:2 i prowadził w grupie finałowej. Najskuteczniej grały Marlena Kolbusz i debiutująca w klubie Małgorzata Kucharska. O awansie rozstrzygnął turniej barażowy, w którym zagrały Marlena i Małgorzata Kolbusz oraz Kucharska. Zapowiadano go na 12 i 13 czerwca, z AZS Gliwice i Solą Radom. Drużynę trenowali Ryszard Weisbrodt i Aleksander Mielewczyk.[11,237,239] Kucharska wygrała też w maju mistrzostwa okręgu juniorek przed klubową koleżanką Karoliną Kubiak. Kubiak zwyciężyła w młodszej grupie, a trzecia była tam Ewa Kobylarz.[238]",
         "Jesienią grały już w I lidze. Pierwsze cztery mecze przegrały, dwa z Włókniarzem Łódź po 2:8 i dwa ze Spójnią Warszawa, 3:7 i 1:9.[474,475] W dwóch następnych, z Pogonią Siedlce, zremisowały 5:5 i zwyciężyły 7:3. Marlena Kolbusz zdobyła w tych spotkaniach pięć punktów w singlu. Małgorzata Kolbusz dołożyła trzy punkty, Małgorzata Kucharska dwa, a Małgorzata Kattan jeden. Jeden punkt przyniosła też wygrana Kucharskiej i Marleny Kolbusz w deblu.[12] W połowie października w Tarnobrzegu uległy Siarce 3:7 i 2:8. Kucharska pokonała dwa razy Bożenę Świetlicką i wygrała oba deble w parze z M. Kolbusz. Gazeta nie podała, czy chodzi o Marlenę, czy o Małgorzatę. Rzeszowskie „Nowiny” przedstawiły Kucharską jako szesnastoletnią siostrę Leszka Kucharskiego.[473]",
         "Pod koniec listopada MRKS przegrał z AZS Gliwice 1:9 i 2:8, a w grudniu dwa razy uległ u siebie 2:8 Motorowi Lublin. Po dwunastu meczach miał trzy punkty, wszystkie ze spotkań z Pogonią. W styczniu przegrał jeszcze dwa razy po 1:9 z GKS Jastrzębie.[500] W tabeli wyprzedzał tylko drużynę z Siedlec i trafił do grupy walczącej o utrzymanie.[12,240,241,242,244]",
         "O miejscach w tej grupie miały rozstrzygnąć cztery turnieje. Pierwszy odbył się w lutym 1983 roku w Siedlcach. MRKS przegrał z Siarką Tarnobrzeg 2:8 i z AZS Gliwice, ale wyniku drugiego meczu gazeta nie podała.[610] Z tabel wynika, że pokonał wtedy Pogoń Siedlce.[247,500] W marcu, w turnieju w Gdańsku, przegrał 1:9 z AZS Gliwice i 3:7 z Siarką Tarnobrzeg, a Pogoń pokonał 8:2. Gazeta uznała wtedy spadek MRKS i Pogoni za przesądzony. Pod koniec miesiąca w Gliwicach padły dokładnie te same wyniki. W kwietniu, w ostatnim turnieju w Tarnobrzegu, gdańszczanki jeszcze raz wygrały z drużyną z Siedlec, tym razem 7:3. Skończyły sezon na siódmym miejscu.[247,248,471,472]",
-        "Jesienią 1983 roku tenisistki wróciły do II ligi. W listopadzie „Głos Pomorza” opisał dwa mecze w Gdańsku ze Spółdzielcą Koszalin. Po remisie 5:5 MRKS wygrał 8:2.[403]",
+        "Jesienią 1983 roku tenisistki wróciły do II ligi. W listopadzie „Głos Pomorza” opisał dwa mecze w Gdańsku ze Spółdzielcą Koszalin. Po remisie 5:5 MRKS wygrał 8:2.[403] W lutym 1984 roku gdańszczanki były trzecie wśród sześciu drużyn, za Startem Włocławek i Wartą Gorzów.[685] W marcu przywiozły z Koszalina remis 5:5 i zwycięstwo 7:3.[686]",
         "W regionie te same zawodniczki należały do czołówki. W styczniu 1983 roku wojewódzki turniej klasyfikacyjny wygrała Kucharska przed Marleną Kolbusz i Kattan. Wśród mężczyzn wygrał Jacek Maksoń, a drugi był Sylwin Paszyński, także z MRKS. Trzy tygodnie później Marlena Kolbusz była najlepsza w turnieju strefowym. W mistrzostwach województwa w Starogardzie Gdańskim Kucharska zdobyła złoto w mikście ze Zbigniewem Kucharskim z AZS AWF, srebro w deblu z Kattan i brąz w singlu. Kattan była w singlu druga.[243,245,246]",
         "Rok później, znów w Starogardzie, Ewa Kobylarz wygrała miksta z Janem Łowieckim z AZS AWF. Karolina Kubiak była w singlu druga, a Kattan trzecia. Razem zajęły trzecie miejsce w deblu.[249] W kwietniu 1984 roku wojewódzki turniej juniorek wygrała Izabella Korycka, wcześniej zawodniczka AZS AWF. Wśród juniorek młodszych Izabela Kotarba była druga, a Katarzyna Mielewczyk trzecia.[246,250]",
         "Jedną z sal tamtego czasu zapamiętał dziennikarz Radia Gdańsk. Na mecze Jacka Mielewczyka, syna trenera Aleksandra i podstawowego zawodnika trzecioligowej drużyny, chodził do sali ZSBO przy ówczesnej ulicy Karola Marksa.[13,24] Był to Zespół Szkół Budownictwa Okrętowego we Wrzeszczu.[304] W 1981 roku „Wieczór Wybrzeża” nazwał tę salę „salą sportową MRKS”, a w listopadzie 1982 roku zapowiedziano tam ligowe mecze z AZS Gliwice.[305,302]",
@@ -3407,6 +3407,22 @@ window.MRKS = {
     [
       "„Głos Pomorza”, 30 IV 1980, nr 97, s. 12, Pingpongistki II ligi zakończyły sezon.",
       "https://zbc.ksiaznica.szczecin.pl/Content/18009/DjVu/GP_1980_97.djvu"
+    ],
+    [
+      "„Głos Pomorza”, 27 X 1981, nr 214, s. 10, tenis stołowy.",
+      "https://bibliotekacyfrowa.eu/Content/3617/Image001.pdf#page=10"
+    ],
+    [
+      "„Głos Pomorza”, 18 XII 1981, nr 252, s. 4, Spółdzielca liderem.",
+      "https://bibliotekacyfrowa.eu/Content/3655/Image001.pdf#page=4"
+    ],
+    [
+      "„Głos Pomorza”, 10 II 1984, nr 35, s. 7, Ze stołów pingpongowych.",
+      "https://bibliotekacyfrowa.eu/Content/4942/Image001.pdf#page=7"
+    ],
+    [
+      "„Głos Pomorza”, 5 III 1984, nr 55, s. 7, Ze stołów pingpongowych.",
+      "https://bibliotekacyfrowa.eu/Content/4979/Image001.pdf#page=7"
     ]
   ],
   "extra39": [
@@ -10592,6 +10608,16 @@ window.MRKS = {
       "„Trybuna Robotnicza”",
       [
         [
+          "1971",
+          16,
+          "204–219"
+        ],
+        [
+          "1974",
+          16,
+          "118–122, 142–143, 147–155"
+        ],
+        [
           "1975",
           7,
           "84–90"
@@ -10626,6 +10652,16 @@ window.MRKS = {
     [
       "„Gazeta Krakowska”",
       [
+        [
+          "1971",
+          9,
+          "205–213"
+        ],
+        [
+          "1974",
+          35,
+          "53–54, 59–60, 65–66, 71–72, 77–78, 83–84, 89, 94–95, 100–101, 106–107, 112–113, 118–125, 142–144, 148–150"
+        ],
         [
           "1975",
           20,
@@ -10668,13 +10704,28 @@ window.MRKS = {
         ],
         [
           "1996",
-          12,
-          "54–55, 60–61, 66–67, 72–73, 78–79, 84, 89"
+          47,
+          "54–55, 60–61, 66–67, 72–73, 78–79, 84, 89, 205–206, 211–212, 217–218, 223–224, 229–230, 235–236, 241–242, 247–248, 253–254, 258–259, 264, 269–270, 275–276, 281–282, 287–288, 293–294, 299–300, 303–304"
+        ],
+        [
+          "1997",
+          85,
+          "4–5, 10–11, 16–17, 22–23, 28–29, 34–35, 40–41, 46–47, 52–53, 58–59, 64–65, 70–71, 76, 81–82, 87–88, 93–94, 99–100, 103–104, 109–110, 115–116, 121–122, 126–127, 132–133, 138–139, 144–145, 150, 203–204, 209–210, 215–216, 221–222, 227–228, 233–234, 239–240, 245–246, 251–252, 256–257, 262, 267–268, 273–274, 279–280, 285–286, 291–292, 297–298, 301–302"
+        ],
+        [
+          "1998",
+          109,
+          "3–4, 9–10, 15–16, 21–22, 27–28, 33–34, 39–40, 45–46, 51–52, 57–58, 63–64, 69–70, 75–76, 81, 87, 92–93, 98, 102–151, 204, 209–210, 215–216, 221–222, 227–228, 233–234, 239–240, 245–246, 251–252, 257–258, 281, 286–287, 292–293, 298–299, 302–303"
+        ],
+        [
+          "1999",
+          93,
+          "2–3, 8–9, 14–15, 20–21, 26–27, 31–33, 38–39, 44–45, 50–51, 56–57, 62–63, 68–69, 74–75, 80, 85–86, 91–92, 97–98, 102–121, 125–126, 130–131, 136–137, 142–143, 148–149, 208–209, 214–215, 220, 226–227, 232–233, 238–239, 244–245, 250–251, 256, 261–262, 266–267, 272–273, 285, 290–291, 296–297, 301–302"
         ],
         [
           "2000",
-          25,
-          "79, 85, 91, 106, 112, 118, 124, 130, 136, 142, 147, 206, 212, 218, 224, 230, 236, 242, 248, 254, 259, 264, 276, 288, 294"
+          97,
+          "1–2, 7–8, 13–14, 19–20, 25–26, 31–32, 37–38, 43–44, 49–50, 55–56, 61–62, 67–68, 73–74, 79–80, 85–86, 91–92, 97, 102–151, 206, 212, 218, 224, 230, 236, 242, 248, 254, 259, 264, 276, 288, 294"
         ],
         [
           "2001",
@@ -10683,13 +10734,13 @@ window.MRKS = {
         ],
         [
           "2002",
-          43,
-          "5–6, 11–12, 17–18, 23–24, 30, 35–36, 41–42, 47, 53–54, 59–60, 65–66, 71–72, 77, 82–83, 88–89, 94–95, 100–101, 104, 110–111, 116–117, 122–123, 204, 210, 216, 222, 228"
+          85,
+          "5–6, 11–12, 17–18, 23–24, 30, 35–36, 41–42, 47, 51–101, 104, 110–111, 116–117, 122–123, 127–128, 133–134, 139–140, 145–146, 204, 210, 216, 222, 228"
         ],
         [
           "2003",
-          60,
-          "4, 10, 16, 22, 28, 34, 40, 46, 52, 58, 64, 70, 76, 82, 88, 99, 103, 109, 115, 121, 127, 133, 139, 144, 150, 203–204, 209–210, 215–216, 221–222, 227–228, 233–234, 239–240, 245–246, 251–252, 256–257, 262, 267–268, 273–274, 279–280, 285–286, 291–292, 297–298, 301–302"
+          72,
+          "4, 10, 16, 22, 28, 34, 40, 46, 52–53, 58–59, 64–65, 70–71, 76–77, 82–83, 88–89, 94, 99–100, 103–104, 109, 115–116, 121–122, 127, 133, 139, 144, 150, 203–204, 209–210, 215–216, 221–222, 227–228, 233–234, 239–240, 245–246, 251–252, 256–257, 262, 267–268, 273–274, 279–280, 285–286, 291–292, 297–298, 301–302"
         ],
         [
           "2004",
@@ -10757,14 +10808,19 @@ window.MRKS = {
       "„Echo Krakowa”",
       [
         [
+          "1971",
+          10,
+          "202–211"
+        ],
+        [
           "1973",
-          56,
-          "11–26, 102–141"
+          65,
+          "11–26, 102–141, 170–178"
         ],
         [
           "1974",
-          78,
-          "46–76, 106–125, 130–145, 178–183, 249–253"
+          86,
+          "46–76, 106–125, 130–153, 178–183, 249–253"
         ],
         [
           "1975",
@@ -10863,23 +10919,23 @@ window.MRKS = {
         ],
         [
           "1978",
-          32,
-          "1, 7, 13, 19, 25, 30–31, 36–37, 43, 47, 53, 59, 65, 71, 75, 81, 87, 93, 99, 105, 230, 236, 242, 248, 254, 260, 266, 270, 276, 282, 288"
+          49,
+          "1, 7, 13, 19, 25, 30–31, 36–37, 43, 47, 53, 59, 65, 71, 75, 81, 87, 93, 99, 105, 215–217, 219–220, 225–226, 230, 232, 236–237, 242–243, 248–249, 254, 259–260, 265–266, 270–271, 276, 281–282, 287–288, 293"
         ],
         [
           "1979",
-          33,
-          "1, 7, 13, 16, 22, 28, 34, 40, 46, 52, 58, 64, 70, 76, 82, 84, 90, 96, 102, 108, 225, 231, 237–238, 244, 250, 255, 261, 266, 272, 277, 283, 288"
+          199,
+          "1–3, 6–7, 12–13, 16, 21–22, 27–28, 33–34, 38–40, 44–46, 50, 52, 55–56, 58, 60–140, 200–292"
         ],
         [
           "1980",
-          34,
-          "1, 7, 13, 16, 22, 27, 32, 38, 44, 50, 56, 61, 67, 73, 79, 84, 90, 95, 101, 107, 215, 221–222, 228, 234, 240, 246, 249, 255, 261, 267, 273, 279, 282"
+          220,
+          "1–87, 89–93, 95–126, 128–140, 200–282"
         ],
         [
           "1981",
-          22,
-          "1, 7, 13–14, 20, 26, 32, 38–39, 45, 51, 57, 60, 66, 72, 78, 81, 87, 93–94, 100, 106"
+          134,
+          "1–51, 53–100, 106, 160–164, 167–195"
         ]
       ]
     ],
@@ -10902,9 +10958,34 @@ window.MRKS = {
           "1, 7, 12"
         ],
         [
+          "1969",
+          164,
+          "60–65, 70–124, 126–148, 150, 215–217, 222–223, 228–229, 234–269, 271–306"
+        ],
+        [
+          "1970",
+          136,
+          "1–3, 8–9, 14–23, 25–112, 115–116, 121–122, 127, 215, 230–234, 239–240, 245–246, 251–252, 257–258, 264, 269–270, 275–276, 281–282, 287, 289, 293–294, 299–300, 305"
+        ],
+        [
+          "1971",
+          37,
+          "1–2, 7–9, 14–15, 20–21, 26–27, 32–33, 38–39, 44–45, 50–51, 56–57, 62–63, 68–69, 74–75, 80–81, 86, 91–92, 97–98, 103, 108–109"
+        ],
+        [
+          "1972",
+          20,
+          "50–51, 56–57, 62–63, 68–69, 74–75, 80, 85–86, 91–92, 97–98, 103, 108–109"
+        ],
+        [
           "1973",
-          14,
-          "235–236, 242, 248, 254–255, 261, 266, 272, 278, 284, 290, 296, 302"
+          60,
+          "50–51, 54–55, 60–61, 66–67, 72–73, 78–79, 84–85, 90–91, 96, 101, 106–107, 112, 205–208, 213–214, 219–220, 225–226, 231–232, 235–238, 242–244, 248–250, 254–256, 261, 266–267, 272–273, 278–279, 284–285, 290–291, 296–297, 302"
+        ],
+        [
+          "1974",
+          130,
+          "1–130"
         ],
         [
           "1975",
@@ -10928,8 +11009,33 @@ window.MRKS = {
         ],
         [
           "1979",
-          30,
-          "1–2, 6–7, 12, 16–17, 22–23, 27, 32–33, 38–39, 44–45, 50, 55–56, 61–62, 67–68, 73–74, 79, 84, 89–90, 95"
+          57,
+          "1–2, 6–7, 12, 16–17, 22–23, 27, 32–33, 38–39, 44–45, 50, 55–56, 61–62, 67–68, 73–74, 79, 84, 89–90, 95, 215–221, 226–227, 232–233, 238–239, 244–245, 250–251, 256–257, 262, 265, 270–271, 276–277, 282, 286"
+        ],
+        [
+          "1980",
+          110,
+          "1–2, 5–6, 11–12, 17–18, 22–23, 28, 32–33, 38–39, 44–45, 50–51, 56–57, 62–63, 68, 73–74, 79–80, 85–86, 91–92, 205–282"
+        ],
+        [
+          "1981",
+          110,
+          "1–93, 95, 99–100, 205–206, 211–212, 217–218, 223–226, 231–232, 236–237"
+        ],
+        [
+          "1984",
+          12,
+          "220–221, 224–225, 230, 234–235, 239–240, 244, 249, 254"
+        ],
+        [
+          "1985",
+          100,
+          "1–21, 23–41, 43–61, 63–93, 98, 220–221, 225, 230, 235–236, 240, 245, 250"
+        ],
+        [
+          "1986",
+          19,
+          "1, 4, 9, 14, 19–20, 25, 29, 34–35, 39, 44, 49, 54–55, 60, 64, 68, 73"
         ]
       ]
     ],
@@ -11113,7 +11219,7 @@ window.MRKS = {
     ],
     [
       "1983/84",
-      "II liga|W Gdańsku remis 5:5 i zwycięstwo 8:2 ze Spółdzielcą Koszalin.[403]",
+      "II liga|W lutym 1984 roku 3. miejsce wśród sześciu drużyn. Końcowej tabeli nie znamy.[685]",
       "",
       5
     ],
@@ -12323,6 +12429,22 @@ window.MRKS = {
     "682": [
       "Trzy drużyny spadają z ligi",
       "Grupę II ligi kobiet wygrali Budowlani Poznań. Spadły AZS Słupsk, Stal Stocznia Szczecin i Włókniarz Pabianice. O MRKS artykuł nie wspomina."
+    ],
+    "683": [
+      "Trzy punkty z Koszalina",
+      "W II lidze tenisistki MRKS pokonały na wyjeździe Spółdzielcę Koszalin 6:4, a w rewanżu zremisowały 5:5."
+    ],
+    "684": [
+      "Dwie drużyny po 19 punktów",
+      "Na czele grupy II ligi kobiet były Spółdzielca Koszalin i MRKS. Koszalinianki miały lepszy bilans małych punktów. Pierwsza runda jeszcze trwała."
+    ],
+    "685": [
+      "Trzecie miejsce przed wznowieniem ligi",
+      "Tabela II ligi kobiet z lutego 1984 roku. MRKS z dziewięcioma punktami był trzeci wśród sześciu drużyn, za Startem Włocławek i Wartą Gorzów."
+    ],
+    "686": [
+      "Remis i wygrana w Koszalinie",
+      "Tenisistki MRKS zremisowały ze Spółdzielcą 5:5, a nazajutrz wygrały 7:3."
     ]
   },
   "matches": [
@@ -12964,6 +13086,30 @@ window.MRKS = {
     ],
     [
       "1981/82",
+      "1981-10-24",
+      "k",
+      "Spółdzielca Koszalin",
+      "w",
+      "6:4",
+      "II liga",
+      "683",
+      "",
+      5
+    ],
+    [
+      "1981/82",
+      "1981-10-25",
+      "k",
+      "Spółdzielca Koszalin",
+      "w",
+      "5:5",
+      "II liga",
+      "683",
+      "",
+      5
+    ],
+    [
+      "1981/82",
       "1982-05",
       "k",
       "Start Włocławek",
@@ -13283,6 +13429,30 @@ window.MRKS = {
       "8:2",
       "II liga",
       "403",
+      "",
+      5
+    ],
+    [
+      "1983/84",
+      "1984-03-03",
+      "k",
+      "Spółdzielca Koszalin",
+      "w",
+      "5:5",
+      "II liga",
+      "686",
+      "",
+      5
+    ],
+    [
+      "1983/84",
+      "1984-03-04",
+      "k",
+      "Spółdzielca Koszalin",
+      "w",
+      "7:3",
+      "II liga",
+      "686",
       "",
       5
     ],
