@@ -192,7 +192,7 @@ uses('mecze',...D.matches.map(r=>`[${r[7].split(',').filter(n=>/^\d+$/.test(n))}
 uses('sklady',...D.lineups.map(r=>`[${r[3]}]`));
 uses('pytania',...D.questions.map(q=>q[1]));
 // grupa wynika z początku opisu bibliograficznego
-const shelves=[['','Wszystkie',/./],['gazety','Gazety',/„(Dziennik Bałtycki|Głos Słupski|Wieczór Wybrzeża|Gazeta Gdańska|Przegląd Sportowy|Głos Pomorza|Głos Wybrzeża|Głos Koszaliński \/ Głos Słupski|Nowiny|Głos Nowej Huty|Dziennik Popularny|Dziennik Łódzki|Konkrety|Życie Radomskie|Wiadomości Lubińskie|Gazeta Krakowska|Dziennik Polski|Nowiny Rzeszowskie|Nowiny \(Rzeszów\)|Nowiny Jeleniogórskie|Trybuna Robotnicza|Trybuna Śląska|Echo Krakowa|Kurier Szczeciński|Głos Koszaliński)”/],['archiwa','Biuletyny i archiwa',/^(WKKF|AP w|Archiwum)/],['pzts','PZTS',/^PZTS/],['pwzts','Pomorski związek',/^Pomorski/],['pingpong','Pingpong.com.pl',/^Pingpong/],['trojmiasto','Trojmiasto.pl',/^Trojmiasto/],['klub','Klub',/^MRKS/],['inne','Pozostałe',/^/]];
+const shelves=[['','Wszystkie',/./],['gazety','Gazety',/„(Dziennik Bałtycki|Głos Słupski|Wieczór Wybrzeża|Gazeta Gdańska|Przegląd Sportowy|Głos Pomorza|Głos Wybrzeża|Głos Koszaliński \/ Głos Słupski|Nowiny|Głos Nowej Huty|Dziennik Popularny|Dziennik Łódzki|Konkrety|Życie Radomskie|Wiadomości Lubińskie|Gazeta Krakowska|Gazeta Lubuska|Dziennik Polski|Nowiny Rzeszowskie|Nowiny \(Rzeszów\)|Nowiny Jeleniogórskie|Trybuna Robotnicza|Trybuna Śląska|Echo Krakowa|Kurier Szczeciński|Głos Koszaliński)”/],['archiwa','Biuletyny i archiwa',/^(WKKF|AP w|Archiwum)/],['pzts','PZTS',/^PZTS/],['pwzts','Pomorski związek',/^Pomorski/],['pingpong','Pingpong.com.pl',/^Pingpong/],['trojmiasto','Trojmiasto.pl',/^Trojmiasto/],['klub','Klub',/^MRKS/],['inne','Pozostałe',/^/]];
 const shelf=label=>shelves.slice(1).find(([,,re])=>re.test(label))[0];
 function sources(n){
  return `<section class="wrap content sources">${section('Bibliografia • pozycje 1–'+(D.sources.length-1),'Źródła','Artykuły, kroniki, protokoły i inwentarze archiwalne. Numeracja odpowiada przypisom w portalu. Linki do materiałów zewnętrznych otwierają się w nowej karcie.')}
@@ -841,7 +841,7 @@ function pressArchive(){
  <div class="archive-links"><a href="#prasa">Wycinki z odpisami ${arrow}</a><a href="#roczniki">Sprawdzone roczniki ${arrow}</a></div>
  </div><a class="paper-stack" href="#archiwum/53" aria-label="Zobacz tabelę Motławy z 25 października 1967 roku">
  <img src="${file('points2.png')}" alt=""><img src="${file('taba.png')}" alt=""><span>Głos Słupski • 1967</span></a></div>
- <div class="archive-features">${[[437,'1975','Dwa złota Zamieli'],[407,'1994','Awans w Sulęcinie'],[423,'2000','Mistrz Polski pokonany']].map(([n,y,h])=>`<a href="#archiwum/${n}"><span>${y}</span>${h} ${arrow}</a>`).join('')}</div>
+ <div class="archive-features">${[[437,'1975','Dwa złota Zamieli'],[626,'1994','Awans w Mysłowicach'],[423,'2000','Mistrz Polski pokonany']].map(([n,y,h])=>`<a href="#archiwum/${n}"><span>${y}</span>${h} ${arrow}</a>`).join('')}</div>
  <form id="archive-form" role="search" aria-label="Archiwum prasy">
  <div class="archive-controls">
  <label>Szukaj w archiwum<input type="search" name="words" placeholder="Nazwisko, klub, rok lub wynik" autocapitalize="off"></label>

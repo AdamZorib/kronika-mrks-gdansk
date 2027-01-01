@@ -130,11 +130,16 @@ window.MRKS = {
         "W roku szkolnym 1993/94 MRKS i okręgowy związek zorganizowały w hali jedenaście turniejów dla dzieci. Średnio w każdym grało około 120 uczniów. Ostatni turniej, w Dniu Dziecka, wyłonił mistrzów gdańskich szkół podstawowych.[50] Zawody indywidualne prowadził Bronisław Zygmanowski, a pomagali mu Aleksander Mielewczyk i Aleksander Kich. Wśród najlepszych dziewcząt w obu grupach wiekowych były Agnieszka Chrząszcz, Katarzyna Piastowska, Marta Chybińska i Marta Augustyn. Cztery lata później grały razem w drużynie MRKS, która wygrała grupę II ligi. W starszej grupie chłopców zwyciężył Karol Skolimowski.[351,323]",
         "Tenisistki grały w tym sezonie w II lidze. W marcu 1994 roku podejmowały w Gdańsku lidera, Mlexer Elbląg, i wygrały 10:3. Anna Smykowska zdobyła 3,5 punktu, Daria Dzierzbicka i Anna Wojewnik po 2,5, a Małgorzata Lindner 1,5. Nazwisko Dzierzbickiej gazeta drukowała w tych latach jako „Dzierbicka”. Drużyna oparta na juniorkach wyszła na pierwsze miejsce. Oba zespoły zapewniły sobie grę w barażach o I ligę.[342,344]",
         "W kwietniu 1994 roku „Dziennik Bałtycki” napisał, że cztery szesnastolatki z MRKS „szturmują I ligę”. Były to Dzierzbicka, Lindner, Smykowska i Wojewnik, a prowadził je Ryszard Weisbrodt. W pierwszym turnieju barażowym, rozegranym na Zaspie, pokonały AZS Kielce 10:1, drugi zespół Spółdzielcy Płock 10:6 i Kormoran Morliny Ostróda 10:3.[345] W maju, także u siebie, wygrały z Hermesem Łomża 10:7 i z Tarnovią Tarnów 10:8, a przegrały z drużyną z Jastrzębia. Zajęły drugie miejsce i weszły do finału baraży.[349] Według relacji gdańskiej mecz z Jastrzębiem zakończył się wynikiem 2:10. Rybnickie „Nowiny” podają 3:10.[349,407]",
-        "Finał rozegrano w Sulęcinie. O dwa miejsca w I lidze walczyły MRKS, JKTS Jastrzębie, SP 43 Katowice i Gorzovia Gorzów Wielkopolski. Gdańszczanki przegrały z JKTS, ale obie drużyny awansowały. Dwa lata później redakcja „Dziennika Bałtyckiego” przypomniała ten sukces w rozmowie z trenerem Bronisławem Zygmanowskim. Pełnej tabeli turnieju wciąż szukamy.[407,411,16]",
+        "Finał rozegrano w maju w Sulęcinie. O dwa miejsca w I lidze walczyły cztery drużyny. Gdańszczanki przegrały wszystkie mecze: z Gorzovią Gorzów 3:10, z SKS 43 Katowice 5:10 i z JKTS Jastrzębie 4:10. Zajęły ostatnie miejsce, a awansowały Gorzovia i JKTS.[625,407]",
+        "Drugą szansę dostały na początku września w Mysłowicach. Pokonały SKS 40 Warszawa 8:4. Smykowska zdobyła trzy punkty, Wojewnik dwa, a Dzierzbicka jeden. Po jednym dołożyły oba deble. Przed ostatnim spotkaniem, z 09 Mysłowice, obie drużyny były już pewne awansu i MRKS przegrał je 2:8.[626] Trener Bronisław Zygmanowski mówił potem, że miał kłopoty ze składem. Dwie zawodniczki wróciły do treningów tuż przed turniejem, a dwie właśnie zmieniły okładziny i przestawiały się na inny sposób gry. „Nikt nam tego awansu nie podarował” – dodał.[626] „Dziennik Bałtycki” wrócił do tego sukcesu w 1996 roku, w kolejnej rozmowie z trenerem.[411]",
         "W marcu 1994 roku na Zaspie odbył się też strefowy turniej młodzieży z Pomorza. Wśród juniorek zwyciężyła Wojewnik, a Dzierzbicka zajęła trzecie miejsce. Wojewnik awansowała do finału mistrzostw Polski. Jakub Martwicki, zapisany w gazecie jako Markwicki, był czwarty wśród kadetów.[340] Na początku maja gazeta podała, że kadet Michał Lemański wygrał mistrzostwa makroregionu, a MRKS zwyciężył w nich drużynowo.[347] W mistrzostwach Wybrzeża juniorek całe podium singla zajęły Dzierzbicka, Lindner i Wojewnik. Dzierzbicka wygrała też debla z Dobrolińską i miksta z Martwickim.[349] W tym samym sezonie pierwsza drużyna mężczyzn zajęła szóste miejsce w grupie finałowej II ligi strefy pomorskiej. Zremisowała m.in. z Elektrykiem Toruń 9:9.[405,406]",
-        "Jesienią 1994 roku MRKS miał dwie drużyny kobiet w dwóch ligach. Pierwsza grała w I lidze, a rezerwy w II. W grudniu drugą drużynę zapowiadano w Słupsku na meczu z AZS WSP.[408,16] We wrześniu pierwszy zespół zremisował w Chełmnie 7:7, ale po pięciu kolejkach był ostatni, z jednym punktem.[476,479] Pod koniec sezonu tenisistki MRKS broniły się przed spadkiem. W marcu 1995 roku niespodziewanie wygrały w Legnicy z wyżej notowanym Konfeksem 8:6. Smykowska i Wojewnik zdobyły po trzy punkty, a Dzierzbicka i Lindner po jednym. Na dwie kolejki przed końcem były dziewiąte.[377]",
-        "Potem wygrały zaległe spotkanie z Górnikiem w Mysłowicach. Mimo to w ostatniej kolejce nie wszystko zależało od nich. Musiały pokonać u siebie Chełmno, a Konfeks musiał wygrać we Wrocławiu.[16]",
-        "Na Zaspie zespół Bronisława Zygmanowskiego pokonał rywalki z Chełmna 8:2. Daria Dzierzbicka, Anna Smykowska i Małgorzata Lindner wygrały po dwa single. Gdańszczanki zdobyły też oba punkty w deblach. Z Wrocławia nadeszła wiadomość o wygranej Konfeksu 8:6. MRKS zajął ósme miejsce wśród dziesięciu drużyn i utrzymał się w lidze.[16]",
+        "Jesienią 1994 roku MRKS miał dwie drużyny kobiet w dwóch ligach. Pierwsza grała w I lidze, a rezerwy w II. W grudniu drugą drużynę zapowiadano w Słupsku na meczu z AZS WSP.[408,16] We wrześniu pierwszy zespół przegrał u siebie z Konfeksem Legnica 4:8 i zremisował w Chełmnie 7:7. Potem przyszły kolejne porażki i po pięciu kolejkach był ostatni, z jednym punktem.[627,476,479] W październiku rezerwy wygrały w II lidze z Agro-Kociewiem 8:0.[636]",
+        "W listopadzie drużyna grała na Zaspie dzień po dniu. W piątek przegrała z Górnikiem 09 Mysłowice 4:8, w sobotę z Gorzovią 3:8. W strefowym turnieju klasyfikacyjnym seniorek Wojewnik zajęła pierwsze miejsce, a Dzierzbicka czwarte.[628] W grudniowych derbach AZS AWF wygrał 8:2. Lindner zdobyła dla MRKS punkt w singlu i drugi w deblu z Wojewnik.[629]",
+        "W styczniu 1995 roku MRKS przegrał w Gorzowie z liderem 3:8. Wojewnik pokonała tam Martę Orzechowską, a w drugim secie oddała jej jeden punkt. Po dziesięciu meczach gdańszczanki miały wciąż jeden punkt i ostatnie miejsce.[630] Tydzień później na Zaspie odniosły pierwsze ligowe zwycięstwo w tym sezonie, 8:1 z Lewartem Lubartów.[631] W Częstochowie uległy AZS WSP 5:8, a we Wrocławiu zremisowały z AZS 7:7.[632,633]",
+        "W lutym przegrały u siebie z JKTS 2:8.[634] W rewanżowych derbach po sześciu grach było 3:3, a mimo to AZS AWF wygrał 8:3. Mecz trwał dwie i pół godziny.[635]",
+        "W marcu 1995 roku tenisistki MRKS niespodziewanie wygrały w Legnicy z wyżej notowanym Konfeksem 8:6. Smykowska i Wojewnik zdobyły po trzy punkty, a Dzierzbicka i Lindner po jednym. Na dwie kolejki przed końcem były dziewiąte.[377]",
+        "Potem wygrały zaległe spotkanie z Górnikiem w Mysłowicach. Wyniku gazeta nie podała, ale z bilansu gier w końcowej tabeli wychodzi 8:3. Mimo to w ostatniej kolejce nie wszystko zależało od nich. Musiały pokonać u siebie Chełmno, a Konfeks musiał wygrać we Wrocławiu.[16]",
+        "Na Zaspie zespół Bronisława Zygmanowskiego pokonał rywalki z Chełmna 8:2. Daria Dzierzbicka, Anna Smykowska i Małgorzata Lindner wygrały po dwa single. Gdańszczanki zdobyły też oba punkty w deblach. Z Wrocławia nadeszła wiadomość o wygranej Konfeksu 8:6. MRKS zajął ósme miejsce wśród dziesięciu drużyn i utrzymał się w lidze. Wygrał cztery mecze, zremisował dwa, a przegrał dwanaście.[16]",
         "W tym samym miesiącu Dzierzbicka zajęła drugie miejsce w mistrzostwach Wybrzeża seniorek, a Wojewnik wygrała na Zaspie strefowy turniej juniorek. Wśród juniorów zwyciężył Skolimowski.[378] Smykowska i Skolimowski doszli też do finałów strefowego turnieju seniorów. Smykowska dostała dziką kartę na mistrzostwa Polski w Katowicach. Miała tam zagrać razem z Wojewnik.[379]",
         "W następnym sezonie tenisistki MRKS długo trzymały się środka tabeli. Jesienią wygrały w Koninie z Iskrą 8:5 i u siebie z AZS PW Wrocław 8:6.[541,543] W listopadzie, po remisie 7:7 w Łodzi z AKTS, były piąte wśród dziewięciu drużyn. Potem uległy Stali Zawadzkie 2:8. Punkt zdobyła Anna Wojewnik, drugi dołożyły w deblu Anna Smykowska i Aleksandra Pawelczuk.[409,482] Pierwszą rundę zakończyły na szóstym miejscu z siedmioma punktami. W drugiej nie zdobyły już żadnego.[546,548]",
         "W styczniu 1996 roku w hali na Zaspie gdańszczanki przegrały z Iskrą Konin 5:8. Pawelczuk wygrała dwie gry, Smykowska i Wojewnik po jednej. Wojewnik zwyciężyła też w parze z Małgorzatą Lindner.[409,410] W marcu przegrały na Zaspie ze Stalą Zawadzkie 1:8 i z Bronowianką II Kraków 4:8. Spadły na ostatnie, dziewiąte miejsce.[292,293] Żeby mieć jeszcze szansę na utrzymanie, musiały wygrać w Przemyślu z Nurtem. Smykowska zdobyła dwa punkty w singlu, Anna Wojewnik i Aleksandra Pawelczuk po jednym, a Smykowska z Wojewnik wygrały też debla. MRKS przegrał jednak 5:8 i spadł z I ligi. Do ósmego Górnika 09 Mysłowice zabrakło dwóch punktów.[294,548]",
@@ -3165,6 +3170,54 @@ window.MRKS = {
     [
       "„Dziennik Bałtycki”, 31 VIII 1981, nr 171, s. 6, Wędrówki po klubach. MRKS Gdańsk na poziomie TKKF.",
       "https://bibliotekacyfrowa.eu/Content/44648/outimg-0001.pdf#page=6"
+    ],
+    [
+      "„Gazeta Lubuska”, 23 V 1994, nr 119, s. 8, Gorzovia awansowała, Tajfun wyeliminowany.",
+      "https://zbc.uz.zgora.pl/Content/48533/Nr_119_23-05-1994.pdf?handler=pdf#page=8"
+    ],
+    [
+      "„Dziennik Bałtycki”, 6 IX 1994, nr 207, s. 18, Będą pingpongowe derby.",
+      "https://bibliotekacyfrowa.eu/Content/56958/57271.pdf#page=18"
+    ],
+    [
+      "„Dziennik Bałtycki”, 19 IX 1994, nr 218, s. 18, debiut MRKS w I lidze kobiet.",
+      "https://bibliotekacyfrowa.eu/Content/56969/57282.pdf#page=18"
+    ],
+    [
+      "„Dziennik Bałtycki”, 21 XI 1994, nr 270, s. 18, MRKS przegrywa.",
+      "https://bibliotekacyfrowa.eu/Content/57168/57353.pdf#page=18"
+    ],
+    [
+      "„Dziennik Bałtycki”, 5 XII 1994, nr 282, s. 18, Górą doświadczenie.",
+      "https://bibliotekacyfrowa.eu/Content/57583/57373.pdf#page=18"
+    ],
+    [
+      "„Gazeta Lubuska”, 16 I 1995, nr 13, s. 8, mecz Gorzovia – MRKS Gdańsk.",
+      "https://zbc.uz.zgora.pl/Content/49768/Nr_13_16-01-1995.pdf?handler=pdf#page=8"
+    ],
+    [
+      "„Dziennik Bałtycki”, 23 I 1995, nr 19, s. 16, Akademiczki gonią pingpongową czołówkę.",
+      "https://bibliotekacyfrowa.eu/Content/57821/57075.pdf#page=16"
+    ],
+    [
+      "„Gazeta Lubuska”, 30 I 1995, nr 25, s. 6, trzecia kolejka rundy rewanżowej I ligi kobiet.",
+      "https://zbc.uz.zgora.pl/Content/49838/Nr_25_30-01-1995.pdf?handler=pdf#page=6"
+    ],
+    [
+      "„Dziennik Bałtycki”, 6 II 1995, nr 31, s. 14, mecz AZS Wrocław – MRKS.",
+      "https://bibliotekacyfrowa.eu/Content/57853/57241.pdf#page=14"
+    ],
+    [
+      "„Dziennik Bałtycki”, 13 II 1995, nr 37, s. 14, Nie zawiodły akademiczki.",
+      "https://bibliotekacyfrowa.eu/Content/57859/57247.pdf#page=14"
+    ],
+    [
+      "„Dziennik Bałtycki”, 27 II 1995, nr 49, s. 16, Pingpongowe derby dla akademiczek.",
+      "https://bibliotekacyfrowa.eu/Content/57871/57259.pdf#page=16"
+    ],
+    [
+      "„Dziennik Bałtycki”, 24 X 1994, nr 248, s. 16, Na pingpongowych stołach.",
+      "https://bibliotekacyfrowa.eu/Content/57433/57312.pdf#page=16"
     ]
   ],
   "extra39": [
@@ -6830,8 +6883,8 @@ window.MRKS = {
       "kronika/6"
     ],
     [
-      "1994",
-      "W Sulęcinie tenisistki MRKS i JKTS Jastrzębie zdobywają dwa miejsca w I lidze.[349,407,411]",
+      "IX 1994",
+      "W Mysłowicach tenisistki MRKS pokonują SKS 40 Warszawa 8:4 i awansują do I ligi.[626]",
       "kronika/6"
     ],
     [
@@ -7105,11 +7158,6 @@ window.MRKS = {
       "Jakie były końcowe wyniki w latach 1987–1993?",
       "W sześciu kolejnych sezonach potwierdziliśmy grę mężczyzn w II lidze. O drużynie kobiet wiemy tylko tyle, że jesienią 1990 roku grała w strefie pomorskiej II ligi. Szukamy końcowych tabel.[425,427,428,429,431,433,520]",
       "sezony"
-    ],
-    [
-      "Jakie były wyniki tenisistek w Sulęcinie w 1994 roku?",
-      "Znamy cztery drużyny, awans MRKS do I ligi i porażkę z JKTS Jastrzębie. Szukamy tabeli, wyników poszczególnych gier i daty turnieju.[349,407,411]",
-      "kronika/6"
     ],
     [
       "Jak wypadły tenisistki w barażach we Wrocławiu w 1998 roku?",
@@ -8741,6 +8789,453 @@ window.MRKS = {
   ],
   "finals": [
     {
+      "chapter": 6,
+      "year": "1994",
+      "title": "Derby Gdańska, jesień 1994",
+      "rival": [
+        "AZS AWF",
+        "Gdańsk"
+      ],
+      "caption": "I liga kobiet • hala AWF w Gdańsku • grudzień 1994",
+      "refs": "[629]",
+      "rows": [
+        [
+          "MRKS Gdańsk",
+          "AZS AWF Gdańsk",
+          "Sety",
+          "Mecz"
+        ],
+        [
+          "Anna Smykowska",
+          "Monika Przewoźnik",
+          "0:2",
+          "0:1"
+        ],
+        [
+          "Daria Dzierzbicka",
+          "Alida Blok",
+          "0:2",
+          "0:2"
+        ],
+        [
+          "Anna Wojewnik",
+          "Anna Kusińska",
+          "1:2",
+          "0:3"
+        ],
+        [
+          "Małgorzata Lindner",
+          "Beata Wrońska",
+          "2:1",
+          "1:3"
+        ],
+        [
+          "Lindner i Wojewnik",
+          "Blok i Wrońska",
+          "2:0",
+          "2:3"
+        ],
+        [
+          "Smykowska i Dzierzbicka",
+          "Przewoźnik i Kusińska",
+          "1:2",
+          "2:4"
+        ],
+        [
+          "Daria Dzierzbicka",
+          "Monika Przewoźnik",
+          "0:2",
+          "2:5"
+        ],
+        [
+          "Anna Smykowska",
+          "Alida Blok",
+          "0:2",
+          "2:6"
+        ],
+        [
+          "Anna Wojewnik",
+          "Aleksandra Pawelczuk",
+          "0:2",
+          "2:7"
+        ],
+        [
+          "Małgorzata Lindner",
+          "Anna Kusińska",
+          "0:2",
+          "2:8"
+        ]
+      ],
+      "points": [
+        [
+          "9:21",
+          "12:21"
+        ],
+        [
+          "15:21",
+          "17:21"
+        ],
+        [
+          "21:14",
+          "17:21",
+          "18:21"
+        ],
+        [
+          "20:22",
+          "21:19",
+          "21:16"
+        ],
+        [
+          "21:16",
+          "21:18"
+        ],
+        [
+          "21:19",
+          "8:21",
+          "16:21"
+        ],
+        [
+          "22:24",
+          "14:21"
+        ],
+        [
+          "8:21",
+          "4:21"
+        ],
+        [
+          "16:21",
+          "18:21"
+        ],
+        [
+          "11:21",
+          "14:21"
+        ]
+      ]
+    },
+    {
+      "chapter": 6,
+      "year": "1995",
+      "title": "Derby Gdańska, rewanż 1995",
+      "rival": [
+        "AZS AWF",
+        "Gdańsk"
+      ],
+      "caption": "I liga kobiet • Gdańsk, Zaspa • 25 lutego 1995",
+      "refs": "[635]",
+      "rows": [
+        [
+          "MRKS Gdańsk",
+          "AZS AWF Gdańsk",
+          "Sety",
+          "Mecz"
+        ],
+        [
+          "Anna Wojewnik",
+          "Monika Przewoźnik",
+          "2:0",
+          "1:0"
+        ],
+        [
+          "Daria Dzierzbicka",
+          "Alida Blok",
+          "1:2",
+          "1:1"
+        ],
+        [
+          "Małgorzata Lindner",
+          "Anna Kusińska",
+          "0:2",
+          "1:2"
+        ],
+        [
+          "Anna Smykowska",
+          "Aleksandra Pawelczuk",
+          "2:0",
+          "2:2"
+        ],
+        [
+          "Smykowska i Dzierzbicka",
+          "Przewoźnik i Kusińska",
+          "2:0",
+          "3:2"
+        ],
+        [
+          "Wojewnik i Dzierzbicka",
+          "Blok i Pawelczuk",
+          "0:2",
+          "3:3"
+        ],
+        [
+          "Daria Dzierzbicka",
+          "Monika Przewoźnik",
+          "0:2",
+          "3:4"
+        ],
+        [
+          "Anna Wojewnik",
+          "Alida Blok",
+          "1:2",
+          "3:5"
+        ],
+        [
+          "Małgorzata Lindner",
+          "Aleksandra Pawelczuk",
+          "1:2",
+          "3:6"
+        ],
+        [
+          "Anna Smykowska",
+          "Anna Kusińska",
+          "1:2",
+          "3:7"
+        ],
+        [
+          "Małgorzata Lindner",
+          "Monika Przewoźnik",
+          "0:2",
+          "3:8"
+        ]
+      ],
+      "points": [
+        [
+          "21:12",
+          "21:15"
+        ],
+        [
+          "21:19",
+          "15:21",
+          "14:21"
+        ],
+        [
+          "18:21",
+          "17:21"
+        ],
+        [
+          "23:21",
+          "21:14"
+        ],
+        [
+          "21:14",
+          "21:15"
+        ],
+        [
+          "17:21",
+          "13:21"
+        ],
+        [
+          "19:21",
+          "11:21"
+        ],
+        [
+          "17:21",
+          "22:20",
+          "12:21"
+        ],
+        [
+          "21:19",
+          "21:23",
+          "14:21"
+        ],
+        [
+          "20:22",
+          "22:20",
+          "13:21"
+        ],
+        [
+          "17:21",
+          "24:26"
+        ]
+      ]
+    },
+    {
+      "chapter": 6,
+      "year": "1997",
+      "title": "MRKS i Spójnia Świdwin",
+      "rival": [
+        "Spójnia Paszel",
+        "Świdwin"
+      ],
+      "caption": "I liga mężczyzn • Gdańsk • relacja z 1 grudnia 1997",
+      "refs": "[416]",
+      "rows": [
+        [
+          "MRKS Gdańsk",
+          "Spójnia Paszel Świdwin",
+          "Sety",
+          "Mecz"
+        ],
+        [
+          "Skolimowski",
+          "Sowiński",
+          "2:1",
+          "1:0"
+        ],
+        [
+          "Rybak",
+          "Iwaniec",
+          "1:2",
+          "1:1"
+        ],
+        [
+          "Chmielak",
+          "Gieraga",
+          "1:2",
+          "1:2"
+        ],
+        [
+          "Kubisiak",
+          "Michna",
+          "0:2",
+          "1:3"
+        ],
+        [
+          "Chmielak i Jarosz",
+          "Sowiński i Iwaniec",
+          "0:2",
+          "1:4"
+        ],
+        [
+          "Skolimowski i Rybak",
+          "Gieraga i Michna",
+          "0:2",
+          "1:5"
+        ],
+        [
+          "Skolimowski",
+          "Gieraga",
+          "2:0",
+          "2:5"
+        ],
+        [
+          "Rybak",
+          "Michna",
+          "2:0",
+          "3:5"
+        ],
+        [
+          "Chmielak",
+          "Sowiński",
+          "0:2",
+          "3:6"
+        ],
+        [
+          "Jarosz",
+          "Iwaniec",
+          "2:1",
+          "4:6"
+        ]
+      ],
+      "points": [
+        [
+          "21:16",
+          "16:21",
+          "21:16"
+        ],
+        [
+          "22:20",
+          "18:21",
+          "17:21"
+        ],
+        [
+          "13:21",
+          "21:19",
+          "11:21"
+        ],
+        [
+          "14:21",
+          "18:21"
+        ],
+        [
+          "14:21",
+          "10:21"
+        ],
+        [
+          "15:21",
+          "18:21"
+        ],
+        [
+          "21:15",
+          "21:13"
+        ],
+        [
+          "21:5",
+          "21:13"
+        ],
+        [
+          "15:21",
+          "13:21"
+        ],
+        [
+          "21:18",
+          "14:21",
+          "24:22"
+        ]
+      ]
+    },
+    {
+      "chapter": 6,
+      "year": "2000",
+      "title": "Półfinał Pucharu Polski 2000",
+      "rival": [
+        "Warrior Morliny",
+        "Ostróda"
+      ],
+      "caption": "Półfinał Pucharu Polski mężczyzn • Gdańsk, Zaspa • 24 maja 2000",
+      "refs": "[423]",
+      "rows": [
+        [
+          "DGT MRKS Gdańsk",
+          "Warrior Morliny Ostróda",
+          "Sety",
+          "Mecz"
+        ],
+        [
+          "Alan Woś",
+          "Tomasz Gunkowski",
+          "2:1",
+          "1:0"
+        ],
+        [
+          "Karol Skolimowski",
+          "Marcin Parol",
+          "2:1",
+          "2:0"
+        ],
+        [
+          "Jakub Wańkowicz",
+          "Zbigniew Prużanin",
+          "2:0",
+          "3:0"
+        ],
+        [
+          "Skolimowski i Woś",
+          "Gunkowski i Parol",
+          "2:0",
+          "4:0"
+        ]
+      ],
+      "points": [
+        [
+          "11:21",
+          "21:19",
+          "21:12"
+        ],
+        [
+          "17:21",
+          "23:21",
+          "21:15"
+        ],
+        [
+          "25:23",
+          "21:17"
+        ],
+        [
+          "21:19",
+          "21:13"
+        ]
+      ]
+    },
+    {
       "chapter": 8,
       "year": "2003",
       "title": "Mecz w Gliwicach 2003",
@@ -9136,194 +9631,6 @@ window.MRKS = {
           "3:2"
         ]
       ]
-    },
-    {
-      "chapter": 6,
-      "year": "1997",
-      "title": "MRKS i Spójnia Świdwin",
-      "rival": [
-        "Spójnia Paszel",
-        "Świdwin"
-      ],
-      "caption": "I liga mężczyzn • Gdańsk • relacja z 1 grudnia 1997",
-      "refs": "[416]",
-      "rows": [
-        [
-          "MRKS Gdańsk",
-          "Spójnia Paszel Świdwin",
-          "Sety",
-          "Mecz"
-        ],
-        [
-          "Skolimowski",
-          "Sowiński",
-          "2:1",
-          "1:0"
-        ],
-        [
-          "Rybak",
-          "Iwaniec",
-          "1:2",
-          "1:1"
-        ],
-        [
-          "Chmielak",
-          "Gieraga",
-          "1:2",
-          "1:2"
-        ],
-        [
-          "Kubisiak",
-          "Michna",
-          "0:2",
-          "1:3"
-        ],
-        [
-          "Chmielak i Jarosz",
-          "Sowiński i Iwaniec",
-          "0:2",
-          "1:4"
-        ],
-        [
-          "Skolimowski i Rybak",
-          "Gieraga i Michna",
-          "0:2",
-          "1:5"
-        ],
-        [
-          "Skolimowski",
-          "Gieraga",
-          "2:0",
-          "2:5"
-        ],
-        [
-          "Rybak",
-          "Michna",
-          "2:0",
-          "3:5"
-        ],
-        [
-          "Chmielak",
-          "Sowiński",
-          "0:2",
-          "3:6"
-        ],
-        [
-          "Jarosz",
-          "Iwaniec",
-          "2:1",
-          "4:6"
-        ]
-      ],
-      "points": [
-        [
-          "21:16",
-          "16:21",
-          "21:16"
-        ],
-        [
-          "22:20",
-          "18:21",
-          "17:21"
-        ],
-        [
-          "13:21",
-          "21:19",
-          "11:21"
-        ],
-        [
-          "14:21",
-          "18:21"
-        ],
-        [
-          "14:21",
-          "10:21"
-        ],
-        [
-          "15:21",
-          "18:21"
-        ],
-        [
-          "21:15",
-          "21:13"
-        ],
-        [
-          "21:5",
-          "21:13"
-        ],
-        [
-          "15:21",
-          "13:21"
-        ],
-        [
-          "21:18",
-          "14:21",
-          "24:22"
-        ]
-      ]
-    },
-    {
-      "chapter": 6,
-      "year": "2000",
-      "title": "Półfinał Pucharu Polski 2000",
-      "rival": [
-        "Warrior Morliny",
-        "Ostróda"
-      ],
-      "caption": "Półfinał Pucharu Polski mężczyzn • Gdańsk, Zaspa • 24 maja 2000",
-      "refs": "[423]",
-      "rows": [
-        [
-          "DGT MRKS Gdańsk",
-          "Warrior Morliny Ostróda",
-          "Sety",
-          "Mecz"
-        ],
-        [
-          "Alan Woś",
-          "Tomasz Gunkowski",
-          "2:1",
-          "1:0"
-        ],
-        [
-          "Karol Skolimowski",
-          "Marcin Parol",
-          "2:1",
-          "2:0"
-        ],
-        [
-          "Jakub Wańkowicz",
-          "Zbigniew Prużanin",
-          "2:0",
-          "3:0"
-        ],
-        [
-          "Skolimowski i Woś",
-          "Gunkowski i Parol",
-          "2:0",
-          "4:0"
-        ]
-      ],
-      "points": [
-        [
-          "11:21",
-          "21:19",
-          "21:12"
-        ],
-        [
-          "17:21",
-          "23:21",
-          "21:15"
-        ],
-        [
-          "25:23",
-          "21:17"
-        ],
-        [
-          "21:19",
-          "21:13"
-        ]
-      ]
     }
   ],
   "appeal": {
@@ -9371,6 +9678,12 @@ window.MRKS = {
     ]
   ],
   "news": [
+    [
+      "1 I 2027",
+      "Awans z 1994 roku wywalczono w Mysłowicach",
+      "Poprawiliśmy błąd. W maju w Sulęcinie tenisistki MRKS przegrały trzy mecze, a do I ligi weszły dopiero we wrześniu, po wygranej 8:4 z SKS 40 Warszawa. Mamy też wyniki całego sezonu 1994/95 i dwa mecze derbowe rozpisane gra po grze.[625,626,629,635]",
+      "kronika/6"
+    ],
     [
       "1 I 2027",
       "MRKS między 1976 a 1981 rokiem",
@@ -9464,7 +9777,7 @@ window.MRKS = {
     [
       "31 XII 2026",
       "Co przyniosła lektura gazet",
-      "W finale baraży w Sulęcinie tenisistki awansowały do I ligi. W 1998 roku mężczyźni utrzymali się po wygranej 7:3 z Naprzodem. Dwa lata później ograli mistrza Polski 4:0. W archiwum prasy można odszukać każdą z relacji.[407,411,418,423]",
+      "W 1994 roku tenisistki walczyły w Sulęcinie o I ligę. W 1998 roku mężczyźni utrzymali się po wygranej 7:3 z Naprzodem. Dwa lata później ograli mistrza Polski 4:0. W archiwum prasy można odszukać każdą z relacji.[407,411,418,423]",
       "archiwum"
     ],
     [
@@ -10632,13 +10945,13 @@ window.MRKS = {
     ],
     [
       "1993/94",
-      "II liga|Awans do I ligi po turnieju finałowym w Sulęcinie.[342,349,407,411]",
+      "II liga|4. miejsce w finale baraży w Sulęcinie. Awans do I ligi we wrześniu, po turnieju w Mysłowicach.[342,349,625,626]",
       "II liga|6. miejsce w grupie finałowej strefy pomorskiej, 3 punkty.[405,406]",
       6
     ],
     [
       "1994/95",
-      "I liga|8. miejsce wśród dziesięciu drużyn, utrzymanie w ostatniej kolejce.[16]",
+      "I liga|8. miejsce wśród dziesięciu drużyn, 10 punktów w 18 meczach. Utrzymanie w ostatniej kolejce.[16]",
       "II liga|Kłopoty z utrzymaniem.[227]",
       6
     ],
@@ -10981,7 +11294,7 @@ window.MRKS = {
     ],
     "407": [
       "Mocny powrót JKTS Jastrzębie",
-      "W finale w Sulęcinie grały MRKS, JKTS Jastrzębie, SP 43 Katowice i Gorzovia Gorzów Wlkp. Awansowały dwie drużyny. JKTS pokonał MRKS, a następnie SP 43. Wynik 10:5 dotyczy spotkania z Katowicami."
+      "W finale w Sulęcinie grały MRKS, JKTS Jastrzębie, SP 43 Katowice i Gorzovia Gorzów Wlkp. Awansowały dwie drużyny, Gorzovia i JKTS. MRKS zdobył awans dopiero we wrześniu, w Mysłowicach. JKTS pokonał MRKS, a następnie SP 43. Wynik 10:5 dotyczy spotkania z Katowicami."
     ],
     "408": [
       "Przy drugoligowych stołach",
@@ -11550,6 +11863,54 @@ window.MRKS = {
     "624": [
       "Rok później: długi i cztery sekcje",
       "Ten sam autor wrócił do MRKS po roku. Zabrakło pieniędzy ze związków zawodowych, klub miał 600 tysięcy złotych długu i zlikwidował siatkówkę kobiet. Tenisistki stołowe były w II lidze, tenisiści w międzywojewódzkiej. Aleksander Mielewczyk planował przy Załogowej „pawilonik do tenisa stołowego”."
+    ],
+    "625": [
+      "Sulęcin: trzy porażki MRKS",
+      "Wszystkie wyniki i tabela finału baraży o I ligę kobiet. Awansowały Gorzovia i JKTS Jastrzębie. MRKS przegrał z Gorzovią 3:10, z SKS 43 Katowice 5:10 i z JKTS 4:10. Zajął czwarte miejsce."
+    ],
+    "626": [
+      "Awans wywalczony w Mysłowicach",
+      "MRKS pokonał SKS 40 Warszawa 8:4 i awansował do I ligi. Przegrał potem 2:8 z 09 Mysłowice, ale awans był już pewny. Gazeta podała zdobywczynie punktów i rozmowę z trenerem Bronisławem Zygmanowskim."
+    ],
+    "627": [
+      "Pierwszy mecz w I lidze",
+      "MRKS przegrał w Gdańsku z Konfeksem Legnica 4:8. Anna Smykowska zdobyła dwa punkty, Daria Dzierzbicka jeden. Jeden dołożył debel Wojewnik i Lindner."
+    ],
+    "628": [
+      "Dwie porażki na Zaspie",
+      "W piątek 4:8 z Górnikiem 09 Mysłowice, w sobotę 3:8 z Gorzovią. W tym samym numerze są wyniki strefowego turnieju klasyfikacyjnego, który wygrała Anna Wojewnik."
+    ],
+    "629": [
+      "Derby Gdańska w hali AWF",
+      "AZS AWF Gdańsk pokonał MRKS 8:2. Gazeta wydrukowała punkty wszystkich setów i zdjęcie Małgorzaty Lindner, najlepszej w drużynie MRKS."
+    ],
+    "630": [
+      "Wojewnik wygrywa seta do jednego",
+      "MRKS przegrał w Gorzowie z liderem 3:8. Anna Wojewnik pokonała Martę Orzechowską 21:13 i 21:1. W tabeli po dziesięciu meczach MRKS był ostatni, z jednym punktem."
+    ],
+    "631": [
+      "Pierwsza wygrana w I lidze",
+      "MRKS pokonał na Zaspie Lewart Lubartów 8:1. Małgorzata Lindner i Anna Wojewnik wygrały po dwa single, Anna Smykowska i Daria Dzierzbicka po jednym."
+    ],
+    "632": [
+      "Pięć gier wygranych w Częstochowie",
+      "MRKS przegrał z AZS WSP Częstochowa 5:8. Po dwunastu meczach miał trzy punkty i dziewiąte miejsce."
+    ],
+    "633": [
+      "Remis we Wrocławiu",
+      "Mecz rozegrany awansem zakończył się wynikiem 7:7. Anna Smykowska i Daria Dzierzbicka zdobyły po 2,5 punktu, Małgorzata Lindner i Anna Wojewnik po jednym."
+    ],
+    "634": [
+      "2:8 z Jastrzębiem",
+      "Porażka MRKS z JKTS Jastrzębie na Zaspie, gra po grze. Anna Wojewnik pokonała Dorotę Paluch po trzecim secie wygranym 23:21, a potem wygrała debla z Małgorzatą Lindner."
+    ],
+    "635": [
+      "Derby: 3:3, a potem 3:8",
+      "Rewanżowe derby na Zaspie trwały dwie i pół godziny. Gazeta wydrukowała wyniki jedenastu gier. Dzierzbicką wymieniła w obu deblach, więc w jednym z nich zapewne pomyliła nazwisko."
+    ],
+    "636": [
+      "Jedna kolejka, trzy drużyny MRKS",
+      "Pierwsza drużyna kobiet przegrała z AZS Częstochowa 0:8. W II lidze mężczyźni ulegli Piastowi Łasin 1:8, a jedyny punkt zdobył Karol Skolimowski. Rezerwy kobiet wygrały z Agro-Kociewiem 8:0."
     ]
   },
   "matches": [
@@ -12862,6 +13223,78 @@ window.MRKS = {
       6
     ],
     [
+      "1993/94",
+      "1994-05",
+      "k",
+      "Gorzovia Gorzów",
+      "n",
+      "3:10",
+      "baraże o I ligę, finał",
+      "625",
+      "turniej w Sulęcinie",
+      6
+    ],
+    [
+      "1993/94",
+      "1994-05",
+      "k",
+      "SKS 43 Katowice",
+      "n",
+      "5:10",
+      "baraże o I ligę, finał",
+      "625",
+      "turniej w Sulęcinie",
+      6
+    ],
+    [
+      "1993/94",
+      "1994-05",
+      "k",
+      "JKTS Jastrzębie",
+      "n",
+      "4:10",
+      "baraże o I ligę, finał",
+      "625,407",
+      "turniej w Sulęcinie",
+      6
+    ],
+    [
+      "1994/95",
+      "1994-09",
+      "k",
+      "SKS 40 Warszawa",
+      "n",
+      "8:4",
+      "baraże o I ligę",
+      "626",
+      "turniej w Mysłowicach, mecz dał awans",
+      6
+    ],
+    [
+      "1994/95",
+      "1994-09",
+      "k",
+      "Górnik 09 Mysłowice",
+      "w",
+      "2:8",
+      "baraże o I ligę",
+      "626",
+      "awans był już pewny",
+      6
+    ],
+    [
+      "1994/95",
+      "~1994-09-19",
+      "k",
+      "Konfeks Legnica",
+      "d",
+      "4:8",
+      "I liga",
+      "627",
+      "",
+      6
+    ],
+    [
       "1994/95",
       "~1994-09-26",
       "k",
@@ -12911,6 +13344,18 @@ window.MRKS = {
     ],
     [
       "1994/95",
+      "~1994-10-24",
+      "m",
+      "Piast Łasin",
+      "",
+      "1:8",
+      "II liga",
+      "636",
+      "",
+      6
+    ],
+    [
+      "1994/95",
       "~1994-11-02",
       "k",
       "Lewart Lubartów",
@@ -12918,6 +13363,114 @@ window.MRKS = {
       "5:8",
       "I liga",
       "480",
+      "",
+      6
+    ],
+    [
+      "1994/95",
+      "1994-11-18",
+      "k",
+      "Górnik 09 Mysłowice",
+      "d",
+      "4:8",
+      "I liga",
+      "628",
+      "",
+      6
+    ],
+    [
+      "1994/95",
+      "1994-11-19",
+      "k",
+      "Gorzovia Gorzów",
+      "d",
+      "3:8",
+      "I liga",
+      "628",
+      "",
+      6
+    ],
+    [
+      "1994/95",
+      "~1994-12-05",
+      "k",
+      "AZS AWF Gdańsk",
+      "w",
+      "2:8",
+      "I liga",
+      "629",
+      "",
+      6
+    ],
+    [
+      "1994/95",
+      "~1995-01-16",
+      "k",
+      "Gorzovia Gorzów",
+      "w",
+      "3:8",
+      "I liga",
+      "630",
+      "",
+      6
+    ],
+    [
+      "1994/95",
+      "~1995-01-23",
+      "k",
+      "Lewart Lubartów",
+      "d",
+      "8:1",
+      "I liga",
+      "631",
+      "",
+      6
+    ],
+    [
+      "1994/95",
+      "~1995-01-30",
+      "k",
+      "AZS WSP Częstochowa",
+      "w",
+      "5:8",
+      "I liga",
+      "632",
+      "",
+      6
+    ],
+    [
+      "1994/95",
+      "~1995-02-06",
+      "k",
+      "AZS Wrocław",
+      "w",
+      "7:7",
+      "I liga",
+      "633",
+      "",
+      6
+    ],
+    [
+      "1994/95",
+      "~1995-02-13",
+      "k",
+      "JKTS Jastrzębie",
+      "d",
+      "2:8",
+      "I liga",
+      "634",
+      "",
+      6
+    ],
+    [
+      "1994/95",
+      "1995-02-25",
+      "k",
+      "AZS AWF Gdańsk",
+      "d",
+      "3:8",
+      "I liga",
+      "635",
       "",
       6
     ],
@@ -12936,6 +13489,18 @@ window.MRKS = {
     [
       "1994/95",
       "1995-03",
+      "k",
+      "Górnik 09 Mysłowice",
+      "w",
+      "8:3",
+      "I liga",
+      "16",
+      "wynik obliczony z końcowej tabeli, gazeta podała tylko zwycięstwo",
+      6
+    ],
+    [
+      "1994/95",
+      "~1995-03-28",
       "k",
       "MMKS Chełmno",
       "d",
@@ -20884,27 +21449,27 @@ window.MRKS = {
     ],
     [
       6,
-      7,
+      8,
       "Dwa sezony w I lidze"
     ],
     [
       6,
-      13,
+      18,
       "Mężczyźni wracają do I ligi"
     ],
     [
       6,
-      22,
+      27,
       "Turnieje dla amatorów"
     ],
     [
       6,
-      27,
+      32,
       "Wiosna 2000 roku"
     ],
     [
       6,
-      30,
+      35,
       "Smykowska po latach"
     ],
     [
