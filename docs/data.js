@@ -9170,9 +9170,10 @@ window.MRKS = {
     },
     {
       "file": "liga-2026.jpg",
+      "club": true,
       "stamp": "IX 2026",
       "title": "Zawodniczki MRKS przed sezonem",
-      "alt": "Osiem zawodniczek w czarnych bluzach stoi za stołem w hali MRKS.",
+      "alt": "Dziewięć zawodniczek stoi za stołem w hali MRKS.",
       "caption": "Zdjęcie z relacji po pierwszej kolejce I ligi. Klub nie podał nazwisk.[80]",
       "author": "Autor zdjęcia niepodany.",
       "license": null,
@@ -10075,6 +10076,12 @@ window.MRKS = {
     ]
   ],
   "news": [
+    [
+      "1 I 2027",
+      "Zawodniczki MRKS na zdjęciu",
+      "W albumie i w rozdziale o bieżącym sezonie jest zdjęcie drużyny z września 2026 roku. Pochodzi z relacji klubu po pierwszej kolejce I ligi.[80]",
+      "kronika/14"
+    ],
     [
       "1 I 2027",
       "II liga mężczyzn od 1988 do 1993 roku",
