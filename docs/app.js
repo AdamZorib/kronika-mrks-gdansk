@@ -99,12 +99,13 @@ function table(data,cap,refs,kind=''){
 const address=$('meta[property="og:url"]').content;
 const quote=(path,title)=>`<details class="quote"><summary>Zacytuj ten rozdział</summary><p>„${esc(title)}”, w: „Od Motławy do MRKS. Kronika sekcji tenisa stołowego”, ${esc(address+'#'+path)}, dostęp ${new Date().toLocaleDateString('pl-PL',{day:'numeric',month:'long',year:'numeric'})}.</p><button type="button" class="copy" data-copy>Skopiuj opis</button></details>`;
 function chapter(n){
- const c=num(D.chapters,n);
+ const c=num(D.chapters,n),heads=D.heads.filter(h=>h[0]===n);
  const related=D.photos.map((ph,i)=>ph.chapter===n+2?`<a class="related" href="#ludzie/${i+1}"><span class="meta">Ludzie</span>${esc(ph.head)} ${arrow}</a>`:'').join('');
  const paths={1:['poczatki','Kiedy powstała sekcja?'],2:['prasa/5','Koszalin, potem Gdańsk'],3:['prasa/6','Weisbrodt w wynikach'],4:['sale','Gdzie grała sekcja'],5:['sale','Gdzie grała sekcja'],6:['sezony','Sezon po sezonie'],8:['sezony','Sezon po sezonie'],9:['medale','Medale i tytuły'],12:['medale','Medale i tytuły'],13:['medale','Medale i tytuły'],14:['sezony','Sezon po sezonie']};
  return `<article class="reader"><div class="crumb">${part('kronika',n,D.chapters.length,'Kronika')}</div>
  ${section(c.date,c.title)}
- <div class="prose initial">${c.body.map((t,i)=>para(t)+views.filter(v=>v.at[0]===n&&v.at[1]===i+1).map(figure).join('')).join('')}</div>
+ ${heads.length?`<nav class="parts" aria-label="W tym rozdziale"><span class="meta">W tym rozdziale</span><ul>${heads.map((h,i)=>`<li><a href="#kronika/${n}/${i+1}">${tidy(h[2])}</a></li>`).join('')}</ul></nav>`:''}
+ <div class="prose initial">${c.body.map((t,i)=>heads.map((h,k)=>h[1]===i+1?`<h2 id="d${k+1}" tabindex="-1">${tidy(h[2])}</h2>`:'').join('')+para(t)+views.filter(v=>v.at[0]===n&&v.at[1]===i+1).map(figure).join('')).join('')}</div>
  ${clubLinks(n)}
  ${D.finals.map((f,i)=>f.chapter===n?scoreboard(f,i)+table(f.rows,f.caption,f.refs):'').join('')}
  ${n===9?table(D.rank,'MRKS w młodzieżowej klasyfikacji klubów PZTS','[22]'):''}
@@ -191,7 +192,7 @@ uses('mecze',...D.matches.map(r=>`[${r[7].split(',').filter(n=>/^\d+$/.test(n))}
 uses('sklady',...D.lineups.map(r=>`[${r[3]}]`));
 uses('pytania',...D.questions.map(q=>q[1]));
 // grupa wynika z początku opisu bibliograficznego
-const shelves=[['','Wszystkie',/./],['gazety','Gazety',/„(Dziennik Bałtycki|Głos Słupski|Wieczór Wybrzeża|Gazeta Gdańska|Przegląd Sportowy|Głos Pomorza|Głos Wybrzeża|Głos Koszaliński \/ Głos Słupski|Nowiny|Głos Nowej Huty|Dziennik Popularny|Dziennik Łódzki|Konkrety|Życie Radomskie|Wiadomości Lubińskie|Gazeta Krakowska|Dziennik Polski|Nowiny Rzeszowskie|Nowiny \(Rzeszów\)|Trybuna Robotnicza|Trybuna Śląska|Echo Krakowa|Kurier Szczeciński|Głos Koszaliński)”/],['archiwa','Biuletyny i archiwa',/^(WKKF|AP w|Archiwum)/],['pzts','PZTS',/^PZTS/],['pwzts','Pomorski związek',/^Pomorski/],['pingpong','Pingpong.com.pl',/^Pingpong/],['trojmiasto','Trojmiasto.pl',/^Trojmiasto/],['klub','Klub',/^MRKS/],['inne','Pozostałe',/^/]];
+const shelves=[['','Wszystkie',/./],['gazety','Gazety',/„(Dziennik Bałtycki|Głos Słupski|Wieczór Wybrzeża|Gazeta Gdańska|Przegląd Sportowy|Głos Pomorza|Głos Wybrzeża|Głos Koszaliński \/ Głos Słupski|Nowiny|Głos Nowej Huty|Dziennik Popularny|Dziennik Łódzki|Konkrety|Życie Radomskie|Wiadomości Lubińskie|Gazeta Krakowska|Dziennik Polski|Nowiny Rzeszowskie|Nowiny \(Rzeszów\)|Nowiny Jeleniogórskie|Trybuna Robotnicza|Trybuna Śląska|Echo Krakowa|Kurier Szczeciński|Głos Koszaliński)”/],['archiwa','Biuletyny i archiwa',/^(WKKF|AP w|Archiwum)/],['pzts','PZTS',/^PZTS/],['pwzts','Pomorski związek',/^Pomorski/],['pingpong','Pingpong.com.pl',/^Pingpong/],['trojmiasto','Trojmiasto.pl',/^Trojmiasto/],['klub','Klub',/^MRKS/],['inne','Pozostałe',/^/]];
 const shelf=label=>shelves.slice(1).find(([,,re])=>re.test(label))[0];
 function sources(n){
  return `<section class="wrap content sources">${section('Bibliografia • pozycje 1–'+(D.sources.length-1),'Źródła','Artykuły, kroniki, protokoły i inwentarze archiwalne. Numeracja odpowiada przypisom w portalu. Linki do materiałów zewnętrznych otwierają się w nowej karcie.')}
@@ -697,9 +698,9 @@ function route(){
  const folds=main.querySelectorAll('.games details');if(was?.open)folds.forEach((d,i)=>{d.open=was.open.includes(i);});
  window.scrollTo(0,was?.y||0);if(was)keep();
  if(was?.panel==='search')showSearch(was.query);
- const ref=n?k==='zrodla'?$('#s'+n):k==='zdjecia'?$('#f'+n):k==='sezony'?$('#r'+n):k==='mecze'?$('#m'+n):null:null;
+ const ref=n?k==='zrodla'?$('#s'+n):k==='zdjecia'?$('#f'+n):k==='sezony'?$('#r'+n):k==='mecze'?$('#m'+n):k==='kronika'&&/^\/\d+/.test(rest)?$('#d'+parseInt(rest.slice(1))):null:null;
  main.setAttribute('aria-label',document.title.split(' • ')[0]);
- if(ref){ref.focus({preventScroll:true});if(was?.y===undefined)ref.scrollIntoView({block:k==='zdjecia'||k==='mecze'?'start':'center'});}
+ if(ref){ref.focus({preventScroll:true});if(was?.y===undefined)ref.scrollIntoView({block:k==='zdjecia'||k==='mecze'||k==='kronika'?'start':'center'});}
  else if(started&&!dialog.open)(was?.at>=0&&main.querySelectorAll('a')[was.at]||main).focus({preventScroll:true}); // przy wejściu na stronę Tab zaczyna od nagłówka
  started=true;
 }

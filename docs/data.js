@@ -42,14 +42,16 @@ window.MRKS = {
         "Już w listopadzie 1969 roku w Malborku zawodnicy MRKS wygrali obie konkurencje seniorskie. Wśród kobiet zwyciężyła Magdalena Skuratowicz-Kucharska, wśród mężczyzn Ryszard Weisbrodt. Najlepszym juniorem był syn Magdaleny, Zbigniew. W maju tego roku gazeta przedstawiała go jako wicemistrza Polski młodzików i lidera ogólnopolskiej listy w tej kategorii.[264] Młodszy syn Magdaleny, Leszek, reprezentował MRKS od 1969 do 1973 roku. W tenisa stołowego grała też ich siostra Małgorzata.[47,48]",
         "W Malborku w 1969 roku grało 131 zawodniczek i zawodników. Grażyna Mioduszewska wystąpiła w trzech grupach. Wśród dziewcząt wygrała przed klubową koleżanką Teresą Zamielą, a wśród juniorek i seniorek zajęła trzecie miejsca. Janusz Bilik był drugi w turnieju seniorów. Wśród młodzików Jacek Mielewczyk, Leszek Kucharski i Tadeusz Klimkowski zajęli miejsca od drugiego do czwartego. Gazeta przekręciła wszystkie trzy nazwiska. Wydrukowała „Milewczyk”, „Kuchowski” i „Klimowski”.[47] W styczniu 1970 roku Kucharska jako jedyna reprezentowała tenis stołowy wśród kandydatów w plebiscycie „Dziennika Bałtyckiego” na najlepszych sportowców Wybrzeża.[257]",
         "Magdalena Kucharska była trzykrotną indywidualną mistrzynią Polski z lat pięćdziesiątych. Pod koniec 1955 roku, jeszcze jako Skuratowicz, grała w kole Kolejarza przy gdańskim Przedsiębiorstwie Robót Drogowych.[308] Leszek został później olimpijczykiem, a w 1987 roku w parze z Andrzejem Grubbą zdobył brąz mistrzostw świata.[47,48,26] W maju 1982 roku Magdalena, już jako trenerka, odebrała w gdańskim Ratuszu Głównomiejskim Złoty Krzyż Zasługi. W imieniu wyróżnionych działaczy, trenerów i sportowców dziękował Weisbrodt.[236] W 1986 roku Kucharska wygrała wojewódzki finał turnieju amatorów.[321]",
-        "W sezonie 1970/71 MRKS grał w II lidze i przyjmował rywali w sali Gdańskiej Stoczni Remontowej na Ostrowiu. W styczniu pokonał tam Energetyka Łódź 8:3. W lutym gazeta zapowiadała w tym samym miejscu mecz z Elektrykiem Toruń, ale jego wyniku nie znaleźliśmy. Na początku maja drużyna wygrała 10:1 z AZS Białystok.[258,259,260,261]",
+        "W sezonie 1970/71 MRKS grał w II lidze i przyjmował rywali w sali Gdańskiej Stoczni Remontowej na Ostrowiu. W styczniu pokonał tam Energetyka Łódź 8:3. W lutym gazeta zapowiadała w tym samym miejscu mecz z Elektrykiem Toruń, ale jego wyniku nie znaleźliśmy. Na początku maja drużyna wygrała 10:1 z AZS Białystok.[258,259,260,261] W sierpniu „Głos Nowej Huty” wymienił MRKS wśród ośmiu zespołów, które miały zagrać w barażach o ekstraklasę. Wyniku nie znaleźliśmy. W następnym sezonie drużyna nadal grała w II lidze.[614,269]",
         "W marcu 1972 roku MRKS wygrał obie konkurencje na mistrzostwach okręgu seniorów w Lęborku. Mistrzynią została trzynastoletnia Teresa Zamiela, a drugie miejsce zajęła jej klubowa koleżanka, czternastoletnia Grażyna Mioduszewska. Wśród mężczyzn zwyciężył Bogdan Niedziałkowski.[267] Pod koniec kwietnia drużyna MRKS przegrała w sali stoczni remontowej mecz II ligi z Polonią Warszawa 4:7. Dwa punkty zdobył Niedziałkowski, po jednym Zamiela i Weisbrodt. Kobiety i mężczyźni grali więc w jednym zespole.[268,269]",
         "Jesienią 1972 roku MRKS wygrał cztery mecze II ligi. Na początku października pokonał Hutnika Warszawa 9:2 i 10:1, a w listopadzie dwa razy po 8:3 AZS Białystok. Zimą i wiosną gazeta zapowiadała w Gdańsku mecze z Tęczą i Eltą z Łodzi oraz z Neptunem Starogard Gdański. Ich wyników nie znaleźliśmy. W czerwcu 1973 roku MRKS wygrał oba spotkania z Elektrykiem Poznań, 7:4 i 8:3.[277,283,274,278,279,281] W marcu 1973 roku Ryszard Weisbrodt znalazł się wśród dziesięciorga trenerów i wychowawców wyróżnionych w województwie przez Związek Młodzieży Socjalistycznej. Klubów gazeta nie wymieniła.[275]",
+        "Latem 1973 roku w hali Wandy w Nowej Hucie odbyły się finały tenisa stołowego III Ogólnopolskiej Spartakiady Młodzieży. Grażyna Mioduszewska wygrała singla dziewcząt. Jacek Mielewczyk i Tadeusz Klimkowski zajęli drugie miejsce w deblu. W mikście gazeta wymieniła Mielewczyka i Teresę Zamielę zaraz po zwycięzcach, ale miejsca nie podała. Cała czwórka występowała jako reprezentacja Gdańska, bez nazw klubów.[612] Na pierwszej stronie tego samego numeru jest zdjęcie gdańskiego debla w czasie gry.[613]",
         "Pierwsza drużyna MRKS nadal grała w II lidze. We wrześniu 1973 roku wygrała w Starogardzie z Neptunem 8:3 i 10:1, a w listopadzie w Szczecinie dwa razy po 8:3 z Czarnymi. Pod koniec miesiąca dwukrotnie uległa rezerwom Startu Włocławek, 4:7 i 3:8.[284,285,286] W grudniu Bogdan Niedziałkowski był już zawodnikiem Arki Gdynia, która prowadziła w lidze okręgowej.[287]",
         "W styczniu 1974 roku Teresa Zamiela i Grażyna Mioduszewska wystąpiły w Lubinie w 42. indywidualnych mistrzostwach Polski. Razem zajęły piąte miejsce w deblu, a Zamiela była siódma w singlu. W mikście Mioduszewska i Marek Skibiński z Włocławka zajęli piąte miejsce, a Zamiela i Adam Pade ze Szczecina szóste. Magdalena Kucharska, wtedy już zawodniczka AZS Gdańsk, była szósta w deblu.[7] W mikście wystąpiła z synem Leszkiem.[451]",
         "W niedzielę 27 stycznia 1974 roku w sali gdyńskiego Startu reprezentacje juniorskie Polski i NRD rozegrały dwa mecze. Z pięciorga polskich zawodników czworo reprezentowało MRKS.[6]",
         "Teresa Zamiela i Grażyna Mioduszewska wygrały 3:0. Jacek Mielewczyk i Tadeusz Klimkowski z MRKS zagrali z Leszkiem Kucharskim, który reprezentował już SZS-AZS. Czternastoletni Polacy pokonali starszych o dwa i trzy lata przeciwników 5:4.[6,8,13]",
         "W sobotę 16 lutego 1974 roku MRKS pokonał AZS Gdańsk 9:2, a nazajutrz przegrał rewanż 5:6. W marcu dwa razy wygrał ze Ślęzą Wrocław, 6:5 i 7:4. Wiosną przywiózł dwa zwycięstwa z Chodzieży, 7:4 i 8:3. W Gorzowie po porażce z Wartą 4:7 wygrał rewanż 8:3.[270,271,272,273]",
+        "W czerwcu 1974 roku juniorki MRKS zdobyły medal drużynowych mistrzostw Polski. Według „Głosu Nowej Huty” trzecią Wandę wyprzedziły MRKS i Start Włocławek. Nie wiemy, która z tych dwóch drużyn wygrała. Wśród juniorów zwyciężyła Wanda, a MRKS gazeta wymieniła za Startem i przed AZS Gdańsk.[611]",
         "W kwietniu 1975 roku tenisistki MRKS zdobyły drużynowe wicemistrzostwo Polski. W turnieju grało 28 drużyn. Gdańszczanki wyprzedziła tylko Spójnia Warszawa, a trzecie miejsce zajęło Zagłębie Lubin, w którym grały Alicja Skrzypicka i Danuta Mania. Składu MRKS gazety nie podały.[382,383,453,454,458] Miejsca zawodów nie jesteśmy pewni. 14 kwietnia „Gazeta Krakowska” i „Nowiny Rzeszowskie” napisały, że grano w Lublinie, a „Dziennik Bałtycki”, że w Lubinie. „Echo Krakowa” dostało wiadomość o turnieju z Wrocławia, co wskazuje raczej na Lubin.[382,454,458,470] Rok później w Słupsku tytuł odebrał Spójni ROW Rybnik. W relacji z tego turnieju „Nowiny” wymieniły AZS Gdańsk, a o MRKS nie wspomniały.[455]",
         "Jeszcze w kwietniu 1975 roku w Gliwicach Teresa Zamiela z MRKS i piętnastoletnia Jolanta Szatko z krakowskiej Wandy zdobyły brązowy medal mistrzostw Polski seniorek w deblu.[435,436,444] Prasa zapowiadała te zawody na 25–27 kwietnia. Wiesław Pięta, autor książek o tenisie stołowym, wspominał sześć stołów marki Tajfun i pełne trybuny.[449,450,451]",
         "W maju 1975 roku Zamiela zdobyła w Gdyni dwa tytuły mistrzyni Polski juniorek. W czwartek 29 maja w sali Startu wygrała finał singla 2:0, a w deblu zwyciężyła razem z Szatko.[436,437,438] W lipcu obie znalazły się w składzie reprezentacji Polski na mistrzostwa Europy juniorów w Zagrzebiu.[439]",
@@ -57,7 +59,8 @@ window.MRKS = {
         "W maju 1976 roku we Włocławku mistrzowie grup II ligi walczyli o wejście do I ligi. MRKS przegrał z GKS Jastrzębie 1:17 i ze Startem Włocławek 2:16. Awansowali obaj rywale.[468] Rybnickie „Nowiny” zapowiedziały wtedy, że od nowego sezonu drużyny męskie i żeńskie będą grać w I i II lidze osobno.[440]",
         "Juniorom poszło lepiej. Na mistrzostwach Polski w Łomży drużyna MRKS zajęła drugie miejsce, za Startem Włocławek, a przed Siemianowiczanką. „Echo Krakowa” napisało o tym 3 czerwca, ale nazwisk gdańszczan nie podało.[469]",
         "Klimkowski po latach wspominał dwa starty w mistrzostwach Europy juniorów, w austriackim Mödling w 1976 roku i we francuskim Vichy rok później. Najtrudniej było mu wytrzymać napięcie w ćwierćfinałach, kiedy do medalu brakowało jednego zwycięstwa.[8] We wrześniu 1977 roku „Dziennik Bałtycki” napisał, że Klimkowski i Jacek Mielewczyk wzmocnili AZS WSWF Gdańsk, późniejszy AZS AWF. Obaj należeli do kadry narodowej juniorów.[528] W sezonie 1978/79 akademicy, których trenował Giersz, zostali drużynowymi mistrzami Polski.[339]",
-        "W sezonie 1976/77 MRKS miał w II lidze dwóch rywali z Trójmiasta, Arkę Gdynia i Konradię Gdańsk. Jesienią przegrał w Szczecinie ze Stalą Stocznią 8:10. Mielewczyk i Klimkowski zdobyli po trzy punkty, a Weisbrodt jeden.[507] W styczniu 1977 roku pokonał Burzę Wrocław i Olimpię Grudziądz, oba razy 15:3, oraz Ślęzę Wrocław 11:7. Po pierwszej rundzie był czwarty wśród dziesięciu drużyn.[288,289] Drugą rundę zaczął 6 lutego od wygranej z Konradią 13:5.[508] W tym samym miesiącu zakończył serię pięciu zwycięstw Arki, wygrywając z nią 12:6. Ryszard Weisbrodt i Jacek Mielewczyk zdobyli po cztery punkty. Gdynian prowadził Bogdan Niedziałkowski, kilka lat wcześniej zawodnik MRKS.[290] Na początku marca MRKS uległ liderowi, Stali Stoczni Szczecin, 7:11.[327] W kwietniu, po wygranej z Burzą 11:7, gdańszczanie zajmowali trzecie miejsce.[291] Na dwa mecze przed końcem byli czwarci, za Stalą Stocznią, Elektrykiem Toruń i Ślęzą Wrocław. Końcowej tabeli nie znaleźliśmy.[509]",
+        "W sezonie 1976/77 MRKS miał w II lidze dwóch rywali z Trójmiasta, Arkę Gdynia i Konradię Gdańsk. Jesienią przegrał w Szczecinie ze Stalą Stocznią 8:10. Mielewczyk i Klimkowski zdobyli po trzy punkty, a Weisbrodt jeden.[507] Gdańszczanie przegrali też z Elektrykiem Toruń. Na ostatni mecz pierwszej rundy Odra Wrocław przyjechała do Gdańska, ale się na nim nie stawiła.[289] W styczniu 1977 roku pokonał Burzę Wrocław i Olimpię Grudziądz, oba razy 15:3, oraz Ślęzę Wrocław 11:7. Po pierwszej rundzie był czwarty wśród dziesięciu drużyn.[288,289]",
+        "Drugą rundę MRKS zaczął 6 lutego 1977 roku od wygranej z Konradią 13:5.[508] W tym samym miesiącu zakończył serię pięciu zwycięstw Arki, wygrywając z nią 12:6. Ryszard Weisbrodt i Jacek Mielewczyk zdobyli po cztery punkty. Gdynian prowadził Bogdan Niedziałkowski, kilka lat wcześniej zawodnik MRKS.[290] Na początku marca MRKS uległ liderowi, Stali Stoczni Szczecin, 7:11.[327] W kwietniu, po wygranej z Burzą 11:7, gdańszczanie zajmowali trzecie miejsce.[291] Na dwa mecze przed końcem byli czwarci, za Stalą Stocznią, Elektrykiem Toruń i Ślęzą Wrocław. Końcowej tabeli nie znaleźliśmy.[509]",
         "Kobiety grały wtedy po raz pierwszy w osobnych ligach. We wrześniu 1976 roku na turniej eliminacyjny do Gdańska przyjechało 70 drużyn. Dziesięć weszło do I ligi, a trzydzieści do trzech grup II ligi. „Życie Radomskie” wymieniło pierwszoligowców i MRKS wśród nich nie ma. Czy klub wystawił drużynę, nie wiemy.[501]",
         "W styczniu 1977 roku Mielewczyk i Klimkowski byli też najlepsi w wojewódzkim turnieju klasyfikacyjnym. Wśród seniorek druga była Magdalena Kucharska, wtedy zawodniczka AZS Gdańsk.[288]",
         "W lutym w Oliwie rozegrano mistrzostwa Wybrzeża seniorów. Klimkowski zajął w mikście drugie miejsce z Hanną Piotrowską z Kociewia Starogard, a w deblu z Mielewczykiem trzecie. Trzecie w deblu były też siostry Małgorzata i Marlena Kolbusz. Małgorzata doszła do półfinału singla.[529]",
@@ -68,7 +71,8 @@ window.MRKS = {
         "W sezonie 1979/80 tenisistki MRKS debiutowały w II lidze i zajęły piąte miejsce. Mężczyźni zaczęli te rozgrywki w całkiem nowym składzie, a skończyli na siódmym miejscu. W maju 1980 roku „Wieczór Wybrzeża” pisał też, że Marlena Kolbusz zdobyła w rozgrywkach juniorów tytuł mistrzyni Polski, a jej drużyna wygrała drużynowe mistrzostwa Polski. Nie podał daty zawodów.[310]",
         "W tym samym miesiącu MRKS wygrał trzy z czterech kategorii drużynowych mistrzostw juniorów i juniorów młodszych. Wśród juniorek zajął dwa pierwsze miejsca, a druga drużyna wyprzedziła pierwszą. Grano w sali Zasadniczej Szkoły Budowy Okrętów. Bez porażki skończyli turniej Małgorzata i Marlena Kolbusz, Jacek Maksoń, Zbigniew Matuszak i Tomasz Gajewski.[318]",
         "W czerwcu 1980 roku juniorki MRKS zajęły we Wrocławiu trzecie miejsce w drużynowych mistrzostwach Polski. Wyprzedziły je Budowlani Poznań i Wanda Kraków. Żaden inny zespół z Wybrzeża nie zdobył tam medalu.[526]",
-        "W styczniu 1981 roku w mistrzostwach województwa w Starogardzie Gdańskim Jacek Maksoń i Sławomir Borkowski wygrali debla. W singlu Borkowski był drugi, a Maksoń trzeci. Wśród kobiet Marlena Kolbusz zajęła drugie miejsce, za Urszulą Bober z AZS.[254] Trzecie miejsca w deblach zajęły inne pary MRKS: Matuszak z Kucharskim oraz Kattan z Kobylarz. W mikście Marlena Kolbusz i Maksoń byli drudzy, a Małgorzata Kolbusz i Borkowski trzeci.[329]",
+        "Sezon 1980/81 mężczyźni spędzili w II lidze, w grupie dziesięciu zespołów. Na początku listopada zremisowali w Jeleniej Górze z Karkonoszami 9:9, a następnego dnia przegrali 6:12.[606] Po pierwszej rundzie grali w sześciozespołowej grupie o utrzymanie, między innymi ze Stalą Stocznią Szczecin i Elektrykiem Toruń.[607] Na koniec rozgrywek dwa razy pokonali u siebie Karkonosze, 12:6 i 11:7. Końcowej tabeli nie znaleźliśmy.[608]",
+        "W styczniu 1981 roku w mistrzostwach województwa w Starogardzie Gdańskim Jacek Maksoń i Sławomir Borkowski wygrali debla. W singlu Borkowski był drugi, a Maksoń trzeci. Wśród kobiet Marlena Kolbusz zajęła drugie miejsce, za Urszulą Bober z AZS.[254] Trzecie miejsca w deblach zajęły inne pary MRKS: Matuszak z Kucharskim oraz Kattan z Kobylarz. „Dziennik Bałtycki” podał, że partnerką Kattan była Kolbusz. W mikście Marlena Kolbusz i Maksoń byli drudzy, a Małgorzata Kolbusz i Borkowski trzeci.[254,329] „Wieczór Wybrzeża” wymienił wśród medalistek z AZS Teresę Zamielę. Na tych samych miejscach „Dziennik Bałtycki” ma Teresę Skibę. Prawdopodobnie to jedna osoba.[254,329]",
         "Wiosną 1981 roku Marlena Kolbusz została mistrzynią województwa juniorek, a Maksoń wygrał wśród juniorów. W deblach najlepsze były pary MRKS, Marlena Kolbusz z Kattan i Maksoń z Paszyńskim. Kolbusz i Maksoń zwyciężyli też w mikście.[530] W młodszej grupie drugie miejsce zajęła Karolina Kubiak, już jako zawodniczka MRKS. Wyprzedziła ją Małgorzata Kucharska z AZS WSWF Gdańsk.[255,256] Dziewczęta MRKS wygrały też w Gdyni turniej drużynowy juniorek młodszych.[319]",
         "W maju 1981 roku na Politechnice Gdańskiej spotkało się 110 delegatów z klubów Polski północnej. Przez dwa dni słuchali referatów i oglądali filmy szkoleniowe. Ryszard Weisbrodt mówił o planowaniu treningu, a Aleksander Mielewczyk o topspinie.[320] W sierpniu Weisbrodt wszedł do komisji rewizyjnej nowej Rady Porozumiewawczej Okręgowych Związków Sportowych.[532]"
       ]
@@ -78,27 +82,28 @@ window.MRKS = {
       "title": "Zanim otwarto halę",
       "body": [
         "W maju 1982 roku „Wieczór Wybrzeża” podliczył, że w sekcji grało 87 osób. O dostępności sal decydowali dyrektorzy szkół, gospodarze obiektów, a czasem nawet woźni. W tych warunkach zawodniczki MRKS wygrały grupę północną II ligi i szykowały się do walki o awans.[11]",
-        "Na początku maja MRKS wygrał we Włocławku ze Startem 8:2 i prowadził w grupie finałowej. Najskuteczniej grały Marlena Kolbusz i debiutująca w klubie Małgorzata Kucharska. O awansie rozstrzygnął turniej barażowy, w którym zagrały Marlena i Małgorzata Kolbusz oraz Kucharska. Drużynę trenowali Ryszard Weisbrodt i Aleksander Mielewczyk.[237,239] Kucharska wygrała też w maju mistrzostwa okręgu juniorek przed klubową koleżanką Karoliną Kubiak. Kubiak zwyciężyła w młodszej grupie, a trzecia była tam Ewa Kobylarz.[238]",
+        "Na początku maja MRKS wygrał we Włocławku ze Startem 8:2 i prowadził w grupie finałowej. Najskuteczniej grały Marlena Kolbusz i debiutująca w klubie Małgorzata Kucharska. O awansie rozstrzygnął turniej barażowy, w którym zagrały Marlena i Małgorzata Kolbusz oraz Kucharska. Zapowiadano go na 12 i 13 czerwca, z AZS Gliwice i Solą Radom. Drużynę trenowali Ryszard Weisbrodt i Aleksander Mielewczyk.[11,237,239] Kucharska wygrała też w maju mistrzostwa okręgu juniorek przed klubową koleżanką Karoliną Kubiak. Kubiak zwyciężyła w młodszej grupie, a trzecia była tam Ewa Kobylarz.[238]",
         "Jesienią grały już w I lidze. Pierwsze cztery mecze przegrały, dwa z Włókniarzem Łódź po 2:8 i dwa ze Spójnią Warszawa, 3:7 i 1:9.[474,475] W dwóch następnych, z Pogonią Siedlce, zremisowały 5:5 i zwyciężyły 7:3. Marlena Kolbusz zdobyła w tych spotkaniach pięć punktów w singlu. Małgorzata Kolbusz dołożyła trzy punkty, Małgorzata Kucharska dwa, a Małgorzata Kattan jeden. Jeden punkt przyniosła też wygrana Kucharskiej i Marleny Kolbusz w deblu.[12] W połowie października w Tarnobrzegu uległy Siarce 3:7 i 2:8. Kucharska pokonała dwa razy Bożenę Świetlicką i wygrała oba deble w parze z M. Kolbusz. Gazeta nie podała, czy chodzi o Marlenę, czy o Małgorzatę. Rzeszowskie „Nowiny” przedstawiły Kucharską jako szesnastoletnią siostrę Leszka Kucharskiego.[473]",
         "Pod koniec listopada MRKS przegrał z AZS Gliwice 1:9 i 2:8, a w grudniu dwa razy uległ u siebie 2:8 Motorowi Lublin. Po dwunastu meczach miał trzy punkty, wszystkie ze spotkań z Pogonią. W styczniu przegrał jeszcze dwa razy po 1:9 z GKS Jastrzębie.[500] W tabeli wyprzedzał tylko drużynę z Siedlec i trafił do grupy walczącej o utrzymanie.[12,240,241,242,244]",
-        "W marcu 1983 roku, w turnieju w Gdańsku, MRKS przegrał 1:9 z AZS Gliwice i 3:7 z Siarką Tarnobrzeg, a Pogoń pokonał 8:2. Gazeta uznała wtedy spadek MRKS i Pogoni za przesądzony. Pod koniec miesiąca w Gliwicach padły dokładnie te same wyniki. W kwietniu, w ostatnim turnieju w Tarnobrzegu, gdańszczanki jeszcze raz wygrały z drużyną z Siedlec, tym razem 7:3. Skończyły sezon na siódmym miejscu.[247,248,471,472] Jesienią wróciły do II ligi. W listopadzie „Głos Pomorza” opisał dwa mecze w Gdańsku ze Spółdzielcą Koszalin. Po remisie 5:5 MRKS wygrał 8:2.[403]",
+        "O miejscach w tej grupie miały rozstrzygnąć cztery turnieje. Pierwszy odbył się w lutym 1983 roku w Siedlcach. MRKS przegrał z Siarką Tarnobrzeg 2:8 i z AZS Gliwice, ale wyniku drugiego meczu gazeta nie podała.[610] Z tabel wynika, że pokonał wtedy Pogoń Siedlce.[247,500] W marcu, w turnieju w Gdańsku, przegrał 1:9 z AZS Gliwice i 3:7 z Siarką Tarnobrzeg, a Pogoń pokonał 8:2. Gazeta uznała wtedy spadek MRKS i Pogoni za przesądzony. Pod koniec miesiąca w Gliwicach padły dokładnie te same wyniki. W kwietniu, w ostatnim turnieju w Tarnobrzegu, gdańszczanki jeszcze raz wygrały z drużyną z Siedlec, tym razem 7:3. Skończyły sezon na siódmym miejscu.[247,248,471,472]",
+        "Jesienią 1983 roku tenisistki wróciły do II ligi. W listopadzie „Głos Pomorza” opisał dwa mecze w Gdańsku ze Spółdzielcą Koszalin. Po remisie 5:5 MRKS wygrał 8:2.[403]",
         "W regionie te same zawodniczki należały do czołówki. W styczniu 1983 roku wojewódzki turniej klasyfikacyjny wygrała Kucharska przed Marleną Kolbusz i Kattan. Wśród mężczyzn wygrał Jacek Maksoń, a drugi był Sylwin Paszyński, także z MRKS. Trzy tygodnie później Marlena Kolbusz była najlepsza w turnieju strefowym. W mistrzostwach województwa w Starogardzie Gdańskim Kucharska zdobyła złoto w mikście ze Zbigniewem Kucharskim z AZS AWF, srebro w deblu z Kattan i brąz w singlu. Kattan była w singlu druga.[243,245,246]",
         "Rok później, znów w Starogardzie, Ewa Kobylarz wygrała miksta z Janem Łowieckim z AZS AWF. Karolina Kubiak była w singlu druga, a Kattan trzecia. Razem zajęły trzecie miejsce w deblu.[249] W kwietniu 1984 roku wojewódzki turniej juniorek wygrała Izabella Korycka, wcześniej zawodniczka AZS AWF. Wśród juniorek młodszych Izabela Kotarba była druga, a Katarzyna Mielewczyk trzecia.[246,250]",
-        "Jedną z sal tamtego czasu zapamiętał dziennikarz Radia Gdańsk. Na mecze Jacka Mielewczyka, syna trenera Aleksandra i podstawowego zawodnika trzecioligowej drużyny, chodził do szkoły przy ówczesnej ulicy Karola Marksa.[13,24] Najpewniej była to sala Zespołu Szkół Budownictwa Okrętowego we Wrzeszczu. W 1981 roku „Wieczór Wybrzeża” nazwał ją „salą sportową MRKS”, a w listopadzie 1982 roku zapowiedziano tam ligowe mecze z AZS Gliwice.[305,302]",
+        "Jedną z sal tamtego czasu zapamiętał dziennikarz Radia Gdańsk. Na mecze Jacka Mielewczyka, syna trenera Aleksandra i podstawowego zawodnika trzecioligowej drużyny, chodził do sali ZSBO przy ówczesnej ulicy Karola Marksa.[13,24] Był to Zespół Szkół Budownictwa Okrętowego we Wrzeszczu.[304] W 1981 roku „Wieczór Wybrzeża” nazwał tę salę „salą sportową MRKS”, a w listopadzie 1982 roku zapowiedziano tam ligowe mecze z AZS Gliwice.[305,302]",
         "W prasie pojawiał się pomysł wybudowania pawilonu przy Załogowej. Ostatecznie sekcja trafiła na Zaspę. W 1984 roku dzięki pomocy Gdańskiej Stoczni Remontowej przystosowano do gry halę przy Meissnera. Najwcześniejszy ślad zawodów w tym miejscu, jaki znaleźliśmy, pochodzi z 7 kwietnia. „Dziennik Bałtycki” zapowiadał wtedy w „hali MRKS na Zaspie” wojewódzki turniej klasyfikacyjny. W maju w sali klubu odbyły się drużynowe mistrzostwa okręgu z udziałem 42 zespołów. MRKS wygrał wśród juniorek młodszych i juniorów młodszych, a wśród juniorów był drugi.[251,252] Jesienią tego roku mężczyźni rozpoczęli walkę o II ligę od wyjazdowego zwycięstwa 10:5 nad Gwiazdą Bydgoszcz.[11,14,15]",
         "W Bydgoszczy Jacek Mielewczyk wygrał cztery single, a Jacek Maksoń i Krzysztof Piński po dwa. Po trzech kolejkach tylko MRKS miał w strefie pomorskiej komplet punktów. W kwietniu 1985 roku skończył ligę międzywojewódzką na drugim miejscu. Wygrała druga drużyna AZS AWF Gdańsk i to ona zapewniła sobie udział w barażach o II ligę.[15,217,253] Kobiety zaczęły sezon 1984/85 w II lidze od dwóch derbów z AZS AWF. Oba mecze przegrały 1:9, a punkty dla MRKS zdobyła Małgorzata Kattan.[216]",
         "We wrześniu 1984 roku Katarzyna Mielewczyk wygrała wojewódzki turniej klasyfikacyjny juniorek młodszych, a Izabela Kotarba była druga. Te same miejsca zajęły potem w turnieju makroregionu „Pomorze”, w którym grało 128 zawodniczek i zawodników.[214,215] W mistrzostwach województwa seniorów na 1985 rok debla wygrali Jacek Mielewczyk i Maksoń.[218] W marcu MRKS miał trzech juniorów w pierwszej czwórce turnieju klasyfikacyjnego. Zwyciężył Andrzej Truszczyński, trzeci był Grzegorz Rutkowski, a czwarty Piński. Juniorki młodsze wygrały drużynowo wojewódzką spartakiadę.[219,220]",
         "W lutym 1985 roku stoczniowe ognisko TKKF „Wyspa” zaprosiło amatorów na Grand Prix Gdańska. Zapowiedź w „Dzienniku Bałtyckim” wymieniała już dwanaście stołów w hali na Zaspie.[49]",
-        "W maju tenisistki pojechały do Płocka na turniej trzech drużyn II ligi, ale Spółdzielca z Koszalina nie przyjechał. W sobotę po pierwszym secie meczu z WLKS Płock kierownik gdańszczanek przerwał grę. Nie zgadzał się na zmianę kolejności spotkań i powiedział, że zespół zagra dopiero w niedzielę. Sędzia przekonywał go przez pół godziny, a potem przyznał gospodyniom walkower. „Dziennik Bałtycki” przedrukował ostrą depeszę PAP „bez naszego komentarza”.[211] Jesienią drużyna przegrała dwa ligowe mecze z AZS AWF, 4:6 i 3:7. Kattan zdobyła w nich cztery punkty, a Ewa Kobylarz trzy.[221]",
+        "W maju tenisistki pojechały do Płocka na turniej trzech drużyn II ligi, ale Spółdzielca z Koszalina nie przyjechał. W sobotę po pierwszym secie meczu z WLKS Płock kierownik gdańszczanek przerwał grę. Nie zgadzał się na zmianę kolejności spotkań i powiedział, że zespół zagra dopiero w niedzielę. Sędzia przekonywał go przez pół godziny, a potem przyznał gospodyniom walkower. „Dziennik Bałtycki” przedrukował ostrą depeszę PAP „bez naszego komentarza”.[211] Jesienią drużyna przegrała dwa ligowe mecze z AZS AWF, 4:6 i 3:7. Gazeta umieściła je w III lidze. Kattan zdobyła w nich cztery punkty, a Ewa Kobylarz trzy.[221]",
         "W sezonie 1985/86 mężczyźni wygrali wszystkie mecze pierwszej rundy ligi międzywojewódzkiej. Na początku marca 1986 roku prowadzili w tabeli z 18 punktami i bilansem gier 90:30, przed Mlexerem Elbląg. Druga drużyna kobiet była na tym szczeblu piąta.[331] Klub miał też zespoły w lidze okręgowej. Po pierwszej rundzie kobiety były tam trzecie, a mężczyźni drudzy w swojej grupie. Końcowych tabel nie znaleźliśmy.[313,315]",
         "W styczniu 1986 roku Kobylarz i Truszczyński zajęli trzecie miejsca w wojewódzkim turnieju klasyfikacyjnym, a Piński był czwarty. W strefowym turnieju seniorów Piński zajął drugie miejsce, a Kobylarz czwarte.[330] Miesiąc później w eliminacjach do mistrzostw Polski seniorów Izabela Kubicka i Piński zajęli drugie miejsca. Truszczyński wygrał debla w parze z Piotrem Frąckowiakiem z AZS AWF. W marcowym turnieju młodzieży K. Pułaski był najlepszy wśród juniorów i wśród juniorów młodszych. W strefowym turnieju młodzieży w Gdańsku drugie miejsca zajęli I. Olczak wśród juniorek młodszych i Rutkowski wśród juniorów.[312,314,316,321]",
         "W sezonie 1986/87 mężczyźni grali już w II lidze. W dwóch ostatnich kolejkach, wiosną 1987 roku, zremisowali z drugą drużyną AZS AWF 9:9 i wygrali z nią 10:6. San Poznań pokonali 10:4 i 10:3. Zajęli drugie miejsce wśród sześciu drużyn, za rezerwami AZS AWF, a przed Pogonią Lębork. Dało im to prawo gry w barażach o I ligę.[322,350] Turniej rozegrano w maju w Chrzanowie. MRKS przegrał wszystkie mecze, z Wawelem Wirek 1:10, a z Wartą Gorzów i Bronią Radom po 3:10. Awansował Wawel.[467]",
-        "Sezon 1987/88 drużyna mężczyzn zaczęła w Gnieźnie. Ze Stellą wygrała 10:6, z Pogonią Lębork 10:8, a Warcie Gorzów uległa 2:10.[513] W turnieju w Gdańsku przegrała z rezerwami AZS AWF 8:10 i ze Spójnią Warszawa 5:10. Była wtedy szósta wśród ośmiu drużyn.[514] W listopadzie zremisowała z MZKS Płońsk 9:9 i przegrała ze Startem Włocławek 4:10.[425,426] W grudniu następnego roku była siódma wśród ośmiu drużyn.[427]",
+        "Sezon 1987/88 drużyna mężczyzn zaczęła w Gnieźnie. Ze Stellą wygrała 10:6, z Pogonią Lębork 10:8, a Warcie Gorzów uległa 2:10.[513] W turnieju w Gdańsku przegrała z rezerwami AZS AWF 8:10 i ze Spójnią Warszawa 5:10. Była wtedy szósta wśród ośmiu drużyn.[514] W listopadzie, w turnieju we Włocławku, zremisowała z MZKS Płońsk 9:9 i przegrała ze Startem Włocławek 4:10.[425,426] W grudniu następnego roku była siódma wśród ośmiu drużyn.[427]",
         "W maju 1987 roku Katarzyna Mielewczyk i Piotr Sikora z MRKS wygrali turniej o puchar przewodniczącego zakładowego ZSMP w Gdańskiej Stoczni Remontowej.[212] We wrześniu Magdalena Wolska i Artur Kuropatwa byli najlepsi w okręgowym turnieju klasyfikacyjnym juniorów młodszych.[515] W tym samym miesiącu ognisko „Wyspa” zaprosiło do hali MRKS najlepszych amatorów z całego kraju. Wygrał Marek Przybyłowicz z Warszawy.[516] W maju 1988 roku klub gościł mistrzostwa okręgu gdańskiego seniorów. Andrzej Truszczyński zajął w singlu drugie miejsce, a Krzysztof Piński trzecie. Po srebro sięgnęły też dwie pary MRKS: Maksoń z Truszczyńskim w deblu oraz Kich z Pińskim w mikście.[398] Amatorzy nadal spotykali się na Zaspie. Na początku kwietnia 1989 roku odbył się tam pierwszy turniej Grand Prix Gdańska.[338] Pod koniec maja „Wyspa” zapraszała na szósty turniej Grand Prix, ostatni przed wakacjami.[213]",
         "W listopadzie 1989 roku P. Niewczas wygrał w hali MRKS wojewódzki turniej juniorów młodszych, a w marcu 1990 roku D. Kich strefowy turniej juniorów.[517,518] Na początku maja 1990 roku „Dziennik Bałtycki” podał, że Dariusz Kich zdobył w Koszalinie brązowy medal Ogólnopolskiej Spartakiady Młodzieży wśród juniorów młodszych.[384] W tym samym czasie w hali MRKS odbyły się drużynowe mistrzostwa Polski amatorów. Z jedenastu drużyn wygrał Gdańsk, złożony z zawodników stoczniowego ogniska TKKF „Wyspa”. Grali w nim między innymi Zbigniew Kucharski, Jacek Maksoń, Sławomir Borkowski i Eugeniusz Górecki. Na widowni był Leszek Kucharski. Gazeta napisała, że zawzięcie dopingował „brata i mamę”.[385] Rok później we Wrocławiu „Wyspa” znów zdobyła mistrzostwo. Gdańską ekipą kierował wtedy Stanisław Pszczółkowski, przewodniczący stoczniowej „Solidarności”. Tak samo nazywał się prezes MRKS z 1997 roku.[388,325]",
         "Na 12 maja 1990 roku w Oliwie zapowiedziano dwa drugoligowe spotkania MRKS. Gdańszczanie pokonali Pogoń Lębork 10:6 i AZS AWF II Gdańsk 10:5. Przed ostatnim turniejem prowadzili w grupie spadkowej z szesnastoma punktami.[386,428]",
         "Na środę 6 czerwca 1990 roku klub zaprosił na Zaspę uczennice i uczniów szkół podstawowych z całego Trójmiasta. Wystarczyło przyjść z legitymacją, rakietką i strojem sportowym. Nagrody dla finalistek i finalistów ufundował Andrzej Grubba.[396]",
-        "Jesienią 1990 roku tenisistki grały w strefie pomorskiej II ligi. W drugim turnieju uległy rezerwom AZS AWF 0:6 i Mlexerowi Elbląg 1:5. W tabeli gazeta wymieniła je na trzecim miejscu, za obiema tymi drużynami.[520] W październiku Jacek Mielewczyk i Krzysztof Piński pokazali tenis stołowy na otwarciu sportowego roku szkolnego w Szkole Podstawowej nr 92 na Zaspie.[519] W 1998 roku Mielewczyk został dyrektorem gdańskiego zespołu szkół nr 26, w którym działała Gdańska Szkoła Floretu. Prowadził też klub UKS Atena. Zmarł 8 maja 2016 roku.[537]",
+        "Jesienią 1990 roku tenisistki grały w strefie pomorskiej II ligi. W pierwszym turnieju, w Elblągu, przegrały z Mlexerem 2:4.[519] W drugim uległy rezerwom AZS AWF 0:6 i Mlexerowi 1:5. W tabeli gazeta wymieniła je na trzecim miejscu, za obiema tymi drużynami.[520] W październiku Jacek Mielewczyk i Krzysztof Piński pokazali tenis stołowy na otwarciu sportowego roku szkolnego w Szkole Podstawowej nr 92 na Zaspie.[519] W 1998 roku Mielewczyk został dyrektorem gdańskiego zespołu szkół nr 26, w którym działała Gdańska Szkoła Floretu. Prowadził też klub UKS Atena. Zmarł 8 maja 2016 roku.[537]",
         "W styczniu 1991 roku „Głos Pomorza” podał, że po pierwszej rundzie MRKS z 34 punktami zajmował drugie miejsce za Pogonią Lębork.[429] W lutym „Dziennik Bałtycki” umieścił gdańszczan na siódmym miejscu. Dwa dni później redakcja przeprosiła za publikację nieaktualnych tabel. Końcowej kolejności nie znamy.[399,400]",
         "W tym samym miesiącu Truszczyński zajął drugie miejsce w wojewódzkich eliminacjach do mistrzostw Polski seniorów, a D. Kich trzecie. Potem Truszczyński wygrał turniej strefowy. W decydującym meczu pokonał 2:1 Krzysztofa Pińskiego, grającego już w Pogoni Lębork. Ostatniego seta wygrał 21:19. Wśród kobiet trzecia była Małgorzata Kich.[400,401]",
         "W marcu 1991 roku Joanna Dobrolińska z MRKS wygrała strefowy turniej klasyfikacyjny juniorek młodszych. W rankingu po trzech turniejach prowadziła jej klubowa koleżanka Anna Smykowska, a wśród chłopców Dariusz Kich.[332]",
@@ -108,9 +113,9 @@ window.MRKS = {
         "W styczniu 1992 roku Pogoń Lębork wygrała u siebie z MRKS 10:4. Na półmetku II ligi gdańszczanie byli trzeci.[430,431] Dwa miesiące później wygrali rewanż z Pogonią 10:2. Dariusz Kich zdobył 3,5 punktu, Piotr Szapski 3, Andrzej Truszczyński 2,5, a R. Sak 1. W tej samej relacji „Głos Słupski” odnotował porażkę z Mlexerem Elbląg 7:10. W czołowej czwórce został do rozegrania już tylko mecz Pogoni z Elektrykiem Toruń, a MRKS był trzeci.[432]",
         "Andrzej Truszczyński zaczynał w MKS Gdynia. W MRKS trenowali go Aleksander i Jacek Mielewczykowie oraz Ryszard Weisbrodt. „Dziennik Bałtycki” napisał po latach, że do Niemiec wyjechał w 1991 roku. Mecz z Pogonią opisany w marcu 1992 roku pokazuje, że punktował jeszcze wtedy dla Gdańska.[539,432] W maju 2014 roku w Auckland zdobył srebro mistrzostw świata weteranów. Grał w deblu z Krzysztofem Piotrowskim, a finał przegrali z parą chińską 2:3.[538]",
         "W kwietniu 1992 roku mistrzami Wybrzeża juniorów zostali Anna Smykowska i Piotr Szapski. Wojewnik zajęła drugie miejsce.[389] Dariusz Kich przeszedł potem do AZS AWF. W listopadzie zdobywał już dla niego punkty w I lidze.[521] W maju 1993 roku znalazł się wśród sportowców, którym Gdańsk przyznał stypendia.[390]",
+        "Przed sezonem 1992/93 w obiektach MRKS trenowała sekcja AZS WSP Częstochowa.[536] Jesienią 1992 roku MRKS wygrał rundę wstępną w grupie B II ligi strefy pomorskiej. Z bilansem punktów 7:1 zakwalifikował się do dalszej gry o I ligę B.[433]",
         "W 1992 roku Dariusz Kich zdobył w Topolczanach dwa brązowe medale mistrzostw Europy kadetów, w deblu z Jackiem Baranowskim i w mikście z Wiolettą Matus. Źródło nie podaje, w którym klubie wtedy grał. Z Euromirexem Radom Dariusz Kich zdobywał potem złote medale ekstraklasy, a z Morlinami Ostróda awansował w 2001 roku do finału Pucharu Europy. Występował też w hiszpańskiej ekstraklasie.[584] Na mistrzostwach Polski seniorów Dariusz Kich dwa razy był z Matus trzeci w mikście, w 1998 i 1999 roku. W 2000 roku zdobył brąz w deblu z Grzegorzem Adamiakiem.[585,586]",
-        "Krzysztof Piński zdobył w 2013 roku w Krakowie dwa złote medale mistrzostw Polski weteranów, w singlu i w deblu z Ryszardem Grzelakiem z Elbląga.[595] W singlu był najlepszy także w 2021 i 2023 roku, a w maju 2026 roku w Ostródzie wygrał kategorię 55–59 lat.[596,597,598] Gdański trener Zbigniew Stefański wspominał, że Piński, Anna Smykowska i Dariusz Kich to wychowankowie MRKS.[583]",
-        "Przed sezonem 1992/93 w obiektach MRKS trenowała sekcja AZS WSP Częstochowa.[536] Jesienią 1992 roku MRKS wygrał rundę wstępną w grupie B II ligi strefy pomorskiej. Z bilansem punktów 7:1 zakwalifikował się do dalszej gry o I ligę B.[433]"
+        "Krzysztof Piński zdobył w 2013 roku w Krakowie dwa złote medale mistrzostw Polski weteranów, w singlu i w deblu z Ryszardem Grzelakiem z Elbląga.[595] W singlu był najlepszy także w 2021 i 2023 roku, a w maju 2026 roku w Ostródzie wygrał kategorię 55–59 lat.[596,597,598] Gdański trener Zbigniew Stefański wspominał, że Piński, Anna Smykowska i Dariusz Kich to wychowankowie MRKS.[583]"
       ]
     },
     {
@@ -127,8 +132,10 @@ window.MRKS = {
         "Potem wygrały zaległe spotkanie z Górnikiem w Mysłowicach. Mimo to w ostatniej kolejce nie wszystko zależało od nich. Musiały pokonać u siebie Chełmno, a Konfeks musiał wygrać we Wrocławiu.[16]",
         "Na Zaspie zespół Bronisława Zygmanowskiego pokonał rywalki z Chełmna 8:2. Daria Dzierzbicka, Anna Smykowska i Małgorzata Lindner wygrały po dwa single. Gdańszczanki zdobyły też oba punkty w deblach. Z Wrocławia nadeszła wiadomość o wygranej Konfeksu 8:6. MRKS zajął ósme miejsce wśród dziesięciu drużyn i utrzymał się w lidze.[16]",
         "W tym samym miesiącu Dzierzbicka zajęła drugie miejsce w mistrzostwach Wybrzeża seniorek, a Wojewnik wygrała na Zaspie strefowy turniej juniorek. Wśród juniorów zwyciężył Skolimowski.[378] Smykowska i Skolimowski doszli też do finałów strefowego turnieju seniorów. Smykowska dostała dziką kartę na mistrzostwa Polski w Katowicach. Miała tam zagrać razem z Wojewnik.[379]",
-        "W następnym sezonie tenisistki MRKS długo trzymały się środka tabeli. Jesienią wygrały w Koninie z Iskrą 8:5 i u siebie z AZS PW Wrocław 8:6.[541,543] W listopadzie, po remisie 7:7 w Łodzi z AKTS, były piąte wśród dziewięciu drużyn. Potem uległy Stali Zawadzkie 2:8. Punkt zdobyła Anna Wojewnik, drugi dołożyły w deblu Anna Smykowska i Aleksandra Pawelczuk.[409,482] Pierwszą rundę zakończyły na szóstym miejscu z siedmioma punktami. W drugiej nie zdobyły już żadnego.[546,548] W styczniu w hali na Zaspie gdańszczanki przegrały z Iskrą Konin 5:8. Pawelczuk wygrała dwie gry, Smykowska i Wojewnik po jednej. Wojewnik zwyciężyła też w parze z Małgorzatą Lindner.[409,410] W marcu 1996 roku gdańszczanki przegrały na Zaspie ze Stalą Zawadzkie 1:8 i z Bronowianką II Kraków 4:8. Spadły na ostatnie, dziewiąte miejsce.[292,293] Żeby mieć jeszcze szansę na utrzymanie, musiały wygrać w Przemyślu z Nurtem. Smykowska zdobyła dwa punkty w singlu, Anna Wojewnik i Aleksandra Pawelczuk po jednym, a Smykowska z Wojewnik wygrały też debla. MRKS przegrał jednak 5:8 i spadł z I ligi. Do ósmego Górnika 09 Mysłowice zabrakło dwóch punktów.[294,548]",
-        "W sezonie 1995/96 mężczyźni zajęli czwarte miejsce w II lidze. Rok wcześniej mieli kłopoty z utrzymaniem. W zespole grali Kacper Kubisiak i Tomasz Jarosz.[227] W styczniu 1996 roku Anna Smykowska zajęła drugie miejsce w ogólnopolskim turnieju klasyfikacyjnym juniorek w Brzegu Dolnym.[549] W maju wygrała w Olkuszu singla Ogólnopolskiej Olimpiady Młodzieży. W deblu z Patrycją Molik z Mysłowic zdobyła srebro.[228] W tym samym miesiącu drużyny MRKS wygrały eliminacje makroregionu juniorek, juniorów, kadetek i młodzików. Indywidualnie zwyciężyli Tomasz Jarosz wśród juniorów i Łukasz Luchowski wśród młodzików.[392] Rok później Smykowska grała już w Górniku Mysłowice, a w sezonie 1997/98 Aleksandra Pawelczuk w pierwszoligowym Mlexerze Elbląg.[393,512] W styczniu 1997 roku, po zwycięstwie 8:0 nad Elektrykiem II Toruń, mężczyźni prowadzili w II lidze. W lutym pokonali Gwiazdę Bydgoszcz 8:1, a w marcu w Leśnicach Tęczę Nowa Wieś Lęborska 8:6. Po siedemnastu kolejkach zajmowali drugie miejsce.[413,414,415] Drużyny kobiet nie było wtedy ani w ekstraklasie, ani w I lidze.[580]",
+        "W następnym sezonie tenisistki MRKS długo trzymały się środka tabeli. Jesienią wygrały w Koninie z Iskrą 8:5 i u siebie z AZS PW Wrocław 8:6.[541,543] W listopadzie, po remisie 7:7 w Łodzi z AKTS, były piąte wśród dziewięciu drużyn. Potem uległy Stali Zawadzkie 2:8. Punkt zdobyła Anna Wojewnik, drugi dołożyły w deblu Anna Smykowska i Aleksandra Pawelczuk.[409,482] Pierwszą rundę zakończyły na szóstym miejscu z siedmioma punktami. W drugiej nie zdobyły już żadnego.[546,548]",
+        "W styczniu 1996 roku w hali na Zaspie gdańszczanki przegrały z Iskrą Konin 5:8. Pawelczuk wygrała dwie gry, Smykowska i Wojewnik po jednej. Wojewnik zwyciężyła też w parze z Małgorzatą Lindner.[409,410] W marcu przegrały na Zaspie ze Stalą Zawadzkie 1:8 i z Bronowianką II Kraków 4:8. Spadły na ostatnie, dziewiąte miejsce.[292,293] Żeby mieć jeszcze szansę na utrzymanie, musiały wygrać w Przemyślu z Nurtem. Smykowska zdobyła dwa punkty w singlu, Anna Wojewnik i Aleksandra Pawelczuk po jednym, a Smykowska z Wojewnik wygrały też debla. MRKS przegrał jednak 5:8 i spadł z I ligi. Do ósmego Górnika 09 Mysłowice zabrakło dwóch punktów.[294,548]",
+        "W sezonie 1995/96 mężczyźni zajęli czwarte miejsce w II lidze. Rok wcześniej mieli kłopoty z utrzymaniem. W zespole grali Kacper Kubisiak i Tomasz Jarosz.[227] W styczniu 1996 roku Anna Smykowska zajęła drugie miejsce w ogólnopolskim turnieju klasyfikacyjnym juniorek w Brzegu Dolnym.[549] W maju wygrała w Olkuszu singla Ogólnopolskiej Olimpiady Młodzieży. W deblu z Patrycją Molik z Mysłowic zdobyła srebro.[228] W tym samym miesiącu drużyny MRKS wygrały eliminacje makroregionu juniorek, juniorów, kadetek i młodzików. Indywidualnie zwyciężyli Tomasz Jarosz wśród juniorów i Łukasz Luchowski wśród młodzików.[392] Rok później Smykowska grała już w Górniku Mysłowice, a w sezonie 1997/98 Aleksandra Pawelczuk w pierwszoligowym Mlexerze Elbląg.[393,512]",
+        "W styczniu 1997 roku, po zwycięstwie 8:0 nad Elektrykiem II Toruń, mężczyźni prowadzili w II lidze. W lutym pokonali Gwiazdę Bydgoszcz 8:1, a w marcu w Leśnicach Tęczę Nowa Wieś Lęborska 8:6. Po siedemnastu kolejkach zajmowali drugie miejsce.[413,414,415] Drużyny kobiet nie było wtedy ani w ekstraklasie, ani w I lidze.[580]",
         "W maju 1997 roku w odnowionej hali MRKS odbył się turniej Ogólnopolskiej Olimpiady Młodzieży. Adrian Rybak, Karol Skolimowski, Jakub Wańkowicz i Andrzej Lasota pokonali w meczu o brąz Jedynkę Łódź 4:3.[224] Kilka dni wcześniej z mistrzostw Polski młodzików w Brennej wrócili z medalami Marta Bastrzyk, Bartosz Jachimowicz i Maciej Ludwiczak. Seniorzy walczyli w tym czasie o I ligę. W ćwierćfinale baraży w Ożarowie zajęli drugie miejsce. Przegrali z Izolatorem Boguchwała 0:6, a Wawel Wirek i Alit Ożarów pokonali po 6:0. Po trzy punkty zdobyli w tym turnieju Karol Skolimowski, Tomasz Jarosz i Piotr Chmielak.[223]",
         "W sezonie 1997/98 mężczyźni grali już w I lidze. W meczu ze Spójnią Paszel Świdwin, opisanym 1 grudnia 1997 roku, przegrywali już 1:5. Karol Skolimowski i Adrian Rybak wygrali po 2:0. Przy stanie 3:5 zwycięstwo gości przypieczętował Roman Sowiński, pokonując Piotra Chmielaka. W ostatniej grze Jarosz wygrał trzeciego seta 24:22. MRKS przegrał 4:6.[416]",
         "W styczniu 1998 roku tenisistki MRKS pokonały Skoczka Sopot 8:0. Po siedmiu meczach miały komplet czternastu punktów.[417] Wiosną wygrały swoją grupę II ligi. O pierwszym miejscu rozstrzygnął mecz z Koroną Koronowo na Zaspie, wygrany 8:6. Trzy punkty zdobyła Katarzyna Piastowska, dwa Agnieszka Chrząszcz, a po jednym Marta Augustyn i Marta Chybińska. Ósmy punkt dał debel Chybińskiej i Chrząszcz. Trzy z tych czterech zawodniczek były jeszcze juniorkami. Drużynę trenował Bronisław Zygmanowski. W ostatni weekend maja gdańszczanki miały zagrać we Wrocławiu w turnieju barażowym z Aparelem Łęczyca, AZS Kielce i miejscową Akademią Ekonomiczną. Awans dawały dwa pierwsze miejsca. Wyników nie znamy, ale awansu nie było, bo jesienią drużyna nadal grała w II lidze.[323,201,418]",
@@ -200,7 +207,7 @@ window.MRKS = {
       "title": "Z Ostródy do Raszkowa",
       "body": [
         "W styczniu 2013 roku tenisistki MRKS, grające pod nazwą EUROSTYL MRKS Gdańsk, przegrały 1:4 półfinał Drużynowego Pucharu Polski kobiet z zespołem z Częstochowy, który potem zdobył trofeum. W meczu o trzecie miejsce gdańszczanki pokonały Brzostowiankę Brzostek 4:2.[28] Mężczyźni grali w tym sezonie w I lidze. Z ośmiu jesiennych meczów, których wyniki znamy, wygrali trzy, w tym derby z AZS-AWFiS 7:3.[463] W marcu w Częstochowie Marcin Ściblak i Konrad Kulpa z Torunia zdobyli srebro młodzieżowych mistrzostw Polski w deblu. Dwa lata wcześniej zmierzyli się w decydującej grze finału juniorów.[111,84,118] W maju Agnieszka Kaczmarek doszła do finału singla mistrzostw Polski juniorek. Uległa w nim Natalii Bajor 1:4.[119] W czerwcu na Ogólnopolskiej Olimpiadzie Młodzieży w Radomsku Robert Wołowiecki zajął trzecie miejsce w deblu kadetów. Jego partnerem był Filip Kujawa ze Stelli Gniezno.[461]",
-        "W sezonie 2013/14 Kaczmarek wygrała 29 z 33 ligowych pojedynków i prowadziła w rankingu grupy północnej I ligi. W marcu gdańszczanki zagrały w finałach Pucharu Polski. Po porażkach 1:4 z Bronowianką Kraków i Galaxy Białystok zajęły czwarte miejsce.[494] W lidze były drugie i zagrały o ekstraklasę z zespołem z Gdowa. Pierwszy mecz skończył się remisem 5:5, rewanż w Gdańsku wynikiem 10:0. Punkty w rewanżu zdobyły Kaczmarek, Agata Duda, Aleksandra Rzeszutek i Honorata Olczak. Mężczyźni zajęli w tym samym sezonie ostatnie miejsce w swojej grupie I ligi i spadli do II ligi.[141,154,153,120,152]",
+        "W sezonie 2013/14 Kaczmarek wygrała 29 z 33 ligowych pojedynków i prowadziła w rankingu grupy północnej I ligi. W marcu gdańszczanki zagrały w finałach Pucharu Polski. Po porażkach 1:4 z Bronowianką Kraków i Galaxy Białystok zajęły czwarte miejsce.[494] W lidze były drugie i zagrały o ekstraklasę z zespołem z Gdowa.[141,153] W pierwszym meczu prowadziły 4:2, ale skończył się on remisem 5:5.[153,609] Rewanż w Gdańsku wygrały 10:0. Punkty w rewanżu zdobyły Kaczmarek, Agata Duda, Aleksandra Rzeszutek i Honorata Olczak. Mężczyźni zajęli w tym samym sezonie ostatnie miejsce w swojej grupie I ligi i spadli do II ligi.[141,154,153,120,152]",
         "W 2014 roku na młodzieżowych mistrzostwach Polski w Ostródzie Kaczmarek zdobyła brąz w singlu i srebro w deblu.[29] W 2015 roku z kolejnej edycji mistrzostw Marta Krajewska przywiozła dwa złote medale, za debla i miksta. W mikście drugie miejsce zajęła Honorata Olczak, a trzecie Damian Kreft. Brąz Krefta klub zalicza do swojego dorobku, choć tabela PZTS podaje przy jego nazwisku AZS-AWFiS.[29,84]",
         "W sezonie 2014/15 gdańszczanki przegrały w ekstraklasie wszystkie osiemnaście meczów. Najbliżej wygranej były w listopadzie 2014 roku z Polkowicami i w kwietniu 2015 roku w Częstochowie. Oba spotkania skończyły się wynikiem 2:3. Po spadku od razu wygrały grupę północną I ligi, z jedną porażką w całym sezonie.[142,143] W marcu 2016 roku, jeszcze przed końcem rozgrywek, były już pewne pierwszego miejsca. Karierę zakończyła wtedy Aleksandra Rzeszutek, która wcześniej grała między innymi w AZS AWFiS i Skoczku Sopot. Dziękował jej wiceprezes klubu Jan Strawiński.[535] W barażu o ekstraklasę zagrał jednak drugi w tabeli Chrobry Międzyzdroje. Powodu nie znamy. W następnym sezonie gdańszczanki zajęły w I lidze trzecie miejsce.[142,143,144,369]",
         "W kwietniu 2015 roku w hali na Zaspie rozegrano turniej finałowy Drużynowego Pucharu Polski kobiet. Gospodynie przegrały półfinał z Optimą Lublin 0:4, a w meczu o trzecie miejsce pokonały LUKS Chełmno 4:3.[367] Mężczyźni po spadku zajęli w II lidze trzecie miejsce. Rok później ją wygrali, ale klub zrezygnował z baraży o I ligę.[366,368] W sezonie 2018/19 znów byli w niej na trzecim miejscu.[462]",
@@ -3078,6 +3085,42 @@ window.MRKS = {
     [
       "Pingpong.com.pl, Ryszard Weisbrodt pełniącym obowiązki prezesa PZTS, 6 I 2011.",
       "https://pingpong.com.pl/inne-wiadomosci/ryszard-weisbrodt-p-o-prezesa-pzts/"
+    ],
+    [
+      "„Nowiny Jeleniogórskie”, 12 XI 1980, nr 46, s. 12, W skrócie, Karkonosze – MRKS.",
+      "https://jbc.jelenia-gora.pl/Content/6499/nj_1980_46.djvu"
+    ],
+    [
+      "„Nowiny Jeleniogórskie”, 21 I 1981, nr 3, s. 12, W skrócie, podział II ligi.",
+      "https://jbc.jelenia-gora.pl/Content/12797/nj_1981_3.djvu"
+    ],
+    [
+      "„Nowiny Jeleniogórskie”, 1 IV 1981, nr 13, s. 12, W skrócie, ostatnia runda II ligi.",
+      "https://jbc.jelenia-gora.pl/Content/12807/nj_1981_13.djvu"
+    ],
+    [
+      "Radio Kraków, baraż o ekstraklasę Rokicie Szczytniki – MRKS, 26 V 2014.",
+      "https://www.radiokrakow.pl/aktualnosci/sport/pomozmy-dziewczynom-ze-szczytnik"
+    ],
+    [
+      "„Nowiny (Rzeszów)”, 22 II 1983, nr 44 (10515), Zwycięstwa Siarki w Siedlcach. W pliku z lutego 1983 roku to strona 123.",
+      "https://www.pbc.rzeszow.pl/dlibra/publication/edition/8121"
+    ],
+    [
+      "„Głos Nowej Huty”, 29 VI – 5 VII 1974, nr 26 (914), s. 7, Aktualności sportowe.",
+      "https://cyfrowa.biblioteka.krakow.pl/Content/2849/PDF/nr26_1974.pdf#page=7"
+    ],
+    [
+      "„Głos Nowej Huty”, 28 VII – 3 VIII 1973, nr 30 (867), s. 5, III Ogólnopolska Spartakiada Młodzieży.",
+      "https://cyfrowa.biblioteka.krakow.pl/Content/2788/PDF/nr30_1973.pdf#page=5"
+    ],
+    [
+      "„Głos Nowej Huty”, 28 VII – 3 VIII 1973, nr 30 (867), s. 1, zdjęcie gdańskiego debla ze spartakiady.",
+      "https://cyfrowa.biblioteka.krakow.pl/Content/2788/PDF/nr30_1973.pdf#page=1"
+    ],
+    [
+      "„Głos Nowej Huty”, 14 VIII 1971, nr 32, s. 5, Pingpongiści przed ważną próbą.",
+      "https://cyfrowa.biblioteka.krakow.pl/Content/2517/PDF/nr32_1971.pdf#page=5"
     ]
   ],
   "extra39": [
@@ -4131,6 +4174,31 @@ window.MRKS = {
   ],
   "intro": "W protokole z 19 września 2026 roku nazwa MRKS Gdańsk widnieje dwukrotnie. W pierwszej kolejce I ligi kobiet spotkały się dwie drużyny tego samego klubu. Ponad sześćdziesiąt lat wcześniej, w lidze okręgowej juniorów, gdańszczanie grali jeszcze jako Motława.[3,42]",
   "medals": [
+    [
+      "1973",
+      "III Ogólnopolska Spartakiada Młodzieży, Nowa Huta",
+      "j",
+      "singiel",
+      1,
+      [
+        "Grażyna Mioduszewska"
+      ],
+      "w reprezentacji Gdańska",
+      "612"
+    ],
+    [
+      "1973",
+      "III Ogólnopolska Spartakiada Młodzieży, Nowa Huta",
+      "j",
+      "debel",
+      2,
+      [
+        "Jacek Mielewczyk",
+        "Tadeusz Klimkowski"
+      ],
+      "w reprezentacji Gdańska",
+      "612"
+    ],
     [
       "1975",
       "drużynowe mistrzostwa Polski kobiet",
@@ -6460,7 +6528,8 @@ window.MRKS = {
     "Tabela PZTS wymienia Martę Chrząszcz w 2001 roku i Agnieszkę Chrząszcz w 2003 roku. W obu parach grała Agnieszka Kiezik, a relacje z ligi z sezonu 2001/02 wymieniają tylko Agnieszkę Chrząszcz. Prawdopodobnie chodzi o jedną zawodniczkę. Tabela kilka razy zapisuje też nazwisko Zbigniewa Grześlaka jako Grzelak.[84,181,187]",
     "Tomasz Wiśniewski zdobył w 2013 roku brąz młodzieżowych mistrzostw Polski w deblu jako zawodnik niezrzeszony, dlatego nie ma tu tego medalu. Brąz Damiana Krefta w mikście z 2015 roku klub zalicza do swojego dorobku. Tabela PZTS podaje przy nim AZS-AWFiS.[29,84]",
     "„Wieczór Wybrzeża” pisał w maju 1980 roku o tytule mistrzyni Polski Marleny Kolbusz w rozgrywkach juniorów. Nie podał daty zawodów, a innego źródła nie znaleźliśmy, dlatego tego medalu tu nie ma. Miesiąc później juniorki były w drużynowych mistrzostwach Polski trzecie.[310,526]",
-    "W maju 1969 roku „Dziennik Bałtycki” nazwał Zbigniewa Kucharskiego wicemistrzem Polski młodzików. Nie wiemy, kiedy i w jakich barwach zdobył ten medal, dlatego nie ma go w tabeli.[264]"
+    "W maju 1969 roku „Dziennik Bałtycki” nazwał Zbigniewa Kucharskiego wicemistrzem Polski młodzików. Nie wiemy, kiedy i w jakich barwach zdobył ten medal, dlatego nie ma go w tabeli.[264]",
+    "Juniorki MRKS stały na podium drużynowych mistrzostw Polski w czerwcu 1974 roku. Były pierwsze albo drugie, przed Wandą Nowa Huta. Gazeta nie rozstrzyga kolejności, więc tego medalu nie ma jeszcze w tabeli.[611]"
   ],
   "calendar": [
     [
@@ -6966,8 +7035,8 @@ window.MRKS = {
       "kronika/4"
     ],
     [
-      "Kto grał w młodzieżowych drużynach z lat 1976–1980?",
-      "Juniorzy MRKS zdobyli drużynowe wicemistrzostwo Polski w Łomży w 1976 roku i w Nysie rok później. Juniorki były trzecie we Wrocławiu w 1980 roku. Gazety podały tylko kolejność drużyn. Szukamy nazwisk, dyplomów i zdjęć.[469,525,526]",
+      "Kto grał w młodzieżowych drużynach z lat 1974–1980?",
+      "W 1974 roku juniorki MRKS zajęły pierwsze lub drugie miejsce w drużynowych mistrzostwach Polski.[611] Juniorzy MRKS zdobyli drużynowe wicemistrzostwo Polski w Łomży w 1976 roku i w Nysie rok później. Juniorki były trzecie we Wrocławiu w 1980 roku. Gazety podały tylko kolejność drużyn. Szukamy nazwisk, dyplomów i zdjęć.[469,525,526]",
       "kronika/4"
     ],
     [
@@ -8499,7 +8568,7 @@ window.MRKS = {
       "page": "https://commons.wikimedia.org/wiki/File:Gda%C5%84sk_Zaspa_-_panorama.JPG",
       "at": [
         5,
-        9
+        10
       ],
       "edit": "przycięte"
     },
@@ -9221,7 +9290,7 @@ window.MRKS = {
     [
       "1980–1983",
       "Szkoła przy Karola Marksa we Wrzeszczu",
-      "W lutym 1981 roku „Wieczór Wybrzeża” zapraszał na turniej klasyfikacyjny juniorów „w sali sportowej MRKS, przy ul. K. Marksa we Wrzeszczu (ZSBO)”.[305] Skrót oznaczał Zespół Szkół Budownictwa Okrętowego Stoczni Gdańskiej. Szkoła miała adres Karola Marksa 16/18.[304] Dziś to aleja Hallera.[309]\nW listopadzie 1982 roku zapowiedziano tu mecze I ligi kobiet między MRKS i AZS Gliwice. W tej samej sali rozgrywano mistrzostwa okręgu i turnieje klasyfikacyjne. Najwcześniejszy znany nam turniej, klasyfikacyjny dla juniorów, zapowiedziano na 13 i 14 kwietnia 1980 roku.[328] W maju w sali Zasadniczej Szkoły Budowy Okrętów odbyły się drużynowe mistrzostwa juniorów. Prawdopodobnie chodziło o tę samą szkołę. Ostatni znany nam turniej zapowiedziano na marzec 1983 roku.[318,311,301,302,303]\nNajpewniej tę salę zapamiętał dziennikarz Radia Gdańsk. Na mecze Jacka Mielewczyka chodził do szkoły przy ulicy Karola Marksa.[13]",
+      "W lutym 1981 roku „Wieczór Wybrzeża” zapraszał na turniej klasyfikacyjny juniorów „w sali sportowej MRKS, przy ul. K. Marksa we Wrzeszczu (ZSBO)”.[305] Skrót oznaczał Zespół Szkół Budownictwa Okrętowego Stoczni Gdańskiej. Szkoła miała adres Karola Marksa 16/18.[304] Dziś to aleja Hallera.[309]\nW listopadzie 1982 roku zapowiedziano tu mecze I ligi kobiet między MRKS i AZS Gliwice. W tej samej sali rozgrywano mistrzostwa okręgu i turnieje klasyfikacyjne. Najwcześniejszy znany nam turniej, klasyfikacyjny dla juniorów, zapowiedziano na 13 i 14 kwietnia 1980 roku.[328] W maju w sali Zasadniczej Szkoły Budowy Okrętów odbyły się drużynowe mistrzostwa juniorów. Prawdopodobnie chodziło o tę samą szkołę. Ostatni znany nam turniej zapowiedziano na marzec 1983 roku.[318,311,301,302,303]\nTę salę zapamiętał dziennikarz Radia Gdańsk. Chodził tu na mecze Jacka Mielewczyka.[13]",
       0
     ],
     [
@@ -9238,6 +9307,18 @@ window.MRKS = {
     ]
   ],
   "news": [
+    [
+      "1 I 2027",
+      "Medale młodzieży z 1973 i 1974 roku",
+      "Nowohucki tygodnik opisał spartakiadę, na której Grażyna Mioduszewska wygrała singla, a Jacek Mielewczyk i Tadeusz Klimkowski byli drudzy w deblu. Rok później juniorki MRKS zdobyły medal drużynowych mistrzostw Polski.[611,612]",
+      "kronika/4"
+    ],
+    [
+      "1 I 2027",
+      "Druga liga w sezonie 1980/81",
+      "O tym sezonie kronika nic dotąd nie mówiła. Jeleniogórski tygodnik podał, że mężczyźni MRKS grali w II lidze i po pierwszej rundzie walczyli o utrzymanie. Znamy już cztery ich wyniki, końcowego miejsca wciąż brakuje.[606,607,608]",
+      "kronika/4"
+    ],
     [
       "1 I 2027",
       "Co robili po odejściu z MRKS",
@@ -9859,6 +9940,21 @@ window.MRKS = {
       "„Głos Nowej Huty”",
       [
         [
+          "1971",
+          1,
+          "32"
+        ],
+        [
+          "1973",
+          1,
+          "30"
+        ],
+        [
+          "1974",
+          1,
+          "26"
+        ],
+        [
           "1975",
           51,
           "1–50, 51/52"
@@ -10224,6 +10320,11 @@ window.MRKS = {
       "„Nowiny (Rzeszów)”",
       [
         [
+          "1983",
+          1,
+          "44"
+        ],
+        [
           "1996",
           9,
           "44–46, 49–51, 54–55, 60"
@@ -10277,6 +10378,26 @@ window.MRKS = {
           "2004",
           117,
           "52–55, 58–61, 64–67, 70–73, 76–77, 81–83, 87–88, 92–94, 98–100, 102–103, 107–109, 113–115, 119–121, 125–127, 132–133, 137–138, 143–144, 149–150, 156–158, 162–164, 168–170, 174–176, 179–180, 185–186, 191–192, 197–198, 203–206, 210–213, 216–219, 222–225, 228–230, 233–235, 239–241, 245–247, 251–253, 257–258, 262–264, 267–269, 273–275, 279–282"
+        ]
+      ]
+    ],
+    [
+      "„Nowiny Jeleniogórskie”",
+      [
+        [
+          "1980",
+          10,
+          "44–53"
+        ],
+        [
+          "1981",
+          49,
+          "1–49"
+        ],
+        [
+          "1982",
+          42,
+          "1–42"
         ]
       ]
     ]
@@ -10356,6 +10477,12 @@ window.MRKS = {
       4
     ],
     [
+      "1980/81",
+      "",
+      "II liga|Po pierwszej rundzie w grupie walczącej o utrzymanie. Z Karkonoszami Jelenia Góra 9:9, 6:12, 12:6 i 11:7.[606,607,608]",
+      4
+    ],
+    [
       "1981/82",
       "II liga|1. miejsce w grupie północnej, awans po barażu.[11,239]",
       "",
@@ -10381,7 +10508,7 @@ window.MRKS = {
     ],
     [
       "1985/86",
-      "|Derby z AZS AWF 4:6 i 3:7.[221]",
+      "|Derby z AZS AWF 4:6 i 3:7. Gazeta pisze o III lidze.[221]",
       "liga międzywojewódzka|1. miejsce po pierwszej rundzie, komplet zwycięstw.[315]",
       5
     ],
@@ -11283,6 +11410,38 @@ window.MRKS = {
     "580": [
       "Kobiety poza I ligą",
       "Gazeta wydrukowała pary ekstraklasy i I ligi kobiet z jednej kolejki. MRKS, który rok wcześniej spadł z I ligi, nie ma wśród nich."
+    ],
+    "606": [
+      "Dwa mecze w Jeleniej Górze",
+      "Tygodnik podaje wyniki II ligi mężczyzn. Karkonosze w sobotę zremisowały z MRKS 9:9, a w niedzielę wygrały 12:6. Numer z 5 listopada zapowiadał te mecze i pisał, że w grupie gra dziesięć zespołów. Skan jest w formacie DjVu."
+    ],
+    "607": [
+      "Sześć drużyn walczy o utrzymanie",
+      "Po pierwszej rundzie cztery zespoły II ligi mężczyzn miały grać o awans, a sześć o pozostanie w lidze. W tej szóstce gazeta wymienia MRKS. Skan jest w formacie DjVu."
+    ],
+    "608": [
+      "Wygrane z Karkonoszami na koniec",
+      "W ostatniej rundzie Karkonosze przegrały w Gdańsku z MRKS 6:12 i 7:11. Gazeta nie znała jeszcze końcowej kolejności. Skan jest w formacie DjVu."
+    ],
+    "610": [
+      "Pierwszy turniej grupy spadkowej",
+      "W lutowym turnieju w Siedlcach Siarka wygrała z MRKS 8:2. Wszystkie spotkania wygrał tam AZS Gliwice. Osobnych wyników MRKS z Gliwicami i Pogonią gazeta nie podała."
+    ],
+    "611": [
+      "Juniorki MRKS przed Wandą",
+      "Notatka o drużynowych mistrzostwach Polski juniorów. Wśród chłopców wygrała Wanda, a gazeta wymienia za nią Start Włocławek, MRKS i AZS Gdańsk. Dziewczęta z Wandy zdobyły brąz i „musiały uznać wyższość” zawodniczek MRKS i Startu."
+    ],
+    "612": [
+      "Spartakiada w hali Wandy",
+      "Wyniki finałów tenisa stołowego w Nowej Hucie. Singla dziewcząt wygrała Mioduszewska, a Mielewczyk i Klimkowski byli drudzy w deblu. Przy nazwiskach podano tylko miasto, Gdańsk. Klimkowski jest zapisany jako „Klimowski”."
+    ],
+    "613": [
+      "Gdański debel na pierwszej stronie",
+      "Zdjęcie dwóch gdańszczan, którzy zajęli w deblu drugie miejsce. Podpis nie podaje nazwisk. Serwis fotograficzny ze spartakiady przygotował Stanisław Gawliński."
+    ],
+    "614": [
+      "MRKS w barażach o ekstraklasę",
+      "Zapowiedź baraży, które miały potrwać do 5 września. Gazeta wymienia osiem drużyn: AZS Gliwice, Stal Stalowa Wola, Siemianowiczankę, Hutnika, Polonię Chodzież, Ursus, Unię Wodzisław i MRKS."
     ]
   },
   "matches": [
@@ -11312,7 +11471,7 @@ window.MRKS = {
     ],
     [
       "1967/68",
-      "1968-03",
+      "1968-03-03",
       "m",
       "Budowlani Koszalin",
       "d",
@@ -11387,7 +11546,7 @@ window.MRKS = {
       "~1972-10-03",
       "m",
       "Hutnik Warszawa",
-      "d",
+      "",
       "9:2",
       "II liga",
       "277",
@@ -11399,7 +11558,7 @@ window.MRKS = {
       "~1972-10-03",
       "m",
       "Hutnik Warszawa",
-      "d",
+      "",
       "10:1",
       "II liga",
       "277",
@@ -11435,7 +11594,7 @@ window.MRKS = {
       "1973-06",
       "m",
       "Elektryk Poznań",
-      "d",
+      "",
       "7:4",
       "II liga",
       "281",
@@ -11447,7 +11606,7 @@ window.MRKS = {
       "1973-06",
       "m",
       "Elektryk Poznań",
-      "d",
+      "",
       "8:3",
       "II liga",
       "281",
@@ -11744,7 +11903,7 @@ window.MRKS = {
     ],
     [
       "1976/77",
-      "1977-03",
+      "1977-03-06",
       "m",
       "Stal Stocznia Szczecin",
       "",
@@ -11756,7 +11915,7 @@ window.MRKS = {
     ],
     [
       "1976/77",
-      "1977-04",
+      "1977-04-17",
       "m",
       "Burza Wrocław",
       "",
@@ -11764,6 +11923,54 @@ window.MRKS = {
       "II liga",
       "291",
       "",
+      4
+    ],
+    [
+      "1980/81",
+      "1980-11-08",
+      "m",
+      "Karkonosze Jelenia Góra",
+      "w",
+      "9:9",
+      "II liga",
+      "606",
+      "",
+      4
+    ],
+    [
+      "1980/81",
+      "1980-11-09",
+      "m",
+      "Karkonosze Jelenia Góra",
+      "w",
+      "6:12",
+      "II liga",
+      "606",
+      "",
+      4
+    ],
+    [
+      "1980/81",
+      "1981-03",
+      "m",
+      "Karkonosze Jelenia Góra",
+      "d",
+      "12:6",
+      "II liga",
+      "608",
+      "ostatnia runda",
+      4
+    ],
+    [
+      "1980/81",
+      "1981-03",
+      "m",
+      "Karkonosze Jelenia Góra",
+      "d",
+      "11:7",
+      "II liga",
+      "608",
+      "ostatnia runda",
       4
     ],
     [
@@ -11828,10 +12035,10 @@ window.MRKS = {
     ],
     [
       "1982/83",
-      "1982-10",
+      "1982-10-02",
       "k",
       "Pogoń Siedlce",
-      "",
+      "d",
       "5:5",
       "I liga",
       "12",
@@ -11840,10 +12047,10 @@ window.MRKS = {
     ],
     [
       "1982/83",
-      "1982-10",
+      "1982-10-03",
       "k",
       "Pogoń Siedlce",
-      "",
+      "d",
       "7:3",
       "I liga",
       "12",
@@ -11876,25 +12083,25 @@ window.MRKS = {
     ],
     [
       "1982/83",
-      "1982-11",
+      "1982-11-27",
       "k",
       "AZS Gliwice",
-      "",
+      "d",
       "1:9",
       "I liga",
-      "240",
+      "240,302",
       "",
       5
     ],
     [
       "1982/83",
-      "1982-11",
+      "1982-11-28",
       "k",
       "AZS Gliwice",
-      "",
+      "d",
       "2:8",
       "I liga",
-      "240",
+      "240,302",
       "",
       5
     ],
@@ -11944,6 +12151,18 @@ window.MRKS = {
       "I liga",
       "500",
       "",
+      5
+    ],
+    [
+      "1982/83",
+      "~1983-02-22",
+      "k",
+      "Siarka Tarnobrzeg",
+      "n",
+      "2:8",
+      "I liga, turniej grupy spadkowej",
+      "610",
+      "turniej w Siedlcach",
       5
     ],
     [
@@ -12116,7 +12335,7 @@ window.MRKS = {
     ],
     [
       "1984/85",
-      "1985-05",
+      "1985-05-04",
       "k",
       "WLKS Płock",
       "w",
@@ -12135,7 +12354,7 @@ window.MRKS = {
       "4:6",
       "liga nieustalona",
       "221",
-      "",
+      "gazeta pisze o III lidze",
       5
     ],
     [
@@ -12147,31 +12366,31 @@ window.MRKS = {
       "3:7",
       "liga nieustalona",
       "221",
-      "",
+      "gazeta pisze o III lidze",
       5
     ],
     [
       "1986/87",
-      "~1987-04-16",
+      "1987-03-28",
       "m",
       "AZS AWF II Gdańsk",
-      "",
+      "w",
       "9:9",
       "II liga",
-      "350",
-      "",
+      "322,350",
+      "data z zapowiedzi",
       5
     ],
     [
       "1986/87",
-      "~1987-04-16",
+      "1987-03-29",
       "m",
       "AZS AWF II Gdańsk",
-      "",
+      "w",
       "10:6",
       "II liga",
-      "350",
-      "",
+      "322,350",
+      "data z zapowiedzi",
       5
     ],
     [
@@ -12299,11 +12518,11 @@ window.MRKS = {
       "1987-11",
       "m",
       "MZKS Płońsk",
-      "",
+      "n",
       "9:9",
       "II liga",
-      "426",
-      "",
+      "425,426",
+      "turniej we Włocławku",
       5
     ],
     [
@@ -12311,34 +12530,46 @@ window.MRKS = {
       "1987-11",
       "m",
       "Start Włocławek",
-      "",
+      "w",
       "4:10",
       "II liga",
-      "426",
-      "",
+      "425,426",
+      "turniej we Włocławku",
       5
     ],
     [
       "1989/90",
-      "1990-05",
+      "1990-05-12",
       "m",
       "Pogoń Lębork",
       "d",
       "10:6",
       "II liga, grupa spadkowa",
       "386,428",
-      "",
+      "data z zapowiedzi",
       5
     ],
     [
       "1989/90",
-      "1990-05",
+      "1990-05-12",
       "m",
       "AZS AWF II Gdańsk",
       "d",
       "10:5",
       "II liga, grupa spadkowa",
       "386,428",
+      "data z zapowiedzi",
+      5
+    ],
+    [
+      "1990/91",
+      "~1990-10-08",
+      "k",
+      "Mlexer Elbląg",
+      "w",
+      "2:4",
+      "II liga",
+      "519",
       "",
       5
     ],
@@ -12382,7 +12613,7 @@ window.MRKS = {
       "1991/92",
       "1992-01",
       "m",
-      "AZS II Gdańsk",
+      "AZS AWF II Gdańsk",
       "",
       "10:2",
       "II liga",
@@ -12407,7 +12638,7 @@ window.MRKS = {
       "1992-03",
       "m",
       "Pogoń Lębork",
-      "",
+      "d",
       "10:2",
       "II liga",
       "432",
@@ -16580,13 +16811,13 @@ window.MRKS = {
     ],
     [
       "2013/14",
-      "~2014-06-02",
+      "~2014-05-26",
       "k",
       "Chomik-Rokicie Gdów",
       "w",
       "5:5",
       "baraż o ekstraklasę",
-      "153",
+      "609,153",
       "",
       10
     ],
@@ -20476,5 +20707,117 @@ window.MRKS = {
       ]
     ]
   ],
-  "lineupNote": "Od sezonu 2013/14 PZTS publikuje statystyki każdej zawodniczki i każdego zawodnika ekstraklasy i I ligi. Zestawiliśmy z nich składy MRKS. Liczby oznaczają wygrane i przegrane pojedynki singlowe w sezonie zasadniczym, bez baraży i pucharów. Mężczyźni grali w tym czasie na tym szczeblu tylko przez jeden sezon."
+  "lineupNote": "Od sezonu 2013/14 PZTS publikuje statystyki każdej zawodniczki i każdego zawodnika ekstraklasy i I ligi. Zestawiliśmy z nich składy MRKS. Liczby oznaczają wygrane i przegrane pojedynki singlowe w sezonie zasadniczym, bez baraży i pucharów. Mężczyźni grali w tym czasie na tym szczeblu tylko przez jeden sezon.",
+  "heads": [
+    [
+      4,
+      4,
+      "Druga liga na Ostrowiu"
+    ],
+    [
+      4,
+      9,
+      "Mecze z NRD i z AZS"
+    ],
+    [
+      4,
+      14,
+      "Medale z 1975 roku"
+    ],
+    [
+      4,
+      17,
+      "O wejście do I ligi"
+    ],
+    [
+      4,
+      21,
+      "Osobne ligi kobiet i mężczyzn"
+    ],
+    [
+      4,
+      28,
+      "Nowy skład, 1979–1981"
+    ],
+    [
+      5,
+      2,
+      "Rok w I lidze kobiet"
+    ],
+    [
+      5,
+      9,
+      "Przeprowadzka na Zaspę"
+    ],
+    [
+      5,
+      12,
+      "Sezony 1984–1988"
+    ],
+    [
+      5,
+      19,
+      "Turnieje w nowej hali"
+    ],
+    [
+      5,
+      23,
+      "Smykowska, Kich i druga liga"
+    ],
+    [
+      5,
+      34,
+      "Kich i Piński po latach"
+    ],
+    [
+      6,
+      3,
+      "Cztery szesnastolatki"
+    ],
+    [
+      6,
+      7,
+      "Dwa sezony w I lidze"
+    ],
+    [
+      6,
+      13,
+      "Mężczyźni wracają do I ligi"
+    ],
+    [
+      6,
+      22,
+      "Turnieje dla amatorów"
+    ],
+    [
+      6,
+      27,
+      "Wiosna 2000 roku"
+    ],
+    [
+      6,
+      30,
+      "Smykowska po latach"
+    ],
+    [
+      8,
+      5,
+      "Powrót do ekstraklasy"
+    ],
+    [
+      8,
+      8,
+      "Ekstraklasa kobiet"
+    ],
+    [
+      8,
+      11,
+      "Spadek i nowy początek"
+    ],
+    [
+      8,
+      15,
+      "Co robili później"
+    ]
+  ]
 };
