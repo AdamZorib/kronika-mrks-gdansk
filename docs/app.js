@@ -62,7 +62,7 @@ function home(){
  <div class="cards">${[1,3,5].map(n=>viewCard(view(n))).join('')}</div></section>
  <section class="wrap lists"><div class="shelf"><h2>Sprawdź wynik lub nazwisko</h2></div>
  <div class="list">
-  ${[['medale',D.medals.length,'1975–2026','Medale i tytuły'],['sezony',D.seasons.length,'1965–2026','Sezon po sezonie'],['mecze',D.matches.length,'Wyniki i rywale','Mecz po meczu'],['sklady',new Set(D.lineups.flatMap(r=>r[5].map(p=>p[0]))).size,'Składy od 2013 roku','Kto grał w lidze'],['kalendarium',D.calendar.length,'1953–2026','Kalendarium'],['osoby',D.people.length,'od A do Z','Indeks osób'],['sale',D.halls.length,'od Ostrowia do Zaspy','Gdzie grała sekcja'],['pytania',D.questions.length,'Pomóż w kwerendzie','Czego jeszcze nie wiemy'],['nowosci',D.news.length,'Zmiany z '+D.news[0][0],'Co nowego w kronice']]
+  ${[['medale',D.medals.length,'1973–2026','Medale i tytuły'],['sezony',D.seasons.length,'1965–2026','Sezon po sezonie'],['mecze',D.matches.length,'Wyniki i rywale','Mecz po meczu'],['sklady',new Set(D.lineups.flatMap(r=>r[5].map(p=>p[0]))).size,'Składy od 2013 roku','Kto grał w lidze'],['kalendarium',D.calendar.length,'1953–2026','Kalendarium'],['osoby',D.people.length,'od A do Z','Indeks osób'],['sale',D.halls.length,'od Ostrowia do Zaspy','Gdzie grała sekcja'],['pytania',D.questions.length,'Pomóż w kwerendzie','Czego jeszcze nie wiemy'],['nowosci',D.news.length,'Zmiany z '+D.news[0][0],'Co nowego w kronice']]
    .map(([k,n,t,h])=>`<a href="#${k}"><b>${n}</b><span>${t}</span><h2>${h}</h2>${arrow}</a>`).join('')}
  </div></section>
  <aside class="call"><div class="wrap"><div><div class="meta">Kwerenda prasowa &nbsp; / &nbsp; 1953–${lastScan}</div><h2>${checked.toLocaleString('pl-PL')} przejrzanych numerów gazet i biuletynów</h2></div><a class="btn" href="#roczniki">Zobacz wykaz numerów ${arrow}</a></div></aside>`;
@@ -251,12 +251,12 @@ function medalList(rows,own=0){
   }).join('')}</div></section>`;}).join('');
 }
 const levels=[['','Wszystkie'],['m','Międzynarodowe'],['s','Seniorskie'],['j','Młodzieżowe']];
-const spans=[['','Wszystkie lata'],['2020','2020–2026'],['2010','2010–2019'],['2000','2000–2009'],['1970','1975–1999']];
+const spans=[['','Wszystkie lata'],['2020','2020–2026'],['2010','2010–2019'],['2000','2000–2009'],['1970','1973–1999']];
 // Tabela do pobrania. Powstaje w tools/odswiez.py z tych samych danych.
 const sheet=(file,what)=>`<p class="note"><a class="more" href="dane/${file}.csv" download>Pobierz tabelę ${what}</a> w pliku CSV. Otworzysz ją w Excelu albo Arkuszach Google.</p>`;
 const tally=rows=>['Miejsca na podium • '+rows.length,...['pierwsze','drugie','trzecie'].map((t,i)=>[t,rows.filter(r=>r[4]===i+1).length]).filter(([,n])=>n).map(p=>p.join(' '))].join(' • ');
 function medals(){
- return `<section class="wrap content sources">${section('1975–2026','Medale i tytuły',D.medalLead)}
+ return `<section class="wrap content sources">${section('1973–2026','Medale i tytuły',D.medalLead)}
  <div class="filters" role="group" aria-label="Rodzaj zawodów">${levels.map(([k,t])=>`<button type="button" data-level="${k}" aria-pressed="${!k}">${t}</button>`).join('')}</div>
  <div class="filters" role="group" aria-label="Lata">${spans.map(([k,t])=>`<button type="button" data-span="${k}" aria-pressed="${!k}">${t}</button>`).join('')}</div>
  <p class="meta" id="count" role="status">${tally(D.medals)}</p>
@@ -841,7 +841,7 @@ function pressArchive(){
  <div class="archive-links"><a href="#prasa">Wycinki z odpisami ${arrow}</a><a href="#roczniki">Sprawdzone roczniki ${arrow}</a></div>
  </div><a class="paper-stack" href="#archiwum/53" aria-label="Zobacz tabelę Motławy z 25 października 1967 roku">
  <img src="${file('points2.png')}" alt=""><img src="${file('taba.png')}" alt=""><span>Głos Słupski • 1967</span></a></div>
- <div class="archive-features">${[[437,'1975','Dwa złota Zamieli'],[626,'1994','Awans w Mysłowicach'],[423,'2000','Mistrz Polski pokonany']].map(([n,y,h])=>`<a href="#archiwum/${n}"><span>${y}</span>${h} ${arrow}</a>`).join('')}</div>
+ <div class="archive-features">${[[688,'1973','Dwa złota w Lublinie'],[626,'1994','Awans w Mysłowicach'],[423,'2000','Mistrz Polski pokonany']].map(([n,y,h])=>`<a href="#archiwum/${n}"><span>${y}</span>${h} ${arrow}</a>`).join('')}</div>
  <form id="archive-form" role="search" aria-label="Archiwum prasy">
  <div class="archive-controls">
  <label>Szukaj w archiwum<input type="search" name="words" placeholder="Nazwisko, klub, rok lub wynik" autocapitalize="off"></label>
