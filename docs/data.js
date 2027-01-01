@@ -112,7 +112,7 @@ window.MRKS = {
         "Na środę 6 czerwca 1990 roku klub zaprosił na Zaspę uczennice i uczniów szkół podstawowych z całego Trójmiasta. Wystarczyło przyjść z legitymacją, rakietką i strojem sportowym. Nagrody dla finalistek i finalistów ufundował Andrzej Grubba.[396]",
         "Jesienią 1990 roku tenisistki grały w strefie pomorskiej II ligi. W pierwszym turnieju, w Elblągu, przegrały z Mlexerem 2:4.[519] W drugim uległy rezerwom AZS AWF 0:6 i Mlexerowi 1:5. W tabeli gazeta wymieniła je na trzecim miejscu, za obiema tymi drużynami.[520] W październiku Jacek Mielewczyk i Krzysztof Piński pokazali tenis stołowy na otwarciu sportowego roku szkolnego w Szkole Podstawowej nr 92 na Zaspie.[519] W 1998 roku Mielewczyk został dyrektorem gdańskiego zespołu szkół nr 26, w którym działała Gdańska Szkoła Floretu. Prowadził też klub UKS Atena. Zmarł 8 maja 2016 roku.[537]",
         "W styczniu 1991 roku „Głos Pomorza” podał, że po pierwszej rundzie MRKS z 34 punktami zajmował drugie miejsce za Pogonią Lębork. Potwierdził to „Dziennik Bałtycki”. Tenisistki były wtedy trzecie, za Mlexerem i rezerwami AZS AWF.[429,646] W lutym „Dziennik Bałtycki” umieścił gdańszczan na siódmym miejscu. Dwa dni później redakcja przeprosiła za publikację nieaktualnych tabel.[399,400] Pod koniec marca MRKS przegrał w Lęborku mecz lidera z wiceliderem 1:10. Jedyny punkt zdobył w deblu. O I ligę walczyła dalej Pogoń. Końcowej tabeli nie znamy.[707]",
-        "Na początku stycznia 1991 roku okręgowy związek urządził w hali MRKS turniej szkół podstawowych. Przyszło 196 uczennic i uczniów z 41 szkół. Wśród klas szóstych wygrała Daria Dzierzbicka, a wśród siódmych Dariusz Kich.[655]",
+        "Na początku stycznia 1991 roku okręgowy związek urządził w hali MRKS turniej szkół podstawowych. Przyszło 196 uczennic i uczniów z 41 szkół. Wśród klas szóstych wygrała Daria Dzierzbicka, a wśród siódmych Dariusz Kich.[655] W tym samym miesiącu kierownik klubu Włodzimierz Schmidt powiedział „Dziennikowi Bałtyckiemu”, że MRKS stracił dwóch poważnych sponsorów, port i Gdańską Stocznię Remontową. Stocznia przekazała klubowi obiekty i nadal starała się pomagać. MRKS nie miał długów i szukał nowych sponsorów.[981]",
         "W lutym 1991 roku Truszczyński zajął drugie miejsce w wojewódzkich eliminacjach do mistrzostw Polski seniorów, a D. Kich trzecie. Potem Truszczyński wygrał turniej strefowy. W decydującym meczu pokonał 2:1 Krzysztofa Pińskiego, grającego już w Pogoni Lębork. Ostatniego seta wygrał 21:19. Wśród kobiet trzecia była Małgorzata Kich.[400,401]",
         "W marcu 1991 roku Joanna Dobrolińska z MRKS wygrała strefowy turniej klasyfikacyjny juniorek młodszych. W rankingu po trzech turniejach prowadziła jej klubowa koleżanka Anna Smykowska, a wśród chłopców Dariusz Kich.[332] Na krajowych listach za sezon 1990/91 byli też z MRKS juniorzy Dariusz Redzimski, Radosław Miklaszewski, Robert Sak i Dariusz Zastróżny oraz juniorki Anna Błażek, Agnieszka Królczyk i Ilona Gajkowska.[961]",
         "W kwietniu 1991 roku MRKS wystawił w mistrzostwach Wybrzeża po trzy drużyny juniorów i juniorek młodszych. W obu kategoriach zajęły one całe podium. Singla juniorek wygrała Anna Błażek. Wśród juniorek młodszych trzy pierwsze miejsca zajęły Daria Dzierzbicka, Dobrolińska i Anna Wojewnik.[387]",
@@ -123,7 +123,7 @@ window.MRKS = {
         "W kwietniu 1992 roku mistrzami Wybrzeża juniorów zostali Anna Smykowska i Piotr Szapski. Wojewnik zajęła drugie miejsce.[389] Dariusz Kich przeszedł potem do AZS AWF. W listopadzie zdobywał już dla niego punkty w I lidze.[521] W maju 1993 roku znalazł się wśród sportowców, którym Gdańsk przyznał stypendia.[390]",
         "Przed sezonem 1992/93 w obiektach MRKS trenowała sekcja AZS WSP Częstochowa.[536] Jesienią 1992 roku MRKS wygrał rundę wstępną w grupie B II ligi strefy pomorskiej. Z bilansem punktów 7:1 zakwalifikował się do dalszej gry o I ligę B.[433] W styczniu 1993 roku mężczyźni przegrali z Mlexerem Elbląg 6:10. Tenisistki zremisowały w Elblągu z Mlexerem 9:9, a w lutym uległy mu u siebie 5:10.[648,649] Pod koniec lutego mężczyźni przegrali w Leśnicach z Tęczą „Polo” Nowa Wieś Lęborska 5:10. W finałach strefy zajęli piąte miejsce wśród sześciu drużyn. Wygrał Elektryk Toruń.[709,710]",
         "Latem 1993 roku hala na Zaspie miała szesnaście stołów. Przez całe wakacje dzieci i młodzież mogły grać w niej bezpłatnie, codziennie oprócz niedziel od 10 do 14. Wyszło to z inicjatywy klubu i Urzędu Miasta. Zgłoszenia przyjmował Aleksander Mielewczyk.[668] Na 26 czerwca klub zapowiedział turniej dla dzieci „Pierwszy dzień wakacji”.[667] Rok później w turnieju pod tą samą nazwą zagrało 130 osób z dwunastu klubów. Wśród juniorek wygrała Dzierzbicka przed Wojewnik.[673]",
-        "W 1992 roku Dariusz Kich zdobył w Topolczanach dwa brązowe medale mistrzostw Europy kadetów, w deblu z Jackiem Baranowskim i w mikście z Wiolettą Matus. Źródło nie podaje, w którym klubie wtedy grał. Z Euromirexem Radom Dariusz Kich zdobywał potem złote medale ekstraklasy. Gdy radomska drużyna się rozpadła, wrócił do Trójmiasta i w sezonie 1995/96 grał w AZS AWF.[584,675] Później z Morlinami Ostróda awansował w 2001 roku do finału Pucharu Europy. Występował też w hiszpańskiej ekstraklasie.[584] Na mistrzostwach Polski seniorów Dariusz Kich dwa razy był z Matus trzeci w mikście, w 1998 i 1999 roku. W 2000 roku zdobył brąz w deblu z Grzegorzem Adamiakiem.[585,586]",
+        "W 1992 roku Dariusz Kich zdobył w Topolczanach dwa brązowe medale mistrzostw Europy kadetów, w deblu z Jackiem Baranowskim i w mikście z Wiolettą Matus. Źródło nie podaje, w którym klubie wtedy grał. Z Euromirexem Radom Dariusz Kich zdobywał potem złote medale ekstraklasy. W październiku 1994 roku przyjechał z radomską drużyną do Gdańska na mecz z AZS AWF. Wygrał obie gry w singlu i debla z Marcinem Kusińskim, a goście cały mecz 7:3.[980] Gdy radomska drużyna się rozpadła, wrócił do Trójmiasta i w sezonie 1995/96 grał w AZS AWF.[584,675] Później z Morlinami Ostróda awansował w 2001 roku do finału Pucharu Europy. Występował też w hiszpańskiej ekstraklasie.[584] Na mistrzostwach Polski seniorów Dariusz Kich dwa razy był z Matus trzeci w mikście, w 1998 i 1999 roku. W 2000 roku zdobył brąz w deblu z Grzegorzem Adamiakiem.[585,586]",
         "Krzysztof Piński zdobył w 2013 roku w Krakowie dwa złote medale mistrzostw Polski weteranów, w singlu i w deblu z Ryszardem Grzelakiem z Elbląga.[595] W singlu był najlepszy także w 2021 i 2023 roku, a w maju 2026 roku w Ostródzie wygrał kategorię 55–59 lat.[596,597,598] Gdański trener Zbigniew Stefański wspominał, że Piński, Anna Smykowska i Dariusz Kich to wychowankowie MRKS.[583]"
       ]
     },
@@ -139,7 +139,7 @@ window.MRKS = {
         "Finał rozegrano w maju w Sulęcinie. O dwa miejsca w I lidze walczyły cztery drużyny. Gdańszczanki przegrały wszystkie mecze: z Gorzovią Gorzów 3:10, z SKS 43 Katowice 5:10 i z JKTS Jastrzębie 4:10. Zajęły ostatnie miejsce, a awansowały Gorzovia i JKTS.[625,407]",
         "Drugą szansę dostały na początku września w Mysłowicach. Pokonały SKS 40 Warszawa 8:4. Smykowska zdobyła trzy punkty, Wojewnik dwa, a Dzierzbicka jeden. Po jednym dołożyły oba deble. Przed ostatnim spotkaniem, z 09 Mysłowice, obie drużyny były już pewne awansu i MRKS przegrał je 2:8.[626] Trener Bronisław Zygmanowski mówił potem, że miał kłopoty ze składem. Dwie zawodniczki wróciły do treningów tuż przed turniejem, a dwie właśnie zmieniły okładziny i przestawiały się na inny sposób gry. „Nikt nam tego awansu nie podarował” – dodał.[626] „Dziennik Bałtycki” wrócił do tego sukcesu w 1996 roku, w kolejnej rozmowie z trenerem.[411]",
         "W marcu 1994 roku na Zaspie odbył się też strefowy turniej młodzieży z Pomorza. Wśród juniorek zwyciężyła Wojewnik, a Dzierzbicka zajęła trzecie miejsce. Wojewnik awansowała do finału mistrzostw Polski. Jakub Martwicki, zapisany w gazecie jako Markwicki, był czwarty wśród kadetów.[340] Na początku maja gazeta podała, że kadet Michał Lemański wygrał mistrzostwa makroregionu, a MRKS zwyciężył w nich drużynowo.[347] W mistrzostwach Wybrzeża juniorek całe podium singla zajęły Dzierzbicka, Lindner i Wojewnik. Dzierzbicka wygrała też debla z Dobrolińską i miksta z Martwickim.[349] W czerwcu Dzierzbicka i Smykowska zajęły w Łowiczu czwarte miejsce w drużynowych mistrzostwach Polski juniorek.[890] Miesiąc wcześniej, w Krakowie, Skolimowski był piąty w singlu mistrzostw Polski kadetów.[936] W drużynie z Pawłem Drobnikiem i Michałem Lemańskim zajął miejsca 5–8.[962] W tym samym sezonie pierwsza drużyna mężczyzn zajęła szóste miejsce w grupie finałowej II ligi strefy pomorskiej. Zremisowała m.in. z Elektrykiem Toruń 9:9.[405,406]",
-        "Jesienią 1994 roku MRKS miał dwie drużyny kobiet w dwóch ligach. Pierwsza grała w I lidze, a rezerwy w II, gdzie na grudzień zapowiedziano im mecz w Słupsku z AZS WSP.[408,16] We wrześniu pierwszy zespół przegrał u siebie z Konfeksem Legnica 4:8 i zremisował w Chełmnie 7:7. Potem przyszły kolejne porażki i po pięciu kolejkach był ostatni, z jednym punktem.[627,476,479] W październiku rezerwy wygrały w II lidze z Agro-Kociewiem 8:0.[636] W listopadzie Smykowska zajęła drugie miejsce w ogólnopolskim turnieju klasyfikacyjnym juniorek w Brennej. Sezon skończyła na czwartym miejscu krajowej listy.[937,938]",
+        "Jesienią 1994 roku MRKS miał dwie drużyny kobiet w dwóch ligach. Pierwsza grała w I lidze, a rezerwy w II, gdzie na grudzień zapowiedziano im mecz w Słupsku z AZS WSP.[408,16] We wrześniu pierwszy zespół przegrał u siebie z Konfeksem Legnica 4:8 i zremisował w Chełmnie 7:7. Potem przyszły kolejne porażki i po pięciu kolejkach był ostatni, z jednym punktem.[627,476,479] W pierwszej rundzie nie zdobył już żadnego więcej i skończył ją na dziewiątym, przedostatnim miejscu.[979] W październiku rezerwy wygrały w II lidze z Agro-Kociewiem 8:0.[636] W listopadzie Smykowska zajęła drugie miejsce w ogólnopolskim turnieju klasyfikacyjnym juniorek w Brennej. Sezon skończyła na czwartym miejscu krajowej listy.[937,938] W listopadzie kadeci MRKS zajęli cztery pierwsze miejsca w wojewódzkim turnieju klasyfikacyjnym, w którym grało 48 chłopców. Wygrał Martwicki przed Lemańskim, Jakubem Suszkiem i Przemysławem Kowalczukiem. Wśród kadetek druga była Marta Augustyn.[976]",
         "W listopadzie drużyna grała na Zaspie dzień po dniu. W piątek pierwszy zespół przegrał z Górnikiem 09 Mysłowice 4:8, w sobotę z Gorzovią 3:8. W strefowym turnieju klasyfikacyjnym seniorek Wojewnik zajęła pierwsze miejsce, a Dzierzbicka czwarte.[628] W grudniowych derbach AZS AWF wygrał 8:2. Lindner zdobyła dla MRKS punkt w singlu i drugi w deblu z Wojewnik.[629]",
         "W styczniu 1995 roku MRKS przegrał w Gorzowie z liderem 3:8. Wojewnik pokonała tam Martę Orzechowską, a w drugim secie oddała jej jeden punkt. Po dziesięciu meczach gdańszczanki miały wciąż jeden punkt i ostatnie miejsce.[630] Tydzień później na Zaspie odniosły pierwsze ligowe zwycięstwo w tym sezonie, 8:1 z Lewartem Lubartów.[631] W Częstochowie uległy AZS WSP 5:8, a we Wrocławiu zremisowały z AZS 7:7.[632,633]",
         "W lutym przegrały u siebie z JKTS 2:8.[634] W rewanżowych derbach po sześciu grach było 3:3, a mimo to AZS AWF wygrał 8:3. Mecz trwał dwie i pół godziny.[635]",
@@ -159,7 +159,7 @@ window.MRKS = {
         "W sezonie 1998/99 drużyna mężczyzn nadal grała w I lidze, już pod nazwą DGT MRKS. Przed jego początkiem była na zgrupowaniu w Gołuniu, a potem trenowała na Zaspie dwa razy dziennie.[418] W październiku 1998 roku zremisowała u siebie z Jeziorakiem Międzychód 5:5, a w grudniu pokonała SKS 40 Warszawa 6:4. Po pierwszej rundzie była szósta.[859,862] Pod koniec lutego 1999 roku Katarzyna Piastowska i Karol Skolimowski wygrali na Zaspie strefowy turniej seniorów i zakwalifikowali się do mistrzostw Polski w Jastrzębiu-Zdroju.[852] W marcu drużyna pokonała w Gdańsku Ogrodnika Grójec 6:4, a w Warszawie SKS 40 8:2.[296,297] Na koniec wygrała w Międzychodzie z Jeziorakiem 6:4. Prowadziła już 5:1. Wańkowicz zdobył dwa punkty w singlu, Skolimowski i Jarosz po jednym. MRKS wygrał też oba deble. Rozgrywki zakończył na piątym miejscu wśród ośmiu drużyn, z czternastoma punktami.[298] W kwietniu Skolimowski i Adrian Rybak zdobyli srebro w deblu młodzieżowych mistrzostw Polski w Częstochowie. W singlu Rybak zajął szóste miejsce, a Skolimowski dziewiąte. Na Zaspie Marta Smętek wygrała w tym czasie strefowy turniej kadetek.[380] Miesiąc później Marta Bastrzyk zajęła w Biłgoraju drugie miejsce w singlu Ogólnopolskiej Olimpiady Młodzieży. W deblu z Magdaleną Cichocką z Mrągowa była trzecia.[395,894] Pod koniec maja Smętek została w Ciechanowie podwójną mistrzynią Polski młodziczek. Wygrała singla, a debla razem z Małgorzatą Sadowską z Chełmna.[895]",
         "Jesienią 1998 roku oba zespoły kobiet grały w II lidze. Pierwszy pokonał Noteć II Inowrocław 8:5 i w Ustce wygrał z miejscowym STS 8:4. W kolejnej rundzie walczył o awans, a rezerwy o miejsca 7–10.[418,419,420,421] W niedzielę 7 marca 1999 roku w Ustce padł remis 7:7. Trzy punkty zdobyła Marta Bastrzyk, dwa Sandra Partyka, po jednym Katarzyna Piastowska i Marta Augustyn.[422]",
         "W hali grali też amatorzy. Cykl turniejów open zaproponował „Dziennikowi Bałtyckiemu” w 1993 roku Aleksander Mielewczyk. Gazeta objęła go patronatem, bo zagrać mógł każdy.[348] W pierwszym turnieju, na początku września, grało 41 osób. Wygrał Zbigniew Kucharski.[652] W październiku o mistrzostwo walczyli na Zaspie trójmiejscy dziennikarze. Wygrał Włodzimierz Machnikowski z Polskiego Radia Gdańsk. Prezesem MRKS był wtedy Włodzimierz Schmidt.[654,674] Szósty turniej amatorów, w listopadzie, wygrał czternastoletni Karol Skolimowski.[677] W sezonie 1993/94 odbyło się szesnaście turniejów, a sklasyfikowano 249 osób.[348] W marcu do czołówki po raz pierwszy weszła kobieta. Anna Smykowska, wtedy juniorka MRKS, zajęła czwarte miejsce. Wygrał Karol Skolimowski przed Tomaszem Jaroszem.[342] W całym cyklu zwyciężył Michał Górecki przed Skolimowskim.[346] Za seniora imprezy uchodził sześćdziesięciosiedmioletni Henryk Kopowski, który wykładał matematykę na Uniwersytecie Gdańskim. W tenisa stołowego zaczął grać po pięćdziesiątce.[348]",
-        "W sezonie 1994/95 wpisowe wynosiło 4 zł, a z turnieju odpadało się dopiero po czwartej porażce. Razem z Mielewczykiem zawody prowadzili Maria i Bronisław Zygmanowscy, Małgorzata i Aleksander Kichowie oraz Iwona Jarosz.[229] Na ostatni turniej 1994 roku przyszły 64 osoby.[676] W lutym 1995 roku Mielewczyk dostał nagrodę wojewody za szkolenie i upowszechnianie sportu.[653] Rok później graczy podzielono na dwie grupy wiekowe. Wśród młodszych wygrał Kacper Kubisiak, a wśród starszych Zygmunt Dzięgielewski.[381] W trzecim turnieju sezonu 1996/97 zagrało 90 osób, a w czwartym, w listopadzie, 104. Grano wtedy do dziewiątej wieczorem.[412,864] Na każdy z szesnastu turniejów przychodziło około 70 osób.[222] Pod koniec marca 1997 roku z powodu remontu hali nie znano jeszcze dokładnych terminów dalszych turniejów. Najbliższy planowano na 5 kwietnia.[341]",
+        "W sezonie 1994/95 wpisowe wynosiło 4 zł, a z turnieju odpadało się dopiero po czwartej porażce. Razem z Mielewczykiem zawody prowadzili Maria i Bronisław Zygmanowscy, Małgorzata i Aleksander Kichowie oraz Iwona Jarosz.[229] Na pierwszy turniej, we wrześniu 1994 roku, przyszły 73 osoby. Do początku grudnia rozegrano siedem turniejów, a pięć z nich wygrał Skolimowski.[973,974,975,977,978] Na ostatni turniej 1994 roku przyszły 64 osoby.[676] W lutym 1995 roku Mielewczyk dostał nagrodę wojewody za szkolenie i upowszechnianie sportu.[653] Rok później graczy podzielono na dwie grupy wiekowe. Wśród młodszych wygrał Kacper Kubisiak, a wśród starszych Zygmunt Dzięgielewski.[381] W trzecim turnieju sezonu 1996/97 zagrało 90 osób, a w czwartym, w listopadzie, 104. Grano wtedy do dziewiątej wieczorem.[412,864] Na każdy z szesnastu turniejów przychodziło około 70 osób.[222] Pod koniec marca 1997 roku z powodu remontu hali nie znano jeszcze dokładnych terminów dalszych turniejów. Najbliższy planowano na 5 kwietnia.[341]",
         "Aleksander Mielewczyk, który te zawody wymyślił, nie doczekał zakończenia cyklu w maju 1997 roku. Zmarł nagle 5 lutego tego roku, w wieku 63 lat. Pogrzeb wyznaczono na 8 lutego na cmentarzu Srebrzysko.[834,835] „Dziennik Bałtycki” przypomniał, że Mielewczyk od początku był związany z jednym klubem, najpierw Motławą, potem MRKS, i że na gdańskiej AWF szkolił trenerów i instruktorów.[834] Okręgowy związek żegnał wieloletniego wiceprezesa, a Polski Związek Tenisa Stołowego współtwórcę gdańskiej szkoły tenisa stołowego. Osobny nekrolog podpisali Andrzej Grubba, Tadeusz Klimkowski oraz Elżbieta i Adam Gierszowie.[836,837,838] Prowadzenie turniejów przejęli Zygmanowski i Aleksander Kich, a prezes MRKS Stanisław Pszczółkowski obiecał, że klub nadal będzie użyczał hali.[325]",
         "W maju 1998 roku „Dziennik Bałtycki” przedstawił jednego z uczestników, Jacka Gąsiorowskiego z Elbląga. Przyjechał na piętnaście z szesnastu turniejów dla amatorów o puchar gazety. Cztery wygrał, cztery razy był drugi.[18]",
         "W 1999 roku cykl wygrał pięćdziesięciopięcioletni Eugeniusz Górecki, który najdłużej grał właśnie w MRKS. „Młodzi grają szybko, ale są niecierpliwi”, mówił gazecie.[300] W sezonie 1999/2000 sklasyfikowano 245 zawodników.[225] Wśród starszych zwyciężył Zbigniew Kucharski, który w 1969 roku jako junior MRKS wygrał zawody w Malborku.[47] Najlepszy z młodszych, Radosław Miklaszewski, pierwsze treningi odbył w MRKS, ale grał już w Konradii Gdańsk.[299] W sezonie 2001/02 rozegrano czternaście turniejów, w których grało średnio po 70 osób.[827] W lutym 2003 roku na jeden turniej przyszło 99 osób. Dwa miesiące później w młodszej grupie zwyciężyła Agnieszka Chrząszcz.[770,775] W maju 2005 roku skończyła się dwunasta edycja. Ostatni turniej w grupie do 40 lat wygrała Agnieszka Chrząszcz.[226] Cztery lata później odbyła się szesnasta edycja. W trzynastu turniejach grało po 60–70 osób, a prowadzili je Zygmanowski i Ryszard Weisbrodt.[816]",
@@ -177,14 +177,14 @@ window.MRKS = {
         "Na początku Natalia z boku przyglądała się grze starszej o cztery lata siostry, Sandry. Sama zaczęła trenować jako siedmiolatka. Jej pierwszym trenerem był Aleksander Mielewczyk. Po jego śmierci w lutym 1997 roku zajęcia przejął Bronisław Zygmanowski. Kiedy Natalia miała lekcje po południu, trener specjalnie przyjeżdżał rano. Do hali przywoził ją dziadek.[20] W marcu 1997 roku „Dziennik Bałtycki” podał skład dwunastoosobowej kadry województwa na mistrzostwa Polski niepełnosprawnych we Władysławowie. Była w nim siedmioletnia Natalia. Jak wtedy zagrała, nie wiemy.[343] Rok później w Radomiu zajęła w tych mistrzostwach szóste miejsce w singlu kobiet. Przy jej nazwisku gazeta wymieniała dwa kluby, MRKS i Zryw Wejherowo.[324] We wrześniu 1998 roku „Dziennik Bałtycki” napisał o złocie, które zdobyła w Białymstoku w drużynowych mistrzostwach Polski niepełnosprawnych. Grała w zespole Startu Gdańsk, ale gazeta zaznaczyła, że trenuje w MRKS.[860] W październiku 2019 roku minister sportu i turystyki wyróżnił Zygmanowskiego na gali „Pierwszy Trener” za pracę z Partyką.[498]",
         "W listopadzie 1998 roku w hali MRKS zapowiedziano pierwszy ogólnopolski memoriał Mielewczyka dla kadetów i juniorów. Przy tej okazji miała zostać odsłonięta tablica pamiątkowa trenera.[861] W czwartej edycji w 2001 roku najlepszym juniorem został siedemnastoletni Alan Woś z MRKS. Wśród juniorek startowała Sandra Partyka.[19,24]",
         "Sezon 2000/01 tenisistki MRKS zaczęły w I lidze od czterech porażek. Piąty mecz wygrały walkowerem, bo Jedynka Łódź nie dojechała do Gdańska. Pierwsze zwycięstwo przy stole odniosły w listopadzie w Chorzowie, 6:4 z AKS.[780,784] Potem pokonały jeszcze Broń Radom 8:2, a wiosną AKS i Jedynkę, oba zespoły po 7:3. Zajęły piąte miejsce w grupie północnej. Trenerem był Aleksander Kich.[553,557,558,781,788] W lutym 2001 roku Katarzyna Piastowska została mistrzynią Wybrzeża seniorek. Agnieszka Chrząszcz i Marzena Świniarska wygrały debla, a Chrząszcz i Skolimowski miksta.[792] W następnym sezonie Sandra i Natalia grały w jednej drużynie. Trener Kacper Kubisiak miał tylko cztery zawodniczki. Obok Sandry i dwunastoletniej Natalii były to Agnieszka Chrząszcz i Marzena Świniarska. W listopadzie w Inowrocławiu przegrywały 0:2, a potem wygrały sześć gier z rzędu i cały mecz 6:4.[181,183] W styczniu w jeden weekend wygrały po 7:3 z wrocławską Akademią Ekonomiczną i w Radomiu z Bronią.[876] W marcu zajęły pierwsze miejsce w grupie północnej i zagrały o ekstraklasę z AZS Kielce. Pierwszy mecz przegrały 0:10, więc rewanż w Gdańsku był już formalnością. Przegrały go 1:9.[187,189,567] W sezonie 2002/03 zajęły czwarte miejsce wśród ośmiu drużyn. Szansę na kolejny baraż straciły w marcu, po porażce 1:9 u siebie z LUKS Stawiguda.[772,773]",
-        "Natalia miała jedenaście lat, gdy w 2000 roku zagrała w Sydney na igrzyskach paralimpijskich.[21] Rok wcześniej w Pieszczanach zdobyła z drużyną złoto mistrzostw Europy niepełnosprawnych. W 2002 roku w Tajpej została mistrzynią świata w singlu i w drużynie, a rok później w Zagrzebiu powtórzyła oba zwycięstwa w mistrzostwach Europy.[899,900] Wśród pełnosprawnych rówieśniczek w październiku 2001 roku wygrała w Wałczu ogólnopolski turniej klasyfikacyjny bez straty seta.[901] W 2003 roku w Nowym Sadzie zdobyła z Martą Gołotą srebro mistrzostw Europy kadetek w deblu.[887] W lipcu 2004 roku przywiozła z Budapesztu cztery medale mistrzostw Europy kadetek. Wygrała singiel i mikst, w którym po raz pierwszy grała z Czechem Františkiem Plackiem.[22,194] We wrześniu w Atenach reprezentowała MRKS i Start Wejherowo. Turniej singlowy igrzysk paralimpijskich w klasie 10 wygrała bez straty seta. Została najmłodszą mistrzynią paralimpijską w historii tenisa stołowego. Drugi medal, srebrny, zdobyła w drużynie.[21,22,195] W październiku przeszła w Warszawie eliminacje turnieju Pro Tour i zdobyła pierwsze punkty w światowym rankingu seniorek. W tym samym miesiącu w Funchal wywalczyła z reprezentacją Europy drużynowe wicemistrzostwo świata kadetek.[799,802] W plebiscycie „Dziennika Bałtyckiego” na najlepszych sportowców województwa za 2004 rok zajęła siódme miejsce.[903] Do 2024 roku zdobyła na igrzyskach dwanaście medali.[20,21] W grudniu tego roku odebrała w Dworze Artusa Medal Księcia Mściwoja II.[904] W listopadzie 2026 roku w tajlandzkiej Pattayi została mistrzynią świata w singlu w klasie 10.[905,900]"
+        "Natalia miała jedenaście lat, gdy w 2000 roku zagrała w Sydney na igrzyskach paralimpijskich.[21] Rok wcześniej w Pieszczanach zdobyła z drużyną złoto mistrzostw Europy niepełnosprawnych. W 2002 roku w Tajpej została mistrzynią świata w singlu i w drużynie, a rok później w Zagrzebiu powtórzyła oba zwycięstwa w mistrzostwach Europy.[899,900] Wśród pełnosprawnych rówieśniczek wiosną 2001 roku wygrała mistrzostwa Polski młodziczek w singlu. W deblu z Katarzyną Grzybowską była druga, a w turnieju drużynowym trzecia.[967] W październiku wygrała w Wałczu ogólnopolski turniej klasyfikacyjny bez straty seta.[901] W maju 2003 roku przywiozła z Włoszczowy cztery medale Ogólnopolskiej Olimpiady Młodzieży. Z Natalią Bąk z Nadarzyna wygrała debla. Trzecie miejsca zajęła w singlu, w mikście z Patrykiem Chojnowskim i w drużynie z Justyną Kaciniel.[969] W tym samym roku w Nowym Sadzie zdobyła z Martą Gołotą srebro mistrzostw Europy kadetek w deblu.[887] W maju 2004 roku w Gnieźnie zdobyła kolejne cztery medale Ogólnopolskiej Olimpiady Młodzieży. Z Joanną Ściblak i Aleksandrą Dzierżek wygrała turniej drużynowy, w finale 3:2 z Nadarzynem. Złoto wywalczyła też w deblu z Natalią Bąk i w mikście z Patrykiem Chojnowskim. W finale singla prowadziła z Bąk 3:1 w setach, ale przegrała 3:4.[982] W lipcu przywiozła z Budapesztu cztery medale mistrzostw Europy kadetek. Wygrała singiel i mikst, w którym po raz pierwszy grała z Czechem Františkiem Plackiem.[22,194] We wrześniu w Atenach reprezentowała MRKS i Start Wejherowo. Turniej singlowy igrzysk paralimpijskich w klasie 10 wygrała bez straty seta. Została najmłodszą mistrzynią paralimpijską w historii tenisa stołowego. Drugi medal, srebrny, zdobyła w drużynie.[21,22,195] W październiku przeszła w Warszawie eliminacje turnieju Pro Tour i zdobyła pierwsze punkty w światowym rankingu seniorek. W tym samym miesiącu w Funchal wywalczyła z reprezentacją Europy drużynowe wicemistrzostwo świata kadetek.[799,802] W plebiscycie „Dziennika Bałtyckiego” na najlepszych sportowców województwa za 2004 rok zajęła siódme miejsce.[903] Do 2024 roku zdobyła na igrzyskach dwanaście medali.[20,21] W grudniu tego roku odebrała w Dworze Artusa Medal Księcia Mściwoja II.[904] W listopadzie 2026 roku w tajlandzkiej Pattayi została mistrzynią świata w singlu w klasie 10.[905,900]"
       ]
     },
     {
       "date": "2001–2010",
       "title": "Dwie drużyny w elicie",
       "body": [
-        "Pierwszy mecz męskiej drużyny MRKS w ekstraklasie trwał ponad trzy godziny. We wrześniu 2001 roku przeciwko wicemistrzom Polski, Odrze Księginice, zagrali Piotr Kołaciński, Alan Woś i Karol Skolimowski. Trener Bronisław Zygmanowski postawił na zawodników, którzy w maju wywalczyli awans. W sezonie 2000/01 przegrali w I lidze jeden mecz, w Międzychodzie z Jeziorakiem 3:7.[784,781,786] Zajęli pierwsze miejsce w grupie północnej, a w barażu z AZS WSP Częstochowa zremisowali na wyjeździe 5:5 i u siebie wygrali 9:1.[23,202,203] „Dziennik Polski” podał wynik pierwszego meczu barażowego jako 6:4 dla MRKS.[559] Najstarsi, Skolimowski i Kołaciński, mieli po 21 lat.[23,202,203]",
+        "Pierwszy mecz męskiej drużyny MRKS w ekstraklasie trwał ponad trzy godziny. We wrześniu 2001 roku przeciwko wicemistrzom Polski, Odrze Księginice, zagrali Piotr Kołaciński, Alan Woś i Karol Skolimowski. Trener Bronisław Zygmanowski postawił na zawodników, którzy w maju wywalczyli awans. W sezonie 2000/01 przegrali w I lidze jeden mecz, w Międzychodzie z Jeziorakiem 3:7.[784,781,786] Zajęli pierwsze miejsce w grupie północnej, a w barażu z AZS WSP Częstochowa zremisowali na wyjeździe 5:5 i u siebie wygrali 9:1.[23,202,203] Częstochowianie byli w swojej grupie dopiero trzeci, ale drugie w tabeli rezerwy Odry nie mogły grać w barażach. W pierwszym meczu prowadzili 5:3. Skolimowski i Filip Szymański wygrali dwie ostatnie gry, Szymański po secie 24:22.[968] „Dziennik Polski” podał wynik pierwszego meczu barażowego jako 6:4 dla MRKS.[559] Najstarsi, Skolimowski i Kołaciński, mieli po 21 lat.[23,202,203]",
         "Z Odrą gdańszczanie przegrali 2:4. Oba punkty zdobyli w pięciosetowych pojedynkach z Wojciechem Kołodziejczykiem. Woś prowadził już 2:0, zanim przeciwnik wyrównał. Kołaciński musiał odrabiać straty po dwóch przegranych setach. Trzy następne wygrał na przewagi.[23] W październiku w Zielonej Górze za Kołacińskiego, który miał praktyki studenckie, zadebiutował osiemnastoletni Filip Szymański. MRKS przegrał tam 0:4.[488]",
         "Z Pabianicami i Gliwicami gdańszczanie przegrali u siebie dopiero w siódmej grze, po 3:4.[561,564] Pierwsze punkty zdobyli w szóstej kolejce. MRKS pokonał wtedy u siebie Alumn Płock 4:3. W grudniu wygrał w Siedlcach z Pogonią 4:2. Woś wygrał tam oba single, a w parze ze Skolimowskim także debla. Ostatni punkt zdobył Skolimowski po pięciu setach. Pierwszą rundę beniaminek zakończył na ósmym miejscu.[182,184,565]",
         "W rundzie rewanżowej zespół nie wygrał ani razu. W styczniu w Ostródzie Woś i Skolimowski prowadzili w deblu 2:0 w setach i 7:3 w trzecim, ale tę grę przegrali, a mecz skończył się wynikiem 1:4.[489] W Płocku Woś miał dwie piłki meczowe w grze z Jackiem Wandachowiczem i przegrał piątego seta 13:15. Na początku marca w Pabianicach gdańszczanie wygrali dwie pierwsze gry i przegrali cztery następne.[490] Po porażce 2:4 u siebie z Pogonią Siedlce stracili szansę na utrzymanie. Skończyli sezon na ostatnim, dziesiątym miejscu.[186,188,190] Na początku marca 2002 roku w nowej hali przy Meissnera, po drugiej stronie ulicy, zaplanowano mistrzostwa Polski seniorów. „Dziennik Bałtycki” zapowiadał je jako pierwszą imprezę w tym obiekcie. Woś i Kołaciński znaleźli się na liście rozstawionych.[777] W listopadzie 2005 roku ośrodek związku, do którego należy ta hala, otrzymał imię Andrzeja Grubby.[908]",
@@ -206,7 +206,7 @@ window.MRKS = {
       "date": "2002–2012",
       "title": "Od młodzika do juniora",
       "body": [
-        "W styczniu 2002 roku siedemnastoletni Alan Woś zajął ósme miejsce w Nowym Sadzie, gdzie grało dwunastu najlepszych juniorów Europy.[185] Zaczynał w Stroniu Śląskim. Od czterech lat trenował w gdańskim ośrodku PZTS, a w MRKS grał trzeci sezon.[913] Latem 2001 roku wystąpił w Terni w drużynie juniorów na mistrzostwach Europy. Marta Smętek grała tam w drużynie kadetek.[912] W maju 2002 roku w Olkuszu Woś został mistrzem Polski juniorów w singlu i mikście. W finale singla pokonał Jakuba Perka 3:1. Miksta wygrał z Renatą Krawczyk z Wrocławia.[568] W deblu był trzeci z Pawłem Chudobą z Odry Księginice.[896] W czerwcu na międzynarodowym turnieju we Władysławowie był trzeci w singlu i w deblu.[22,185,191] W mistrzostwach Polski młodziczek w 2002 roku Natalia Partyka wygrała singla i debla, a drużyna MRKS turniej drużynowy.[22] Partnerką Partyki w deblu była A. Jaworska z Księginic.[898] W czerwcu wygrała też w hali MRKS mistrzostwa międzywojewódzkie.[902] We wrześniu 2001 roku na zawody wojewódzkie na Zaspie przyszło 98 młodzików i 97 kadetów. W grudniu 2003 roku w turnieju żaków Marcin Ściblak był drugi, a Tomasz Wiśniewski trzeci wśród 68 zawodników.[914,915]",
+        "W styczniu 2002 roku siedemnastoletni Alan Woś zajął ósme miejsce w Nowym Sadzie, gdzie grało dwunastu najlepszych juniorów Europy.[185] Zaczynał w Stroniu Śląskim. Od czterech lat trenował w gdańskim ośrodku PZTS, a w MRKS grał trzeci sezon.[913] W maju 2001 roku w Drzonkowie wygrał mistrzostwa Polski juniorów w mikście z Katarzyną Gieryń ze Stawigudy. Filip Szymański był tam trzeci w singlu, a z Pawłem Lemańskim drugi w deblu. We trzech zajęli drugie miejsce w turnieju drużynowym.[967] W tym samym miesiącu Marta Smętek zdobyła w Zawadzkiem trzy brązowe medale Ogólnopolskiej Olimpiady Młodzieży, w singlu, deblu i mikście.[966,967] Latem Woś wystąpił w Terni w drużynie juniorów na mistrzostwach Europy. Smętek grała tam w drużynie kadetek.[912] W maju 2002 roku w Olkuszu Woś został mistrzem Polski juniorów w singlu i mikście. W finale singla pokonał Jakuba Perka 3:1. Miksta wygrał z Renatą Krawczyk z Wrocławia.[568] W deblu był trzeci z Pawłem Chudobą z Odry Księginice.[896] W czerwcu na międzynarodowym turnieju we Władysławowie był trzeci w singlu i w deblu.[22,185,191] W mistrzostwach Polski młodziczek w 2002 roku Natalia Partyka wygrała singla i debla, a drużyna MRKS turniej drużynowy.[22] Do finałów w Brzegu Dolnym awansowały z półfinału także Marta Detlof i Justyna Kociniel, w 2003 roku zapisana jako Kaciniel.[970,969] Partnerką Partyki w deblu była A. Jaworska z Księginic.[898] W czerwcu wygrała też w hali MRKS mistrzostwa międzywojewódzkie.[902] We wrześniu 2001 roku na zawody wojewódzkie na Zaspie przyszło 98 młodzików i 97 kadetów. W grudniu 2003 roku w turnieju żaków Marcin Ściblak był drugi, a Tomasz Wiśniewski trzeci wśród 68 zawodników.[914,915]",
         "W maju 2005 roku w finale mistrzostw Polski juniorek Partyka przegrała trzy pierwsze sety z Martą Gołotą z Krakowa. Cztery następne wygrała i zdobyła tytuł. Z tych samych zawodów przywiozła srebro w deblu i mikście. Latem przeszła do beniaminka ekstraklasy z Ornety.[85,89]",
         "Rok później trzynastoletnia Klaudia Kusińska wygrała na Ogólnopolskiej Olimpiadzie Młodzieży w Ostródzie singiel, debel i mikst. W finale singla pokonała 4:1 Magdalenę Szczerkowską z Nadarzyna, swoją partnerkę z debla. W turnieju drużynowym MRKS uległ w finale Nadarzynowi 1:3. Jedyny punkt zdobyła Kusińska.[90,91] W lipcu Kusińska i Szczerkowska zdobyły w Sarajewie srebro mistrzostw Europy kadetek w deblu.[887]",
         "Tydzień po tych finałach, jeszcze w maju 2006 roku, Tomasz Wiśniewski i Marcin Ściblak zdobyli drużynowy Puchar Polski młodzików. Ostatni punkt dał Wiśniewski po pięciu setach z Jędrzejem Małolepszym. Wygrał też turniej singlowy. W 2008 roku obaj gdańszczanie zostali drużynowymi mistrzami Polski kadetów, a Wiśniewski ponownie spotkał się z Małolepszym, tym razem w finale singla. Zwyciężył 4:2.[92,98,101]",
@@ -4540,6 +4540,74 @@ window.MRKS = {
     [
       "„Dziennik Bałtycki”, 4 I 1958, nr 3, s. 6, Dziś hokeiści Stoczni Północnej grają z Kolejarzem Ostrów.",
       "https://bibliotekacyfrowa.eu/Content/12759/15619-0001.pdf#page=6"
+    ],
+    [
+      "„Dziennik Bałtycki”, 11 V 2001, nr 109, s. 45 pliku, Medale pomorskiej młodzieży.",
+      "https://bibliotekacyfrowa.eu/Content/70374/68715.pdf#page=45"
+    ],
+    [
+      "„Dziennik Bałtycki”, 31 V 2001, nr 126, s. 30, Medale pingpongistów DGT MRKS.",
+      "https://bibliotekacyfrowa.eu/Content/70391/68732.pdf#page=26"
+    ],
+    [
+      "„Dziennik Bałtycki”, 10 V 2001, nr 108, s. 25, Dobry początek DGT MRKS.",
+      "https://bibliotekacyfrowa.eu/Content/70373/68714.pdf#page=25"
+    ],
+    [
+      "„Dziennik Bałtycki”, 23 V 2003, nr 119, s. 36, Cztery medale Natalki.",
+      "https://bibliotekacyfrowa.eu/Content/73818/80522.pdf#page=36"
+    ],
+    [
+      "„Dziennik Bałtycki”, 7 V 2002, nr 105, s. 35, Zagrają w finałach.",
+      "https://bibliotekacyfrowa.eu/Content/72886/69081.pdf#page=35"
+    ],
+    [
+      "„Dziennik Bałtycki”, 17–18 IX 1994, nr 217, s. 14, Imprezy sportowe.",
+      "https://bibliotekacyfrowa.eu/Content/56968/57281.pdf#page=14"
+    ],
+    [
+      "„Dziennik Bałtycki”, 1–2 X 1994, nr 229, s. 12, Sportowe imprezy.",
+      "https://bibliotekacyfrowa.eu/Content/57409/57293.pdf#page=12"
+    ],
+    [
+      "„Dziennik Bałtycki”, 22 IX 1994, nr 221, s. 20, 73 na „dzień dobry”.",
+      "https://bibliotekacyfrowa.eu/Content/56972/57285.pdf#page=20"
+    ],
+    [
+      "„Dziennik Bałtycki”, 12 X 1994, nr 238, s. 16, Na ping-ponga do hali MRKS.",
+      "https://bibliotekacyfrowa.eu/Content/57418/57302.pdf#page=16"
+    ],
+    [
+      "„Dziennik Bałtycki”, 27 X 1994, nr 251, s. 20, Dopiero w listopadzie.",
+      "https://bibliotekacyfrowa.eu/Content/57436/57315.pdf#page=20"
+    ],
+    [
+      "„Dziennik Bałtycki”, 10–11 XI 1994, nr 262, s. 14, Przy stołach pingpongowych.",
+      "https://bibliotekacyfrowa.eu/Content/57159/57339.pdf#page=14"
+    ],
+    [
+      "„Dziennik Bałtycki”, 17 XI 1994, nr 267, s. 16, W hali MRKS.",
+      "https://bibliotekacyfrowa.eu/Content/57165/57348.pdf#page=16"
+    ],
+    [
+      "„Dziennik Bałtycki”, 10–11 XII 1994, nr 287, s. 14, Przy pingpongowych stołach o puchar „DB”.",
+      "https://bibliotekacyfrowa.eu/Content/57588/57378.pdf#page=14"
+    ],
+    [
+      "„Dziennik Bałtycki”, 21 XII 1994, nr 296, s. 16, Tenisiści stołowi ze zmiennym szczęściem.",
+      "https://bibliotekacyfrowa.eu/Content/57597/57387.pdf#page=16"
+    ],
+    [
+      "„Dziennik Bałtycki”, 19 X 1994, nr 244, s. 18, Zabrakło wsparcia trenera.",
+      "https://bibliotekacyfrowa.eu/Content/57429/57308.pdf#page=18"
+    ],
+    [
+      "„Dziennik Bałtycki”, 30 I 1991, nr 25, s. 2, Więcej jest kłótni niż konkretnych zmian.",
+      "https://bibliotekacyfrowa.eu/Content/52567/55637.pdf#page=2"
+    ],
+    [
+      "„Dziennik Bałtycki”, 17 V 2004, nr 114, s. 47 pliku, Czterokrotnie na podium.",
+      "https://bibliotekacyfrowa.eu/Content/76148/81945.pdf#page=47"
     ]
   ],
   "extra39": [
@@ -6301,7 +6369,7 @@ window.MRKS = {
     ],
     [
       "2001",
-      "Ogólnopolska Olimpiada Młodzieży",
+      "Ogólnopolska Olimpiada Młodzieży, Zawadzkie",
       "j",
       "mikst",
       3,
@@ -6309,7 +6377,7 @@ window.MRKS = {
         "Marta Smętek"
       ],
       "z Piotrem Chmielem z Księginic",
-      "897"
+      "897,966,967"
     ],
     [
       "2001",
@@ -6334,6 +6402,117 @@ window.MRKS = {
       ],
       "klasa 10",
       "899,900"
+    ],
+    [
+      "2001",
+      "mistrzostwa Polski juniorów, Drzonków",
+      "j",
+      "mikst",
+      1,
+      [
+        "Alan Woś"
+      ],
+      "z Katarzyną Gieryń ze Stawigudy",
+      "967"
+    ],
+    [
+      "2001",
+      "mistrzostwa Polski juniorów, Drzonków",
+      "j",
+      "drużyna",
+      2,
+      [
+        "Alan Woś",
+        "Filip Szymański",
+        "Paweł Lemański"
+      ],
+      "",
+      "967"
+    ],
+    [
+      "2001",
+      "mistrzostwa Polski juniorów, Drzonków",
+      "j",
+      "debel",
+      2,
+      [
+        "Filip Szymański",
+        "Paweł Lemański"
+      ],
+      "",
+      "967"
+    ],
+    [
+      "2001",
+      "mistrzostwa Polski juniorów, Drzonków",
+      "j",
+      "singiel",
+      3,
+      [
+        "Filip Szymański"
+      ],
+      "",
+      "967"
+    ],
+    [
+      "2001",
+      "mistrzostwa Polski młodziczek",
+      "j",
+      "singiel",
+      1,
+      [
+        "Natalia Partyka"
+      ],
+      "",
+      "967"
+    ],
+    [
+      "2001",
+      "mistrzostwa Polski młodziczek",
+      "j",
+      "debel",
+      2,
+      [
+        "Natalia Partyka"
+      ],
+      "z Katarzyną Grzybowską",
+      "967"
+    ],
+    [
+      "2001",
+      "mistrzostwa Polski młodziczek",
+      "j",
+      "drużyna",
+      3,
+      [
+        "Natalia Partyka"
+      ],
+      "gazeta nie podała reszty składu",
+      "967"
+    ],
+    [
+      "2001",
+      "Ogólnopolska Olimpiada Młodzieży, Zawadzkie",
+      "j",
+      "singiel",
+      3,
+      [
+        "Marta Smętek"
+      ],
+      "",
+      "966,967"
+    ],
+    [
+      "2001",
+      "Ogólnopolska Olimpiada Młodzieży, Zawadzkie",
+      "j",
+      "debel",
+      3,
+      [
+        "Marta Smętek"
+      ],
+      "z Martą Gołotą z Mrągowa",
+      "966,967"
     ],
     [
       "2002",
@@ -6445,15 +6624,15 @@ window.MRKS = {
     ],
     [
       "2003",
-      "Ogólnopolska Olimpiada Młodzieży",
+      "Ogólnopolska Olimpiada Młodzieży, Włoszczowa",
       "j",
       "debel",
       1,
       [
         "Natalia Partyka"
       ],
-      "",
-      "22"
+      "z Natalią Bąk z Nadarzyna",
+      "22,969"
     ],
     [
       "2003",
@@ -6538,6 +6717,43 @@ window.MRKS = {
       ],
       "z Martą Gołotą",
       "887"
+    ],
+    [
+      "2003",
+      "Ogólnopolska Olimpiada Młodzieży, Włoszczowa",
+      "j",
+      "singiel",
+      3,
+      [
+        "Natalia Partyka"
+      ],
+      "",
+      "969"
+    ],
+    [
+      "2003",
+      "Ogólnopolska Olimpiada Młodzieży, Włoszczowa",
+      "j",
+      "drużyna",
+      3,
+      [
+        "Natalia Partyka",
+        "Justyna Kaciniel"
+      ],
+      "",
+      "969"
+    ],
+    [
+      "2003",
+      "Ogólnopolska Olimpiada Młodzieży, Włoszczowa",
+      "j",
+      "mikst",
+      3,
+      [
+        "Natalia Partyka"
+      ],
+      "z Patrykiem Chojnowskim z Łasku",
+      "969"
     ],
     [
       "2004",
@@ -6647,6 +6863,56 @@ window.MRKS = {
       ],
       "w reprezentacji Europy",
       "802"
+    ],
+    [
+      "2004",
+      "Ogólnopolska Olimpiada Młodzieży, Gniezno",
+      "j",
+      "drużyna",
+      1,
+      [
+        "Natalia Partyka",
+        "Joanna Ściblak",
+        "Aleksandra Dzierżek"
+      ],
+      "",
+      "982"
+    ],
+    [
+      "2004",
+      "Ogólnopolska Olimpiada Młodzieży, Gniezno",
+      "j",
+      "debel",
+      1,
+      [
+        "Natalia Partyka"
+      ],
+      "z Natalią Bąk z Nadarzyna",
+      "982"
+    ],
+    [
+      "2004",
+      "Ogólnopolska Olimpiada Młodzieży, Gniezno",
+      "j",
+      "mikst",
+      1,
+      [
+        "Natalia Partyka"
+      ],
+      "z Patrykiem Chojnowskim z Łasku",
+      "982"
+    ],
+    [
+      "2004",
+      "Ogólnopolska Olimpiada Młodzieży, Gniezno",
+      "j",
+      "singiel",
+      2,
+      [
+        "Natalia Partyka"
+      ],
+      "",
+      "982"
     ],
     [
       "2005",
@@ -8407,7 +8673,7 @@ window.MRKS = {
   "medalNotes": [
     "Za lata 2002–2010 mamy zestawienie, które z mistrzostw krajowych podaje tylko złote medale.[22] Uzupełniliśmy je relacjami z turniejów i tabelami PZTS z młodzieżowych mistrzostw Polski.[84] Relacje często wymieniają samych finalistów, dlatego brązowych medali z lat 2000–2013 może brakować. Medale z lat 1973–2000 znamy głównie z ówczesnych gazet. Mistrzostwa z lat 1996–1999 sprawdziliśmy też w komunikatach PZTS. Nie mamy tylko komunikatów z młodzieżowych mistrzostw z 1996 roku i z turnieju drużynowego młodzików z 1999 roku.[892,893,895] Relacje z 1990 i 1991 roku nie mówią wprost, że Dariusz Kich zdobył brąz, a potem złoto w singlu. Wynika to z budowy zdań.[384,397] Od 2018 roku wszystkie medale mistrzostw Polski sprawdziliśmy w komunikatach PZTS. Nie mamy tylko wyników żaków po 2021 roku.",
     "Zestawienie datuje na 2005 rok trzy złote medale Klaudii Kusińskiej z Ogólnopolskiej Olimpiady Młodzieży i zwycięstwo Tomasza Wiśniewskiego wśród młodzików. Według relacji z zawodów oboje wygrali w maju 2006 roku. Przyjęliśmy tę datę.[22,91,92]",
-    "Trzech złotych medali z tego zestawienia nie wpisaliśmy, bo relacje podają inne wyniki. W mistrzostwach młodziczek w 2005 roku Kusińska zajęła drugie miejsce. Drużynowe mistrzostwo kadetek zdobyły w 2005 roku Księginice, a w 2006 roku Nadarzyn po finale z MRKS.[22,87,88,90]",
+    "Trzech złotych medali z tego zestawienia nie wpisaliśmy, bo relacje podają inne wyniki. W mistrzostwach młodziczek w 2005 roku Kusińska zajęła drugie miejsce. Drużynowe mistrzostwo kadetek zdobyły w 2005 roku Księginice, a w 2006 roku Nadarzyn po finale z MRKS.[22,87,88,90] Kadetki MRKS zdobyły ten tytuł w 1993 i 2004 roku.[391,982]",
     "W 2018 i 2019 roku klub podawał w dwóch sprawozdaniach różne medale. Rozstrzygają to komunikaty PZTS. Rafał Formela był w 2018 roku drugi w deblu żaków. Adrianna Licbarska zajęła w 2019 roku w deblu kadetek miejsce 5–8, a w mikście odpadła w pierwszej rundzie, dlatego tych medali tu nie ma.[30,32,158,160]",
     "Medale Natalii Partyki obejmują lata, w których według zestawienia reprezentowała MRKS, i wcześniejsze, kiedy trenowała na Zaspie. W krajowych zawodach niepełnosprawnych występowała w klubach Startu, a wykazy medali mistrzostw świata i Europy nie podają klubu.[899] Latem 2005 roku przeszła do Ornety. Późniejsze złoto i srebro z Pekinu przypisano Startowi Wejherowo.[22,89]",
     "Tabela PZTS wymienia Martę Chrząszcz w 2001 roku i Agnieszkę Chrząszcz w 2003 roku. W obu parach grała Agnieszka Kiezik, a relacje z ligi z sezonu 2001/02 wymieniają tylko Agnieszkę Chrząszcz. Prawdopodobnie chodzi o jedną zawodniczkę. Tabela kilka razy zapisuje też nazwisko Zbigniewa Grześlaka jako Grzelak.[84,181,187]",
@@ -8777,6 +9043,11 @@ window.MRKS = {
       "kronika/8"
     ],
     [
+      "V 2004",
+      "Natalia Partyka, Joanna Ściblak i Aleksandra Dzierżek wygrywają w Gnieźnie turniej drużynowy Ogólnopolskiej Olimpiady Młodzieży, czyli mistrzostw Polski kadetek.[982]",
+      "kronika/7"
+    ],
+    [
       "2004",
       "Natalia Partyka zdobywa złoto igrzysk paralimpijskich w Atenach i dwa tytuły mistrzyni Europy kadetek w Budapeszcie.[21,22]",
       "kronika/7"
@@ -8971,11 +9242,6 @@ window.MRKS = {
     [
       "Których medali młodzieżowych jeszcze brakuje?",
       "Medale z lat 2000–2013 znamy głównie z relacji, które często wymieniają tylko finalistów. Szukamy pełnych komunikatów z zawodów, dyplomów i list wyników.[22,84]",
-      "medale"
-    ],
-    [
-      "Kiedy kadetki zdobyły drużynowe mistrzostwo Polski?",
-      "W 1993 roku tytuł dla MRKS wywalczyły Anna Smykowska i Anna Wojewnik.[391] Jedno z opracowań przypisuje klubowi także złoto w 2005 i 2006 roku. Relacje z obu turniejów wymieniają innych zwycięzców. W latach 1996–1999 tytuł też zdobywały inne kluby. Zwyciężczyń z lat 2000–2004 nie znamy.[22,87,90,897]",
       "medale"
     ],
     [
@@ -9510,7 +9776,8 @@ window.MRKS = {
       "Szymański Filip",
       [
         "kronika/6",
-        "kronika/8"
+        "kronika/8",
+        "kronika/9"
       ]
     ],
     [
@@ -9702,6 +9969,7 @@ window.MRKS = {
     [
       "Ściblak Joanna",
       [
+        "kronika/7",
         "sklady"
       ]
     ],
@@ -9736,6 +10004,7 @@ window.MRKS = {
       [
         "kronika/6",
         "kronika/8",
+        "kronika/9",
         "kronika/14",
         "sklady"
       ]
@@ -10033,7 +10302,8 @@ window.MRKS = {
     [
       "Smętek Marta",
       [
-        "kronika/6"
+        "kronika/6",
+        "kronika/9"
       ]
     ],
     [
@@ -10562,6 +10832,37 @@ window.MRKS = {
       "Gajkowska Ilona",
       [
         "kronika/5"
+      ]
+    ],
+    [
+      "Dzierżek Aleksandra",
+      [
+        "kronika/7"
+      ]
+    ],
+    [
+      "Kaciniel Justyna",
+      [
+        "kronika/7",
+        "kronika/9"
+      ]
+    ],
+    [
+      "Detlof Marta",
+      [
+        "kronika/9"
+      ]
+    ],
+    [
+      "Suszek Jakub",
+      [
+        "kronika/6"
+      ]
+    ],
+    [
+      "Kowalczuk Przemysław",
+      [
+        "kronika/6"
       ]
     ]
   ],
@@ -11670,6 +11971,12 @@ window.MRKS = {
     ]
   ],
   "news": [
+    [
+      "1 I 2027",
+      "Szesnaście medali z lat 2001–2004",
+      "Kadetki MRKS zdobyły drużynowe mistrzostwo Polski w maju 2004 roku w Gnieźnie. Grały Natalia Partyka, Joanna Ściblak i Aleksandra Dzierżek. Z tej samej gazety znamy medale Alana Wosia, Filipa Szymańskiego, Pawła Lemańskiego i Marty Smętek z 2001 roku oraz trzy brązowe medale Partyki z 2003 roku.[982,967,969]",
+      "medale"
+    ],
     [
       "1 I 2027",
       "Komplet meczów z sezonu 1995/96",
@@ -16803,13 +17110,13 @@ window.MRKS = {
     ],
     [
       "1994/95",
-      "~1994-09-19",
+      "1994-09-17",
       "k",
       "Konfeks Legnica",
       "d",
       "4:8",
       "I liga",
-      "627",
+      "627,971",
       "",
       6
     ],
@@ -16827,13 +17134,13 @@ window.MRKS = {
     ],
     [
       "1994/95",
-      "~1994-10-03",
+      "1994-10-01",
       "k",
       "AZS Wrocław",
       "d",
       "3:8",
       "I liga",
-      "477",
+      "477,972",
       "",
       6
     ],
@@ -18123,25 +18430,25 @@ window.MRKS = {
     ],
     [
       "2000/01",
-      "~2001-05-15",
+      "~2001-05-10",
       "m",
       "AZS WSP Częstochowa",
       "w",
       "5:5",
       "baraż o ekstraklasę",
-      "202,203,559",
+      "202,203,559,968",
       "„Dziennik Polski” podał 6:4",
       8
     ],
     [
       "2000/01",
-      "2001-05",
+      "2001-05-12",
       "m",
       "AZS WSP Częstochowa",
       "d",
       "9:1",
       "baraż o ekstraklasę",
-      "203",
+      "203,968",
       "",
       8
     ],
