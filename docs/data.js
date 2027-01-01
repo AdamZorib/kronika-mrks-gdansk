@@ -50,7 +50,7 @@ window.MRKS = {
         "W niedzielę 27 stycznia 1974 roku w sali gdyńskiego Startu reprezentacje juniorskie Polski i NRD rozegrały dwa mecze. Z pięciorga polskich zawodników czworo reprezentowało MRKS.[6]",
         "Teresa Zamiela i Grażyna Mioduszewska wygrały 3:0. Jacek Mielewczyk i Tadeusz Klimkowski z MRKS zagrali z Leszkiem Kucharskim, który reprezentował już SZS-AZS. Czternastoletni Polacy pokonali starszych o dwa i trzy lata przeciwników 5:4.[6,8,13]",
         "W sobotę 16 lutego 1974 roku MRKS pokonał AZS Gdańsk 9:2, a nazajutrz przegrał rewanż 5:6. W marcu dwa razy wygrał ze Ślęzą Wrocław, 6:5 i 7:4. Wiosną przywiózł dwa zwycięstwa z Chodzieży, 7:4 i 8:3. W Gorzowie po porażce z Wartą 4:7 wygrał rewanż 8:3.[270,271,272,273]",
-        "W kwietniu 1975 roku tenisistki MRKS zdobyły drużynowe wicemistrzostwo Polski. W turnieju grało 28 drużyn. Gdańszczanki wyprzedziła tylko Spójnia Warszawa, a trzecie miejsce zajęło Zagłębie Lubin, w którym grały Alicja Skrzypicka i Danuta Mania. Składu MRKS gazety nie podały.[382,383,453,454] Niejasne jest też miejsce zawodów. 14 kwietnia „Dziennik Bałtycki” napisał, że odbyły się w Lubinie, a „Gazeta Krakowska”, że w Lublinie.[382,454] Rok później w Słupsku tytuł odebrał Spójni ROW Rybnik. W relacji z tego turnieju „Nowiny” wymieniły AZS Gdańsk, a o MRKS nie wspomniały.[455]",
+        "W kwietniu 1975 roku tenisistki MRKS zdobyły drużynowe wicemistrzostwo Polski. W turnieju grało 28 drużyn. Gdańszczanki wyprzedziła tylko Spójnia Warszawa, a trzecie miejsce zajęło Zagłębie Lubin, w którym grały Alicja Skrzypicka i Danuta Mania. Składu MRKS gazety nie podały.[382,383,453,454,458] Zawody odbyły się prawdopodobnie w Lublinie. Tak 14 kwietnia napisały „Gazeta Krakowska” i „Nowiny Rzeszowskie”. „Dziennik Bałtycki” z tego samego dnia podał Lubin.[382,454,458] Rok później w Słupsku tytuł odebrał Spójni ROW Rybnik. W relacji z tego turnieju „Nowiny” wymieniły AZS Gdańsk, a o MRKS nie wspomniały.[455]",
         "Jeszcze w kwietniu 1975 roku w Gliwicach Teresa Zamiela z MRKS i piętnastoletnia Jolanta Szatko z krakowskiej Wandy zdobyły brązowy medal mistrzostw Polski seniorek w deblu.[435,436,444] Prasa zapowiadała te zawody na 25–27 kwietnia. Wiesław Pięta, autor książek o tenisie stołowym, wspominał sześć stołów marki Tajfun i pełne trybuny.[449,450,451]",
         "W maju 1975 roku Zamiela zdobyła w Gdyni dwa tytuły mistrzyni Polski juniorek. W czwartek 29 maja w sali Startu wygrała finał singla 2:0, a w deblu zwyciężyła razem z Szatko.[436,437,438] W lipcu obie znalazły się w składzie reprezentacji Polski na mistrzostwa Europy juniorów w Zagrzebiu.[439]",
         "Wiosną 1976 roku MRKS walczył we Włocławku o wejście do I ligi. Awansował GKS Jastrzębie, który uległ miejscowemu Startowi 7:11, ale pokonał gdańszczan. Wyniku tego meczu rybnickie „Nowiny” nie podały. Ta sama gazeta zapowiedziała, że od nowego sezonu drużyny męskie i żeńskie będą grać w I i II lidze osobno.[440]",
@@ -2467,6 +2467,10 @@ window.MRKS = {
     [
       "„Nowiny”, 17 XII 1975, nr 51 (951), s. 6, Puchar Zagłębia Miedziowego dla rybniczan.",
       "https://sbc.org.pl/Content/548113/PDF/Nowiny_1975_51.pdf#page=6"
+    ],
+    [
+      "„Nowiny Rzeszowskie”, 14 IV 1975, nr 85 (8283), s. 8, notatka o drużynowych mistrzostwach Polski kobiet. W pliku z kwietnia 1975 roku to strona 78.",
+      "https://www.pbc.rzeszow.pl/dlibra/publication/5914/edition/5440"
     ]
   ],
   "extra39": [
@@ -3530,7 +3534,7 @@ window.MRKS = {
         "MRKS Gdańsk"
       ],
       "gazety nie podały nazwisk",
-      "382,454"
+      "382,454,458"
     ],
     [
       "1975",
@@ -5881,7 +5885,7 @@ window.MRKS = {
     ],
     [
       "IV 1975",
-      "Tenisistki MRKS zdobywają drużynowe wicemistrzostwo Polski.[382,454]",
+      "Tenisistki MRKS zdobywają drużynowe wicemistrzostwo Polski.[382,454,458]",
       "kronika/4"
     ],
     [
@@ -6243,7 +6247,7 @@ window.MRKS = {
     ],
     [
       "Kto zdobył wicemistrzostwo Polski w 1975 roku?",
-      "Gazety z 14 kwietnia podały tylko kolejność drużyn. Według „Dziennika Bałtyckiego” grano w Lubinie, według „Gazety Krakowskiej” w Lublinie.[382,454] W tym samym roku dla MRKS grała Teresa Zamiela, ale jej udziału w tym turnieju nic nie potwierdza. Szukamy protokołu, programu z nazwiskami albo podpisanego zdjęcia.[435,437] Sam podpis „Lubin 1975” nie wystarczy. W grudniu tego roku „Nowiny” pisały o innych zawodach w Lubinie, o Puchar Zagłębia Miedziowego.[457]",
+      "Trzy gazety z 14 kwietnia podały kolejność drużyn, ale bez nazwisk gdańszczanek. Według dwóch grano w Lublinie, według „Dziennika Bałtyckiego” w Lubinie.[382,454,458] Przy Siarce Tarnobrzeg i Zagłębiu Lubin źródła wymieniają po dwie zawodniczki, więc drużyna MRKS mogła być równie mała.[453,458] W tym samym roku dla MRKS grała Teresa Zamiela, ale jej udziału w tym turnieju nic nie potwierdza. Szukamy protokołu, programu z nazwiskami albo podpisanego zdjęcia.[435,437] Zdjęcie z podpisem „Lubin 1975” może pochodzić z innej imprezy. W grudniu tego roku „Nowiny” pisały o innych zawodach w Lubinie, o Puchar Zagłębia Miedziowego.[457]",
       "kronika/4"
     ],
     [
@@ -8483,7 +8487,7 @@ window.MRKS = {
     [
       "1 I 2027",
       "Lubin czy Lublin?",
-      "Dwie gazety z 14 kwietnia 1975 roku podały różne miasta, w których tenisistki MRKS zdobyły wicemistrzostwo Polski. W gdańskiej jest Lubin, w krakowskiej Lublin. Dotąd znaliśmy tylko pierwszą relację. Składu drużyny nadal szukamy.[382,454]",
+      "Trzy gazety z 14 kwietnia 1975 roku napisały o wicemistrzostwie Polski tenisistek MRKS. Krakowska i rzeszowska podały, że grano w Lublinie, gdańska, że w Lubinie. Składu drużyny nadal szukamy.[382,454,458]",
       "kronika/4"
     ],
     [
@@ -9043,6 +9047,36 @@ window.MRKS = {
           "85"
         ]
       ]
+    ],
+    [
+      "„Nowiny Rzeszowskie”",
+      [
+        [
+          "1975",
+          3,
+          "85–87"
+        ]
+      ]
+    ],
+    [
+      "„Dziennik Polski”",
+      [
+        [
+          "1975",
+          1,
+          "85"
+        ]
+      ]
+    ],
+    [
+      "„Dziennik Łódzki”",
+      [
+        [
+          "1975",
+          4,
+          "84–87"
+        ]
+      ]
     ]
   ],
   "seasonNote": "Jeszcze w pierwszej połowie lat siedemdziesiątych w jednej drużynie mogli grać kobiety i mężczyźni. W listopadzie 1967 roku punkt dla Wisły Tczew zdobyła para Padarewska–Janusz. W kwietniu 1972 roku w drugoligowej drużynie MRKS punktowała Teresa Zamiela. W ekstraklasie zespół tworzyło trzech zawodników i jedna zawodniczka, a od jesieni 1975 roku czterech mężczyzn i dwie kobiety. W maju 1976 roku „Nowiny” zapowiedziały, że od nowego sezonu drużyny męskie i żeńskie będą grać w I i II lidze osobno. Wyniki z lat 1965–1976 wpisujemy w kolumnie mężczyzn także wtedy, gdy skład był mieszany.[262,269,440,456]",
@@ -9097,7 +9131,7 @@ window.MRKS = {
     ],
     [
       "1974/75",
-      "|Wicemistrzostwo Polski w turnieju 28 drużyn.[382,454]",
+      "|Wicemistrzostwo Polski w turnieju 28 drużyn.[382,454,458]",
       "",
       4
     ],
@@ -9518,7 +9552,7 @@ window.MRKS = {
     ],
     "382": [
       "Wicemistrzostwo Polski kobiet dla MRKS Gdańsk",
-      "Według gdańskiej gazety 28 drużyn rywalizowało w Lubinie. „Gazeta Krakowska” z tego samego dnia podała Lublin. Przed MRKS znalazła się Spójnia Warszawa, za nim Zagłębie Lubin. Kolejne miejsca zajęły Siarka Tarnobrzeg, ROW Rybnik i Wanda Nowa Huta. Brakuje nazwisk wicemistrzyń, wyników ich spotkań oraz fotografii zespołu."
+      "Według gdańskiej gazety 28 drużyn rywalizowało w Lubinie. „Gazeta Krakowska” i „Nowiny Rzeszowskie” z tego samego dnia podały Lublin. Przed MRKS znalazła się Spójnia Warszawa, za nim Zagłębie Lubin. Kolejne miejsca zajęły Siarka Tarnobrzeg, ROW Rybnik i Wanda Nowa Huta. Brakuje nazwisk wicemistrzyń, wyników ich spotkań oraz fotografii zespołu."
     ],
     "402": [
       "Sala ZKS Motława",
@@ -9714,7 +9748,7 @@ window.MRKS = {
     ],
     "454": [
       "Wicemistrzostwo MRKS w krakowskiej gazecie",
-      "Notatka podaje tę samą liczbę drużyn i tę samą pierwszą szóstkę co „Dziennik Bałtycki”. Różni się miejscem zawodów. Tutaj jest to Lublin, w gdańskiej gazecie Lubin. Nazwisk zawodniczek nie ma."
+      "Notatka podaje tę samą liczbę drużyn i tę samą pierwszą szóstkę co „Dziennik Bałtycki”. Różni się miejscem zawodów. Tutaj jest to Lublin, tak samo jak w „Nowinach Rzeszowskich”. Gdańska gazeta podała Lubin. Nazwisk zawodniczek nie ma."
     ],
     "455": [
       "Mistrzostwa Polski kobiet rok po srebrze MRKS",
@@ -9727,6 +9761,10 @@ window.MRKS = {
     "457": [
       "Inne zawody w Lubinie w 1975 roku",
       "Przy turnieju klasyfikacyjnym w Lubinie rozegrano drużynowy Puchar Zagłębia Miedziowego. Wygrał go ROW Rybnik. Daty zawodów gazeta nie podała. Zdjęcie z podpisem „Lubin 1975” może więc pochodzić z tej imprezy."
+    ],
+    "458": [
+      "Trzecia relacja o srebrze MRKS",
+      "Rzeszowska gazeta napisała, że 28 zespołów grało w Lublinie. Wygrała Spójnia Warszawa przed MRKS Gdańsk, Zagłębiem Lubin i Siarką Tarnobrzeg. Przy drużynie z Tarnobrzega podała dwa nazwiska, E. Olek i B. Olek. Zawodniczek MRKS nie wymieniła."
     ]
   }
 };
