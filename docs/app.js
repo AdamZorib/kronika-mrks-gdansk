@@ -746,8 +746,8 @@ function question([q,a,path,mark,seek]){
  <div class="prose"><h2>Co już wiemy</h2>${para(a)}<p><a class="more" href="#${path}">${path==='medale'?'Zobacz zestawienie medali':path==='poczatki'?'Sprawdź, co już ustalono':path==='sale'?'Zobacz, gdzie grała sekcja':path==='sezony'?'Zobacz sezon po sezonie':'Przeczytaj rozdział '+path.split('/')[1]} ${arrow}</a></p>
  <h2>Jak możesz pomóc</h2><ol>${D.appeal.steps.map(t=>`<li>${tidy(t)}</li>`).join('')}</ol>
  <div class="cta">${link('https://www.mrks.pl/kontakt/','Skontaktuj się z klubem','btn')}</div>
- <h2>Znasz kogoś, kto może pamiętać?</h2><p>Wyślij tej osobie pytanie z linkiem do tej strony.</p>
- <div class="share"><p>${esc(q)} ${esc(seek)} ${esc(address+'#pytania/'+mark)}</p><button type="button" class="copy" data-copy>Skopiuj wiadomość</button></div></div>
+ <h2>Znasz kogoś, kto może pamiętać?</h2><p>Wyślij tej osobie pytanie z linkiem. W komunikatorze zobaczy je jeszcze przed otwarciem strony.</p>
+ <div class="share"><p>${esc(q)} ${esc(seek)} ${esc(address+'pytania/'+mark+'.html')}</p><button type="button" class="copy" data-copy>Skopiuj wiadomość</button></div></div>
  <a class="related" href="#pytania/${next[3]}"><span class="meta">Następne pytanie</span>${tidy(next[0])} ${arrow}</a></article>`;
 }
 function news(){
