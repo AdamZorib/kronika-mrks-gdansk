@@ -44,9 +44,9 @@ window.MRKS = {
         "Magdalena Kucharska była trzykrotną indywidualną mistrzynią Polski z lat pięćdziesiątych. Pod koniec 1955 roku, jeszcze jako Skuratowicz, grała w kole Kolejarza przy gdańskim Przedsiębiorstwie Robót Drogowych.[308] W czerwcu 1965 roku M. Kucharska ze Startu Gdynia, najpewniej właśnie ona, zdobyła z drużyną okręgu gdańskiego wicemistrzostwo Polski.[658] Leszek został później olimpijczykiem, a w 1987 roku w parze z Andrzejem Grubbą zdobył brąz mistrzostw świata.[47,48,26] W maju 1982 roku Magdalena, już jako trenerka, odebrała w gdańskim Ratuszu Głównomiejskim Złoty Krzyż Zasługi. W imieniu wyróżnionych działaczy, trenerów i sportowców dziękował Weisbrodt.[236] W 1986 roku Kucharska wygrała wojewódzki finał turnieju amatorów.[321]",
         "W sezonie 1970/71 MRKS grał w II lidze i przyjmował rywali w sali Gdańskiej Stoczni Remontowej na Ostrowiu. W styczniu pokonał tam Energetyka Łódź 8:3. W lutym gazeta zapowiadała w tym samym miejscu mecz z Elektrykiem Toruń, ale jego wyniku nie znaleźliśmy. Na początku maja drużyna wygrała 10:1 z AZS Białystok.[258,259,260,261] W sierpniu „Głos Nowej Huty” wymienił MRKS wśród ośmiu zespołów, które miały zagrać w barażach o ekstraklasę.[614] We wrześniowym turnieju w Stalowej Woli grało jednak tylko sześć drużyn, bez MRKS. Dlaczego gdańszczan zabrakło, nie wiemy.[663] W następnym sezonie nadal byli w II lidze.[269,664]",
         "W marcu 1972 roku MRKS wygrał obie konkurencje na mistrzostwach okręgu seniorów w Lęborku. Mistrzynią została trzynastoletnia Teresa Zamiela, a drugie miejsce zajęła jej klubowa koleżanka, czternastoletnia Grażyna Mioduszewska. Wśród mężczyzn zwyciężył Bogdan Niedziałkowski.[267] Pod koniec kwietnia drużyna MRKS przegrała w sali stoczni remontowej mecz II ligi z Polonią Warszawa 4:7. Dwa punkty zdobył Niedziałkowski, po jednym Zamiela i Weisbrodt. Kobiety i mężczyźni grali więc w jednym zespole.[268,269]",
-        "Jesienią 1972 roku MRKS wygrał cztery mecze II ligi. Na początku października pokonał Hutnika Warszawa 9:2 i 10:1, a w listopadzie dwa razy po 8:3 AZS Białystok. Zimą i wiosną gazeta zapowiadała w Gdańsku mecze z Tęczą i Eltą z Łodzi oraz z Neptunem Starogard Gdański. Ich wyników nie znaleźliśmy. W czerwcu 1973 roku MRKS wygrał oba spotkania z Elektrykiem Poznań, 7:4 i 8:3.[277,283,274,278,279,281] Końcowej tabeli nie mamy. Na początku maja „Nowiny Rzeszowskie” zaliczyły MRKS do mistrzów grup, którzy powalczą o I ligę. W czerwcowym turnieju zagrał jednak Start Włocławek.[665,666] W marcu 1973 roku Ryszard Weisbrodt znalazł się wśród dziesięciorga trenerów i wychowawców wyróżnionych w województwie przez Związek Młodzieży Socjalistycznej. Klubów gazeta nie wymieniła.[275]",
-        "Pod koniec czerwca 1973 roku juniorki i juniorzy MRKS zdobyli w Lublinie drużynowe mistrzostwo Polski. Startowało 35 drużyn. W meczu o pierwsze miejsce juniorki wygrały 3:1 z Siarką Tarnobrzeg, w której grały siostry Ewa i Bożena Olek. Juniorzy pokonali w swoim finale Karpaty Krosno 5:2. Wyniki podały „Nowiny Rzeszowskie”. Wymieniły zawodników obu pokonanych drużyn, ale nie gdańszczan.[688]",
-        "Miesiąc później w hali Wandy w Nowej Hucie odbyły się finały tenisa stołowego III Ogólnopolskiej Spartakiady Młodzieży. Grażyna Mioduszewska wygrała singla dziewcząt. W finale pokonała 2:1 Ewę Olek.[612,662,689] Jacek Mielewczyk i Tadeusz Klimkowski przegrali finał debla 1:2, a ostatniego seta 21:23. W mikście Mielewczyk i Teresa Zamiela zajęli drugie miejsce, po finale przegranym 1:2. „Gazeta Krakowska” pomyliła nazwisko gdańszczanki, podał je „Głos Nowej Huty”. Cała czwórka występowała jako reprezentacja Gdańska, bez nazw klubów.[612,662] Na pierwszej stronie tego samego numeru jest zdjęcie gdańskiego debla w czasie gry.[613]",
+        "Jesienią 1972 roku MRKS wygrał cztery mecze II ligi. Na początku października pokonał Hutnika Warszawa 9:2 i 10:1, a w listopadzie dwa razy po 8:3 AZS Białystok. Zimą i wiosną gazeta zapowiadała w Gdańsku mecze z Tęczą i Eltą z Łodzi oraz z Neptunem Starogard Gdański. Ich wyników nie znaleźliśmy. W czerwcu 1973 roku MRKS wygrał oba spotkania z Elektrykiem Poznań, 7:4 i 8:3.[277,283,274,278,279,281] Końcowej tabeli nie mamy. W maju „Nowiny Rzeszowskie” i „Nowiny Gliwickie” zaliczyły MRKS do mistrzów grup, którzy powalczą o I ligę. W czerwcowym turnieju zagrał jednak Start Włocławek.[665,666,701] W marcu 1973 roku Ryszard Weisbrodt znalazł się wśród dziesięciorga trenerów i wychowawców wyróżnionych w województwie przez Związek Młodzieży Socjalistycznej. Klubów gazeta nie wymieniła.[275]",
+        "Pod koniec czerwca 1973 roku juniorki i juniorzy MRKS zdobyli w Lublinie drużynowe mistrzostwo Polski. Startowało 35 drużyn. W meczu o pierwsze miejsce juniorki wygrały 3:1 z Siarką Tarnobrzeg, w której grały siostry Ewa i Bożena Olek. Juniorzy pokonali w swoim finale Karpaty Krosno 5:2. Wyniki podały „Nowiny Rzeszowskie”. Wymieniły zawodników obu pokonanych drużyn, ale nie gdańszczan.[688] Miesiąc wcześniej, na mistrzostwach Polski w Gliwicach, Tadeusz Klimkowski zajął drugie miejsce w singlu młodzików. Finał przegrał 11:21 i 19:21 ze Stefanem Dryszlem z miejscowego AZS. Debla Dryszel wygrał w parze z Leszkiem Kucharskim, którego gazeta zapisała już jako zawodnika AZS Gdańsk.[702]",
+        "W lipcu w hali Wandy w Nowej Hucie odbyły się finały tenisa stołowego III Ogólnopolskiej Spartakiady Młodzieży. Grażyna Mioduszewska wygrała singla dziewcząt. W finale pokonała 2:1 Ewę Olek.[612,662,689] Jacek Mielewczyk i Tadeusz Klimkowski przegrali finał debla 1:2, a ostatniego seta 21:23. W mikście Mielewczyk i Teresa Zamiela zajęli drugie miejsce, po finale przegranym 1:2. „Gazeta Krakowska” pomyliła nazwisko gdańszczanki, podał je „Głos Nowej Huty”. Cała czwórka występowała jako reprezentacja Gdańska, bez nazw klubów.[612,662] Na pierwszej stronie tego samego numeru jest zdjęcie gdańskiego debla w czasie gry.[613]",
         "Pierwsza drużyna MRKS nadal grała w II lidze. We wrześniu 1973 roku wygrała w Starogardzie z Neptunem 8:3 i 10:1, a w listopadzie w Szczecinie dwa razy po 8:3 z Czarnymi. Pod koniec miesiąca dwukrotnie uległa rezerwom Startu Włocławek, 4:7 i 3:8.[284,285,286] W grudniu Bogdan Niedziałkowski był już zawodnikiem Arki Gdynia, która prowadziła w lidze okręgowej.[287]",
         "W styczniu 1974 roku Teresa Zamiela i Grażyna Mioduszewska wystąpiły w Lubinie w 42. indywidualnych mistrzostwach Polski. Razem zajęły piąte miejsce w deblu, a Zamiela była siódma w singlu. W mikście Mioduszewska i Marek Skibiński z Włocławka zajęli piąte miejsce, a Zamiela i Adam Pade ze Szczecina szóste. Magdalena Kucharska, wtedy już zawodniczka AZS Gdańsk, była szósta w deblu.[7] W mikście wystąpiła z synem Leszkiem.[451]",
         "W niedzielę 27 stycznia 1974 roku w sali gdyńskiego Startu reprezentacje juniorskie Polski i NRD rozegrały dwa mecze. Z pięciorga polskich zawodników czworo reprezentowało MRKS.[6]",
@@ -105,23 +105,23 @@ window.MRKS = {
         "W styczniu 1986 roku Kobylarz i Truszczyński zajęli trzecie miejsca w wojewódzkim turnieju klasyfikacyjnym, a Piński był czwarty. W strefowym turnieju seniorów Piński zajął drugie miejsce, a Kobylarz czwarte.[330] Miesiąc później w eliminacjach do mistrzostw Polski seniorów Izabela Kubicka i Piński zajęli drugie miejsca. Truszczyński wygrał debla w parze z Piotrem Frąckowiakiem z AZS AWF. W marcowym turnieju młodzieży K. Pułaski był najlepszy wśród juniorów i wśród juniorów młodszych. W strefowym turnieju młodzieży w Gdańsku drugie miejsca zajęli I. Olczak wśród juniorek młodszych i Rutkowski wśród juniorów.[312,314,316,321]",
         "Na początku 1987 roku wojewódzki turniej klasyfikacyjny seniorów wygrał Zbigniew Stefański z AZS AWF. Za nim byli trzej zawodnicy MRKS, Truszczyński, Rutkowski i Piński.[643] W lutym Janusz Woźniak przedstawił klub w „Dzienniku Bałtyckim”. W pięciu sekcjach trenowało 507 osób pod opieką 23 trenerów i instruktorów. Siedmiu z nich miało pełne etaty. Pieniądze dawały Morski Port Handlowy i Gdańska Stocznia Remontowa. Według gazety najstarszy zawodnik sekcji tenisa stołowego miał 17 lat, a najstarsza zawodniczka 16. Kobiety grały w tym czasie w lidze międzywojewódzkiej.[642] Jesienią przegrały w Słupsku z tamtejszym MKS 6:10, a w ósmej kolejce z MKS Lębork 5:10.[694,696]",
         "W sezonie 1986/87 mężczyźni grali już w II lidze. W grudniu przegrali dwa razy z drugą drużyną AZS AWF, 5:10 i 3:10, a potem dwa razy z Sanem Poznań. Po pierwszej rundzie byli czwarci wśród sześciu drużyn.[695,697] W Lęborku po porażce 5:10 wygrali z Pogonią 10:8. Piński wygrał w tych meczach dwie i trzy gry.[698] Po dwóch zwycięstwach 10:7 nad Stellą Gniezno mieli w lutym tyle samo punktów co Pogoń. Prowadziły rezerwy AZS AWF, ale nie miały prawa awansu, więc o baraże walczyły MRKS i Pogoń.[699] W dwóch ostatnich kolejkach MRKS zremisował z akademikami 9:9, wygrał z nimi 10:6, a San pokonał 10:4 i 10:3. Skończył sezon na drugim miejscu z 23 punktami. Pogoń miała o trzy mniej.[322,350,700] Turniej rozegrano w maju w Chrzanowie. MRKS przegrał wszystkie mecze, z Wawelem Wirek 1:10, a z Wartą Gorzów i Bronią Radom po 3:10. Awansował Wawel.[467]",
-        "Sezon 1987/88 drużyna mężczyzn zaczęła w Gnieźnie. Ze Stellą wygrała 10:6, z Pogonią Lębork 10:8, a Warcie Gorzów uległa 2:10.[513] W turnieju w Gdańsku przegrała z rezerwami AZS AWF 8:10 i ze Spójnią Warszawa 5:10. Była wtedy szósta wśród ośmiu drużyn.[514] W listopadzie, w turnieju we Włocławku, zremisowała z MZKS Płońsk 9:9 i przegrała ze Startem Włocławek 4:10.[425,426] W grudniu następnego roku była siódma wśród ośmiu drużyn.[427]",
+        "Sezon 1987/88 drużyna mężczyzn zaczęła w Gnieźnie. Ze Stellą wygrała 10:6, z Pogonią Lębork 10:8, a Warcie Gorzów uległa 2:10.[513] W turnieju w Gdańsku przegrała z rezerwami AZS AWF 8:10 i ze Spójnią Warszawa 5:10. Była wtedy szósta wśród ośmiu drużyn.[514] W listopadzie, w turnieju we Włocławku, zremisowała z MZKS Płońsk 9:9 i przegrała ze Startem Włocławek 4:10.[425,426] Wiosną 1988 roku w finałowej czwórce jej zabrakło.[703] W grudniu była siódma wśród ośmiu drużyn.[427] Na początku marca 1989 roku „Głos Pomorza” podał wynik jej meczu z Pogonią Lębork, 7:10. Do finałowej czwórki weszła Pogoń, a MRKS znów nie.[712,704]",
         "W maju 1987 roku Katarzyna Mielewczyk i Piotr Sikora z MRKS wygrali turniej o puchar przewodniczącego zakładowego ZSMP w Gdańskiej Stoczni Remontowej.[212] We wrześniu Magdalena Wolska i Artur Kuropatwa byli najlepsi w okręgowym turnieju klasyfikacyjnym juniorów młodszych.[515] W tym samym miesiącu ognisko „Wyspa” zaprosiło do hali MRKS najlepszych amatorów z całego kraju. Wygrał Marek Przybyłowicz z Warszawy.[516] W marcu 1988 roku druga i trzecia drużyna MRKS zajęły dwa pierwsze miejsca w mistrzostwach makroregionu juniorów młodszych. Sikora i Kuropatwa wygrali tam debla.[644] W maju klub gościł mistrzostwa okręgu gdańskiego seniorów. Andrzej Truszczyński zajął w singlu drugie miejsce, a Krzysztof Piński trzecie. Po srebro sięgnęły też dwie pary MRKS: Maksoń z Truszczyńskim w deblu oraz Kich z Pińskim w mikście.[398] W lutym 1989 roku w gdańskich eliminacjach turnieju „Przeglądu Sportowego” młodzież MRKS wygrała pięć z sześciu kategorii. Zwyciężyli między innymi Piotr Szapski, Dariusz Kich, Joanna Dobrolińska i Anna Smykowska.[645] Amatorzy nadal spotykali się na Zaspie. Na początku kwietnia 1989 roku odbył się tam pierwszy turniej Grand Prix Gdańska.[338] Pod koniec maja „Wyspa” zapraszała na szósty turniej Grand Prix, ostatni przed wakacjami.[213]",
         "W listopadzie 1989 roku P. Niewczas wygrał w hali MRKS wojewódzki turniej juniorów młodszych, a w marcu 1990 roku D. Kich strefowy turniej juniorów.[517,518] Na początku maja 1990 roku „Dziennik Bałtycki” podał, że Dariusz Kich zdobył w Koszalinie brązowy medal Ogólnopolskiej Spartakiady Młodzieży wśród juniorów młodszych.[384] W tym samym czasie w hali MRKS odbyły się drużynowe mistrzostwa Polski amatorów. Z jedenastu drużyn wygrał Gdańsk, złożony z zawodników stoczniowego ogniska TKKF „Wyspa”. Grali w nim między innymi Zbigniew Kucharski, Jacek Maksoń, Sławomir Borkowski i Eugeniusz Górecki. Na widowni był Leszek Kucharski. Gazeta napisała, że zawzięcie dopingował „brata i mamę”.[385] Rok później we Wrocławiu „Wyspa” znów zdobyła mistrzostwo. Gdańską ekipą kierował wtedy Stanisław Pszczółkowski, przewodniczący stoczniowej „Solidarności”. Tak samo nazywał się prezes MRKS z 1997 roku.[388,325]",
-        "Na 12 maja 1990 roku w Oliwie zapowiedziano dwa drugoligowe spotkania MRKS. Gdańszczanie pokonali Pogoń Lębork 10:6 i AZS AWF II Gdańsk 10:5. Przed ostatnim turniejem prowadzili w grupie spadkowej z szesnastoma punktami.[386,428]",
+        "Pod koniec marca 1990 roku MRKS przegrał w II lidze ze Stalą Stocznią Szczecin 3:10 i z Wartą Gorzów 7:10. W kwietniu pokonał w Gdańsku Pogoń Lębork 10:5, a z Mlexerem Elbląg wygrał 10:1. Zebrał 12 punktów, tyle samo co rezerwy AZS AWF. Obie gdańskie drużyny, Pogoń i Mlexer trafiły do grupy spadkowej.[705,706] Na 12 maja w Oliwie zapowiedziano dwa kolejne spotkania MRKS. Gdańszczanie pokonali Pogoń Lębork 10:6 i AZS AWF II Gdańsk 10:5. Przed ostatnim turniejem prowadzili w grupie spadkowej z szesnastoma punktami.[386,428]",
         "Na środę 6 czerwca 1990 roku klub zaprosił na Zaspę uczennice i uczniów szkół podstawowych z całego Trójmiasta. Wystarczyło przyjść z legitymacją, rakietką i strojem sportowym. Nagrody dla finalistek i finalistów ufundował Andrzej Grubba.[396]",
         "Jesienią 1990 roku tenisistki grały w strefie pomorskiej II ligi. W pierwszym turnieju, w Elblągu, przegrały z Mlexerem 2:4.[519] W drugim uległy rezerwom AZS AWF 0:6 i Mlexerowi 1:5. W tabeli gazeta wymieniła je na trzecim miejscu, za obiema tymi drużynami.[520] W październiku Jacek Mielewczyk i Krzysztof Piński pokazali tenis stołowy na otwarciu sportowego roku szkolnego w Szkole Podstawowej nr 92 na Zaspie.[519] W 1998 roku Mielewczyk został dyrektorem gdańskiego zespołu szkół nr 26, w którym działała Gdańska Szkoła Floretu. Prowadził też klub UKS Atena. Zmarł 8 maja 2016 roku.[537]",
-        "W styczniu 1991 roku „Głos Pomorza” podał, że po pierwszej rundzie MRKS z 34 punktami zajmował drugie miejsce za Pogonią Lębork. Potwierdził to „Dziennik Bałtycki”. Tenisistki były wtedy trzecie, za Mlexerem i rezerwami AZS AWF.[429,646] W lutym „Dziennik Bałtycki” umieścił gdańszczan na siódmym miejscu. Dwa dni później redakcja przeprosiła za publikację nieaktualnych tabel. Końcowej kolejności nie znamy.[399,400]",
+        "W styczniu 1991 roku „Głos Pomorza” podał, że po pierwszej rundzie MRKS z 34 punktami zajmował drugie miejsce za Pogonią Lębork. Potwierdził to „Dziennik Bałtycki”. Tenisistki były wtedy trzecie, za Mlexerem i rezerwami AZS AWF.[429,646] W lutym „Dziennik Bałtycki” umieścił gdańszczan na siódmym miejscu. Dwa dni później redakcja przeprosiła za publikację nieaktualnych tabel.[399,400] Pod koniec marca MRKS przegrał w Lęborku mecz lidera z wiceliderem 1:10. Jedyny punkt zdobył w deblu. O I ligę walczyła dalej Pogoń. Końcowej tabeli nie znamy.[707]",
         "Na początku stycznia 1991 roku okręgowy związek urządził w hali MRKS turniej szkół podstawowych. Przyszło 196 uczennic i uczniów z 41 szkół. Wśród klas szóstych wygrała Daria Dzierzbicka, a wśród siódmych Dariusz Kich.[655]",
         "W lutym 1991 roku Truszczyński zajął drugie miejsce w wojewódzkich eliminacjach do mistrzostw Polski seniorów, a D. Kich trzecie. Potem Truszczyński wygrał turniej strefowy. W decydującym meczu pokonał 2:1 Krzysztofa Pińskiego, grającego już w Pogoni Lębork. Ostatniego seta wygrał 21:19. Wśród kobiet trzecia była Małgorzata Kich.[400,401]",
         "W marcu 1991 roku Joanna Dobrolińska z MRKS wygrała strefowy turniej klasyfikacyjny juniorek młodszych. W rankingu po trzech turniejach prowadziła jej klubowa koleżanka Anna Smykowska, a wśród chłopców Dariusz Kich.[332]",
         "W kwietniu 1991 roku MRKS wystawił w mistrzostwach Wybrzeża po trzy drużyny juniorów i juniorek młodszych. W obu kategoriach zajęły one całe podium. Singla juniorek wygrała Anna Błażek. Wśród juniorek młodszych trzy pierwsze miejsca zajęły Daria Dzierzbicka, Dobrolińska i Anna Wojewnik.[387]",
         "W maju 1991 roku w hali MRKS rozegrano młodzieżowe mistrzostwa strefy pomorskiej. Wśród juniorek zwyciężyła Błażek, wśród juniorów Radosław Miklaszewski, oboje z MRKS. Deble w młodszych kategoriach wygrali Smykowska z Dobrolińską oraz Dariusz Kich z Tadeuszem Smykowskim. Zawody były też eliminacją do finałów ogólnopolskiej spartakiady młodzieży.[333]",
         "Kilkanaście dni później Dariusz Kich zdobył złoty medal Ogólnopolskiej Spartakiady Młodzieży. W deblu wywalczył srebro z klubowym kolegą Smykowskim. Gazeta nazwała go Krzysztofem, ale prawdopodobnie chodziło o Tadeusza.[397]",
-        "W styczniu 1992 roku Pogoń Lębork wygrała u siebie z MRKS 10:4. Na półmetku II ligi gdańszczanie byli trzeci.[430,431] Trzecie były też tenisistki. Obie drużyny weszły do czołowej czwórki, która grała dalej o udział w barażach do I ligi.[647] Dwa miesiące później wygrali rewanż z Pogonią 10:2. Dariusz Kich zdobył 3,5 punktu, Piotr Szapski 3, Andrzej Truszczyński 2,5, a R. Sak 1. W tej samej relacji „Głos Słupski” odnotował porażkę z Mlexerem Elbląg 7:10. W czołowej czwórce został do rozegrania już tylko mecz Pogoni z Elektrykiem Toruń, a MRKS był trzeci.[432]",
+        "W styczniu 1992 roku Pogoń Lębork wygrała u siebie z MRKS 10:4. Na półmetku II ligi gdańszczanie byli trzeci.[430,431] Trzecie były też tenisistki. Obie drużyny weszły do czołowej czwórki, która grała dalej o udział w barażach do I ligi.[647] W lutym mężczyźni zremisowali w Toruniu z Elektrykiem 9:9. W pierwszej rundzie przegrali z nim u siebie 3:10, więc „Głos Pomorza” uznał ten wynik za dużą niespodziankę.[711] W marcu wygrali rewanż z Pogonią 10:2. Dariusz Kich zdobył 3,5 punktu, Piotr Szapski 3, Andrzej Truszczyński 2,5, a R. Sak 1. W tej samej relacji „Głos Słupski” odnotował porażkę z Mlexerem Elbląg 7:10.[432] MRKS skończył sezon na trzecim miejscu z 16 punktami, o jeden za Elektrykiem Toruń. Do baraży o I ligę weszły Pogoń i Elektryk.[708]",
         "Andrzej Truszczyński zaczynał w MKS Gdynia. W MRKS trenowali go Aleksander i Jacek Mielewczykowie oraz Ryszard Weisbrodt. „Dziennik Bałtycki” napisał po latach, że do Niemiec wyjechał w 1991 roku. Mecz z Pogonią opisany w marcu 1992 roku pokazuje, że punktował jeszcze wtedy dla Gdańska.[539,432] W maju 2014 roku w Auckland zdobył srebro mistrzostw świata weteranów. Grał w deblu z Krzysztofem Piotrowskim, a finał przegrali z parą chińską 2:3.[538]",
         "W kwietniu 1992 roku mistrzami Wybrzeża juniorów zostali Anna Smykowska i Piotr Szapski. Wojewnik zajęła drugie miejsce.[389] Dariusz Kich przeszedł potem do AZS AWF. W listopadzie zdobywał już dla niego punkty w I lidze.[521] W maju 1993 roku znalazł się wśród sportowców, którym Gdańsk przyznał stypendia.[390]",
-        "Przed sezonem 1992/93 w obiektach MRKS trenowała sekcja AZS WSP Częstochowa.[536] Jesienią 1992 roku MRKS wygrał rundę wstępną w grupie B II ligi strefy pomorskiej. Z bilansem punktów 7:1 zakwalifikował się do dalszej gry o I ligę B.[433] W styczniu 1993 roku mężczyźni przegrali z Mlexerem Elbląg 6:10. Tenisistki zremisowały w Elblągu z Mlexerem 9:9, a w lutym uległy mu u siebie 5:10.[648,649]",
+        "Przed sezonem 1992/93 w obiektach MRKS trenowała sekcja AZS WSP Częstochowa.[536] Jesienią 1992 roku MRKS wygrał rundę wstępną w grupie B II ligi strefy pomorskiej. Z bilansem punktów 7:1 zakwalifikował się do dalszej gry o I ligę B.[433] W styczniu 1993 roku mężczyźni przegrali z Mlexerem Elbląg 6:10. Tenisistki zremisowały w Elblągu z Mlexerem 9:9, a w lutym uległy mu u siebie 5:10.[648,649] Pod koniec lutego mężczyźni przegrali w Leśnicach z Tęczą „Polo” Nowa Wieś Lęborska 5:10. W finałach strefy zajęli piąte miejsce wśród sześciu drużyn. Wygrał Elektryk Toruń.[709,710]",
         "Latem 1993 roku hala na Zaspie miała szesnaście stołów. Przez całe wakacje dzieci i młodzież mogły grać w niej bezpłatnie, codziennie oprócz niedziel od 10 do 14. Wyszło to z inicjatywy klubu i Urzędu Miasta. Zgłoszenia przyjmował Aleksander Mielewczyk.[668] Na 26 czerwca klub zapowiedział turniej dla dzieci „Pierwszy dzień wakacji”.[667] Rok później w turnieju pod tą samą nazwą zagrało 130 osób z dwunastu klubów. Juniorki wygrała Dzierzbicka przed Wojewnik.[673]",
         "W 1992 roku Dariusz Kich zdobył w Topolczanach dwa brązowe medale mistrzostw Europy kadetów, w deblu z Jackiem Baranowskim i w mikście z Wiolettą Matus. Źródło nie podaje, w którym klubie wtedy grał. Z Euromirexem Radom Dariusz Kich zdobywał potem złote medale ekstraklasy. Gdy radomska drużyna się rozpadła, wrócił do Trójmiasta i w sezonie 1995/96 grał w AZS AWF.[584,675] Później z Morlinami Ostróda awansował w 2001 roku do finału Pucharu Europy. Występował też w hiszpańskiej ekstraklasie.[584] Na mistrzostwach Polski seniorów Dariusz Kich dwa razy był z Matus trzeci w mikście, w 1998 i 1999 roku. W 2000 roku zdobył brąz w deblu z Grzegorzem Adamiakiem.[585,586]",
         "Krzysztof Piński zdobył w 2013 roku w Krakowie dwa złote medale mistrzostw Polski weteranów, w singlu i w deblu z Ryszardem Grzelakiem z Elbląga.[595] W singlu był najlepszy także w 2021 i 2023 roku, a w maju 2026 roku w Ostródzie wygrał kategorię 55–59 lat.[596,597,598] Gdański trener Zbigniew Stefański wspominał, że Piński, Anna Smykowska i Dariusz Kich to wychowankowie MRKS.[583]"
@@ -3480,6 +3480,54 @@ window.MRKS = {
     [
       "„Głos Pomorza”, 8 IV 1987, nr 83, s. 7, Pogoń – trzecia.",
       "https://bibliotekacyfrowa.eu/Content/6301/Image001.pdf#page=7"
+    ],
+    [
+      "„Nowiny Gliwickie”, 27 V 1973, nr 21, s. 3, I liga w zasięgu AZS.",
+      "https://sbc.org.pl/Content/528511/PDF/iv218803-1973-21-0001.pdf#page=3"
+    ],
+    [
+      "„Nowiny Gliwickie”, 3 VI 1973, nr 22, s. 4, Stefan Dryszel na najwyższym podium.",
+      "https://sbc.org.pl/Content/528513/PDF/iv218803-1973-22-0001.pdf#page=4"
+    ],
+    [
+      "„Głos Pomorza”, 30 III 1988, nr 75, s. 7, Pogoni się nie wiodło.",
+      "https://bibliotekacyfrowa.eu/Content/4570/Image001.pdf#page=7"
+    ],
+    [
+      "„Głos Pomorza”, 10 IV 1989, nr 84, s. 7, Porażki Pogoni.",
+      "https://bibliotekacyfrowa.eu/Content/3963/Image001.pdf#page=7"
+    ],
+    [
+      "„Głos Pomorza”, 27 III 1990, nr 73, s. 8, Pogoń nadal piąta.",
+      "https://bibliotekacyfrowa.eu/Content/15833/PDF/4814-0001.pdf#page=8"
+    ],
+    [
+      "„Głos Pomorza”, 11 IV 1990, nr 86, s. 8, Trudne zadanie Pogoni.",
+      "https://bibliotekacyfrowa.eu/Content/15846/PDF/4828-0001.pdf#page=8"
+    ],
+    [
+      "„Głos Pomorza”, 25 III 1991, nr 71, s. 7, Pogoń walczy o I ligę.",
+      "https://bibliotekacyfrowa.eu/Content/11589/PDF/5305-0001.pdf#page=7"
+    ],
+    [
+      "„Głos Pomorza”, 23 III 1992, nr 70, s. 5, Pogoń bliżej I ligi.",
+      "https://bibliotekacyfrowa.eu/Content/5000/Image0001.pdf#page=5"
+    ],
+    [
+      "„Głos Pomorza”, 2 III 1993, nr 50, s. 5, Tęcza czwarta.",
+      "https://bibliotekacyfrowa.eu/Content/12640/5921-0001.pdf#page=5"
+    ],
+    [
+      "„Głos Pomorza”, 16 III 1993, nr 62, s. 5, Tęcza „Polo” czwarta w tabeli.",
+      "https://bibliotekacyfrowa.eu/Content/12651/5934-0001.pdf#page=5"
+    ],
+    [
+      "„Głos Pomorza”, 18 II 1992, nr 41, s. 5, Zwycięstwo Pogoni Lębork.",
+      "https://bibliotekacyfrowa.eu/Content/4964/Image0001.pdf#page=5"
+    ],
+    [
+      "„Głos Pomorza”, 6 III 1989, nr 55, s. 7, Mecze Pogoni i Spółdzielcy.",
+      "https://bibliotekacyfrowa.eu/Content/3933/Image001.pdf#page=7"
     ]
   ],
   "extra39": [
@@ -4607,6 +4655,18 @@ window.MRKS = {
       ],
       "gazeta nie podała nazwisk",
       "688"
+    ],
+    [
+      "1973",
+      "mistrzostwa Polski młodzików, Gliwice",
+      "j",
+      "singiel",
+      2,
+      [
+        "Tadeusz Klimkowski"
+      ],
+      "gazeta podała samo nazwisko",
+      "702"
     ],
     [
       "1975",
@@ -7039,6 +7099,11 @@ window.MRKS = {
       "kronika/4"
     ],
     [
+      "V 1973",
+      "Tadeusz Klimkowski zajmuje w Gliwicach drugie miejsce w singlu młodzików na mistrzostwach Polski.[702]",
+      "kronika/4"
+    ],
+    [
       "VI 1973",
       "Juniorki i juniorzy MRKS zdobywają w Lublinie drużynowe mistrzostwo Polski. Juniorki wygrywają w finale z Siarką Tarnobrzeg 3:1, juniorzy z Karpatami Krosno 5:2.[688]",
       "kronika/4"
@@ -7487,7 +7552,7 @@ window.MRKS = {
     ],
     [
       "Jakie były końcowe wyniki w latach 1987–1993?",
-      "W sześciu kolejnych sezonach potwierdziliśmy grę mężczyzn w II lidze. Kobiety od jesieni 1990 roku też grały w II lidze. W dwóch kolejnych sezonach były po pierwszej rundzie trzecie. Szukamy końcowych tabel.[425,427,428,429,431,433,520,646,647,648]",
+      "Mężczyźni skończyli sezon 1991/92 na trzecim, a 1992/93 na piątym miejscu w finałach II ligi.[708,710] Brakuje ich końcowych tabel z czterech wcześniejszych sezonów. Kobiety w sezonach 1990/91 i 1991/92 były po pierwszej rundzie trzecie. Końcowych tabel kobiet z tych lat też szukamy.[520,646,647]",
       "sezony"
     ],
     [
@@ -10012,6 +10077,12 @@ window.MRKS = {
   "news": [
     [
       "1 I 2027",
+      "II liga mężczyzn od 1988 do 1993 roku",
+      "Znamy już końcowe miejsca z 1992 i 1993 roku, trzecie i piąte. Sezon 1989/90 uzupełniły cztery mecze z wiosny. W medalach jest też srebro Tadeusza Klimkowskiego z mistrzostw Polski młodzików w 1973 roku.[708,710,706,702]",
+      "kronika/5"
+    ],
+    [
+      "1 I 2027",
       "Droga do baraży w 1987 roku",
       "Z „Głosu Pomorza” odtworzyliśmy większą część sezonu 1986/87 w II lidze mężczyzn: zimowe porażki, dwumecz z Pogonią Lębork i końcową tabelę. Doszły też cztery mecze tenisistek z lat 1984–1986 i starania klubu o powrót Tadeusza Klimkowskiego.[693,697,700]",
       "kronika/5"
@@ -11090,6 +11161,36 @@ window.MRKS = {
           "1987",
           49,
           "3–5, 9–11, 15–17, 21–22, 27–28, 33–35, 39–41, 45–47, 51–52, 57–58, 63–64, 68–72, 75–77, 80–83, 87–89, 92–94, 97–99"
+        ],
+        [
+          "1988",
+          53,
+          "25–27, 31, 33, 37–39, 43–45, 50–51, 55–57, 61–63, 67–100"
+        ],
+        [
+          "1989",
+          54,
+          "27, 31–33, 37–39, 43–45, 49–51, 55–57, 61–63, 67–101"
+        ],
+        [
+          "1990",
+          48,
+          "54–55, 60–61, 66–67, 72–73, 78–91, 95–96, 104–105, 109–130"
+        ],
+        [
+          "1991",
+          26,
+          "29–30, 35–36, 41–42, 47–48, 53–54, 59–60, 65–66, 71–72, 76, 81–82, 87–88, 93–94, 99–101"
+        ],
+        [
+          "1992",
+          25,
+          "28–29, 34–35, 40–41, 46–47, 52–53, 58–59, 64–65, 70–71, 76–77, 82–83, 88–89, 94, 99–100"
+        ],
+        [
+          "1993",
+          51,
+          "25–58, 60–65, 67–68, 73–74, 79–80, 85, 90–91, 96–97"
         ]
       ]
     ],
@@ -11398,37 +11499,37 @@ window.MRKS = {
     [
       "1987/88",
       "",
-      "II liga|Po czterech turniejach 6. miejsce wśród ośmiu drużyn. W listopadzie remis z MZKS Płońsk 9:9 i porażka ze Startem Włocławek 4:10.[514,425,426]",
+      "II liga|Po czterech turniejach 6. miejsce wśród ośmiu drużyn. Wiosną poza finałową czwórką.[514,703]",
       5
     ],
     [
       "1988/89",
       "",
-      "II liga|W grudniu 7. miejsce wśród ośmiu drużyn, 2 punkty.[427]",
+      "II liga|W grudniu 7. miejsce wśród ośmiu drużyn. Wiosną poza finałową czwórką.[427,704]",
       5
     ],
     [
       "1989/90",
       "",
-      "II liga|W Gdańsku wygrane z Pogonią Lębork 10:6 i AZS AWF II Gdańsk 10:5.[386,428]",
+      "II liga|12 punktów w rundzie zasadniczej, potem grupa spadkowa. Przed ostatnim turniejem 1. miejsce w tej grupie.[706,428]",
       5
     ],
     [
       "1990/91",
       "II liga|3. miejsce w grupie po pierwszej rundzie.[520,646]",
-      "II liga|2. miejsce w grupie po pierwszej rundzie, 34 punkty. Tabelę z lutego „Dziennik Bałtycki” uznał za nieaktualną.[429,646,399,400]",
+      "II liga|2. miejsce po pierwszej rundzie i w marcu, przed porażką z Pogonią Lębork 1:10. Końcowej tabeli nie znamy.[429,646,707]",
       5
     ],
     [
       "1991/92",
       "II liga|3. miejsce po pierwszej rundzie, awans do czwórki grającej o baraże.[647]",
-      "II liga|3. miejsce w czołowej czwórce, gdy do rozegrania został jeden mecz rywali. Z Pogonią Lębork 4:10 i 10:2, z Mlexerem Elbląg 7:10.[430,431,432]",
+      "II liga|3. miejsce w czołowej czwórce, 16 punktów. Z Pogonią Lębork 4:10 i 10:2.[708,430,432]",
       5
     ],
     [
       "1992/93",
       "II liga|Z Mlexerem Elbląg 9:9 i 5:10. Miejsca nie znamy.[648,649]",
-      "II liga|1. miejsce w rundzie wstępnej grupy B strefy pomorskiej. Bilans punktów 7:1.[433]",
+      "II liga|1. miejsce w grupie B rundy wstępnej, 5. wśród sześciu drużyn w finałach strefy pomorskiej.[433,710]",
       5
     ],
     [
@@ -12655,6 +12756,54 @@ window.MRKS = {
     "700": [
       "Drugie miejsce z 23 punktami",
       "Tabela II ligi mężczyzn po ostatniej kolejce. MRKS był drugi za rezerwami AZS AWF, a przed Pogonią Lębork i Startem Włocławek."
+    ],
+    "701": [
+      "MRKS wśród mistrzów grup",
+      "Przed czerwcowym turniejem w Stalowej Woli gazeta nazwała MRKS i Stal Stalowa Wola mistrzami pozostałych grup II ligi. Miały zagrać z AZS Gliwice o I ligę."
+    ],
+    "702": [
+      "Klimkowski w finale mistrzostw Polski",
+      "Klimkowski z MRKS przegrał finał singla młodzików ze Stefanem Dryszlem z AZS Gliwice 11:21 i 19:21. W mistrzostwach startowało 170 zawodników."
+    ],
+    "703": [
+      "Finałowa czwórka bez MRKS",
+      "Tabela grupy A po ostatnim turnieju finałowym II ligi. Grały w niej Warta Gorzów, Spójnia Warszawa, rezerwy AZS AWF i Pogoń Lębork."
+    ],
+    "704": [
+      "Burza Wrocław wygrywa finał A",
+      "Końcowa tabela finału A II ligi mężczyzn: Burza Wrocław, AZS AWF II Gdańsk, Warta Gorzów i Pogoń Lębork. MRKS w tej grupie nie było."
+    ],
+    "705": [
+      "Porażki ze Stalą Stocznią i Wartą",
+      "MRKS przegrał ze Stalą Stocznią Szczecin 3:10 i z Wartą Gorzów 7:10. Przed ostatnią kolejką był siódmy wśród ośmiu drużyn."
+    ],
+    "706": [
+      "Dwa zwycięstwa i gra o utrzymanie",
+      "MRKS pokonał Pogoń Lębork 10:5 i Mlexer Elbląg 10:1. Miał 12 punktów i jak cztery ostatnie drużyny trafił do grupy spadkowej."
+    ],
+    "707": [
+      "Lider pokonuje wicelidera",
+      "Pogoń Lębork wygrała z MRKS 10:1 i zapewniła sobie grę o I ligę. Jedyny punkt gdańszczanie zdobyli w deblu."
+    ],
+    "708": [
+      "Trzecie miejsce w czołowej czwórce",
+      "MRKS skończył sezon z 16 punktami, o jeden za Elektrykiem Toruń. Do baraży o I ligę weszły Pogoń i Elektryk."
+    ],
+    "709": [
+      "Porażka w Leśnicach",
+      "Tęcza „Polo” Nowa Wieś Lęborska pokonała MRKS 10:5 w finałowych rozgrywkach II ligi strefy pomorskiej."
+    ],
+    "710": [
+      "Piąte miejsce na koniec sezonu",
+      "Końcowa tabela finałów strefy pomorskiej. Wygrał Elektryk Toruń, MRKS z sześcioma punktami był piąty wśród sześciu drużyn."
+    ],
+    "711": [
+      "Niespodzianka w Toruniu",
+      "MRKS zremisował na wyjeździe z Elektrykiem Toruń 9:9. Dwie kolejki przed końcem II ligi był trzeci z 14 punktami."
+    ],
+    "712": [
+      "Pogoń wygrywa z MRKS 10:7",
+      "Ostatnie mecze pierwszej części II ligi. Pogoń Lębork pokonała MRKS i rezerwy AZS AWF i weszła do turniejów o miejsca 1–4."
     ]
   },
   "matches": [
@@ -14075,6 +14224,66 @@ window.MRKS = {
       5
     ],
     [
+      "1988/89",
+      "~1989-03-06",
+      "m",
+      "Pogoń Lębork",
+      "",
+      "7:10",
+      "II liga",
+      "712",
+      "",
+      5
+    ],
+    [
+      "1989/90",
+      "~1990-03-27",
+      "m",
+      "Stal Stocznia Szczecin",
+      "",
+      "3:10",
+      "II liga",
+      "705",
+      "",
+      5
+    ],
+    [
+      "1989/90",
+      "~1990-03-27",
+      "m",
+      "Warta Gorzów",
+      "",
+      "7:10",
+      "II liga",
+      "705",
+      "",
+      5
+    ],
+    [
+      "1989/90",
+      "1990-04",
+      "m",
+      "Pogoń Lębork",
+      "d",
+      "10:5",
+      "II liga",
+      "706",
+      "",
+      5
+    ],
+    [
+      "1989/90",
+      "1990-04",
+      "m",
+      "Mlexer Elbląg",
+      "",
+      "10:1",
+      "II liga",
+      "706",
+      "",
+      5
+    ],
+    [
       "1989/90",
       "1990-05-12",
       "m",
@@ -14135,6 +14344,18 @@ window.MRKS = {
       5
     ],
     [
+      "1990/91",
+      "~1991-03-25",
+      "m",
+      "Pogoń Lębork",
+      "w",
+      "1:10",
+      "II liga",
+      "707",
+      "",
+      5
+    ],
+    [
       "1991/92",
       "1992-01",
       "m",
@@ -14163,10 +14384,22 @@ window.MRKS = {
       "1992-01",
       "m",
       "Elektryk Toruń",
-      "",
+      "d",
       "3:10",
       "II liga",
-      "431",
+      "431,711",
+      "",
+      5
+    ],
+    [
+      "1991/92",
+      "1992-02-16",
+      "m",
+      "Elektryk Toruń",
+      "w",
+      "9:9",
+      "II liga",
+      "711",
       "",
       5
     ],
@@ -14228,6 +14461,18 @@ window.MRKS = {
       "II liga",
       "649",
       "",
+      5
+    ],
+    [
+      "1992/93",
+      "~1993-03-02",
+      "m",
+      "Tęcza Nowa Wieś Lęborska",
+      "w",
+      "5:10",
+      "II liga, finały strefy",
+      "709",
+      "mecz w Leśnicach",
       5
     ],
     [
