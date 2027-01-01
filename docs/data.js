@@ -106,7 +106,7 @@ window.MRKS = {
         "W styczniu 1986 roku Kobylarz i Truszczyński zajęli trzecie miejsca w wojewódzkim turnieju klasyfikacyjnym, a Piński był czwarty. W strefowym turnieju seniorów Piński zajął drugie miejsce, a Kobylarz czwarte.[330] Miesiąc później w eliminacjach do mistrzostw Polski seniorów Izabela Kubicka i Piński zajęli drugie miejsca. Truszczyński wygrał debla w parze z Piotrem Frąckowiakiem z AZS AWF. W marcowym turnieju młodzieży K. Pułaski był najlepszy wśród juniorów i wśród juniorów młodszych. W strefowym turnieju młodzieży w Gdańsku drugie miejsca zajęli I. Olczak wśród juniorek młodszych i Rutkowski wśród juniorów.[312,314,316,321] W maju juniorzy MRKS zajęli czwarte miejsce w drużynowych mistrzostwach Polski, tuż za AZS AWF Gdańsk.[932]",
         "Na początku 1987 roku wojewódzki turniej klasyfikacyjny seniorów wygrał Zbigniew Stefański z AZS AWF. Za nim byli trzej zawodnicy MRKS, Truszczyński, Rutkowski i Piński.[643] W lutym Janusz Woźniak przedstawił klub w „Dzienniku Bałtyckim”. W pięciu sekcjach trenowało 507 osób pod opieką 23 trenerów i instruktorów. Siedmiu z nich miało pełne etaty. Pieniądze dawały Morski Port Handlowy i Gdańska Stocznia Remontowa. Według gazety najstarszy zawodnik sekcji tenisa stołowego miał 17 lat, a najstarsza zawodniczka 16. Kobiety grały w tym czasie w lidze międzywojewódzkiej.[642] Jesienią 1986 roku przegrały w Słupsku z tamtejszym MKS 6:10, a w ósmej kolejce z MKS Lębork 5:10.[694,696]",
         "W sezonie 1986/87 mężczyźni grali już w II lidze. W grudniu przegrali dwa razy z drugą drużyną AZS AWF, 5:10 i 3:10, a potem dwa razy z Sanem Poznań. Po pierwszej rundzie byli czwarci wśród sześciu drużyn.[695,697] W Lęborku po porażce 5:10 wygrali z Pogonią 10:8. Piński wygrał w tych meczach dwie i trzy gry.[698] Po dwóch zwycięstwach 10:7 nad Stellą Gniezno mieli w lutym tyle samo punktów co Pogoń. Prowadziły rezerwy AZS AWF, ale nie miały prawa awansu, więc o baraże walczyły MRKS i Pogoń.[699] W dwóch ostatnich kolejkach MRKS zremisował z akademikami 9:9, wygrał z nimi 10:6, a San pokonał 10:4 i 10:3. Skończył sezon na drugim miejscu z 23 punktami. Pogoń miała o trzy mniej.[322,350,700] Turniej barażowy o I ligę rozegrano w maju w Chrzanowie. MRKS przegrał wszystkie mecze, z Wawelem Wirek 1:10, a z Wartą Gorzów i Bronią Radom po 3:10. Awansował Wawel.[467]",
-        "Sezon 1987/88 drużyna mężczyzn zaczęła w Gnieźnie. Ze Stellą wygrała 10:6, z Pogonią Lębork 10:8, a Warcie Gorzów uległa 2:10.[513] W turnieju w Gdańsku przegrała z rezerwami AZS AWF 8:10 i ze Spójnią Warszawa 5:10. Była wtedy szósta wśród ośmiu drużyn.[514] W listopadzie, w turnieju we Włocławku, zremisowała z MZKS Płońsk 9:9 i przegrała ze Startem Włocławek 4:10.[425,426] Wiosną 1988 roku w finałowej czwórce jej zabrakło.[703] W następnym sezonie, w grudniu 1988 roku, była siódma wśród ośmiu drużyn.[427] Na początku marca 1989 roku „Głos Pomorza” podał wynik jej meczu z Pogonią Lębork, 7:10. Do finałowej czwórki weszła Pogoń, a MRKS znów nie.[712,704]",
+        "Sezon 1987/88 drużyna mężczyzn zaczęła w Gnieźnie. Ze Stellą wygrała 10:6, z Pogonią Lębork 10:8, a Warcie Gorzów uległa 2:10.[513] W turnieju w Gdańsku przegrała z rezerwami AZS AWF 8:10 i ze Spójnią Warszawa 5:10. Była wtedy szósta wśród ośmiu drużyn.[514] W listopadzie, w turnieju we Włocławku, zremisowała z MZKS Płońsk 9:9 i przegrała ze Startem Włocławek 4:10.[425,426] Pierwszą rundę skończyła na szóstym miejscu z punktami 4:9. Za wysoką porażkę odejmowano wtedy punkt.[1011] Wiosną 1988 roku w finałowej czwórce jej zabrakło.[703] W następnym sezonie, w grudniu 1988 roku, była siódma wśród ośmiu drużyn.[427] Na początku marca 1989 roku „Głos Pomorza” podał wynik jej meczu z Pogonią Lębork, 7:10. Do finałowej czwórki weszła Pogoń, a MRKS znów nie.[712,704]",
         "W maju 1987 roku Katarzyna Mielewczyk i Piotr Sikora z MRKS wygrali turniej o puchar przewodniczącego zakładowego ZSMP w Gdańskiej Stoczni Remontowej.[212] We wrześniu Magdalena Wolska i Artur Kuropatwa byli najlepsi w okręgowym turnieju klasyfikacyjnym juniorów młodszych.[515] W tym samym miesiącu ognisko „Wyspa” zaprosiło do hali MRKS najlepszych amatorów z całego kraju. Wygrał Marek Przybyłowicz z Warszawy.[516] W marcu 1988 roku druga i trzecia drużyna MRKS zajęły dwa pierwsze miejsca w mistrzostwach makroregionu juniorów młodszych. Sikora i Kuropatwa wygrali tam debla.[644] W maju klub gościł mistrzostwa okręgu gdańskiego seniorów. Andrzej Truszczyński zajął w singlu drugie miejsce, a Krzysztof Piński trzecie. Po srebro sięgnęły też dwie pary MRKS: Maksoń z Truszczyńskim w deblu oraz Kich z Pińskim w mikście.[398] W lutym 1989 roku w gdańskich eliminacjach turnieju „Przeglądu Sportowego” młodzież MRKS wygrała pięć z sześciu kategorii. Zwyciężyli między innymi Piotr Szapski, Dariusz Kich, Joanna Dobrolińska i Anna Smykowska.[645] Amatorzy nadal spotykali się na Zaspie. Na początku kwietnia 1989 roku odbył się tam pierwszy turniej Grand Prix Gdańska.[338] Pod koniec maja „Wyspa” zapraszała na szósty turniej Grand Prix, ostatni przed wakacjami.[213]",
         "W listopadzie 1989 roku P. Niewczas wygrał w hali MRKS wojewódzki turniej juniorów młodszych, a w marcu 1990 roku D. Kich strefowy turniej juniorów.[517,518] Na początku maja 1990 roku „Dziennik Bałtycki” podał, że Dariusz Kich zdobył w Koszalinie brązowy medal Ogólnopolskiej Spartakiady Młodzieży wśród juniorów młodszych.[384] W tym samym czasie w hali MRKS odbyły się drużynowe mistrzostwa Polski amatorów. Z jedenastu drużyn wygrał Gdańsk, złożony z zawodników stoczniowego ogniska TKKF „Wyspa”. Grali w nim między innymi Zbigniew Kucharski, Jacek Maksoń, Sławomir Borkowski i Eugeniusz Górecki. Na widowni był Leszek Kucharski. Gazeta napisała, że zawzięcie dopingował „brata i mamę”.[385] Rok później we Wrocławiu „Wyspa” znów zdobyła mistrzostwo. Gdańską ekipą kierował wtedy Stanisław Pszczółkowski, przewodniczący stoczniowej „Solidarności”. Tak samo nazywał się prezes MRKS z 1997 roku.[388,325]",
         "Pod koniec marca 1990 roku MRKS przegrał w II lidze ze Stalą Stocznią Szczecin 3:10 i z Wartą Gorzów 7:10. W kwietniu pokonał w Gdańsku Pogoń Lębork 10:5, a z Mlexerem Elbląg wygrał 10:1. Zebrał 12 punktów, tyle samo co rezerwy AZS AWF. Obie gdańskie drużyny, Pogoń i Mlexer trafiły do grupy spadkowej.[705,706] Na 12 maja w Oliwie zapowiedziano dwa kolejne spotkania MRKS. Gdańszczanie pokonali Pogoń Lębork 10:6 i AZS AWF II Gdańsk 10:5. Przed ostatnim turniejem prowadzili w grupie spadkowej z szesnastoma punktami.[386,428]",
@@ -398,7 +398,7 @@ window.MRKS = {
     {
       "date": "1958–1965",
       "title": "Victoria w gdańskiej prasie",
-      "lead": "Victoria sprzedawała szalupy. Z ogłoszenia o przetargu znamy pełną nazwę klubu i jego siedzibę.[70]",
+      "lead": "Victoria sprzedawała szalupy i grała w klasie A w tenisie stołowym. Z ogłoszenia o przetargu znamy pełną nazwę klubu i jego siedzibę.[70]",
       "parts": [
         [
           "Na Ostrowiu",
@@ -419,6 +419,17 @@ window.MRKS = {
               "fut60.png",
               "Piłkarska klasa A. Fala Elbląg pokonała Victorię Gdańsk 3:1.",
               72
+            ]
+          ]
+        ],
+        [
+          "Ósme miejsce w klasie A",
+          "W lutym 1961 roku gazeta podała końcową tabelę klasy A w tenisie stołowym. Victoria Gdańsk wyprzedziła Spartę Sopot i Szkunera Władysławowo. To najwcześniejszy ślad tej dyscypliny w klubie z Ostrowia.[1008]",
+          [
+            [
+              "klasaA.png",
+              "Końcowa tabela klasy A w tenisie stołowym, zima 1961 roku. Victoria Gdańsk na ósmym miejscu.",
+              1008
             ]
           ]
         ],
@@ -4721,6 +4732,10 @@ window.MRKS = {
     [
       "„Dziennik Bałtycki”, 6 V 1961, nr 108, s. 3, zawody łucznicze na stadionie Victorii.",
       "https://bibliotekacyfrowa.eu/Content/21161/PDF/22917-0001.pdf#page=3"
+    ],
+    [
+      "„Dziennik Bałtycki”, 24–27 XII 1987, nr 300, s. 2, Przy stołach pingpongowych.",
+      "https://bibliotekacyfrowa.eu/dlibra/publication/edition/50124"
     ]
   ],
   "extra39": [
@@ -4799,7 +4814,7 @@ window.MRKS = {
   ],
   "originLead": "Victoria, poprzedniczka Motławy, grała w klasie A w sezonie 1960/61. Juniorzy Motławy pojawiają się w wynikach pięć lat później. Daty powołania sekcji nie znamy.",
   "notes": [
-    "W katalogu Archiwum Państwowego w Gdańsku figurują akta klubu pod nazwą „Viktoria Klub Sportowy Gdańsk – Ostrów” z lat 1957–1969. Protokoły zebrań i sprawozdania za lata 1964–1965 mogłyby wyjaśnić, kiedy pojawiła się sekcja. W katalogu brak skanów.[59,75]",
+    "W katalogu Archiwum Państwowego w Gdańsku figurują akta klubu pod nazwą „Viktoria Klub Sportowy Gdańsk – Ostrów” z lat 1957–1969. Protokoły zebrań i sprawozdania mogłyby wyjaśnić, kiedy powstała sekcja i kto grał dla Victorii w klasie A. W katalogu brak skanów.[59,75]",
     "W inwentarzu Prezydium Wojewódzkiej Rady Narodowej w Gdańsku figurują sprawozdania za lata 1957–1965 oraz materiały z imprez sportowych. Razem z aktami Victorii to siedem jednostek, które mogą pomóc ustalić, kiedy powstała sekcja.[59,75,76]",
     "W Archiwum Państwowym w Gdańsku zachowały się także akta Gdańskiej Stoczni Remontowej z lat 1954–1989. Katalog wymienia 113 jednostek. Nie wiadomo, czy zawierają zdjęcia drużyny.[60]",
     "Pomorski Wojewódzki Związek Tenisa Stołowego ma archiwum z dokumentami od 1999 roku. Nie wiemy, co stało się z aktami wcześniejszego związku okręgowego.[617]"
@@ -4825,7 +4840,8 @@ window.MRKS = {
     "69": "WKKF, 27 I 1956, nr 2, s. 37",
     "70": "„Dziennik Bałtycki”, 27 VIII 1958, s. 5",
     "72": "„Dziennik Bałtycki”, 8 XI 1960, s. 4",
-    "73": "„Dziennik Bałtycki”, 21–22 II 1965, s. 2"
+    "73": "„Dziennik Bałtycki”, 21–22 II 1965, s. 2",
+    "1008": "„Dziennik Bałtycki”, 25 II 1961, s. 3"
   },
   "issues": [
     [
@@ -12601,6 +12617,11 @@ window.MRKS = {
           "3–5, 9–11, 15–17, 21–23, 27–29, 33, 35, 39–41, 45–47, 51–53, 57–59, 63–65, 69–71, 76–77, 81–83, 87–89, 93–95"
         ],
         [
+          "1961",
+          226,
+          "1–78, 80–102, 104–127, 129–130, 205–271, 275–306"
+        ],
+        [
           "1962",
           84,
           "1–2, 6–8, 12–14, 18–20, 24–26, 30–32, 36–38, 42–44, 48–50, 54–56, 60–62, 66–68, 72–74, 78–80, 84–86, 90–92, 96–97, 235–236, 240–242, 246–248, 252–254, 258–260, 263–265, 269, 275–277, 281–283, 287–289, 293–295, 299–301, 305, 309"
@@ -12672,8 +12693,8 @@ window.MRKS = {
         ],
         [
           "1976",
-          290,
-          "1–100, 102–137, 139–292"
+          295,
+          "1–100, 102–137, 139–297"
         ],
         [
           "1977",
@@ -12702,8 +12723,8 @@ window.MRKS = {
         ],
         [
           "1982",
-          244,
-          "1–14, 16–25, 27–29, 32–41, 43–67, 69–71, 73–78, 80–161, 163–167, 169–207, 209–210, 212–215, 217–257"
+          255,
+          "1–161, 163–167, 169–257"
         ],
         [
           "1983",
@@ -12712,8 +12733,8 @@ window.MRKS = {
         ],
         [
           "1984",
-          206,
-          "1–23, 25–28, 30–38, 40–58, 60–64, 66–71, 73–110, 196–223, 225–240, 242–248, 250–265, 267, 269–276, 278–292, 294–300, 302–305"
+          227,
+          "1–64, 66–117, 194, 196–305"
         ],
         [
           "1985",
@@ -12722,13 +12743,13 @@ window.MRKS = {
         ],
         [
           "1986",
-          229,
-          "1–55, 57–63, 66–102, 104–140, 205–230, 233–258, 260–266, 268–288, 290–300, 302–303"
+          235,
+          "1–140, 205–230, 233–288, 290–300, 302–303"
         ],
         [
           "1987",
-          216,
-          "1–31, 33–39, 41–54, 56–75, 77–80, 82–83, 85–98, 100–130, 204–208, 210–241, 243–250, 252–265, 267–275, 277–299, 301–302"
+          225,
+          "1–31, 33–39, 41–54, 56–130, 204–208, 210–302"
         ],
         [
           "1988",
@@ -12787,8 +12808,8 @@ window.MRKS = {
         ],
         [
           "1999",
-          195,
-          "3–4, 6, 8–10, 12, 14–16, 18, 20–22, 24–25, 50–81, 85–131, 205–212, 214–230, 232–306"
+          198,
+          "3–4, 6, 8–10, 12, 14–25, 50–81, 85–131, 205–212, 214–230, 232–306"
         ],
         [
           "2000",
@@ -12827,8 +12848,8 @@ window.MRKS = {
         ],
         [
           "2009",
-          59,
-          "68, 74, 80–82, 86–87, 91–93, 98–99, 103–113, 115–119, 121–147, 149–152"
+          63,
+          "68, 74, 80–82, 86–87, 91–93, 97–99, 102–147, 149–152"
         ]
       ]
     ],
@@ -13702,7 +13723,7 @@ window.MRKS = {
     [
       "1987/88",
       "",
-      "II liga|Po czterech turniejach 6. miejsce wśród ośmiu drużyn. Wiosną poza finałową czwórką.[514,703]",
+      "II liga|6. miejsce wśród ośmiu drużyn po pierwszej rundzie, punkty 4:9. Wiosną poza finałową czwórką.[1011,703]",
       5
     ],
     [
@@ -13964,7 +13985,8 @@ window.MRKS = {
     "mr2.png": "[…] Motławy. W pierwszej rundzie spotkań zespół koszaliński musiał bowiem uznać wyższość gdańszczan, ulegając im na własnym podwórku 5:6. W niedzielę Budowlani zrehabilitowali się za tę porażkę, zwyciężając Motławę 7:4.",
     "sep.png": "[…] Zaw. Prac. Łączności. Zwycięski zespół grał w składzie: R. Weisbrodt, J. Kaczyński i J. Mekelburg. Dal[…]",
     "ws3.png": "W konkurencji seniorów I miejsce zajął Weisbrodt (Motława Gdańsk), który w finale wygrał z Niedziałkowskim (Start Gdynia).",
-    "novsen.png": "Seniorzy — 1) Ryszard Weisbrodt (MRKS Gdańsk), 2) Janusz Bilik (MRKS Gdańsk), […]"
+    "novsen.png": "Seniorzy — 1) Ryszard Weisbrodt (MRKS Gdańsk), 2) Janusz Bilik (MRKS Gdańsk), […]",
+    "klasaA.png": "Rezerwy Konradii na czele A klasy ping-ponga\nZakończono już rozgrywki w A klasie ping-ponga. A oto tabelka:\n1. Konradia II Gd. 9 16 52:17\n2. Wisła Tczew 9 15 51:21\n3. Konradia III 9 14 50:24\n4. Orzeł Rumia 9 13 46:27\n5. Zatoka Puck 9 11 42:28\n6. Sparta Kwidzyn 9 9 36:31\n7. AZS Gd. III 9 6 33:36\n8. Victoria Gdańsk 9 4 12:42\n9. Sparta Sopot 9 2 6:48\n10. Szkuner Wład. 9 0 0:54"
   },
   "short": [
     [
@@ -15575,6 +15597,10 @@ window.MRKS = {
     "1008": [
       "Victoria w klasie A",
       "Końcowa tabela klasy A w tenisie stołowym. Victoria Gdańsk zajęła ósme miejsce wśród dziesięciu drużyn. Wygrały rezerwy Konradii przed Wisłą Tczew."
+    ],
+    "1011": [
+      "Szóste miejsce po pierwszej rundzie",
+      "Tabela II ligi mężczyzn z końca 1987 roku. MRKS był szósty wśród ośmiu drużyn, z punktami 4:9. Prowadziła Spójnia Warszawa."
     ]
   },
   "matches": [

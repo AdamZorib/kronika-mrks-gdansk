@@ -80,7 +80,7 @@ h2{font-size:clamp(36px,3.7vw,56px)}
 .tile{aspect-ratio:1.72;position:relative;background:var(--ink);overflow:hidden;margin-bottom:20px}
 .tile img{width:100%;height:100%;object-fit:cover;transition:transform .45s}
 .picks .feature:first-child .tile{background:#edddba;padding:6%}
-.picks .feature:first-child .tile img{object-fit:contain;mix-blend-mode:multiply;transform:rotate(-4deg)}
+.picks .feature:first-child .tile img{object-position:0 93%;mix-blend-mode:multiply;transform:rotate(-4deg)}
 .feature:hover .tile img{transform:scale(1.045)}
 .tile.print{display:grid;place-items:center;background:var(--sea);color:var(--paper)}
 .print:before,.print:after{content:"";position:absolute;height:55%;width:115%;bottom:-27%;border-top:5px solid var(--paper);transform:rotate(-18deg);background:radial-gradient(var(--paper) 1px,transparent 1.25px) 0 0/5px 5px}
