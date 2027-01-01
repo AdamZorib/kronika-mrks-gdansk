@@ -191,7 +191,7 @@ uses('mecze',...D.matches.map(r=>`[${r[7].split(',').filter(n=>/^\d+$/.test(n))}
 uses('sklady',...D.lineups.map(r=>`[${r[3]}]`));
 uses('pytania',...D.questions.map(q=>q[1]));
 // grupa wynika z początku opisu bibliograficznego
-const shelves=[['','Wszystkie',/./],['gazety','Gazety',/„(Dziennik Bałtycki|Głos Słupski|Wieczór Wybrzeża|Gazeta Gdańska|Przegląd Sportowy|Głos Pomorza|Głos Wybrzeża|Głos Koszaliński \/ Głos Słupski|Nowiny|Głos Nowej Huty|Dziennik Popularny|Dziennik Łódzki|Konkrety|Życie Radomskie|Wiadomości Lubińskie|Gazeta Krakowska|Nowiny Rzeszowskie)”/],['archiwa','Biuletyny i archiwa',/^(WKKF|AP w|Archiwum)/],['pzts','PZTS',/^PZTS/],['pwzts','Pomorski związek',/^Pomorski/],['pingpong','Pingpong.com.pl',/^Pingpong/],['trojmiasto','Trojmiasto.pl',/^Trojmiasto/],['klub','Klub',/^MRKS/],['inne','Pozostałe',/^/]];
+const shelves=[['','Wszystkie',/./],['gazety','Gazety',/„(Dziennik Bałtycki|Głos Słupski|Wieczór Wybrzeża|Gazeta Gdańska|Przegląd Sportowy|Głos Pomorza|Głos Wybrzeża|Głos Koszaliński \/ Głos Słupski|Nowiny|Głos Nowej Huty|Dziennik Popularny|Dziennik Łódzki|Konkrety|Życie Radomskie|Wiadomości Lubińskie|Gazeta Krakowska|Nowiny Rzeszowskie|Nowiny \(Rzeszów\)|Trybuna Robotnicza|Trybuna Śląska|Echo Krakowa)”/],['archiwa','Biuletyny i archiwa',/^(WKKF|AP w|Archiwum)/],['pzts','PZTS',/^PZTS/],['pwzts','Pomorski związek',/^Pomorski/],['pingpong','Pingpong.com.pl',/^Pingpong/],['trojmiasto','Trojmiasto.pl',/^Trojmiasto/],['klub','Klub',/^MRKS/],['inne','Pozostałe',/^/]];
 const shelf=label=>shelves.slice(1).find(([,,re])=>re.test(label))[0];
 function sources(n){
  return `<section class="wrap content sources">${section('Bibliografia • pozycje 1–'+(D.sources.length-1),'Źródła','Artykuły, kroniki, protokoły i inwentarze archiwalne. Numeracja odpowiada przypisom w portalu. Linki do materiałów zewnętrznych otwierają się w nowej karcie.')}
@@ -837,7 +837,7 @@ function archiveDetail(id){
  const f=D.finals[r.gameIndex],paths=[...(usedIn.get(id)||[])];
  const dossiers=[
   ['Śladami Motławy',[235,265,441,51,443,56,52,447,448,4,53,57,54,402]],
-  ['Zawodniczki i wyniki z lat 1974–1977',[7,6,449,382,454,458,450,444,435,437,438,439,456,457,455,452,442,453]]
+  ['Zawodniczki i wyniki z lat 1974–1977',[7,6,449,382,454,458,470,450,444,435,437,438,439,456,457,468,469,455,452,442,453]]
  ];
  const dossier=dossiers.find(([,numbers])=>numbers.includes(id));
  return `<article class="reader archive-item"><a class="back" href="#archiwum">← Archiwum prasy</a>
