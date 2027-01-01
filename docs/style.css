@@ -392,6 +392,7 @@ dialog::backdrop{background:#031a24ca}
 .proof{white-space:nowrap}
 .rival>h2{font-size:25px;line-height:1.1}
 .rival h3{font-size:20px}
+#count{scroll-margin-top:16px}
 .gap{margin:64px 0 0}
 .gap~.note{margin:20px 0}
 .mentions{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
@@ -464,6 +465,7 @@ summary:hover{color:var(--brick)}
 .used a{font:500 12px/1.2 var(--mono);padding:6px 7px;border:1px solid #c3cabf;background:#fffcf6}
 .used a:hover{background:var(--ink);color:white}
 .sourceList .used a:hover{text-decoration:none}
+@media print{.games .win{background:none;color:var(--ink)}}
 @media print{.quote,.filters,.back,.shortcuts,.letters,.dl,.brief .more{display:none}}
 @media(max-width:740px){th{overflow-wrap:normal}.board+.table td:nth-child(n+3){white-space:nowrap}}
 @media(max-width:420px){.btn{white-space:normal;max-width:100%}sup{white-space:normal}}
@@ -480,6 +482,7 @@ summary:hover{color:var(--brick)}
 .years td{width:41%;vertical-align:top;font-weight:400}
 .years tr:nth-child(even) td{background:none}
 .years td>span{display:block}
+.years sup{white-space:normal}
 .years .tier+.only{display:inline}
 .tier{display:inline-block;font:500 13px/1 var(--mono);padding:6px 8px;margin-bottom:6px;background:#dfe4dc;white-space:nowrap}
 .tier.top{background:var(--ink);color:var(--paper)}
