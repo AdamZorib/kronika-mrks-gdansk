@@ -279,8 +279,8 @@ const roman=['','I','II','III','IV','V','VI','VII','VIII','IX','X','XI','XII'];
 const matchDay=t=>{const [y,m,d]=t.replace('~','').split('-');return (t[0]==='~'?'relacja z ':'')+[d&&+d,m&&roman[+m],y].filter(Boolean).join(' ');};
 const venue={d:'u siebie',w:'na wyjeździe'};
 // Numer prowadzi do bibliografii, a pełny adres prosto do protokołu albo relacji z meczu.
-const proof=refs=>{const all=refs.split(','),own=all.filter(r=>/^\d+$/.test(r)),far=all.filter(r=>!/^\d+$/.test(r));
- return (own.length?cite('['+own.join(',')+']'):'')+far.map(u=>' '+link(u,u.includes('pzts.pl')?'protokół':'relacja','proof')).join('');};
+const proof=(refs,about)=>{const all=refs.split(','),own=all.filter(r=>/^\d+$/.test(r)),far=all.filter(r=>!/^\d+$/.test(r));
+ return (own.length?cite('['+own.join(',')+']'):'')+far.map(u=>' '+(t=>{const a=link(u,t,'proof');return about?a.replace('<a ',`<a aria-label="${t}, ${esc(about)}" `):a;})(u.includes('pzts.pl')?'protokół':'relacja')).join('');};
 const outcome=score=>{const [a,b]=score.split(':').map(Number);return !(a>=b)?'loss':a>b?'win':'draw';};
 const matchLine=([season,when,,rival,at,,event,refs,note],byRival)=>[byRival&&season,when&&matchDay(when),venue[at],event,note].filter(Boolean);
 const balance=rows=>[['win','wygrane'],['draw','remisy'],['loss','porażki']].map(([k,t])=>[t,rows.filter(r=>outcome(r[5])===k).length]).filter(([,n])=>n).map(p=>p.join(' ')).join(' • ');
@@ -291,7 +291,7 @@ function matchList(rows,byRival,chosen){
  const first=Math.max(0,groups.findIndex(([k])=>parseInt(k)===chosen));
  return groups.map(([k,set],i)=>`${byRival?`<section class="year rival"><h2>${esc(k[0].toUpperCase()+k.slice(1))}</h2>`:`<details class="season"${i===first?' open':''}><summary id="m${parseInt(k)}"><h2>${esc(k)}</h2><span class="meta">${games(set.length)} • ${balance(set)}</span></summary>`}<div>${['k','m','j'].map(q=>{
   const own=set.filter(r=>r[2]===q);
-  return own.length?`<h3>${squadName(q)}</h3><ul>${own.map(r=>`<li><b class="medal ${outcome(r[5])}">${esc(r[5])}</b><span>${byRival?'':`<strong>${esc(r[3])}</strong>`}<small>${tidy(matchLine(r,byRival).join(' • ')).replace(/\b(I+V?) liga/g,'$1\u00a0liga')}${proof(r[7])}</small></span></li>`).join('')}</ul>`:'';
+  return own.length?`<h3>${squadName(q)}</h3><ul>${own.map(r=>`<li><b class="medal ${outcome(r[5])}">${esc(r[5])}</b><span>${byRival?'':`<strong>${esc(r[3])}</strong>`}<small>${tidy(matchLine(r,byRival).join(' • ')).replace(/\b(I+V?) liga/g,'$1\u00a0liga')}${proof(r[7],r[3]+', '+(r[1]?matchDay(r[1]):r[0]))}</small></span></li>`).join('')}</ul>`:'';
  }).join('')}</div>${byRival?'</section>':'</details>'}`).join('');
 }
 function results(chosen){
@@ -302,6 +302,7 @@ function results(chosen){
  <div class="filters" role="group" aria-label="Układ listy">${[['','Według sezonów'],['r','Według rywali']].map(([k,t])=>`<button type="button" data-by="${k}" aria-pressed="${!k}">${t}</button>`).join('')}</div>
  <p class="meta" id="count" role="status">Mecze • ${all.length} • ${balance(all)}</p>
  <p class="note" id="unfold"><button type="button" class="more" data-unfold>Rozwiń wszystkie sezony</button></p>
+ <div class="seek" id="seek" hidden><label>Rywal<input type="search" id="rival" autocomplete="off" spellcheck="false" placeholder="np. Elbląg"></label><p class="note">Kolejność od największej liczby meczów.</p></div>
  <div class="medals games">${matchList(all,false,chosen)}</div>
  ${sheet('mecze','meczów')}
  <a class="related" href="#sklady"><span class="meta">Składy i bilanse od 2013 roku</span>Kto grał w lidze ${arrow}</a>
@@ -314,8 +315,19 @@ main.addEventListener('click',e=>{
  const rows=D.matches.filter(r=>!on('squad')||r[2]===on('squad'));
  main.querySelector('.games').innerHTML=matchList(rows,!!on('by'));
  $('#count').textContent='Mecze • '+rows.length+' • '+balance(rows);
- $('#unfold').hidden=!!on('by');unfolded(false);
+ $('#unfold').hidden=!!on('by');$('#seek').hidden=!on('by');unfolded(false);seekRival();
 });
+// W układzie według rywali zostają tylko drużyny pasujące do wpisanej nazwy.
+function seekRival(){
+ if($('#seek').hidden)return;
+ const ps=patterns($('#rival').value),all=[...main.querySelectorAll('.rival')];
+ all.forEach(s=>{s.hidden=!every(ps,'loose',norm(s.querySelector('h2').textContent));});
+ const left=all.filter(s=>!s.hidden),on=main.querySelector('[data-squad][aria-pressed="true"]').dataset.squad;
+ if(ps.length){const names=new Set(left.map(s=>s.querySelector('h2').textContent.toLowerCase())),rows=D.matches.filter(r=>(!on||r[2]===on)&&names.has(r[3].toLowerCase()));
+  $('#count').textContent=rows.length?'Mecze • '+rows.length+' • '+balance(rows):'Nie ma takiego rywala w wykazie';}
+ else{const rows=D.matches.filter(r=>!on||r[2]===on);$('#count').textContent='Mecze • '+rows.length+' • '+balance(rows);}
+}
+main.addEventListener('input',e=>{if(e.target.id==='rival'){seekRival();keep({rival:e.target.value});}});
 const unfolded=all=>{const b=main.querySelector('[data-unfold]');b.dataset.unfold=all?'1':'';b.textContent=all?'Zwiń sezony':'Rozwiń wszystkie sezony';};
 main.addEventListener('click',e=>{
  const b=e.target.closest('[data-unfold]');if(!b)return;
@@ -681,12 +693,14 @@ function route(){
  const was=history.state;leaving=false;
  if(k==='archiwum'&&!n)loadArchive(was?.archive);
  (was?.on||[]).forEach(([k,v])=>main.querySelector(`.filters [data-${k}="${v}"]`)?.click());
+ if(k==='mecze'&&was?.rival){$('#rival').value=was.rival;seekRival();}
+ const folds=main.querySelectorAll('.games details');if(was?.open)folds.forEach((d,i)=>{d.open=was.open.includes(i);});
  window.scrollTo(0,was?.y||0);if(was)keep();
  if(was?.panel==='search')showSearch(was.query);
  const ref=n?k==='zrodla'?$('#s'+n):k==='zdjecia'?$('#f'+n):k==='sezony'?$('#r'+n):k==='mecze'?$('#m'+n):null:null;
  main.setAttribute('aria-label',document.title.split(' • ')[0]);
  if(ref){ref.focus({preventScroll:true});if(was?.y===undefined)ref.scrollIntoView({block:k==='zdjecia'||k==='mecze'?'start':'center'});}
- else if(started&&!dialog.open)main.focus({preventScroll:true}); // przy wejściu na stronę Tab zaczyna od nagłówka
+ else if(started&&!dialog.open)(was?.at>=0&&main.querySelectorAll('a')[was.at]||main).focus({preventScroll:true}); // przy wejściu na stronę Tab zaczyna od nagłówka
  started=true;
 }
 // Wykres szczebli: podpowiedź i przechodzenie strzałkami. Te same dane są w tabeli pod wykresem.
@@ -741,13 +755,17 @@ window.addEventListener('click',e=>{
  if(!e.target.closest('header'))closeNav();
  if(!a||!a.getAttribute('href')?.startsWith('#')||e.metaKey||e.ctrlKey||e.shiftKey)return;
  if(backing){e.preventDefault();afterBack(()=>a.click());return;}
+ const used=a.closest('.used'),no=used&&(a.closest('.sourceList>div')?.id.slice(1)||parse(location.hash)[1]);
+ if(no)addEventListener('hashchange',()=>{const s=main.querySelector(`sup a[href="#zrodla/${no}"]`);if(!s)return;const shut=s.closest('details');if(shut)shut.open=true;s.scrollIntoView({block:'center'});s.focus({preventScroll:true});},{once:true});
+ const who=/^#osoby\/\d/.test(location.hash)&&a.closest('.told,.mentions')&&main.querySelector('h1').textContent;
+ if(who)addEventListener('hashchange',()=>showHit(patterns(who))||showHit(patterns(who.split(' ').pop())),{once:true});
  const hit=matches.contains(a)&&!/^#(osoby|ludzie|zdjecia|zrodla|archiwum)/.test(a.hash)?wanted:null;
  if(hit)addEventListener('hashchange',()=>showHit(hit),{once:true});
  closeNav();if(!$('#search').contains(a))$('#search').close();
  if(a.hash==='#gora'||a.hash==='#tresc'){
   e.preventDefault();const el=a.hash==='#gora'?$('.brand'):main;
   el.focus({preventScroll:true});window.scrollTo(0,a.hash==='#gora'?0:main.offsetTop);
- }else if(a.getAttribute('href')===location.hash){history.replaceState(null,'');route();}else{keep($('#search').contains(a)?{panel:'search',query:q.value}:{});leaving=true;}
+ }else if(a.getAttribute('href')===location.hash){history.replaceState(null,'');route();}else{keep($('#search').contains(a)?{panel:'search',query:q.value}:{at:[...main.querySelectorAll('a')].indexOf(a)});leaving=true;}
 });
 const viewer=$('#viewer'), zoom=$('.zoom'), img=zoom.querySelector('img');
 main.addEventListener('click',e=>{
@@ -756,13 +774,15 @@ main.addEventListener('click',e=>{
  img.src=orig.src;img.alt=orig.alt;
  $('#credit').textContent=plate.dataset.credit;
  viewer.querySelector('p').textContent=orig.alt;
- zoom.classList.remove('big');panel('viewer');viewer.showModal();
+ enlarge(false);panel('viewer');viewer.showModal();
  zoom.scrollTop=zoom.scrollLeft=0;
 });
-zoom.querySelector('button').onclick=()=>zoom.classList.toggle('big');
+const enlarge=on=>{zoom.classList.toggle('big',on);zoom.querySelector('button').setAttribute('aria-pressed',String(on));};
+zoom.querySelector('button').onclick=()=>enlarge(!zoom.classList.contains('big'));
 // Otwarte okno dostaje własny wpis w historii, żeby „Wstecz” w telefonie zamknęło okno, a nie stronę.
-function panel(name){keep();history.pushState({y:window.scrollY,on:history.state?.on,panel:name},'');}
+function panel(name){keep();history.pushState({y:window.scrollY,on:history.state?.on,open:history.state?.open,rival:history.state?.rival,panel:name},'');}
 window.addEventListener('popstate',()=>{backing=false;if(!history.state?.panel)document.querySelectorAll('dialog[open]').forEach(d=>d.close());});
+main.addEventListener('toggle',e=>{if(e.target.matches('.games details'))keep({open:[...main.querySelectorAll('.games details')].flatMap((d,i)=>d.open?[i]:[])});},true);
 main.addEventListener('click',e=>{
  if(e.target.closest('.filters button'))keep({on:[...main.querySelectorAll('.filters [aria-pressed=true]')].map(b=>Object.entries(b.dataset)[0])});
 });
@@ -861,15 +881,15 @@ function loadArchive(saved){
   else if(saved[e.name]!==undefined)e.value=saved[e.name];
  }
  const draw=()=>{
-  const values=Object.fromEntries(new FormData(form)), terms=norm(values.words.trim()).split(/\s+/).filter(Boolean);
+  const values=Object.fromEntries(new FormData(form)), terms=patterns(values.words);
   const hits=archiveIndex.filter(r=>(!values.cut||r.cuts.length)&&(!values.match||r.gameIndex>=0)
    &&(!values.journal||r.journal===values.journal)&&(!values.period||Math.floor(r.year/10)*10===+values.period)
-   &&terms.every(t=>r.words.includes(t)));
+   &&every(terms,'loose',r.words));
   hits.sort((a,b)=>values.sort==='added'?b.id-a.id:!a.order||!b.order?Number(!a.order)-Number(!b.order):(a.order-b.order||a.id-b.id)*(values.sort==='asc'?1:-1));
   $('#archive-count').textContent='Pozycje • '+hits.length+' z '+archiveIndex.length;
   $('#archive-list').innerHTML=hits.map(r=>`<article class="archive-row"><div><time>${esc(r.date)}</time><p>${esc(r.journal)} • ${esc(r.loc)}</p></div>
    <div><h2><a href="#archiwum/${r.id}">${tidy(r.lead)}</a></h2>${r.desc?para(r.desc):''}
-   <div class="archive-links"><a href="#archiwum/${r.id}">${r.gameIndex>=0?'Gra po grze':r.cuts.length?'Wycinek i odpis':'Opis i przypisy'} ${arrow}</a>${link(r.url,'Oryginał')}</div></div></article>`).join('')||'<p class="archive-empty">Brak wyników. Spróbuj podać krótszy fragment nazwiska lub wyczyść filtry.</p>';
+   <div class="archive-links"><a href="#archiwum/${r.id}">${r.gameIndex>=0?'Gra po grze':r.cuts.length?'Wycinek i odpis':'Opis i przypisy'} ${arrow}</a>${link(r.url,'Oryginał').replace('<a ',`<a aria-label="Oryginał, ${esc(r.journal)}, ${esc(r.date)}, ${esc(r.lead)}" `)}</div></div></article>`).join('')||'<p class="archive-empty">Brak wyników. Spróbuj podać krótszy fragment nazwiska lub wyczyść filtry.</p>';
  };
  form.addEventListener('submit',e=>e.preventDefault());
  form.addEventListener('input',()=>{draw();keep({archive:Object.fromEntries(new FormData(form))});});
@@ -924,8 +944,9 @@ function decade(text){
 }
 const wordStart=s=>new RegExp('(?:^|[^a-z0-9])('+s+')');
 const plainWord=w=>w.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
+const tidyQuery=s=>s.replace(/\b(\d0)[- ]?(?:te|tych)\b/g,'$1').replace(/\b(19|20)(\d\d)-\1(\d\d)\b/g,'$1$2-$3').replace(/(^|\s)([5-9]\d)-(\d\d)(?=\s|$)/g,'$119$2-$3');
 function patterns(text){
- const [rest,span]=decade(norm(text.trim()));
+ const [rest,span]=decade(tidyQuery(norm(text.trim())));
  return [...(span?[{exact:span,loose:span}]:[]),...rest.split(/\s+/).map(w=>w.replace(/^[^a-z0-9]+|[^a-z0-9]+$/g,'')).filter(Boolean).map(w=>{
   // Liczby rzymskie tylko w całości. Inaczej II znalazłoby także III.
   if(/^[ivx]+$/.test(w)){const p=wordStart(w+'(?![a-z0-9])');return {exact:p,loose:p};}
@@ -937,7 +958,7 @@ const every=(ps,kind,text)=>ps.every(p=>p[kind].test(text));
 function rank(r,ps){
  if(r.path.startsWith('zrodla/'))return 5;
  const title=norm(r.title);
- if(every(ps,'exact',title))return r.path.startsWith('osoby/')?0:1;
+ if(every(ps,'exact',title))return r.path.startsWith('osoby/')?ps.every(p=>title.split(/[\s-]+/).some(w=>w.match(p.exact)?.[1]===w))?0:.5:1;
  if(every(ps,'loose',title))return r.path.startsWith('osoby/')?2:3;
  // Pojedyncze zdanie ze wszystkimi słowami jest lepsze niż słowa rozrzucone po rozdziale.
  return r.norms.some(l=>every(ps,'loose',l))?4:6;
@@ -969,7 +990,7 @@ function apart(a,b){
  }
  return d[a.length][b.length];
 }
-const surnames=[...new Set(D.people.flatMap(([n])=>n.split(' ')[0].split('-')))];
+const surnames=[...new Set([...D.people.flatMap(([n])=>n.split(' ')[0].split('-')),...D.matches.flatMap(r=>r[3].split(/[\s-]+/)).filter(w=>w.length>4)])];
 // Poprawiamy tylko słowa, których nie ma w całym indeksie.
 const guess=text=>text.trim().split(/\s+/).map(w=>{
  const n=norm(w),[p]=patterns(w);
@@ -994,11 +1015,15 @@ function find(){
  dialog.scrollTop=0;
 }
 // Po wybraniu wyniku przewijamy do pierwszego fragmentu, w którym są szukane słowa.
+const words=el=>{const w=document.createTreeWalker(el,4);let s='';while(w.nextNode())s+=w.currentNode.data+' ';return s;};
 function showHit(ps){
- const spot=[...main.querySelectorAll('p,li,tr,.prose h2,blockquote')].find(el=>every(ps,'loose',norm(el.textContent)));
- if(!spot||spot.closest('details:not([open])'))return;
- spot.classList.add('hit');
+ const spot=[...main.querySelectorAll('p,li,tr,.prose h2,blockquote,summary')].find(el=>every(ps,'loose',norm(words(el))));
+ if(!spot)return;
+ const shut=spot.closest('details:not([open])');
+ if(shut){if(!shut.matches('.season'))return;shut.open=true;}
+ spot.classList.add('hit');spot.tabIndex=-1;spot.focus({preventScroll:true});
  if(spot.getBoundingClientRect().top>innerHeight*.7)spot.scrollIntoView({block:'center'});
+ return true;
 }
 function showSearch(text){closeNav();q.value=text||'';find();if(!dialog.open)dialog.showModal();q.focus();}
 function search(){if(backing){afterBack(search);return;}panel('search');showSearch('');}
@@ -1007,8 +1032,15 @@ q.addEventListener('input',find);
 q.addEventListener('keydown',e=>{if(e.key==='Escape'){e.preventDefault();dialog.close();}if(e.key==='Enter'){e.preventDefault();matches.querySelector('a')?.click();}});
 document.addEventListener('keydown',e=>{
  if(e.key==='Escape'&&nav.classList.contains('open')){closeNav();menu.focus();}
- if(e.key==='/'&&!e.metaKey&&!e.altKey&&!e.ctrlKey&&!document.querySelector('dialog[open]')){e.preventDefault();search();}
+ if(e.key==='/'&&!e.target.closest('input,select,textarea')&&!e.metaKey&&!e.altKey&&!e.ctrlKey&&!document.querySelector('dialog[open]')){e.preventDefault();search();}
 });
+// Na papierze numer przypisu nic nie mówi, więc przed drukiem dopisujemy opisy źródeł.
+addEventListener('beforeprint',()=>{
+ const text=main.querySelector('.reader');if(!text||main.querySelector('.printRefs'))return;
+ const ids=[...new Set([...text.querySelectorAll('sup a[href^="#zrodla/"]')].map(a=>+a.hash.split('/')[1]))].sort((a,b)=>a-b);
+ if(ids.length)text.insertAdjacentHTML('beforeend',`<section class="printRefs"><h2>Źródła</h2>${ids.map(n=>`<p>${n}. ${tidy(D.sources[n][0])} ${esc(D.sources[n][1])}</p>`).join('')}</section>`);
+});
+addEventListener('afterprint',()=>main.querySelector('.printRefs')?.remove());
 route();
 
 function game(f,i){

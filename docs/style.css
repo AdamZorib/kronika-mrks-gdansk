@@ -381,6 +381,13 @@ dialog::backdrop{background:#031a24ca}
 .season h3{font-size:25px;letter-spacing:-.01em;margin:22px 0 8px}
 .season h3:first-child{margin-top:0}
 .season ul{list-style:none;margin:0;padding:0}
+.seek{display:flex;flex-wrap:wrap;gap:6px 22px;align-items:end;margin:16px 0 18px}
+.seek[hidden],.rival[hidden]{display:none}
+.seek label{font:700 19px var(--title);flex:0 1 340px}
+.seek input{display:block;width:100%;height:47px;margin-top:6px;padding:0 10px;background:transparent;color:var(--ink);border:1px solid var(--ink);border-radius:0;font:17px/1.2 var(--font)}
+.seek input::placeholder{color:var(--muted)}
+.seek .note{margin:0 0 12px}
+@media print{.seek,#unfold button{display:none}#unfold::after{content:"Wydruk obejmuje tylko rozwinięte sezony."}.printRefs{break-before:page}.printRefs p{font-size:9.5pt;line-height:1.35;margin:0 0 4px;overflow-wrap:anywhere}}
 #unfold button{background:none;border:0;padding:6px 0;cursor:pointer}
 .proof{white-space:nowrap}
 .rival>h2{font-size:25px;line-height:1.1}
@@ -628,3 +635,9 @@ mark{background:#f6dfae;color:inherit;padding:0 1px}
 .archive-cross .meta{color:#993326;font-size:.81rem}
 .archive-cross svg{width:.9em;height:.9em}
 @media(max-width:600px){.archive-cross a{grid-template-columns:1fr;gap:.22rem}}
+
+@media(max-width:740px){html{scroll-padding-top:84px}#nav.open{max-height:calc(100vh - 69px);max-height:calc(100dvh - 69px);overflow-y:auto;overscroll-behavior:contain}}
+noscript{display:block;width:min(calc(100% - var(--gutter)*2),760px);margin:48px auto}
+noscript p{margin-top:16px}
+noscript a{text-decoration:underline}
+.hit:focus{outline:none}
