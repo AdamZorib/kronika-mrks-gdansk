@@ -370,6 +370,19 @@ dialog::backdrop{background:#031a24ca}
 .games .loss{background:#e9e1cf;color:var(--ink)}
 .games .medal{font:700 19px/1 var(--title);letter-spacing:.02em;padding:5px 8px}
 @media(min-width:741px){.games .year{grid-template-columns:200px 1fr}}
+.season{padding:0;border-top:0;border-bottom:1px solid var(--line)}
+.season>summary{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 18px;width:auto;padding:14px 0}
+.season>summary h2{font-size:clamp(28px,3vw,38px);margin:0}
+.season>summary::before{content:"+";font:700 28px/1 var(--title);color:var(--brick);width:18px}
+.season[open]>summary::before{content:"–"}
+.season>summary::-webkit-details-marker{display:none}
+.season>summary{list-style:none}
+.season>div{padding-bottom:22px}
+.season h3{font-size:25px;letter-spacing:-.01em;margin:22px 0 8px}
+.season h3:first-child{margin-top:0}
+.season ul{list-style:none;margin:0;padding:0}
+#unfold button{background:none;border:0;padding:6px 0;cursor:pointer}
+.proof{white-space:nowrap}
 .rival>h2{font-size:25px;line-height:1.1}
 .rival h3{font-size:20px}
 .gap{margin:64px 0 0}
