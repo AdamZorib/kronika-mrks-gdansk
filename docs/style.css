@@ -377,7 +377,7 @@ dialog::backdrop{background:#031a24ca}
 .season[open]>summary::before{content:"–"}
 .season>summary::-webkit-details-marker{display:none}
 .season>summary{list-style:none}
-.season>div{padding-bottom:22px}
+.season>div{padding:8px 0 22px}
 .season h3{font-size:25px;letter-spacing:-.01em;margin:22px 0 8px}
 .season h3:first-child{margin-top:0}
 .season ul{list-style:none;margin:0;padding:0}

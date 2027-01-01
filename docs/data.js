@@ -98,7 +98,7 @@ window.MRKS = {
         "W listopadzie 1989 roku P. Niewczas wygrał w hali MRKS wojewódzki turniej juniorów młodszych, a w marcu 1990 roku D. Kich strefowy turniej juniorów.[517,518] Na początku maja 1990 roku „Dziennik Bałtycki” podał, że Dariusz Kich zdobył w Koszalinie brązowy medal Ogólnopolskiej Spartakiady Młodzieży wśród juniorów młodszych.[384] W tym samym czasie w hali MRKS odbyły się drużynowe mistrzostwa Polski amatorów. Z jedenastu drużyn wygrał Gdańsk, złożony z zawodników stoczniowego ogniska TKKF „Wyspa”. Grali w nim między innymi Zbigniew Kucharski, Jacek Maksoń, Sławomir Borkowski i Eugeniusz Górecki. Na widowni był Leszek Kucharski. Gazeta napisała, że zawzięcie dopingował „brata i mamę”.[385] Rok później we Wrocławiu „Wyspa” znów zdobyła mistrzostwo. Gdańską ekipą kierował wtedy Stanisław Pszczółkowski, przewodniczący stoczniowej „Solidarności”. Tak samo nazywał się prezes MRKS z 1997 roku.[388,325]",
         "Na 12 maja 1990 roku w Oliwie zapowiedziano dwa drugoligowe spotkania MRKS. Gdańszczanie pokonali Pogoń Lębork 10:6 i AZS AWF II Gdańsk 10:5. Przed ostatnim turniejem prowadzili w grupie spadkowej z szesnastoma punktami.[386,428]",
         "Na środę 6 czerwca 1990 roku klub zaprosił na Zaspę uczennice i uczniów szkół podstawowych z całego Trójmiasta. Wystarczyło przyjść z legitymacją, rakietką i strojem sportowym. Nagrody dla finalistek i finalistów ufundował Andrzej Grubba.[396]",
-        "Jesienią 1990 roku tenisistki grały w strefie pomorskiej II ligi. W drugim turnieju uległy rezerwom AZS AWF 0:6 i Mlexerowi Elbląg 1:5. W tabeli gazeta wymieniła je na trzecim miejscu, za obiema tymi drużynami.[520] W październiku Jacek Mielewczyk i Krzysztof Piński pokazali tenis stołowy na otwarciu sportowego roku szkolnego w Szkole Podstawowej nr 92 na Zaspie.[519]",
+        "Jesienią 1990 roku tenisistki grały w strefie pomorskiej II ligi. W drugim turnieju uległy rezerwom AZS AWF 0:6 i Mlexerowi Elbląg 1:5. W tabeli gazeta wymieniła je na trzecim miejscu, za obiema tymi drużynami.[520] W październiku Jacek Mielewczyk i Krzysztof Piński pokazali tenis stołowy na otwarciu sportowego roku szkolnego w Szkole Podstawowej nr 92 na Zaspie.[519] W 1998 roku Mielewczyk został dyrektorem gdańskiego zespołu szkół nr 26, w którym działała Gdańska Szkoła Floretu. Prowadził też klub UKS Atena. Zmarł 8 maja 2016 roku.[537]",
         "W styczniu 1991 roku „Głos Pomorza” podał, że po pierwszej rundzie MRKS z 34 punktami zajmował drugie miejsce za Pogonią Lębork.[429] W lutym „Dziennik Bałtycki” umieścił gdańszczan na siódmym miejscu. Dwa dni później redakcja przeprosiła za publikację nieaktualnych tabel. Końcowej kolejności nie znamy.[399,400]",
         "W tym samym miesiącu Truszczyński zajął drugie miejsce w wojewódzkich eliminacjach do mistrzostw Polski seniorów, a D. Kich trzecie. Potem Truszczyński wygrał turniej strefowy. W decydującym meczu pokonał 2:1 Krzysztofa Pińskiego, grającego już w Pogoni Lębork. Ostatniego seta wygrał 21:19. Wśród kobiet trzecia była Małgorzata Kich.[400,401]",
         "W marcu 1991 roku Joanna Dobrolińska z MRKS wygrała strefowy turniej klasyfikacyjny juniorek młodszych. W rankingu po trzech turniejach prowadziła jej klubowa koleżanka Anna Smykowska, a wśród chłopców Dariusz Kich.[332]",
@@ -106,8 +106,9 @@ window.MRKS = {
         "W maju 1991 roku w hali MRKS rozegrano młodzieżowe mistrzostwa strefy pomorskiej. Wśród juniorek zwyciężyła Błażek, wśród juniorów Radosław Miklaszewski, oboje z MRKS. Deble w młodszych kategoriach wygrali Smykowska z Dobrolińską oraz Dariusz Kich z Tadeuszem Smykowskim. Zawody były też eliminacją do finałów ogólnopolskiej spartakiady młodzieży.[333]",
         "Kilkanaście dni później Dariusz Kich zdobył złoty medal Ogólnopolskiej Spartakiady Młodzieży. W deblu wywalczył srebro z klubowym kolegą Smykowskim. Gazeta nazwała go Krzysztofem, ale prawdopodobnie chodziło o Tadeusza.[397]",
         "W styczniu 1992 roku Pogoń Lębork wygrała u siebie z MRKS 10:4. Na półmetku II ligi gdańszczanie byli trzeci.[430,431] Dwa miesiące później wygrali rewanż z Pogonią 10:2. Dariusz Kich zdobył 3,5 punktu, Piotr Szapski 3, Andrzej Truszczyński 2,5, a R. Sak 1. W tej samej relacji „Głos Słupski” odnotował porażkę z Mlexerem Elbląg 7:10. W czołowej czwórce został do rozegrania już tylko mecz Pogoni z Elektrykiem Toruń, a MRKS był trzeci.[432]",
+        "Andrzej Truszczyński zaczynał w MKS Gdynia. W MRKS trenowali go Aleksander i Jacek Mielewczykowie oraz Ryszard Weisbrodt. „Dziennik Bałtycki” napisał po latach, że do Niemiec wyjechał w 1991 roku. Mecz z Pogonią opisany w marcu 1992 roku pokazuje, że punktował jeszcze wtedy dla Gdańska.[539,432] W maju 2014 roku w Auckland zdobył srebro mistrzostw świata weteranów. Grał w deblu z Krzysztofem Piotrowskim, a finał przegrali z parą chińską 2:3.[538]",
         "W kwietniu 1992 roku mistrzami Wybrzeża juniorów zostali Anna Smykowska i Piotr Szapski. Wojewnik zajęła drugie miejsce.[389] Dariusz Kich przeszedł potem do AZS AWF. W listopadzie zdobywał już dla niego punkty w I lidze.[521] W maju 1993 roku znalazł się wśród sportowców, którym Gdańsk przyznał stypendia.[390]",
-        "Jesienią 1992 roku MRKS wygrał rundę wstępną w grupie B II ligi strefy pomorskiej. Z bilansem punktów 7:1 zakwalifikował się do dalszej gry o I ligę B.[433]"
+        "Przed sezonem 1992/93 w obiektach MRKS trenowała sekcja AZS WSP Częstochowa.[536] Jesienią 1992 roku MRKS wygrał rundę wstępną w grupie B II ligi strefy pomorskiej. Z bilansem punktów 7:1 zakwalifikował się do dalszej gry o I ligę B.[433]"
       ]
     },
     {
@@ -124,8 +125,8 @@ window.MRKS = {
         "Potem wygrały zaległe spotkanie z Górnikiem w Mysłowicach. Mimo to w ostatniej kolejce nie wszystko zależało od nich. Musiały pokonać u siebie Chełmno, a Konfeks musiał wygrać we Wrocławiu.[16]",
         "Na Zaspie zespół Bronisława Zygmanowskiego pokonał rywalki z Chełmna 8:2. Daria Dzierzbicka, Anna Smykowska i Małgorzata Lindner wygrały po dwa single. Gdańszczanki zdobyły też oba punkty w deblach. Z Wrocławia nadeszła wiadomość o wygranej Konfeksu 8:6. MRKS zajął ósme miejsce wśród dziesięciu drużyn i utrzymał się w lidze.[16]",
         "W tym samym miesiącu Dzierzbicka zajęła drugie miejsce w mistrzostwach Wybrzeża seniorek, a Wojewnik wygrała na Zaspie strefowy turniej juniorek. Wśród juniorów zwyciężył Skolimowski.[378] Smykowska i Skolimowski doszli też do finałów strefowego turnieju seniorów. Smykowska dostała dziką kartę na mistrzostwa Polski w Katowicach. Miała tam zagrać razem z Wojewnik.[379]",
-        "W następnym sezonie tenisistki MRKS długo trzymały się środka tabeli. W listopadzie, po remisie 7:7 w Łodzi z AKTS, były piąte wśród dziewięciu drużyn. Potem uległy Stali Zawadzkie 2:8. Punkt zdobyła Anna Wojewnik, drugi dołożyły w deblu Anna Smykowska i Aleksandra Pawelczuk.[409,482] W styczniu w hali na Zaspie gdańszczanki przegrały z Iskrą Konin 5:8. Pawelczuk wygrała dwie gry, Smykowska i Wojewnik po jednej. Wojewnik zwyciężyła też w parze z Małgorzatą Lindner.[409,410] W marcu 1996 roku gdańszczanki przegrały na Zaspie ze Stalą Zawadzkie 1:8 i z Bronowianką II Kraków 4:8. Spadły na ostatnie, dziewiąte miejsce.[292,293] Żeby mieć jeszcze szansę na utrzymanie, musiały wygrać w Przemyślu z Nurtem. Smykowska zdobyła dwa punkty w singlu, Anna Wojewnik i Aleksandra Pawelczuk po jednym, a Smykowska z Wojewnik wygrały też debla. MRKS przegrał jednak 5:8 i spadł z I ligi.[294]",
-        "W sezonie 1995/96 mężczyźni zajęli czwarte miejsce w II lidze. Rok wcześniej mieli kłopoty z utrzymaniem. W zespole grali Kacper Kubisiak i Tomasz Jarosz.[227] W maju 1996 roku Anna Smykowska wygrała w Olkuszu singla Ogólnopolskiej Olimpiady Młodzieży. W deblu z Patrycją Molik z Mysłowic zdobyła srebro.[228] W tym samym miesiącu drużyny MRKS wygrały eliminacje makroregionu juniorek, juniorów, kadetek i młodzików. Indywidualnie zwyciężyli Tomasz Jarosz wśród juniorów i Łukasz Luchowski wśród młodzików.[392] Rok później Smykowska grała już w Górniku Mysłowice, a w sezonie 1997/98 Aleksandra Pawelczuk w pierwszoligowym Mlexerze Elbląg.[393,512] W styczniu 1997 roku, po zwycięstwie 8:0 nad Elektrykiem II Toruń, mężczyźni prowadzili w II lidze. W lutym pokonali Gwiazdę Bydgoszcz 8:1, a w marcu w Leśnicach Tęczę Nowa Wieś Lęborska 8:6. Po siedemnastu kolejkach zajmowali drugie miejsce.[413,414,415]",
+        "W następnym sezonie tenisistki MRKS długo trzymały się środka tabeli. Jesienią wygrały w Koninie z Iskrą 8:5 i u siebie z AZS PW Wrocław 8:6.[541,543] W listopadzie, po remisie 7:7 w Łodzi z AKTS, były piąte wśród dziewięciu drużyn. Potem uległy Stali Zawadzkie 2:8. Punkt zdobyła Anna Wojewnik, drugi dołożyły w deblu Anna Smykowska i Aleksandra Pawelczuk.[409,482] Pierwszą rundę zakończyły na szóstym miejscu z siedmioma punktami. W drugiej nie zdobyły już żadnego.[546,548] W styczniu w hali na Zaspie gdańszczanki przegrały z Iskrą Konin 5:8. Pawelczuk wygrała dwie gry, Smykowska i Wojewnik po jednej. Wojewnik zwyciężyła też w parze z Małgorzatą Lindner.[409,410] W marcu 1996 roku gdańszczanki przegrały na Zaspie ze Stalą Zawadzkie 1:8 i z Bronowianką II Kraków 4:8. Spadły na ostatnie, dziewiąte miejsce.[292,293] Żeby mieć jeszcze szansę na utrzymanie, musiały wygrać w Przemyślu z Nurtem. Smykowska zdobyła dwa punkty w singlu, Anna Wojewnik i Aleksandra Pawelczuk po jednym, a Smykowska z Wojewnik wygrały też debla. MRKS przegrał jednak 5:8 i spadł z I ligi. Do ósmego Górnika 09 Mysłowice zabrakło dwóch punktów.[294,548]",
+        "W sezonie 1995/96 mężczyźni zajęli czwarte miejsce w II lidze. Rok wcześniej mieli kłopoty z utrzymaniem. W zespole grali Kacper Kubisiak i Tomasz Jarosz.[227] W styczniu 1996 roku Anna Smykowska zajęła drugie miejsce w ogólnopolskim turnieju klasyfikacyjnym juniorek w Brzegu Dolnym.[549] W maju wygrała w Olkuszu singla Ogólnopolskiej Olimpiady Młodzieży. W deblu z Patrycją Molik z Mysłowic zdobyła srebro.[228] W tym samym miesiącu drużyny MRKS wygrały eliminacje makroregionu juniorek, juniorów, kadetek i młodzików. Indywidualnie zwyciężyli Tomasz Jarosz wśród juniorów i Łukasz Luchowski wśród młodzików.[392] Rok później Smykowska grała już w Górniku Mysłowice, a w sezonie 1997/98 Aleksandra Pawelczuk w pierwszoligowym Mlexerze Elbląg.[393,512] W styczniu 1997 roku, po zwycięstwie 8:0 nad Elektrykiem II Toruń, mężczyźni prowadzili w II lidze. W lutym pokonali Gwiazdę Bydgoszcz 8:1, a w marcu w Leśnicach Tęczę Nowa Wieś Lęborska 8:6. Po siedemnastu kolejkach zajmowali drugie miejsce.[413,414,415] Drużyny kobiet nie było wtedy ani w ekstraklasie, ani w I lidze.[580]",
         "W maju 1997 roku w odnowionej hali MRKS odbył się turniej Ogólnopolskiej Olimpiady Młodzieży. Adrian Rybak, Karol Skolimowski, Jakub Wańkowicz i Andrzej Lasota pokonali w meczu o brąz Jedynkę Łódź 4:3.[224] Kilka dni wcześniej z mistrzostw Polski młodzików w Brennej wrócili z medalami Marta Bastrzyk, Bartosz Jachimowicz i Maciej Ludwiczak. Seniorzy walczyli w tym czasie o I ligę. W ćwierćfinale baraży w Ożarowie zajęli drugie miejsce. Przegrali z Izolatorem Boguchwała 0:6, a Wawel Wirek i Alit Ożarów pokonali po 6:0. Po trzy punkty zdobyli w tym turnieju Karol Skolimowski, Tomasz Jarosz i Piotr Chmielak.[223]",
         "W sezonie 1997/98 mężczyźni grali już w I lidze. W meczu ze Spójnią Paszel Świdwin, opisanym 1 grudnia 1997 roku, przegrywali już 1:5. Karol Skolimowski i Adrian Rybak wygrali po 2:0. Przy stanie 3:5 zwycięstwo gości przypieczętował Roman Sowiński, pokonując Piotra Chmielaka. W ostatniej grze Jarosz wygrał trzeciego seta 24:22. MRKS przegrał 4:6.[416]",
         "W styczniu 1998 roku tenisistki MRKS pokonały Skoczka Sopot 8:0. Po siedmiu meczach miały komplet czternastu punktów.[417] Wiosną wygrały swoją grupę II ligi. O pierwszym miejscu rozstrzygnął mecz z Koroną Koronowo na Zaspie, wygrany 8:6. Trzy punkty zdobyła Katarzyna Piastowska, dwa Agnieszka Chrząszcz, a po jednym Marta Augustyn i Marta Chybińska. Ósmy punkt dał debel Chybińskiej i Chrząszcz. Trzy z tych czterech zawodniczek były jeszcze juniorkami. Drużynę trenował Bronisław Zygmanowski. W ostatni weekend maja gdańszczanki miały zagrać we Wrocławiu w turnieju barażowym z Aparelem Łęczyca, AZS Kielce i miejscową Akademią Ekonomiczną. Awans dawały dwa pierwsze miejsca. Wyników nie znamy, ale awansu nie było, bo jesienią drużyna nadal grała w II lidze.[323,201,418]",
@@ -150,7 +151,7 @@ window.MRKS = {
         "„Sala MRKS-u Gdańsk to miejsce, gdzie stawiałam pierwsze sportowe kroki” – wspominała Natalia Partyka w rozmowie z Pawłem Tabędzkim. Rozmawiali po drugiej stronie ulicy Meissnera, w hali Polskiego Związku Tenisa Stołowego.[20]",
         "Na początku Natalia z boku przyglądała się grze starszej o cztery lata siostry, Sandry. Sama zaczęła trenować jako siedmiolatka. Jej pierwszym trenerem był Aleksander Mielewczyk. Po jego śmierci zajęcia przejął Bronisław Zygmanowski. Kiedy Natalia miała lekcje po południu, trener specjalnie przyjeżdżał rano. Do hali przywoził ją dziadek.[20] W 2019 roku Zygmanowski dostał za pracę z Partyką nagrodę Polskiego Związku Tenisa Stołowego dla pierwszych trenerów.[498] W marcu 1997 roku „Dziennik Bałtycki” podał skład dwunastoosobowej kadry województwa na mistrzostwa Polski niepełnosprawnych we Władysławowie. Była w nim siedmioletnia Natalia. Jak wtedy zagrała, nie wiemy.[343] Rok później w Radomiu zajęła w tych mistrzostwach szóste miejsce w singlu kobiet. Przy jej nazwisku gazeta wymieniała dwa kluby, MRKS i Zryw Wejherowo.[324]",
         "W listopadzie 1998 roku w hali MRKS zapowiedziano pierwszy ogólnopolski memoriał Mielewczyka dla kadetów i juniorów. W czwartej edycji w 2001 roku najlepszym juniorem został siedemnastoletni Alan Woś z MRKS. Wśród juniorek startowała Sandra Partyka.[19,24]",
-        "W sezonie 2001/02 siostry grały w jednej drużynie I ligi. Trener Kacper Kubisiak miał tylko cztery zawodniczki. Obok Sandry i dwunastoletniej Natalii były to Agnieszka Chrząszcz i Marzena Świniarska. W listopadzie w Inowrocławiu przegrywały 0:2, a potem wygrały sześć gier z rzędu i cały mecz 6:4.[181,183] W marcu zajęły pierwsze miejsce w grupie północnej i zagrały o ekstraklasę z AZS Kielce. Pierwszy mecz przegrały 0:10, więc rewanż w Gdańsku był już formalnością.[187,189]",
+        "Sezon 2000/01 tenisistki MRKS zaczęły w I lidze od czterech porażek. Później wygrały pięć meczów, między innymi z AKS Chorzów i w Łodzi z Jedynką, oba po 7:3. Zajęły piąte miejsce w grupie północnej.[553,557,558] W następnym sezonie siostry grały w jednej drużynie. Trener Kacper Kubisiak miał tylko cztery zawodniczki. Obok Sandry i dwunastoletniej Natalii były to Agnieszka Chrząszcz i Marzena Świniarska. W listopadzie w Inowrocławiu przegrywały 0:2, a potem wygrały sześć gier z rzędu i cały mecz 6:4.[181,183] W marcu zajęły pierwsze miejsce w grupie północnej i zagrały o ekstraklasę z AZS Kielce. Pierwszy mecz przegrały 0:10, więc rewanż w Gdańsku był już formalnością. Przegrały go 1:9.[187,189,567]",
         "Natalia miała jedenaście lat, gdy w 2000 roku zagrała w Sydney na igrzyskach paralimpijskich.[21] W lipcu 2004 roku przywiozła z Budapesztu cztery medale mistrzostw Europy kadetek. Wygrała singiel i mikst, w którym po raz pierwszy grała z Czechem Františkiem Plackiem.[22,194] We wrześniu w Atenach reprezentowała MRKS i Start Wejherowo. Turniej singlowy igrzysk paralimpijskich w klasie 10 wygrała bez straty seta. Została najmłodszą mistrzynią paralimpijską w historii tenisa stołowego. Drugi medal, srebrny, zdobyła w drużynie.[21,22,195] Do 2024 roku zdobyła na igrzyskach dwanaście medali.[20,21]"
       ]
     },
@@ -158,25 +159,27 @@ window.MRKS = {
       "date": "2001–2010",
       "title": "Dwie drużyny w elicie",
       "body": [
-        "Pierwszy mecz męskiej drużyny MRKS w ekstraklasie trwał ponad trzy godziny. We wrześniu 2001 roku przeciwko wicemistrzom Polski, Odrze Księginice, zagrali Piotr Kołaciński, Alan Woś i Karol Skolimowski. Trener Bronisław Zygmanowski postawił na zawodników, którzy w maju wywalczyli awans. Wiosną zajęli pierwsze miejsce w grupie północnej I ligi, a w barażu z AZS WSP Częstochowa zremisowali na wyjeździe 5:5 i u siebie wygrali 9:1. Najstarsi, Skolimowski i Kołaciński, mieli po 21 lat.[23,202,203]",
+        "Pierwszy mecz męskiej drużyny MRKS w ekstraklasie trwał ponad trzy godziny. We wrześniu 2001 roku przeciwko wicemistrzom Polski, Odrze Księginice, zagrali Piotr Kołaciński, Alan Woś i Karol Skolimowski. Trener Bronisław Zygmanowski postawił na zawodników, którzy w maju wywalczyli awans. Wiosną zajęli pierwsze miejsce w grupie północnej I ligi, a w barażu z AZS WSP Częstochowa zremisowali na wyjeździe 5:5 i u siebie wygrali 9:1.[23,202,203] „Dziennik Polski” podał wynik pierwszego meczu jako 6:4 dla MRKS.[559] Najstarsi, Skolimowski i Kołaciński, mieli po 21 lat.[23,202,203]",
         "Z Odrą gdańszczanie przegrali 2:4. Oba punkty zdobyli w pięciosetowych pojedynkach z Wojciechem Kołodziejczykiem. Woś prowadził już 2:0, zanim przeciwnik wyrównał. Kołaciński musiał odrabiać straty po dwóch przegranych setach. Trzy następne wygrał na przewagi.[23] W październiku w Zielonej Górze za Kołacińskiego, który miał praktyki studenckie, zadebiutował osiemnastoletni Filip Szymański. MRKS przegrał tam 0:4.[488]",
-        "Pierwsze punkty przyszły w szóstym meczu. Pod koniec października MRKS pokonał u siebie Alumn Płock 4:3. W grudniu wygrał w Siedlcach z Pogonią 4:2. Woś wygrał tam oba single, a w parze ze Skolimowskim także debla. Ostatni punkt zdobył Skolimowski po pięciu setach. Pierwszą rundę beniaminek zakończył na ósmym miejscu.[182,184]",
+        "Z Pabianicami i Gliwicami gdańszczanie przegrali u siebie dopiero w siódmej grze, po 3:4.[561,564] Pierwsze punkty zdobyli w szóstej kolejce. Pod koniec października MRKS pokonał u siebie Alumn Płock 4:3. W grudniu wygrał w Siedlcach z Pogonią 4:2. Woś wygrał tam oba single, a w parze ze Skolimowskim także debla. Ostatni punkt zdobył Skolimowski po pięciu setach. Pierwszą rundę beniaminek zakończył na ósmym miejscu.[182,184,565]",
         "W rundzie rewanżowej zespół nie wygrał ani razu. W styczniu w Ostródzie Woś i Skolimowski prowadzili w deblu 2:0 w setach i 7:3 w trzecim, ale tę grę przegrali, a mecz skończył się wynikiem 1:4.[489] W Płocku Woś miał dwie piłki meczowe w grze z Jackiem Wandachowiczem i przegrał piątego seta 13:15. Na początku marca w Pabianicach gdańszczanie wygrali dwie pierwsze gry i przegrali cztery następne.[490] Po porażce 2:4 u siebie z tą samą Pogonią stracili szansę na utrzymanie. Skończyli sezon na ostatnim, dziesiątym miejscu.[186,188,190]",
         "W sezonie 2002/03 MRKS grał w I lidze w składzie Woś, Skolimowski, Paweł Michna i Filip Szymański. W barażu o ekstraklasę gdańszczanie wygrali u siebie z Bolesławcem 7:3 i zremisowali na wyjeździe 5:5.[204] We wrześniu 2003 roku, już w ekstraklasie, pokonali zespoły z Oławy i Gliwic. Oba mecze skończyły się wynikiem 4:3, a decydującą grę za każdym razem wygrywał Michna. W Gliwicach Woś wcześniej obronił dwie piłki meczowe.[25,192,193] W lutym wygrali z Gliwicami także u siebie, 4:2, a dwa tygodnie później pokonali SKS 40 Warszawa 4:0.[487,499]",
-        "W październiku 2003 roku gdańszczanie mieli na wyjazdowy mecz z Odrą Księginice kilka metrów. Zawodnicy Odry trenowali w hali PZTS przy Meissnera. Tam przyjęli gdańszczan i wygrali 4:0.[198,199] Rozgrywki MRKS zakończył na siódmym miejscu.[206] W sezonie 2004/05 mężczyźni zajęli szóste miejsce w kraju.[26]",
+        "We wrześniu 2003 roku przy Meissnera odbył się też pierwszy w sezonie wojewódzki turniej klasyfikacyjny seniorów. Wygrali go Aleksandra Pawelczuk z AZS AWFiS i Andrzej Makowski z Pogoni Lębork. Dalej w czołówce byli głównie gospodarze. Agnieszka Chrząszcz zajęła drugie miejsce, a Natalia Partyka trzecie. Wśród mężczyzn drugi był Szymański, trzeci Michna, a piąty Skolimowski. W punktacji drużynowej MRKS wygrał u kobiet i u mężczyzn.[533]",
+        "W październiku 2003 roku gdańszczanie mieli na wyjazdowy mecz z Odrą Księginice kilka metrów. Zawodnicy Odry trenowali w hali PZTS przy Meissnera. Tam przyjęli gdańszczan i wygrali 4:0.[198,199] Rozgrywki MRKS zakończył na siódmym miejscu. Wygrał siedem z osiemnastu meczów.[206,573] W sezonie 2004/05 mężczyźni zajęli szóste miejsce w kraju.[26]",
         "Jesienią 2003 roku do kobiecej drużyny przyszła Anna Januszyk, wielokrotna mistrzyni Polski i wychowanka gdańskiego AZS AWF. Wróciła do miasta po jedenastu latach i grała obok Natalii i Sandry Partyk oraz Agnieszki Chrząszcz. Pierwszy mecz sezonu w I lidze gdańszczanki przegrały ze Spójnią w Warszawie 4:6. Sześć następnych wygrały.[197,198,200] W kwietniu 2004 roku pokonały Spójnię u siebie 6:4 i zajęły pierwsze miejsce w grupie. W barażu o ekstraklasę zremisowały w Łodzi z Eltą 5:5.[205,206] W rewanżu 2 maja przy Meissnera prowadziły 5:3, gdy Natalia Partyka wygrała z Turalską i dała drużynie awans. Skończyło się wynikiem 6:4. Dla Januszyk był to ostatni mecz w karierze.[206,207]",
-        "W sezonie 2004/05 w ekstraklasie grały również tenisistki MRKS. O utrzymanie walczyły w barażu z Górnikiem Polkowice. Pierwszy mecz przegrały 1:3. W rewanżu Natalia Partyka zdobyła dwa punkty i gdańszczanki wygrały 3:2, ale przez gorszy bilans obu meczów drużyna wróciła do I ligi.[22,27]",
+        "W sezonie 2004/05 w ekstraklasie grały również tenisistki MRKS. W listopadzie wygrały w Mysłowicach z Górnikiem 09 3:2. Pod koniec lutego były siódme wśród ośmiu drużyn.[575,577] O utrzymanie walczyły w barażu z Górnikiem Polkowice. Pierwszy mecz przegrały 1:3. W rewanżu Natalia Partyka zdobyła dwa punkty i gdańszczanki wygrały 3:2, ale przez gorszy bilans obu meczów drużyna wróciła do I ligi.[22,27]",
         "Zawodnicy z ligowego składu stawali też na podium młodzieżowych mistrzostw Polski. W 2004 roku w Brzegu Dolnym Woś i Szymański zdobyli razem brąz w deblu. Szymański był trzeci również w mikście. Dwa lata później w Czarnkowie Zbigniew Grześlak zajął drugie miejsce w deblu i trzecie w mikście. Brąz w mikście zdobył też Maciej Pietkiewicz.[84]",
         "W sezonie 2005/06 kobiety przegrały wszystkie czternaście meczów i spadły z I ligi.[352,354] Mężczyźni zajęli w ekstraklasie piąte miejsce, ale w czerwcu 2006 roku klub wycofał drużynę z rozgrywek.[464,93] Jesienią obie drużyny grały w II lidze. Pierwszy sezon kobiety skończyły na drugim miejscu, a mężczyźni na czwartym.[354,353]",
         "Wiosną 2009 roku obie drużyny, pod nazwą Budros-MRKS, wygrały swoje grupy II ligi. Kobiety z czternastu meczów wygrały trzynaście, a jeden zremisowały. Mężczyźni wygrali wszystkie dwadzieścia.[357,358] W barażu o I ligę dwa razy pokonali rezerwy Trasko Ostrzeszów, 8:2 i 7:3. W obu meczach wystąpili Skolimowski, Tomasz Wiśniewski, Paweł Lemański i Przemysław Perzyński.[106,140]",
-        "W następnym sezonie obie drużyny grały w I lidze. Mężczyźni zajęli w grupie północnej piąte miejsce. W ogólnej klasyfikacji klubów PZTS za ten sezon MRKS był drugi w kraju, za Nadarzynem, a w młodzieżowej piąty.[492,22] Kobiety utrzymały się po barażu z drużyną Rafaello z Kazimierzy Wielkiej, wygranym 8:2 i 9:1.[360,359]"
+        "W następnym sezonie obie drużyny grały w I lidze. Mężczyźni zajęli w grupie północnej piąte miejsce. W ogólnej klasyfikacji klubów PZTS za ten sezon MRKS był drugi w kraju, za Nadarzynem, a w młodzieżowej piąty.[492,22] Kobiety utrzymały się po barażu z drużyną Rafaello z Kazimierzy Wielkiej, wygranym 8:2 i 9:1.[360,359]",
+        "Latem 2010 roku do II ligi awansowała druga drużyna mężczyzn. W barażach w Laskowicach pokonała Echo Biesowice 8:1 i gospodarzy 8:0.[534]"
       ]
     },
     {
       "date": "2002–2012",
       "title": "Od młodzika do juniora",
       "body": [
-        "W styczniu 2002 roku siedemnastoletni Alan Woś zajął ósme miejsce w Nowym Sadzie, gdzie grało dwunastu najlepszych juniorów Europy. W tym samym roku został mistrzem Polski juniorów w singlu i mikście. W czerwcu na międzynarodowym turnieju we Władysławowie był trzeci w singlu i w deblu.[22,185,191] W mistrzostwach Polski młodziczek w 2002 roku Natalia Partyka wygrała singla i debla, a drużyna MRKS turniej drużynowy.[22]",
+        "W styczniu 2002 roku siedemnastoletni Alan Woś zajął ósme miejsce w Nowym Sadzie, gdzie grało dwunastu najlepszych juniorów Europy.[185] W maju w Olkuszu został mistrzem Polski juniorów w singlu i mikście. W finale singla pokonał Jakuba Perka 3:1. Miksta wygrał z Renatą Krawczyk z Wrocławia.[568] W czerwcu na międzynarodowym turnieju we Władysławowie był trzeci w singlu i w deblu.[22,185,191] W mistrzostwach Polski młodziczek w 2002 roku Natalia Partyka wygrała singla i debla, a drużyna MRKS turniej drużynowy.[22]",
         "W maju 2005 roku w finale mistrzostw Polski juniorek Partyka przegrała trzy pierwsze sety z Martą Gołotą z Krakowa. Cztery następne wygrała i zdobyła tytuł. Z tych samych zawodów przywiozła srebro w deblu i mikście. Latem przeszła do beniaminka ekstraklasy z Ornety.[85,89]",
         "Rok później trzynastoletnia Klaudia Kusińska wygrała na Ogólnopolskiej Olimpiadzie Młodzieży w Ostródzie singiel, debel i mikst. W finale singla pokonała 4:1 Magdalenę Szczerkowską z Nadarzyna, swoją partnerkę z debla. W turnieju drużynowym MRKS uległ w finale Nadarzynowi 1:3. Jedyny punkt zdobyła Kusińska.[90,91]",
         "Tydzień po tych finałach Tomasz Wiśniewski i Marcin Ściblak zdobyli drużynowy Puchar Polski młodzików. Ostatni punkt dał Wiśniewski po pięciu setach z Jędrzejem Małolepszym. Wygrał też turniej singlowy. W 2008 roku obaj gdańszczanie zostali drużynowymi mistrzami Polski kadetów, a Wiśniewski ponownie spotkał się z Małolepszym, tym razem w finale singla. Zwyciężył 4:2.[92,98,101]",
@@ -194,7 +197,7 @@ window.MRKS = {
         "W styczniu 2013 roku tenisistki MRKS, grające pod nazwą EUROSTYL MRKS Gdańsk, przegrały 1:4 półfinał Drużynowego Pucharu Polski kobiet z zespołem z Częstochowy, który potem zdobył trofeum. W meczu o trzecie miejsce gdańszczanki pokonały Brzostowiankę Brzostek 4:2.[28] Mężczyźni grali w tym sezonie w I lidze. Z ośmiu jesiennych meczów, których wyniki znamy, wygrali trzy, w tym derby z AZS-AWFiS 7:3.[463] W marcu w Częstochowie Marcin Ściblak i Konrad Kulpa z Torunia zdobyli srebro młodzieżowych mistrzostw Polski w deblu. Dwa lata wcześniej zmierzyli się w decydującej grze finału juniorów.[111,84,118] W maju Agnieszka Kaczmarek doszła do finału singla mistrzostw Polski juniorek. Uległa w nim Natalii Bajor 1:4.[119] W czerwcu na Ogólnopolskiej Olimpiadzie Młodzieży w Radomsku Robert Wołowiecki zajął trzecie miejsce w deblu kadetów. Jego partnerem był Filip Kujawa ze Stelli Gniezno.[461]",
         "W sezonie 2013/14 Kaczmarek wygrała 29 z 33 ligowych pojedynków i prowadziła w rankingu grupy północnej I ligi. W marcu gdańszczanki zagrały w finałach Pucharu Polski. Po porażkach 1:4 z Bronowianką Kraków i Galaxy Białystok zajęły czwarte miejsce.[494] W lidze były drugie i zagrały o ekstraklasę z zespołem z Gdowa. Pierwszy mecz skończył się remisem 5:5, rewanż w Gdańsku wynikiem 10:0. Punkty w rewanżu zdobyły Kaczmarek, Agata Duda, Aleksandra Rzeszutek i Honorata Olczak. Mężczyźni zajęli w tym samym sezonie ostatnie miejsce w swojej grupie I ligi i spadli do II ligi.[141,154,153,120,152]",
         "W 2014 roku na młodzieżowych mistrzostwach Polski w Ostródzie Kaczmarek zdobyła brąz w singlu i srebro w deblu.[29] W 2015 roku z kolejnej edycji mistrzostw Marta Krajewska przywiozła dwa złote medale, za debla i miksta. W mikście drugie miejsce zajęła Honorata Olczak, a trzecie Damian Kreft. Brąz Krefta klub zalicza do swojego dorobku, choć tabela PZTS podaje przy jego nazwisku AZS-AWFiS.[29,84]",
-        "W sezonie 2014/15 gdańszczanki przegrały w ekstraklasie wszystkie osiemnaście meczów. Najbliżej wygranej były w listopadzie 2014 roku z Polkowicami i w kwietniu 2015 roku w Częstochowie. Oba spotkania skończyły się wynikiem 2:3. Po spadku od razu wygrały grupę północną I ligi, z jedną porażką w całym sezonie. W barażu o ekstraklasę zagrał jednak drugi w tabeli Chrobry Międzyzdroje. Powodu nie znamy. W następnym sezonie gdańszczanki zajęły w I lidze trzecie miejsce.[142,143,144,369]",
+        "W sezonie 2014/15 gdańszczanki przegrały w ekstraklasie wszystkie osiemnaście meczów. Najbliżej wygranej były w listopadzie 2014 roku z Polkowicami i w kwietniu 2015 roku w Częstochowie. Oba spotkania skończyły się wynikiem 2:3. Po spadku od razu wygrały grupę północną I ligi, z jedną porażką w całym sezonie.[142,143] W marcu 2016 roku, na trzy kolejki przed końcem, były już pewne pierwszego miejsca. Karierę zakończyła wtedy Aleksandra Rzeszutek, która wcześniej grała między innymi w AZS AWFiS i Skoczku Sopot. Dziękował jej wiceprezes klubu Jan Strawiński.[535] W barażu o ekstraklasę zagrał jednak drugi w tabeli Chrobry Międzyzdroje. Powodu nie znamy. W następnym sezonie gdańszczanki zajęły w I lidze trzecie miejsce.[142,143,144,369]",
         "W kwietniu 2015 roku w hali na Zaspie rozegrano turniej finałowy Drużynowego Pucharu Polski kobiet. Gospodynie przegrały półfinał z Optimą Lublin 0:4, a w meczu o trzecie miejsce pokonały LUKS Chełmno 4:3.[367] Mężczyźni po spadku zajęli w II lidze trzecie miejsce. Rok później ją wygrali, ale klub zrezygnował z baraży o I ligę.[366,368] W sezonie 2018/19 znów byli w niej na trzecim miejscu.[462]",
         "W 2016 roku na Ogólnopolskiej Olimpiadzie Młodzieży w Ostródzie brązowe medale drużynowe zdobyły kadetki i kadeci MRKS. Wśród dziewcząt grały Maja Miklaszewska, Oliwia Weber i Nina Alot. W drużynie chłopców wystąpili Bartosz Czerwiński i Adam Dudzicz.[29]",
         "21 maja 2017 roku w Częstochowie tenisistki MRKS zajęły trzecie miejsce w Drużynowym Pucharze Polski kobiet. W półfinale przegrały z gospodyniami 1:4, a jedyny punkt zdobyła Maja Miklaszewska. Grały w nim też Honorata Olczak i Daria Kędzior. W meczu o trzecie miejsce Marta Krajewska, Miklaszewska i Olczak pokonały UKS ATS Białystok 4:1.[82]",
@@ -2463,7 +2466,7 @@ window.MRKS = {
     ],
     [
       "„Gazeta Krakowska”, 14 IV 1975, nr 85, s. 8, Mistrzostwa Polski w tenisie stołowym.",
-      "https://old.mbc.malopolska.pl/Content/117462/gazeta_krakowska_1975_085.pdf#page=8"
+      "http://old.mbc.malopolska.pl/Content/117462/gazeta_krakowska_1975_085.pdf#page=8"
     ],
     [
       "„Nowiny”, 2 VI 1976, nr 22 (975), s. 6, Rybniczanki mistrzyniami Polski.",
@@ -2523,11 +2526,11 @@ window.MRKS = {
     ],
     [
       "„Echo Krakowa”, 3 VI 1976, nr 125 (9507), s. 6, Wanda mistrzem Polski.",
-      "https://old.mbc.malopolska.pl/Content/104598/echo_krakowa_1976_125.pdf#page=6"
+      "http://old.mbc.malopolska.pl/Content/104598/echo_krakowa_1976_125.pdf#page=6"
     ],
     [
       "„Echo Krakowa”, 14 IV 1975, nr 85 (9180), s. 6, wiadomość z Wrocławia o mistrzostwach Polski kobiet.",
-      "https://old.mbc.malopolska.pl/Content/104222/echo_krakowa_1975_085.pdf#page=6"
+      "http://old.mbc.malopolska.pl/Content/104222/echo_krakowa_1975_085.pdf#page=6"
     ],
     [
       "„Nowiny (Rzeszów)”, 11 IV 1983, nr 15 (1340) dodatku sportowego, Siarka wygrała finał B. W pliku z kwietnia 1983 roku to strona 52.",
@@ -2776,6 +2779,198 @@ window.MRKS = {
     [
       "„Dziennik Bałtycki”, 3 VIII 1981, nr 151, s. 8, Rada Porozumiewawcza Okręgowych Związków Sportowych.",
       "https://bibliotekacyfrowa.eu/Content/44633/outimg-0001.pdf#page=8"
+    ],
+    [
+      "Trojmiasto.pl, WTK przy stołach, 25 IX 2003.",
+      "https://www.trojmiasto.pl/sport/WTK-przy-stolach-n9292.html"
+    ],
+    [
+      "Pingpong.com.pl, baraże o II ligę mężczyzn w Laskowicach, 30 VIII 2010.",
+      "https://pingpong.com.pl/liga-profesjonalna/uks-kusy-laskowice-i-mrks-ii-gdansk-awansowaly-do-2-ligi/"
+    ],
+    [
+      "Pomorski WZTS, Pożegnanie Oli z wyczynowym sportem, 14 III 2016.",
+      "https://www.pwzts.pl/2016/03/14/pozegnanie-oli-z-wyczynowym-sportem/"
+    ],
+    [
+      "Wiesław Pięta, Barbara Pięta, Tenis stołowy w Akademickim Związku Sportowym w Częstochowie w III RP, „Prace Naukowe WSP w Częstochowie. Kultura Fizyczna” 2003, z. 5, s. 179.",
+      "https://bazhum.muzhp.pl/media/texts/prace-naukowe-kultura-fizyczna/2003-tom-5/prace_naukowe_kultura_fizyczna-r2003-t5-s173-186.pdf#page=8"
+    ],
+    [
+      "Waldemar Gabis, Nie żyje Jacek Mielewczyk. Dyrektor szkoły i pasjonat, gdansk.pl, 8 V 2016.",
+      "https://www.gdansk.pl/wiadomosci/nie-zyje-jacek-mielewczyk-dyrektor-szkoly-i-pasjonat,a,53214"
+    ],
+    [
+      "Pingpong.com.pl, mistrzostwa świata weteranów w Auckland, 17 V 2014.",
+      "https://pingpong.com.pl/turnieje-za-granica/krzysztof-piotrowski-wicemistrzem-swiata-weteranow/"
+    ],
+    [
+      "Dziennikbaltycki.pl, Co u Pana słychać? Andrzej Truszczyński. Na obczyźnie, ale z gdańskim rodowodem.",
+      "https://dziennikbaltycki.pl/co-u-pana-slychac-andrzej-truszczynski-na-obczyznie-ale-z-gdanskim-rodowodem/ar/3520647"
+    ],
+    [
+      "„Nowiny (Rzeszów)”, 25 IX 1995, I liga kobiet. W pliku z września 1995 roku to strona 209.",
+      "https://www.pbc.rzeszow.pl/dlibra/publication/edition/11809"
+    ],
+    [
+      "„Nowiny (Rzeszów)”, 2 X 1995, nr 190, I liga kobiet. W pliku z października 1995 roku to strona 26.",
+      "https://www.pbc.rzeszow.pl/dlibra/publication/edition/11810"
+    ],
+    [
+      "„Nowiny (Rzeszów)”, 10 X 1995, nr 196, I liga kobiet. W pliku z października 1995 roku to strona 99.",
+      "https://www.pbc.rzeszow.pl/dlibra/publication/edition/11810"
+    ],
+    [
+      "„Nowiny (Rzeszów)”, 31 X 1995, nr 211, I liga kobiet. W pliku z października 1995 roku to strona 275.",
+      "https://www.pbc.rzeszow.pl/dlibra/publication/edition/11810"
+    ],
+    [
+      "„Nowiny (Rzeszów)”, 21 XI 1995, nr 225, I liga kobiet. W pliku z listopada 1995 roku to strona 197.",
+      "https://www.pbc.rzeszow.pl/dlibra/publication/edition/11811"
+    ],
+    [
+      "„Nowiny (Rzeszów)”, 5 XII 1995, Pomyślna runda przemyślan. W pliku z grudnia 1995 roku to strona 43.",
+      "https://www.pbc.rzeszow.pl/dlibra/publication/edition/11812"
+    ],
+    [
+      "„Nowiny (Rzeszów)”, 19 XII 1995, nr 245, I liga kobiet, tabela po pierwszej rundzie. W pliku z grudnia 1995 roku to strona 177.",
+      "https://www.pbc.rzeszow.pl/dlibra/publication/edition/11812"
+    ],
+    [
+      "„Nowiny (Rzeszów)”, 27 II 1996, nr 41, I liga kobiet. W pliku z lutego 1996 roku to strona 247.",
+      "https://www.pbc.rzeszow.pl/dlibra/publication/edition/11911"
+    ],
+    [
+      "„Nowiny (Rzeszów)”, 1 IV 1996, nr 65, I liga kobiet, tabela końcowa. W pliku z kwietnia 1996 roku to strona 11.",
+      "https://www.pbc.rzeszow.pl/dlibra/publication/edition/11913"
+    ],
+    [
+      "„Nowiny (Rzeszów)”, 22 I 1996, nr 15, ogólnopolski turniej klasyfikacyjny w Brzegu Dolnym. W pliku z stycznia 1996 roku to strona 196.",
+      "https://www.pbc.rzeszow.pl/dlibra/publication/edition/11910"
+    ],
+    [
+      "„Dziennik Polski”, 11 IX 2000, nr 212, s. 22, I liga kobiet.",
+      "http://old.mbc.malopolska.pl/Content/142668/dp_2000_212_0001.pdf#page=22"
+    ],
+    [
+      "„Dziennik Polski”, 2 X 2000, nr 230, s. 35, I liga kobiet.",
+      "http://old.mbc.malopolska.pl/Content/142704/dp_2000_230_0001.pdf#page=35"
+    ],
+    [
+      "„Dziennik Polski”, 9 X 2000, nr 236, s. 19, I liga kobiet.",
+      "http://old.mbc.malopolska.pl/Content/142716/dp_2000_236_0001.pdf#page=19"
+    ],
+    [
+      "„Dziennik Polski”, 16 X 2000, nr 242, s. 31, I liga kobiet.",
+      "http://old.mbc.malopolska.pl/Content/142724/dp_2000_242_0001.pdf#page=31"
+    ],
+    [
+      "„Dziennik Polski”, 22 I 2001, nr 18, s. 24, I liga kobiet.",
+      "http://old.mbc.malopolska.pl/Content/142872/dp_2001_018_0001.pdf#page=24"
+    ],
+    [
+      "„Dziennik Polski”, 29 I 2001, nr 24, s. 18, Wanda nadal bez zwycięstwa.",
+      "http://old.mbc.malopolska.pl/Content/142889/dp_2001_024_0001.pdf#page=18"
+    ],
+    [
+      "„Dziennik Polski”, 12 III 2001, nr 60, s. 18, I liga kobiet.",
+      "http://old.mbc.malopolska.pl/Content/142881/dp_2001_060_0001.pdf#page=18"
+    ],
+    [
+      "„Dziennik Polski”, 26 III 2001, nr 72, s. 26, I liga kobiet.",
+      "http://old.mbc.malopolska.pl/Content/142930/dp_2001_072_0001.pdf#page=26"
+    ],
+    [
+      "„Dziennik Polski”, 2 IV 2001, nr 78, s. 28, I liga kobiet.",
+      "http://old.mbc.malopolska.pl/Content/142843/dp_2001_078_0001.pdf#page=28"
+    ],
+    [
+      "„Dziennik Polski”, 14 V 2001, nr 111, s. 24, baraż o ekstraklasę mężczyzn.",
+      "http://old.mbc.malopolska.pl/Content/142936/dp_2001_111_0001.pdf#page=24"
+    ],
+    [
+      "„Dziennik Polski”, 24 IX 2001, nr 223, s. 20, ekstraklasa mężczyzn.",
+      "http://old.mbc.malopolska.pl/Content/143062/dp_2001_223_0001.pdf#page=20"
+    ],
+    [
+      "„Dziennik Polski”, 1 X 2001, nr 229, s. 28, ekstraklasa mężczyzn.",
+      "http://old.mbc.malopolska.pl/Content/142995/dp_2001_229_0001.pdf#page=28"
+    ],
+    [
+      "„Dziennik Polski”, 29 X 2001, nr 253, s. 23, Sztuka koncentracji.",
+      "http://old.mbc.malopolska.pl/Content/143054/dp_2001_253_0001.pdf#page=23"
+    ],
+    [
+      "„Dziennik Polski”, 12 XI 2001, nr 264, s. 26, ekstraklasa mężczyzn.",
+      "http://old.mbc.malopolska.pl/Content/143060/dp_2001_264_0001.pdf#page=26"
+    ],
+    [
+      "„Dziennik Polski”, 19 XI 2001, nr 270, s. 15, Blisko niespodzianki.",
+      "http://old.mbc.malopolska.pl/Content/143074/dp_2001_270_0001.pdf#page=15"
+    ],
+    [
+      "„Dziennik Polski”, 17 XII 2001, nr 294, s. 18, ekstraklasa mężczyzn, tabela po pierwszej rundzie.",
+      "http://old.mbc.malopolska.pl/Content/143092/dp_2001_294_0001.pdf#page=18"
+    ],
+    [
+      "„Dziennik Polski”, 18 II 2002, nr 41, s. 20, ekstraklasa mężczyzn.",
+      "http://old.mbc.malopolska.pl/Content/143206/dp_2002_041_0001.pdf#page=20"
+    ],
+    [
+      "„Dziennik Polski”, 22 IV 2002, nr 94, s. 22, baraże o ekstraklasę kobiet.",
+      "http://old.mbc.malopolska.pl/Content/143191/dp_2002_094_0001.pdf#page=22"
+    ],
+    [
+      "„Dziennik Polski”, 20 V 2002, nr 116, s. 22, Medale z niedosytem.",
+      "http://old.mbc.malopolska.pl/Content/143240/dp_2002_116_0001.pdf#page=22"
+    ],
+    [
+      "„Dziennik Polski”, 27 X 2003, nr 251, s. 20, ekstraklasa mężczyzn.",
+      "http://old.mbc.malopolska.pl/Content/143746/dp_2003_251_0001.pdf#page=20"
+    ],
+    [
+      "„Dziennik Polski”, 24 XI 2003, nr 273, s. 18, ekstraklasa mężczyzn.",
+      "http://old.mbc.malopolska.pl/Content/143841/dp_2003_273_0001.pdf#page=18"
+    ],
+    [
+      "„Dziennik Polski”, 8 XII 2003, nr 285, s. 18, ekstraklasa mężczyzn, tabela po pierwszej rundzie.",
+      "http://old.mbc.malopolska.pl/Content/143767/dp_2003_285_0001.pdf#page=18"
+    ],
+    [
+      "„Dziennik Polski”, 2 II 2004, nr 27, s. 12, ekstraklasa mężczyzn.",
+      "http://old.mbc.malopolska.pl/Content/143839/dp_2004_027_0001.pdf#page=12"
+    ],
+    [
+      "„Dziennik Polski”, 19 IV 2004, nr 92, s. 12, ekstraklasa mężczyzn, tabela końcowa.",
+      "http://old.mbc.malopolska.pl/Content/143921/dp_2004_092_0001.pdf#page=12"
+    ],
+    [
+      "„Gazeta Krakowska”, 13 IX 2004, nr 215, s. 23 pliku, ekstraklasa kobiet.",
+      "http://old.mbc.malopolska.pl/Content/168289/publikacja.pdf#page=23"
+    ],
+    [
+      "„Gazeta Krakowska”, 8 XI 2004, nr 262, s. 35 pliku, ekstraklasa kobiet.",
+      "http://old.mbc.malopolska.pl/Content/168356/publikacja.pdf#page=35"
+    ],
+    [
+      "„Gazeta Krakowska”, 14 II 2005, nr 37, s. 28 pliku, ekstraklasa kobiet.",
+      "http://old.mbc.malopolska.pl/Content/168771/publikacja.pdf#page=28"
+    ],
+    [
+      "„Gazeta Krakowska”, 28 II 2005, nr 49, s. 33 pliku, ekstraklasa kobiet, tabela po trzynastej kolejce.",
+      "http://old.mbc.malopolska.pl/Content/168783/publikacja.pdf#page=33"
+    ],
+    [
+      "„Trybuna Śląska”, 5 II 2002, nr 30 (18943), s. 22, ekstraklasa mężczyzn.",
+      "https://sbc.org.pl/Content/63332/PDF/63332.pdf#page=22"
+    ],
+    [
+      "„Trybuna Śląska”, 12 X 2004, nr 240, s. 20, ekstraklasa mężczyzn.",
+      "https://sbc.org.pl/Content/63932/PDF/63932.pdf#page=20"
+    ],
+    [
+      "„Trybuna Śląska”, 13 I 1997, nr 10, s. 11, ekstraklasa i I liga kobiet.",
+      "https://sbc.org.pl/Content/76210/PDF/76210.pdf#page=11"
     ]
   ],
   "extra39": [
@@ -4202,7 +4397,7 @@ window.MRKS = {
     ],
     [
       "2002",
-      "mistrzostwa Polski juniorów",
+      "mistrzostwa Polski juniorów, Olkusz",
       "j",
       "singiel",
       1,
@@ -4210,19 +4405,19 @@ window.MRKS = {
         "Alan Woś"
       ],
       "",
-      "22"
+      "22,568"
     ],
     [
       "2002",
-      "mistrzostwa Polski juniorów",
+      "mistrzostwa Polski juniorów, Olkusz",
       "j",
       "mikst",
       1,
       [
         "Alan Woś"
       ],
-      "",
-      "22"
+      "z Renatą Krawczyk z Wrocławia",
+      "22,568"
     ],
     [
       "2002",
@@ -8926,6 +9121,12 @@ window.MRKS = {
   "news": [
     [
       "1 I 2027",
+      "Trzydzieści meczów ligowych z lat 1995–2005",
+      "Gazety z Rzeszowa i Krakowa drukowały wyniki obu drużyn MRKS. Wiadomo już, jak kobiety spadły z I ligi w 1996 roku i na którym miejscu skończyły sezon 2000/01. Przybyła też prawie cała pierwsza runda mężczyzn w ekstraklasie.[548,558,565]",
+      "mecze"
+    ],
+    [
+      "1 I 2027",
       "Dwa medale juniorów z 1977 i 1980 roku",
       "W Nysie juniorzy MRKS przegrali finał drużynowych mistrzostw Polski z AZS WSWF Gdańsk. Trzy lata później juniorki zajęły we Wrocławiu trzecie miejsce. Oba wyniki podał „Dziennik Bałtycki”, ale bez nazwisk.[525,526]",
       "kronika/4"
@@ -9591,6 +9792,21 @@ window.MRKS = {
           "1975",
           20,
           "78–97"
+        ],
+        [
+          "2002",
+          25,
+          "29–30, 35–36, 41–42, 47–48, 53–54, 59–60, 65–66, 71–72, 77, 82–83, 88–89, 94–95, 100–101"
+        ],
+        [
+          "2004",
+          33,
+          "209–210, 215–216, 221–222, 227–228, 233–234, 239–240, 245–246, 251–252, 257, 262–263, 267–268, 273–274, 279–280, 285–286, 291–292, 297–298, 302–303"
+        ],
+        [
+          "2005",
+          24,
+          "1–2, 7–8, 13–14, 19–20, 25–26, 31–32, 37–38, 43–44, 49–50, 55–56, 61–62, 67–68"
         ]
       ]
     ],
@@ -9611,6 +9827,36 @@ window.MRKS = {
           "1975",
           15,
           "83–97"
+        ],
+        [
+          "1996",
+          12,
+          "54–55, 60–61, 66–67, 72–73, 78–79, 84, 89"
+        ],
+        [
+          "2000",
+          25,
+          "79, 85, 91, 106, 112, 118, 124, 130, 136, 142, 147, 206, 212, 218, 224, 230, 236, 242, 248, 254, 259, 264, 276, 288, 294"
+        ],
+        [
+          "2001",
+          58,
+          "6, 12, 18, 24, 30, 36, 42, 48, 54, 60, 66, 72, 78, 84, 95, 101, 105, 111, 117, 123, 129, 135, 140, 146, 205–206, 211–212, 217–218, 223–224, 229–230, 235–236, 241–242, 247–248, 253–254, 258–259, 264–265, 270–271, 276–277, 282–283, 288–289, 294–295, 300, 304"
+        ],
+        [
+          "2002",
+          43,
+          "5–6, 11–12, 17–18, 23–24, 30, 35–36, 41–42, 47, 53–54, 59–60, 65–66, 71–72, 77, 82–83, 88–89, 94–95, 100–101, 104, 110–111, 116–117, 122–123, 204, 210, 216, 222, 228"
+        ],
+        [
+          "2003",
+          60,
+          "4, 10, 16, 22, 28, 34, 40, 46, 52, 58, 64, 70, 76, 82, 88, 99, 103, 109, 115, 121, 127, 133, 139, 144, 150, 203–204, 209–210, 215–216, 221–222, 227–228, 233–234, 239–240, 245–246, 251–252, 256–257, 262, 267–268, 273–274, 279–280, 285–286, 291–292, 297–298, 301–302"
+        ],
+        [
+          "2004",
+          45,
+          "3–4, 9–10, 15–16, 21–22, 27–28, 33–34, 39–40, 45–46, 51–52, 57–58, 63–64, 69–70, 75–76, 81–82, 87, 92–93, 98–99, 103, 108–109, 114–115, 120–121, 126, 132, 137, 143, 149"
         ]
       ]
     ],
@@ -9848,6 +10094,66 @@ window.MRKS = {
           "1–2, 6–7, 12, 16–17, 22–23, 27, 32–33, 38–39, 44–45, 50, 55–56, 61–62, 67–68, 73–74, 79, 84, 89–90, 95"
         ]
       ]
+    ],
+    [
+      "„Nowiny (Rzeszów)”",
+      [
+        [
+          "1996",
+          9,
+          "44–46, 49–51, 54–55, 60"
+        ]
+      ]
+    ],
+    [
+      "„Trybuna Śląska”",
+      [
+        [
+          "1996",
+          43,
+          "205–206, 211–212, 217–218, 223–224, 229–230, 235–236, 241–242, 247–248, 253–254, 258–260, 264–265, 269–271, 275–277, 280–282, 286–288, 292–294, 298–299, 302–304"
+        ],
+        [
+          "1997",
+          73,
+          "4–5, 10–11, 16–17, 22–23, 28–29, 34–35, 40–41, 46–47, 52–53, 58–59, 64–65, 70–71, 76–77, 82–84, 88–90, 94–96, 100–101, 103, 203–204, 209–210, 215–216, 221–222, 227–228, 233–234, 239–240, 245–246, 251–252, 256–257, 262, 267–268, 273–274, 279–280, 285–286, 291–292, 297–298, 301–302"
+        ],
+        [
+          "1998",
+          77,
+          "3–4, 9–10, 15–16, 21–22, 27–28, 33–34, 39–40, 45–46, 51–52, 57–58, 63–64, 69–70, 75–76, 81–82, 87, 92–93, 98–99, 103–104, 109–110, 115–116, 121–122, 127–128, 133–134, 138–139, 144–145, 150–151, 233–234, 239–240, 245–246, 251–252, 257–258, 263–264, 268–269, 274–275, 280–281, 286–287, 292–293, 298–299, 302–303"
+        ],
+        [
+          "1999",
+          37,
+          "2–4, 8–10, 15–17, 21–23, 26–27, 32–33, 38–39, 44–45, 50–51, 56–57, 62–63, 68–69, 74–75, 80, 85–86, 91–92, 97–98"
+        ],
+        [
+          "2000",
+          51,
+          "1–2, 7–8, 13–14, 19–20, 25–27, 31–33, 37–38, 42–44, 48–50, 55–56, 61–62, 67–68, 73–74, 79–80, 85–86, 91–92, 97, 259–260, 264–265, 270–271, 276–277, 282–283, 288–289, 294–295"
+        ],
+        [
+          "2001",
+          113,
+          "1, 6–7, 12–13, 18–19, 24–25, 30–31, 36–37, 42–43, 48–49, 54–55, 60–61, 66–67, 72–73, 78–79, 84–85, 90, 95–96, 101, 205–207, 211–213, 217–219, 223–225, 229–232, 235–237, 240–243, 246–249, 252–304"
+        ],
+        [
+          "2002",
+          151,
+          "1–76, 78–101, 104–105, 110–111, 116–117, 122–123, 127–128, 133–134, 139–140, 145–146, 204–205, 210–211, 216–217, 222–223, 228–229, 234–235, 240–241, 246–247, 252–253, 257–258, 263, 268–269, 274–275, 280–281, 286–287, 292–293, 298–299, 302–303"
+        ],
+        [
+          "2003",
+          102,
+          "4–5, 10–11, 16–17, 22–23, 28–29, 34–35, 40–41, 46–47, 52–53, 58–59, 64–65, 70–71, 76–77, 82–83, 88–89, 94, 99–100, 103–104, 109–110, 115–116, 121–122, 127–128, 133–134, 139–140, 144–145, 150, 203–205, 209–211, 215–217, 221–223, 227–229, 233–235, 239–241, 245–247, 251–253, 256–258, 262–263, 267–269, 273–275, 279, 281, 285–287, 291–293, 297–299, 301–303"
+        ],
+        [
+          "2004",
+          117,
+          "52–55, 58–61, 64–67, 70–73, 76–77, 81–83, 87–88, 92–94, 98–100, 102–103, 107–109, 113–115, 119–121, 125–127, 132–133, 137–138, 143–144, 149–150, 156–158, 162–164, 168–170, 174–176, 179–180, 185–186, 191–192, 197–198, 203–206, 210–213, 216–219, 222–225, 228–230, 233–235, 239–241, 245–247, 251–253, 257–258, 262–264, 267–269, 273–275, 279–282"
+        ]
+      ]
     ]
   ],
   "seasonNote": "Jeszcze w pierwszej połowie lat siedemdziesiątych w jednej drużynie mogli grać kobiety i mężczyźni. W listopadzie 1967 roku w lidze międzywojewódzkiej, w której grała też Motława, punkt dla Wisły Tczew zdobyła para Padarewska i Janusz. W kwietniu 1972 roku w drugoligowej drużynie MRKS punktowała Teresa Zamiela. W ekstraklasie zespół tworzyło trzech zawodników i jedna zawodniczka, a od jesieni 1975 roku czterech mężczyzn i dwie kobiety. W maju 1976 roku „Nowiny” zapowiedziały, że od nowego sezonu drużyny męskie i żeńskie będą grać w I i II lidze osobno. Wyniki z lat 1965–1976 wpisujemy w kolumnie mężczyzn także wtedy, gdy skład był mieszany.[262,269,440,456]",
@@ -10010,13 +10316,13 @@ window.MRKS = {
     ],
     [
       "1995/96",
-      "I liga|9. miejsce, spadek.[294]",
+      "I liga|9. miejsce, spadek.[548]",
       "II liga|4. miejsce.[227]",
       6
     ],
     [
       "1996/97",
-      "",
+      "|Poza ekstraklasą i I ligą.[580]",
       "II liga|2. miejsce w makroregionie, baraże o I ligę.[413,414,415,223]",
       6
     ],
@@ -10040,13 +10346,13 @@ window.MRKS = {
     ],
     [
       "2000/01",
-      "I liga|Utrzymanie po wygranej z Jedynką w Łodzi 7:3.[202]",
+      "I liga|5. miejsce w grupie północnej.[202,558]",
       "I liga|1. miejsce w grupie północnej, awans.[202,203]",
       8
     ],
     [
       "2001/02",
-      "I liga|1. miejsce w grupie północnej, przegrany baraż.[187,189]",
+      "I liga|1. miejsce w grupie północnej, przegrany baraż.[187,567]",
       "ekstraklasa|10. miejsce, spadek.[190]",
       8
     ],
@@ -10059,12 +10365,12 @@ window.MRKS = {
     [
       "2003/04",
       "I liga|1. miejsce w grupie północnej, awans.[205,207]",
-      "ekstraklasa|7. miejsce.[206]",
+      "ekstraklasa|7. miejsce.[573]",
       8
     ],
     [
       "2004/05",
-      "ekstraklasa|Przegrany baraż, spadek.[27]",
+      "ekstraklasa|7. miejsce pod koniec lutego, przegrany baraż, spadek.[577,27]",
       "ekstraklasa|6. miejsce.[26]",
       8
     ],
@@ -10688,6 +10994,170 @@ window.MRKS = {
     "532": [
       "Weisbrodt w komisji rewizyjnej",
       "Przedstawiciele osiemnastu okręgowych związków wybrali władze nowej rady. Ryszard Weisbrodt wszedł do komisji rewizyjnej."
+    ],
+    "540": [
+      "MRKS – Lewart Lubartów 8:0",
+      "Po dwóch kolejkach gdańszczanki były piąte. Lewart wycofał się w październiku i wynik tego meczu zniknął z tabeli."
+    ],
+    "541": [
+      "Wygrana w Koninie 8:5",
+      "Tenisistki MRKS pokonały Iskrę na wyjeździe. Po trzech meczach miały cztery punkty."
+    ],
+    "542": [
+      "Remis z Górnikiem 09 Mysłowice",
+      "Mecz w Gdańsku zakończył się wynikiem 7:7. MRKS utrzymał piąte miejsce."
+    ],
+    "543": [
+      "MRKS – AZS PW Wrocław 8:6",
+      "Gdańszczanki pokonały wrocławską Politechnikę. Obok wydrukowano tabelę bez Lewartu Lubartów, który wycofał się z ligi."
+    ],
+    "544": [
+      "Porażka w Jastrzębiu 4:8",
+      "Z Imexem MRKS przegrał na wyjeździe, ale po sześciu meczach nadal był piąty."
+    ],
+    "545": [
+      "MRKS – Nurt Przemyśl 7:7",
+      "Prowadzenie zmieniało się kilka razy. Przed ostatnią grą o punkt lepszy był Nurt. Nazwisk punktujących dla MRKS gazeta nie podała."
+    ],
+    "546": [
+      "Szóste miejsce po jesieni",
+      "MRKS miał siedem punktów w ośmiu meczach. W ostatnim meczu rundy przegrał w Zawadzkiem ze Stalą 2:8."
+    ],
+    "547": [
+      "Porażka w Mysłowicach 6:8",
+      "Górnik 09 wygrał z MRKS i wyprzedził gdańszczanki w tabeli."
+    ],
+    "548": [
+      "Spadek po porażce w Przemyślu",
+      "Relacja opisuje mecz Nurt – MRKS 8:5 gra po grze. W końcowej tabeli gdańszczanki są dziewiąte, dwa punkty za Górnikiem 09 Mysłowice."
+    ],
+    "549": [
+      "Anna Smykowska druga w Brzegu Dolnym",
+      "Turniej juniorek wygrała Liang Na z Siarki Tarnobrzeg. Smykowska zajęła drugie miejsce."
+    ],
+    "550": [
+      "MRKS – Ośrodek PZTS Kraków 3:7",
+      "Pierwsza kolejka sezonu 2000/01 w grupie północnej."
+    ],
+    "551": [
+      "Porażka we Wrocławiu 4:6",
+      "Gdańszczanki przegrały z czwartą drużyną AZS Politechniki."
+    ],
+    "552": [
+      "MRKS – GLKS Nadarzyn 4:6",
+      "Po trzech meczach MRKS nie miał jeszcze punktu."
+    ],
+    "553": [
+      "Czwarta porażka z rzędu",
+      "W Częstochowie druga drużyna AZS WSP wygrała z MRKS 7:3. Gdańszczanki były szóste."
+    ],
+    "554": [
+      "GLKS Nadarzyn – MRKS 6:4",
+      "Mimo porażki MRKS był piąty z sześcioma punktami."
+    ],
+    "555": [
+      "MRKS – AZS WSP II Częstochowa 3:7",
+      "Po dziewięciu meczach MRKS miał sześć punktów i bilans gier 45:45."
+    ],
+    "556": [
+      "Porażka z krakowskim ośrodkiem 1:9",
+      "Ośrodek PZTS prowadził w grupie północnej bez straty punktu. MRKS pozostał piąty."
+    ],
+    "557": [
+      "MRKS – AKS Chorzów 7:3",
+      "Czwarta wygrana w sezonie. Przewaga gdańszczanek nad szóstą drużyną wzrosła do trzech punktów."
+    ],
+    "558": [
+      "Piąte miejsce w grupie północnej",
+      "Po wygranej 7:3 w Łodzi z Jedynką MRKS miał dziesięć punktów w trzynastu meczach. Został jeszcze jeden."
+    ],
+    "559": [
+      "Awans mężczyzn do ekstraklasy",
+      "Gazeta podała wyniki meczów AZS Częstochowa z MRKS jako 4:6 i 1:9. „Dziennik Bałtycki” pisał, że pierwszy skończył się remisem 5:5."
+    ],
+    "560": [
+      "Olimpia Grudziądz – MRKS 4:2",
+      "Druga kolejka pierwszego sezonu mężczyzn w ekstraklasie."
+    ],
+    "561": [
+      "MRKS – PKTS Pabianice 3:4",
+      "Trzecia porażka beniaminka, pierwsza po siedmiu grach."
+    ],
+    "562": [
+      "MRKS – Legiz Morliny Ostróda 0:4",
+      "Po pięciu kolejkach MRKS nie miał punktu i był dziewiąty."
+    ],
+    "563": [
+      "Porażka we Wrocławiu 1:4",
+      "AZS PW wygrał z MRKS w siódmej kolejce."
+    ],
+    "564": [
+      "MRKS – AZS Gliwice 3:4",
+      "Po ośmiu kolejkach gdańszczanie byli dziewiąci z jednym zwycięstwem."
+    ],
+    "565": [
+      "Ósme miejsce na półmetku",
+      "Dzięki wygranej 4:2 w Siedlcach MRKS wyprzedził Pogoń lepszym bilansem gier, 19:33 do 17:32."
+    ],
+    "566": [
+      "MRKS na ostatnim miejscu",
+      "Po porażce 1:4 w Gliwicach gdańszczanie spadli na dziesiątą pozycję."
+    ],
+    "567": [
+      "AZS Kielce – MRKS 9:1 i 10:0",
+      "Kielczanki wygrały oba mecze barażu i awansowały do ekstraklasy."
+    ],
+    "568": [
+      "Dwa złota Alana Wosia w Olkuszu",
+      "Na mistrzostwach Polski juniorów Woś wygrał singla i, z Renatą Krawczyk z Wrocławia, miksta. Gazeta podała wyniki półfinałów i finałów."
+    ],
+    "569": [
+      "Morliny Ostróda – MRKS 4:1",
+      "Po sześciu meczach MRKS był siódmy."
+    ],
+    "570": [
+      "MRKS – AZS PW Wrocław 4:1",
+      "Gdańszczanie awansowali na szóste miejsce. Mieli cztery zwycięstwa w ośmiu meczach."
+    ],
+    "571": [
+      "MRKS – Olimpia Unia Grudziądz 0:4",
+      "Pierwszą rundę MRKS zakończył na siódmym miejscu."
+    ],
+    "572": [
+      "Derby w Lęborku 2:4",
+      "Pogoń Lębork pokonała u siebie MRKS. W tabeli Pogoń była czwarta, a gdańszczanie siódmi."
+    ],
+    "573": [
+      "Siódme miejsce w ekstraklasie",
+      "MRKS wygrał siedem z osiemnastu meczów. W ostatnim przegrał we Wrocławiu z AZS Politechniką 2:4."
+    ],
+    "574": [
+      "GLKS Nadarzyn – MRKS 3:1",
+      "Mecz z początku sezonu kobiet w ekstraklasie. Nadarzynianki grały pod nazwą Scania."
+    ],
+    "575": [
+      "Wygrana w Mysłowicach 3:2",
+      "Druga wygrana MRKS w sześciu meczach. Górnik 09 był ostatni, bez punktu."
+    ],
+    "576": [
+      "Ośrodek PZTS Kraków – MRKS 3:1",
+      "Dla MRKS zagrały Agnieszka Chrząszcz i siostry Partyk. Gazeta nie podała imion, więc nie wiadomo, która z sióstr zdobyła punkt."
+    ],
+    "577": [
+      "Siódme miejsce kobiet",
+      "MRKS miał cztery punkty w dwunastu meczach. Za nim był tylko Górnik 09 Mysłowice."
+    ],
+    "578": [
+      "Odra Księginice – MRKS 4:0",
+      "Po dwunastu meczach gdańszczanie byli ósmi, z czterema punktami."
+    ],
+    "579": [
+      "Pocztex Gdańsk – ZKS Zielona Góra 4:1",
+      "Pod nazwą sponsora MRKS wygrał u siebie z Zielonogórskim Klubem Sportowym."
+    ],
+    "580": [
+      "Kobiety poza I ligą",
+      "Gazeta wydrukowała pary ekstraklasy i I ligi kobiet z jednej kolejki. MRKS, który rok wcześniej spadł z I ligi, nie ma wśród nich."
     ]
   },
   "matches": [
@@ -12025,13 +12495,61 @@ window.MRKS = {
     ],
     [
       "1995/96",
+      "~1995-09-25",
+      "k",
+      "Lewart Lubartów",
+      "d",
+      "8:0",
+      "I liga",
+      "540,543",
+      "wynik anulowany, Lewart wycofał się z ligi",
+      6
+    ],
+    [
+      "1995/96",
+      "~1995-10-02",
+      "k",
+      "Iskra Konin",
+      "w",
+      "8:5",
+      "I liga",
+      "541",
+      "",
+      6
+    ],
+    [
+      "1995/96",
+      "~1995-10-10",
+      "k",
+      "Górnik 09 Mysłowice",
+      "d",
+      "7:7",
+      "I liga",
+      "542",
+      "",
+      6
+    ],
+    [
+      "1995/96",
+      "~1995-10-31",
+      "k",
+      "AZS PW Wrocław",
+      "d",
+      "8:6",
+      "I liga",
+      "543",
+      "",
+      6
+    ],
+    [
+      "1995/96",
       "1995-11",
       "k",
       "Stal Zawadzkie",
-      "",
+      "w",
       "2:8",
       "I liga",
-      "409",
+      "409,546",
       "",
       6
     ],
@@ -12044,6 +12562,30 @@ window.MRKS = {
       "7:7",
       "I liga",
       "482",
+      "",
+      6
+    ],
+    [
+      "1995/96",
+      "~1995-11-21",
+      "k",
+      "Imex Jastrzębie",
+      "w",
+      "4:8",
+      "I liga",
+      "544",
+      "",
+      6
+    ],
+    [
+      "1995/96",
+      "~1995-12-05",
+      "k",
+      "Nurt Przemyśl",
+      "d",
+      "7:7",
+      "I liga",
+      "545",
       "",
       6
     ],
@@ -12068,6 +12610,18 @@ window.MRKS = {
       "3:8",
       "I liga",
       "483",
+      "",
+      6
+    ],
+    [
+      "1995/96",
+      "~1996-02-27",
+      "k",
+      "Górnik 09 Mysłowice",
+      "w",
+      "6:8",
+      "I liga",
+      "547",
       "",
       6
     ],
@@ -12457,13 +13011,109 @@ window.MRKS = {
     ],
     [
       "2000/01",
+      "~2000-09-11",
+      "k",
+      "Ośrodek PZTS Kraków",
+      "d",
+      "3:7",
+      "I liga",
+      "550",
+      "",
+      7
+    ],
+    [
+      "2000/01",
+      "~2000-10-02",
+      "k",
+      "AZS PW IV Wrocław",
+      "w",
+      "4:6",
+      "I liga",
+      "551",
+      "",
+      7
+    ],
+    [
+      "2000/01",
+      "~2000-10-09",
+      "k",
+      "GLKS Nadarzyn",
+      "d",
+      "4:6",
+      "I liga",
+      "552",
+      "",
+      7
+    ],
+    [
+      "2000/01",
+      "~2000-10-16",
+      "k",
+      "AZS WSP II Częstochowa",
+      "w",
+      "3:7",
+      "I liga",
+      "553",
+      "",
+      7
+    ],
+    [
+      "2000/01",
+      "~2001-01-22",
+      "k",
+      "GLKS Nadarzyn",
+      "w",
+      "4:6",
+      "I liga",
+      "554",
+      "",
+      7
+    ],
+    [
+      "2000/01",
+      "~2001-01-29",
+      "k",
+      "AZS WSP II Częstochowa",
+      "d",
+      "3:7",
+      "I liga",
+      "555",
+      "",
+      7
+    ],
+    [
+      "2000/01",
+      "~2001-03-12",
+      "k",
+      "Ośrodek PZTS Kraków",
+      "w",
+      "1:9",
+      "I liga",
+      "556",
+      "",
+      7
+    ],
+    [
+      "2000/01",
+      "~2001-03-26",
+      "k",
+      "AKS Chorzów",
+      "d",
+      "7:3",
+      "I liga",
+      "557",
+      "",
+      7
+    ],
+    [
+      "2000/01",
       "~2001-04-03",
       "k",
       "Jedynka Łódź",
       "w",
       "7:3",
       "I liga",
-      "202",
+      "202,558",
       "",
       8
     ],
@@ -12475,8 +13125,8 @@ window.MRKS = {
       "w",
       "5:5",
       "baraż o ekstraklasę",
-      "202,203",
-      "",
+      "202,203,559",
+      "„Dziennik Polski” podał 6:4",
       8
     ],
     [
@@ -12517,6 +13167,30 @@ window.MRKS = {
     ],
     [
       "2001/02",
+      "~2001-09-24",
+      "m",
+      "Olimpia Unia Grudziądz",
+      "w",
+      "2:4",
+      "ekstraklasa",
+      "560",
+      "",
+      8
+    ],
+    [
+      "2001/02",
+      "~2001-10-01",
+      "m",
+      "PKTS Pabianice",
+      "d",
+      "3:4",
+      "ekstraklasa",
+      "561",
+      "",
+      8
+    ],
+    [
+      "2001/02",
       "2001-10-08",
       "m",
       "Gaz Polski ZSMP Zielona Góra",
@@ -12524,6 +13198,18 @@ window.MRKS = {
       "0:4",
       "ekstraklasa",
       "488",
+      "",
+      8
+    ],
+    [
+      "2001/02",
+      "~2001-10-29",
+      "m",
+      "Legiz Morliny Ostróda",
+      "d",
+      "0:4",
+      "ekstraklasa",
+      "562",
       "",
       8
     ],
@@ -12553,13 +13239,37 @@ window.MRKS = {
     ],
     [
       "2001/02",
+      "~2001-11-12",
+      "m",
+      "AZS PW Wrocław",
+      "w",
+      "1:4",
+      "ekstraklasa",
+      "563",
+      "",
+      8
+    ],
+    [
+      "2001/02",
+      "~2001-11-19",
+      "m",
+      "AZS Gliwice",
+      "d",
+      "3:4",
+      "ekstraklasa",
+      "564",
+      "",
+      8
+    ],
+    [
+      "2001/02",
       "2001-12",
       "m",
       "Pogoń Siedlce",
       "w",
       "4:2",
       "ekstraklasa",
-      "184",
+      "184,565",
       "",
       8
     ],
@@ -12596,6 +13306,30 @@ window.MRKS = {
       "1:4",
       "ekstraklasa",
       "186",
+      "",
+      8
+    ],
+    [
+      "2001/02",
+      "~2002-02-05",
+      "m",
+      "Odra Księginice",
+      "w",
+      "0:4",
+      "ekstraklasa",
+      "578",
+      "",
+      8
+    ],
+    [
+      "2001/02",
+      "~2002-02-18",
+      "m",
+      "AZS Gliwice",
+      "w",
+      "1:4",
+      "ekstraklasa",
+      "566",
       "",
       8
     ],
@@ -12643,7 +13377,7 @@ window.MRKS = {
       "w",
       "0:10",
       "baraż o ekstraklasę",
-      "189",
+      "189,567",
       "",
       7
     ],
@@ -12670,6 +13404,18 @@ window.MRKS = {
       "190",
       "",
       8
+    ],
+    [
+      "2001/02",
+      "~2002-04-22",
+      "k",
+      "AZS Kielce",
+      "d",
+      "1:9",
+      "baraż o ekstraklasę",
+      "567",
+      "",
+      7
     ],
     [
       "2002/03",
@@ -12745,6 +13491,42 @@ window.MRKS = {
     ],
     [
       "2003/04",
+      "~2003-10-27",
+      "m",
+      "Morliny Ostróda",
+      "w",
+      "1:4",
+      "ekstraklasa",
+      "569",
+      "",
+      8
+    ],
+    [
+      "2003/04",
+      "~2003-11-24",
+      "m",
+      "AZS PW Wrocław",
+      "d",
+      "4:1",
+      "ekstraklasa",
+      "570",
+      "",
+      8
+    ],
+    [
+      "2003/04",
+      "~2003-12-08",
+      "m",
+      "Olimpia Unia Grudziądz",
+      "d",
+      "0:4",
+      "ekstraklasa",
+      "571",
+      "",
+      8
+    ],
+    [
+      "2003/04",
       "~2004-01-13",
       "m",
       "Olimpia Unia Grudziądz",
@@ -12764,6 +13546,18 @@ window.MRKS = {
       "0:4",
       "ekstraklasa",
       "485",
+      "",
+      8
+    ],
+    [
+      "2003/04",
+      "~2004-02-02",
+      "m",
+      "Pogoń Lębork",
+      "w",
+      "2:4",
+      "ekstraklasa",
+      "572",
       "",
       8
     ],
@@ -12829,6 +13623,18 @@ window.MRKS = {
     ],
     [
       "2003/04",
+      "~2004-04-19",
+      "m",
+      "AZS PW Wrocław",
+      "w",
+      "2:4",
+      "ekstraklasa",
+      "573",
+      "",
+      8
+    ],
+    [
+      "2003/04",
       "2004-05-02",
       "k",
       "Elta Łódź",
@@ -12836,6 +13642,54 @@ window.MRKS = {
       "6:4",
       "baraż o ekstraklasę",
       "206,207",
+      "",
+      8
+    ],
+    [
+      "2004/05",
+      "~2004-09-13",
+      "k",
+      "GLKS Nadarzyn",
+      "w",
+      "1:3",
+      "ekstraklasa",
+      "574",
+      "",
+      8
+    ],
+    [
+      "2004/05",
+      "~2004-10-12",
+      "m",
+      "ZKS Zielona Góra",
+      "d",
+      "4:1",
+      "ekstraklasa",
+      "579",
+      "",
+      8
+    ],
+    [
+      "2004/05",
+      "~2004-11-08",
+      "k",
+      "Górnik 09 Mysłowice",
+      "w",
+      "3:2",
+      "ekstraklasa",
+      "575",
+      "",
+      8
+    ],
+    [
+      "2004/05",
+      "~2005-02-14",
+      "k",
+      "Ośrodek PZTS Kraków",
+      "w",
+      "1:3",
+      "ekstraklasa",
+      "576",
       "",
       8
     ],
@@ -14170,6 +15024,30 @@ window.MRKS = {
       "108",
       "",
       9
+    ],
+    [
+      "2010/11",
+      "",
+      "m",
+      "Kusy Laskowice",
+      "w",
+      "8:0",
+      "baraż o II ligę",
+      "534",
+      "druga drużyna MRKS",
+      8
+    ],
+    [
+      "2010/11",
+      "",
+      "m",
+      "Echo Biesowice",
+      "n",
+      "8:1",
+      "baraż o II ligę",
+      "534",
+      "druga drużyna MRKS",
+      8
     ],
     [
       "2010/11",
