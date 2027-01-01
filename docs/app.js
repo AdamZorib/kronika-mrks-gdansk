@@ -55,6 +55,7 @@ function home(){
  <section class="wrap fresh"><div><div class="shelf"><h2>Co nowego</h2><a href="#nowosci">Wszystkie zmiany ${arrow}</a></div>
  <ul>${D.news.slice(0,3).map(([when,title,,path])=>`<li><a href="#${path}"><span class="meta">${esc(when)}</span><b>${tidy(title)} ${arrow}</b></a></li>`).join('')}</ul></div>
  ${asked(D.ask)?`<aside><span class="meta">Szukamy odpowiedzi</span><h2>${tidy(asked(D.ask)[0])}</h2>${para(asked(D.ask)[4])}<div class="cta"><a class="btn" href="#pytania/${D.ask}">Zobacz, co już wiemy ${arrow}</a><a class="dl" href="#pytania">Wszystkie pytania</a></div></aside>`:''}</section>
+ ${leaf()}
  <section class="wrap picks"><div class="shelf"><h2>Z archiwum</h2><a href="#archiwum">Archiwum prasy ${arrow}</a></div>
  <div class="cards">
   ${feature('poczatki','Początki sekcji','Co wiadomo o pierwszej drużynie Motławy?','1965/66','akwen.png','Wycinek z zapowiedzią walnego zebrania Victorii')}
@@ -253,7 +254,7 @@ function medalList(rows,own=0){
   return `<section class="year"><h2>${y}</h2><div>${[...new Set(inYear.map(r=>r[1]))].map(ev=>{
    const set=inYear.filter(r=>r[1]===ev);
    return `<h3>${esc(ev[0].toUpperCase()+ev.slice(1))}${cite(refsOf(set))}</h3><ul>${set.map(r=>`<li><b class="medal m${r[4]}">${place(r)}</b><span><i>${r[3]}</i>${(own&&r[5].length===1?[]:r[5]).map(p=>{
-    const i=holder.get(p);return i&&i!==own?`<a href="#osoby/${i}">${esc(p)}</a>`:esc(p);}).join(', ')}${r[6]?`<small>${tidy(r[6])}</small>`:''}</span></li>`).join('')}</ul>`;
+    const i=holder.get(p);return i&&i!==own?`<a href="#osoby/${i}">${esc(p)}</a>`:esc(p);}).join(', ')}${r[6]?own&&r[5].length===1?tidy(r[6]):`<small>${tidy(r[6])}</small>`:''}</span></li>`).join('')}</ul>`;
   }).join('')}</div></section>`;}).join('');
 }
 const levels=[['','Wszystkie'],['m','Międzynarodowe'],['s','Seniorskie'],['j','Młodzieżowe']];
@@ -491,7 +492,7 @@ function cast(path){
  return list.length?`<details class="quote cast"><summary>Osoby w tym rozdziale • ${list.length}</summary><p class="mentions">${list.map(([n,,i])=>`<a href="#osoby/${i}">${esc(fullName(n))}</a>`).join('')}</p></details>`:'';
 }
 function calendar(){
- return `<section class="wrap content sources"><a class="back" href="#kronika">← Kronika</a>${section('1953–2026','Kalendarium')}
+ return `<section class="wrap content sources"><a class="back" href="#kronika">← Kronika</a>${section('1953–2026','Kalendarium')}<p class="note"><a class="more" href="#dzien">Kartka z kalendarza ${arrow}</a> pokazuje mecze, wydarzenia i gazety z wybranego dnia.</p>
  <ol class="calendar">${D.calendar.map(([when,what,path])=>`<li><b>${when}</b><p>${cite(what)}</p><a href="#${path}" title="${esc(titleOf(path))}">${kinds[path.split('/')[0]]} ${path.split('/')[1]||''} ${arrow}</a></li>`).join('')}</ol></section>`;
 }
 // Lata bez danych też pokazujemy. Lukę liczymy z kolejnych sezonów.
@@ -615,6 +616,25 @@ function seasons(chosen){
  <a class="related" href="#roczniki"><span class="meta">Prasa</span>Zobacz, których roczników jeszcze nie sprawdziliśmy ${arrow}</a>
  <a class="related" href="#pytania"><span class="meta">Kwerenda</span>Masz tabelę, dyplom albo protokół z brakujących lat? ${arrow}</a></section>`;
 }
+// Ile meczów ligowych znamy. Liczbę wszystkich podajemy tylko wtedy, gdy wynika z tabeli albo mamy komplet.
+function known(name,q){
+ const row=D.full.find(r=>r[0]===name&&r[1]===q);if(!row)return null;
+ const league=D.seasons.find(s=>s[0]===name)[q==='k'?1:2].split('|')[0];
+ const set=D.matches.filter(r=>r[0]===name&&r[2]===q&&(r[6]===league||r[6].startsWith(league+', '))&&!/anulowany/.test(r[8]));
+ return {have:set.length,all:row[2],ref:row[3],set};
+}
+function covered(name){
+ const text=['k','m'].map(q=>{
+  const s=known(name,q);if(!s)return '';
+  const who=q==='k'?'kobiet':'mężczyzn';
+  if(s.have===s.all)return `Mecze ligowe ${who} mamy w komplecie, jest ich ${s.all}.`;
+  // Każdy grał z każdym tyle samo razy, więc wiadomo, z kim brakuje wyniku.
+  const sum=new Map();s.set.forEach(r=>sum.set(r[3],(sum.get(r[3])||0)+1));
+  const each=s.all/sum.size,lack=Number.isInteger(each)&&each%2===0?[...sum].filter(([,n])=>n<each).map(([t,n])=>`${t} (${each-n})`).join(', '):'';
+  return `Znamy ${s.have} z ${s.all} meczów ligowych ${who}.${s.ref?`[${s.ref}]`:''}${lack?` W nawiasach podajemy, ilu wyników brakuje: ${lack}.`:''}`;
+ }).filter(Boolean);
+ return text.length?`<p class="note covered">${text.map(cite).join('<br>')}</p>`:'';
+}
 // Wszystko o jednym sezonie. Medale mają w danych sam rok, dlatego pokazujemy oba lata.
 function season(y){
  const at=D.seasons.findIndex(s=>+s[0].slice(0,4)===y);if(at<0)return '';
@@ -625,7 +645,7 @@ function season(y){
  return `<section class="wrap content sources"><a class="back" href="#sezony">← Sezon po sezonie</a>
  ${section('Drużyny, wyniki i prasa','Sezon '+name)}
  <div class="table years"><table><thead><tr><th scope="col">Kobiety</th><th scope="col">Mężczyźni</th></tr></thead><tbody><tr>${team(w,'Kobiety')}${team(m,'Mężczyźni')}</tr></tbody></table></div>
- ${rows.length?`<h2 class="gap">Mecze</h2><p class="note">${games(rows.length)} • ${balance(rows)}. Wpisujemy spotkania potwierdzone w źródłach. Które sezony są kompletne, piszemy na stronie <a class="more" href="#mecze/${y}">Mecz po meczu</a>.</p><div class="medals games season"><div>${squadLists(rows)}</div></div>`:''}
+ ${rows.length?`<h2 class="gap">Mecze</h2><p class="note">${games(rows.length)} • ${balance(rows)}. Wpisujemy spotkania potwierdzone w źródłach.</p>${covered(name)}<div class="medals games season"><div>${squadLists(rows)}</div></div>`:''}
  ${squad.length?`<h2 class="gap">Skład</h2>${squad.map(([,q,league,ref,url,list])=>`${scoreTable([squadName(q)+', '+league,'Wygrane','Przegrane','Skuteczność'],list.map(([p,a,b])=>[personLink(p),a,b,share(a,b)]),squadName(q)+', '+league)}<p class="note">Pojedynki singlowe. ${proof(ref)} ${link(url,'Ranking ligowy','more')}</p>`).join('')}`:''}
  ${told.length?`<h2 class="gap">W kronice</h2><div class="told">${told.map(([i,t])=>`<section><div><span class="meta">Rozdział ${i}</span><a class="more" href="#kronika/${i}">${esc(D.chapters[i-1].title)} ${arrow}</a></div><div>${t.map(para).join('')}</div></section>`).join('')}</div>`:''}
  ${press.length?`<aside class="archive-cross"><h2>W prasie</h2>${press.map(r=>`<a href="#archiwum/${r.id}"><span class="meta">${esc(r.date)}</span><span>${tidy(r.lead)} ${arrow}</span></a>`).join('')}</aside>`:''}
@@ -633,6 +653,56 @@ function season(y){
  <a class="related" href="#kronika/${n}"><span class="meta">Kronika</span>${esc(D.chapters[n-1].title)} ${arrow}</a>
  <nav class="pager" aria-label="Poprzedni i następny sezon">${step(D.seasons[at-1],'← Wcześniej')}${step(D.seasons[at+1],'Później →')}</nav></section>`;
 }
+// Kartka z kalendarza. Adres #dzien/1015 to 15 października.
+const monthName=['','stycznia','lutego','marca','kwietnia','maja','czerwca','lipca','sierpnia','września','października','listopada','grudnia'];
+const dayCode=(m,d)=>m*100+d;
+const dayText=n=>n%100+' '+monthName[n/100|0];
+const dayPath=n=>'dzien/'+String(n).padStart(4,'0');
+const diary=(()=>{let map;return()=>{
+ if(map)return map;
+ map=new Map();
+ const put=(n,kind,item)=>{if(!map.has(n))map.set(n,{events:[],games:[],press:[]});map.get(n)[kind].push(item);};
+ D.calendar.forEach(r=>{const m=r[0].match(/^(\d+) ([IVX]+) (\d{4})$/);if(m)put(dayCode(roman.indexOf(m[2]),+m[1]),'events',[+m[3],r]);});
+ D.matches.forEach(r=>{const m=r[1].match(/^(\d{4})-(\d\d)-(\d\d)$/);if(m)put(dayCode(+m[2],+m[3]),'games',[+m[1],r]);});
+ archiveIndex.forEach(r=>{if(r.year&&r.order%100)put(r.order%1e4,'press',[r.year,r]);});
+ for(const s of map.values())for(const k in s)s[k].sort((a,b)=>a[0]-b[0]);
+ return map;
+};})();
+const diaryDays=()=>[...diary().keys()].sort((a,b)=>a-b);
+const nextDay=(n,step)=>{const all=diaryDays(),at=step>0?all.find(x=>x>n):all.findLast(x=>x<n);return at||(step>0?all[0]:all[all.length-1]);};
+const today=()=>{const t=new Date();return dayCode(t.getMonth()+1,t.getDate());};
+// Gdy pod dzisiejszą datą nic nie ma, pokazujemy najbliższą następną.
+const openDay=()=>diary().has(today())?today():nextDay(today(),1);
+const side=r=>r[0]<'1969/70'?'Motława':'MRKS';
+const sheetOf=n=>`<span class="tear" aria-hidden="true"><small>${monthName[n/100|0]}</small><b>${n%100}</b></span>`;
+function leaf(){
+ const n=openDay(),s=diary().get(n);
+ const lines=[...s.events.map(([y,r])=>[y,clean(r[1])]),...s.games.map(([y,r])=>[y,`${side(r)} – ${r[3]} ${r[5]}, ${squadName(r[2]).toLowerCase()}, ${r[6]}`]),...s.press.map(([y,r])=>[y,`${r.journal==='Inne'?'Gazeta':'„'+r.journal+'”'}. ${r.lead}`])].slice(0,3).sort((a,b)=>a[0]-b[0]);
+ return `<section class="wrap leaf">${sheetOf(n)}<div><span class="meta">${n===today()?'Tego dnia':'Najbliższa kartka'}</span><h2>${dayText(n)}</h2>
+ <ul>${lines.map(([y,t])=>`<li><b>${y}</b><span>${tidy(t)}</span></li>`).join('')}</ul>
+ <a class="more" href="#${dayPath(n)}">Zobacz wszystko z ${dayText(n)} ${arrow}</a></div></section>`;
+}
+function day(n){
+ const m=n/100|0,d=n%100;if(m<1||m>12||d<1||d>new Date(2028,m,0).getDate())return '';
+ const s=diary().get(n)||{events:[],games:[],press:[]},back=nextDay(n,-1),next=nextDay(n,1),some=s.events.length+s.games.length+s.press.length;
+ const pick=(name,label,list,on)=>`<label>${label}<select data-day="${name}">${list.map(([v,t])=>`<option value="${v}"${v===on?' selected':''}>${t}</option>`).join('')}</select></label>`;
+ return `<section class="wrap content sources"><a class="back" href="#kalendarium">← Kalendarium</a>
+ ${section('Kartka z kalendarza',dayText(n),some?'':'Pod tą datą nie mamy meczu, wydarzenia ani artykułu. Zajrzyj na sąsiednią kartkę albo wybierz inny dzień.')}
+ <form class="seek" aria-label="Wybierz dzień">${pick('d','Dzień',Array.from({length:31},(_,i)=>[i+1,i+1]),d)}${pick('m','Miesiąc',monthName.slice(1).map((t,i)=>[i+1,t]),m)}</form>
+ ${s.events.length?`<h2 class="gap">Wydarzenia</h2><ol class="calendar">${s.events.map(([y,r])=>`<li><b>${y}</b><p>${cite(r[1])}</p><a href="#${r[2]}" title="${esc(titleOf(r[2]))}">${kinds[key(r[2])]} ${r[2].split('/')[1]||''} ${arrow}</a></li>`).join('')}</ol>`:''}
+ ${s.games.length?`<h2 class="gap">Mecze</h2><div class="medals games">${[...new Set(s.games.map(g=>g[0]))].map(y=>`<section class="year"><h2><a href="#sezon/${s.games.find(g=>g[0]===y)[1][0].slice(0,4)}" title="Sezon ${s.games.find(g=>g[0]===y)[1][0]}">${y}</a></h2><div>${squadLists(s.games.filter(g=>g[0]===y).map(g=>g[1]))}</div></section>`).join('')}</div>`:''}
+ ${s.press.length?`<aside class="archive-cross"><h2>W gazetach z tego dnia</h2>${s.press.map(([y,r])=>`<a href="#archiwum/${r.id}"><span class="meta">${y}</span><span>${tidy(r.lead)} ${arrow}</span></a>`).join('')}</aside>`:''}
+ <p class="note">Zebraliśmy tu tylko wpisy z pełną datą. Przy części meczów znamy sam miesiąc albo dzień wydania gazety.</p>
+ <nav class="pager" aria-label="Poprzednia i następna kartka"><a href="#${dayPath(back)}"><small>← Wcześniej</small>${dayText(back)}</a><a href="#${dayPath(next)}"><small>Później →</small>${dayText(next)}</a></nav></section>`;
+}
+main.addEventListener('change',e=>{
+ if(!e.target.matches('[data-day]'))return;
+ const v=k=>+main.querySelector(`[data-day="${k}"]`).value;
+ // 31 lutego zamieniamy na ostatni dzień miesiąca.
+ const m=v('m'),d=Math.min(v('d'),new Date(2028,m,0).getDate());
+ keep();leaving=true;location.hash=dayPath(dayCode(m,d));
+});
+main.addEventListener('submit',e=>{if(e.target.matches('.seek'))e.preventDefault();});
 function halls(){
  return `<article class="reader"><div class="crumb"><a href="#kronika">← Kronika</a></div>
  ${section('Miejsca','Gdzie grała sekcja','Od stoczniowej sali na Ostrowiu przez szkoły do hali na Zaspie. Zebraliśmy to, co o miejscach gry mówią gazety, klub i radiowe wspomnienie.')}
@@ -693,7 +763,7 @@ function questions(){
  ${D.questions.map(([q,,,mark,seek])=>`<h2 class="asks"><a href="#pytania/${mark}">${tidy(q)} ${arrow}</a></h2>${para(seek)}`).join('')}</div></article>`;
 }
 const routes = {
- medale:[medals,human,D.people.length],kalendarium:[calendar],sezony:[seasons,seasons,2100],sezon:[seasons,season,2100],sale:[halls],mecze:[results,results,2100],sklady:[lineups],osoby:[persons,human,D.people.length],pytania:[questions],skrot:[brief],apel:[()=>asked('motlawa-1965')?question(asked('motlawa-1965')):questions()],nowosci:[news],
+ medale:[medals,human,D.people.length],kalendarium:[calendar],sezony:[seasons,seasons,2100],sezon:[seasons,season,2100],sale:[halls],mecze:[results,results,2100],sklady:[lineups],osoby:[persons,human,D.people.length],pytania:[questions],skrot:[brief],apel:[()=>asked('motlawa-1965')?question(asked('motlawa-1965')):questions()],nowosci:[news],dzien:[()=>day(openDay()),day,1231],
  start:[home],kronika:[chapters,chapter,D.chapters.length],ludzie:[people,person,D.photos.length],
  zdjecia:[gallery,gallery,views.length],prasa:[press,paper,D.papers.length],zrodla:[sources,sources,D.sources.length-1],
  archiwum:[pressArchive,archiveDetail,D.sources.length-1],roczniki:[issues],poczatki:[origins]
@@ -721,7 +791,7 @@ function route(){
  if(key&&k!==key&&key!=='tresc'&&key!=='gora'||id&&!body||!id&&!foe&&!ask&&/[^/]/.test(rest))main.insertAdjacentHTML('afterbegin','<p class="wrap lost">Nie ma strony o takim adresie. Skorzystaj z tej albo z wyszukiwarki.</p>');
  document.title=(foe?foe+' • ':'')+(k==='start'?'Od Motławy do MRKS • Tenis stołowy w Gdańsku':main.querySelector('h1').textContent+' • MRKS Gdańsk');
  nav.querySelectorAll('a').forEach(a=>{
-  const active=({poczatki:'kronika',skrot:'kronika',kalendarium:'kronika',sezony:'kronika',sezon:'kronika',mecze:'kronika',sklady:'kronika',sale:'kronika',pytania:'kronika',apel:'kronika',osoby:'ludzie',roczniki:'archiwum',prasa:'archiwum'})[k]||k;
+  const active=({poczatki:'kronika',skrot:'kronika',kalendarium:'kronika',sezony:'kronika',sezon:'kronika',mecze:'kronika',sklady:'kronika',sale:'kronika',dzien:'kronika',pytania:'kronika',apel:'kronika',osoby:'ludzie',roczniki:'archiwum',prasa:'archiwum'})[k]||k;
   if(a.hash==='#'+active) a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');
  });
  const was=history.state;leaving=false;
@@ -965,6 +1035,7 @@ D.people.forEach(([n,paths],i)=>{const own=medalsOf(i+1);entry('osoby/'+(i+1),ow
 entry('skrot','Kronika','Historia w trzy minuty',D.short.map(([a,b,c])=>a+'. '+b+'. '+c),'skrót streszczenie w skrócie najważniejsze');
 entry('medale','Kronika','Medale i tytuły',[D.medalLead,...D.medalNotes]);
 entry('kalendarium','Kronika','Kalendarium',D.calendar.map(([a,b])=>a+' '+b));
+entry('dzien','Kronika','Kartka z kalendarza',['Mecze, wydarzenia i gazety z wybranego dnia roku'],'tego dnia rocznica urodziny data dzień');
 entry('sezony','Kronika','Sezon po sezonie',D.seasons.flatMap(([s,w,m])=>[w&&`${s}, kobiety: ${w.replace('|',' ')}`,m&&`${s}, mężczyźni: ${m.replace('|',' ')}`].filter(Boolean)));
 D.seasons.forEach(([s,w,m])=>entry('sezon/'+s.slice(0,4),'Sezon','Sezon '+s,[w&&`Kobiety: ${w.replace('|',' ')}`,m&&`Mężczyźni: ${m.replace('|',' ')}`].filter(Boolean)));
 entry('mecze','Kronika','Mecz po meczu',D.matches.map(r=>`${squadName(r[2])}, ${r[3]} ${r[5]}, ${matchLine(r,true).join(', ')}`),'wyniki spotkań z rywalami');
