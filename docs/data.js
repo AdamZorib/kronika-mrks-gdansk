@@ -47,11 +47,11 @@ window.MRKS = {
         "Jesienią 1972 roku MRKS wygrał cztery mecze II ligi. Na początku października pokonał Hutnika Warszawa 9:2 i 10:1, a w listopadzie dwa razy po 8:3 AZS Białystok. Zimą i wiosną gazeta zapowiadała w Gdańsku mecze z Tęczą i Eltą z Łodzi oraz z Neptunem Starogard Gdański. Ich wyników nie znaleźliśmy. W czerwcu 1973 roku MRKS wygrał oba spotkania z Elektrykiem Poznań, 7:4 i 8:3.[277,283,274,278,279,281] Końcowej tabeli nie mamy. W maju „Nowiny Rzeszowskie” i „Nowiny Gliwickie” zaliczyły MRKS do mistrzów grup, którzy powalczą o I ligę. W czerwcowym turnieju zagrał jednak Start Włocławek, a awans wywalczyły Stal Stalowa Wola i AZS Gliwice.[665,666,701,882] W marcu 1973 roku Ryszard Weisbrodt znalazł się wśród dziesięciorga trenerów i wychowawców wyróżnionych w województwie przez Związek Młodzieży Socjalistycznej. Klubów gazeta nie wymieniła.[275]",
         "Pod koniec czerwca 1973 roku juniorki i juniorzy MRKS zdobyli w Lublinie drużynowe mistrzostwo Polski. Turniej zaczął się w czwartek 28 czerwca rano, w sali gimnastycznej Szkoły Podstawowej nr 18 przy alei Długosza.[713] Startowało 35 drużyn. W meczu o pierwsze miejsce juniorki wygrały 3:1 z Siarką Tarnobrzeg, w której grały siostry Ewa i Bożena Olek. Juniorzy pokonali w swoim finale Karpaty Krosno 5:2. Wyniki podały „Nowiny Rzeszowskie”. Wymieniły zawodników obu pokonanych drużyn, ale nie gdańszczan.[688] Miesiąc wcześniej, na mistrzostwach Polski w Gliwicach, Tadeusz Klimkowski zajął drugie miejsce w singlu młodzików. Finał przegrał 11:21 i 19:21 ze Stefanem Dryszlem z miejscowego AZS. Debla Dryszel wygrał w parze z Leszkiem Kucharskim, którego gazeta zapisała już jako zawodnika AZS Gdańsk.[702]",
         "W lipcu w hali Wandy w Nowej Hucie odbyły się finały tenisa stołowego III Ogólnopolskiej Spartakiady Młodzieży. Grażyna Mioduszewska wygrała singla dziewcząt. W finale pokonała 2:1 Ewę Olek.[612,662,689] Jacek Mielewczyk i Tadeusz Klimkowski przegrali finał debla 1:2, a ostatniego seta 21:23. W mikście Mielewczyk i Teresa Zamiela zajęli drugie miejsce, po finale przegranym 1:2. „Gazeta Krakowska” pomyliła nazwisko gdańszczanki, podał je „Głos Nowej Huty”. Cała czwórka występowała jako reprezentacja Gdańska, bez nazw klubów.[612,662] Na pierwszej stronie tego samego numeru „Głosu Nowej Huty” jest zdjęcie gdańskiego debla w czasie gry.[613]",
-        "Pierwsza drużyna MRKS nadal grała w II lidze. We wrześniu 1973 roku wygrała w Starogardzie z Neptunem 8:3 i 10:1, a w listopadzie w Szczecinie dwa razy po 8:3 z Czarnymi. Pod koniec miesiąca dwukrotnie uległa rezerwom Startu Włocławek, 4:7 i 3:8.[284,285,286] W grudniu Bogdan Niedziałkowski był już zawodnikiem Arki Gdynia, która prowadziła w lidze okręgowej.[287]",
+        "Pierwsza drużyna MRKS nadal grała w II lidze. We wrześniu 1973 roku wygrała w Starogardzie z Neptunem 8:3 i 10:1.[284] Po czterech meczach była druga w tabeli. W październiku przegrała ze Ślęzą Wrocław 1:10 i 4:7 i spadła na czwarte miejsce.[988,989] W listopadzie wygrała w Szczecinie dwa razy po 8:3 z Czarnymi, a pod koniec miesiąca dwukrotnie uległa Startowi Włocławek, 4:7 i 3:8. „Dziennik Bałtycki” napisał o rezerwach Startu. Tabele wymieniają jednak w tej grupie tylko Start Włocławek, który wiosną walczył o awans do ekstraklasy.[285,286,992] W grudniu Bogdan Niedziałkowski był już zawodnikiem Arki Gdynia, która prowadziła w lidze okręgowej.[287]",
         "W styczniu 1974 roku Teresa Zamiela i Grażyna Mioduszewska wystąpiły w Lubinie w 42. indywidualnych mistrzostwach Polski. Razem zajęły piąte miejsce w deblu, a Zamiela była siódma w singlu. W mikście Mioduszewska i Marek Skibiński z Włocławka zajęli piąte miejsce, a Zamiela i Adam Pade ze Szczecina szóste. Magdalena Kucharska, wtedy już zawodniczka AZS Gdańsk, była szósta w deblu.[7] W mikście wystąpiła z synem Leszkiem.[451]",
         "W niedzielę 27 stycznia 1974 roku w sali gdyńskiego Startu reprezentacje juniorskie Polski i NRD rozegrały dwa mecze. Z pięciorga polskich zawodników czworo reprezentowało MRKS.[6]",
         "Teresa Zamiela i Grażyna Mioduszewska wygrały 3:0. Jacek Mielewczyk i Tadeusz Klimkowski z MRKS zagrali z Leszkiem Kucharskim, który reprezentował już SZS-AZS. Czternastoletni Polacy pokonali starszych o dwa i trzy lata przeciwników 5:4.[6,8,13]",
-        "W sobotę 16 lutego 1974 roku MRKS pokonał AZS Gdańsk 9:2, a nazajutrz przegrał rewanż 5:6. W marcu dwa razy wygrał ze Ślęzą Wrocław, 6:5 i 7:4. Wiosną przywiózł dwa zwycięstwa z Chodzieży, 7:4 i 8:3. W Gorzowie po porażce z Wartą 4:7 wygrał rewanż 8:3.[270,271,272,273]",
+        "W sobotę 16 lutego 1974 roku MRKS pokonał AZS Gdańsk 9:2, a nazajutrz przegrał rewanż 5:6.[270] Kilka dni wcześniej „Przegląd Sportowy” podał wyniki rewanżów z Neptunem. MRKS wygrał oba po 11:0.[990] W marcu dwa razy wygrał ze Ślęzą Wrocław, 6:5 i 7:4. Wiosną przywiózł dwa zwycięstwa z Chodzieży, 7:4 i 8:3. W Gorzowie po porażce z Wartą 4:7 wygrał rewanż 8:3.[271,272,273] Na koniec sezonu dwa razy pokonał Czarnych po 10:1 i dwa razy przegrał ze Startem, 3:8 i 2:9.[991] Wygrał 18 z 28 spotkań i zajął trzecie miejsce w grupie C, za Startem i Ślęzą, a przed AZS Gdańsk.[992]",
         "W czerwcu 1974 roku w Kielcach juniorki MRKS zdobyły medal drużynowych mistrzostw Polski. Trzecią Wandę wyprzedziły MRKS i Start Włocławek. Trzy krakowskie gazety wymieniają MRKS na pierwszym miejscu, więc prawdopodobnie to gdańszczanki zostały mistrzyniami. Żadna nie napisała tego wprost.[611,660,661] Wśród juniorów zwyciężyła Wanda, a MRKS gazety wymieniły za Startem i przed AZS Gdańsk. Wanda wygrała z każdą z tych drużyn 5:1.[660,661]",
         "W sezonie 1974/75 MRKS grał w ośmiozespołowej grupie II ligi. W kwietniu 1975 roku dwa razy pokonał Wiskord Szczecin, 9:2 i 8:3. Po 22 meczach był drugi, z szesnastoma zwycięstwami i bilansem gier 147:95. AZS Gdańsk, który prowadził, wygrał o jeden mecz więcej.[639]",
         "W kwietniu 1975 roku tenisistki MRKS zdobyły drużynowe wicemistrzostwo Polski. W turnieju grało 28 drużyn. Gdańszczanki wyprzedziła tylko Spójnia Warszawa, a trzecie miejsce zajęło Zagłębie Lubin, w którym grały Alicja Skrzypicka i Danuta Mania. Składu MRKS gazety nie podały.[382,383,453,454,458] Grano najpewniej w Lubinie. W sobotę 12 kwietnia „Dziennik Łódzki” zapowiadał zawody na „dziś i jutro w Lubinie” i wymieniał pięć łódzkich drużyn.[615] Lubin podał też „Dziennik Bałtycki”, a „Echo Krakowa” dostało wiadomość o turnieju z Wrocławia.[382,470] „Gazeta Krakowska” i „Nowiny Rzeszowskie” wydrukowały Lublin.[454,458] Rok później w Słupsku tytuł odebrał Spójni ROW Rybnik. W relacji z tego turnieju „Nowiny” wymieniły AZS Gdańsk, a o MRKS nie wspomniały.[455]",
@@ -4628,6 +4628,26 @@ window.MRKS = {
     [
       "Lubelskie Centrum Dokumentacji Historii Sportu UMCS, Lucjan Piątek – kronikarz lubelskiego sportu, 11 V 2026.",
       "https://historiasportu.umcs.lublin.pl/2026/05/lucjan-piatek-kronikarz-lubelskiego-sportu/"
+    ],
+    [
+      "„Gazeta Zielonogórska”, 11 X 1973, nr 242, s. 8, Kształtuje się czołówka II ligi tenisa stołowego.",
+      "https://zbc.uz.zgora.pl/Content/39411/Nr_242_11-10-1973.pdf?handler=pdf#page=8"
+    ],
+    [
+      "„Gazeta Zielonogórska”, 26 X 1973, nr 255, s. 8, Na stołach ping-pongowych.",
+      "https://zbc.uz.zgora.pl/Content/39424/Nr_255_26-10-1973.pdf?handler=pdf#page=8"
+    ],
+    [
+      "„Przegląd Sportowy”, 14 II 1974, nr 31 (6050), s. 5, W II lidze pingpongowej.",
+      "https://mbc.cyfrowemazowsze.pl/Content/134503/00144604_-_Przeglad-Sportowy-1974-nr-31-6050-14-II-_P-703.pdf#page=5"
+    ],
+    [
+      "„Gazeta Zielonogórska”, 10 V 1974, nr 110, s. 8, Tenis stołowy.",
+      "https://zbc.uz.zgora.pl/Content/39587/Nr_110_10-05-1974.pdf?handler=pdf#page=8"
+    ],
+    [
+      "„Przegląd Sportowy”, 14 V 1974, nr 94 (6113), s. 5, Drugi front zakończył rozgrywki.",
+      "https://mbc.cyfrowemazowsze.pl/Content/134301/00144717_-_Przeglad-Sportowy-1974-nr-94-6113-14-V-_P-703.pdf#page=5"
     ]
   ],
   "extra39": [
@@ -9246,7 +9266,7 @@ window.MRKS = {
     ],
     [
       "Kto grał w młodzieżowych drużynach z lat 1973–1980?",
-      "W czerwcu 1973 roku juniorki i juniorzy MRKS zdobyli w Lublinie drużynowe mistrzostwo Polski.[688] „Kurier Lubelski” napisał o rozpoczęciu turnieju, ale na stronach sportowych do 3 lipca nie podał wyników.[713] Relacja mogła trafić do kronik lubelskiego sportu Lucjana Piątka. Większość z nich jest dostępna w czytelni Instytutu Historii UMCS w Lublinie.[987] Rok później w Kielcach juniorki zajęły pierwsze lub drugie miejsce w drużynowych mistrzostwach Polski.[611,661] Wyniki mogło podać kieleckie „Słowo Ludu”. Juniorzy MRKS zdobyli drużynowe wicemistrzostwo Polski w Łomży w 1976 roku i w Nysie rok później. Juniorki były trzecie we Wrocławiu w 1980 roku. Gazety podały tylko kolejność drużyn. Szukamy nazwisk, dyplomów i zdjęć.[469,525,526]",
+      "W czerwcu 1973 roku juniorki i juniorzy MRKS zdobyli w Lublinie drużynowe mistrzostwo Polski.[688] „Kurier Lubelski” napisał o rozpoczęciu turnieju, ale na stronach sportowych do 3 lipca nie podał wyników.[713] Relacja mogła trafić do kronik lubelskiego sportu Lucjana Piątka. Większość z nich jest dostępna w czytelni Instytutu Historii UMCS w Lublinie.[987] Nie czytaliśmy też „Głosu Wybrzeża” z przełomu czerwca i lipca 1973 roku, który biblioteka udostępnia tylko w sieci Uniwersytetu Gdańskiego. Rok później w Kielcach juniorki zajęły pierwsze lub drugie miejsce w drużynowych mistrzostwach Polski.[611,661] Wyniki mogło podać kieleckie „Słowo Ludu”. Juniorzy MRKS zdobyli drużynowe wicemistrzostwo Polski w Łomży w 1976 roku i w Nysie rok później. Juniorki były trzecie we Wrocławiu w 1980 roku. Gazety podały tylko kolejność drużyn. Szukamy nazwisk, dyplomów i zdjęć.[469,525,526]",
       "kronika/4"
     ],
     [
@@ -11993,6 +12013,12 @@ window.MRKS = {
   "news": [
     [
       "1 I 2027",
+      "Trzecie miejsce w II lidze 1973/74",
+      "Znamy końcową tabelę i osiem nowych wyników. MRKS wygrał 18 z 28 spotkań i był trzeci, za Startem Włocławek i Ślęzą Wrocław. Brakuje jeszcze sześciu meczów z jesieni 1973 roku, z AZS Gdańsk, Polonią Chodzież i Wartą Gorzów.[992,991,989]",
+      "mecze"
+    ],
+    [
+      "1 I 2027",
       "Szesnaście medali z lat 2001–2004",
       "Kadetki MRKS zdobyły drużynowe mistrzostwo Polski w maju 2004 roku w Gnieźnie. Grały Natalia Partyka, Joanna Ściblak i Aleksandra Dzierżek. Z tej samej gazety znamy medale Alana Wosia, Filipa Szymańskiego, Pawła Lemańskiego i Marty Smętek z 2001 roku oraz trzy brązowe medale Partyki z 2003 roku.[982,967,969]",
       "medale"
@@ -13399,6 +13425,31 @@ window.MRKS = {
           "1–42"
         ]
       ]
+    ],
+    [
+      "„Gazeta Zielonogórska”",
+      [
+        [
+          "1973",
+          2,
+          "242, 255"
+        ],
+        [
+          "1974",
+          1,
+          "110"
+        ]
+      ]
+    ],
+    [
+      "„Przegląd Sportowy”",
+      [
+        [
+          "1974",
+          2,
+          "31, 94"
+        ]
+      ]
     ]
   ],
   "seasonNote": "Jeszcze w pierwszej połowie lat siedemdziesiątych w jednej drużynie mogli grać kobiety i mężczyźni. W listopadzie 1967 roku w lidze międzywojewódzkiej, w której grała też Motława, punkt dla Wisły Tczew zdobyła para Padarewska i Janusz. W kwietniu 1972 roku w drugoligowej drużynie MRKS punktowała Teresa Zamiela. W ekstraklasie zespół tworzyło trzech zawodników i jedna zawodniczka, a od jesieni 1975 roku czterech mężczyzn i dwie kobiety. W maju 1976 roku „Nowiny” zapowiedziały, że od nowego sezonu drużyny męskie i żeńskie będą grać w I i II lidze osobno. Wyniki z lat 1965–1976 wpisujemy w kolumnie mężczyzn także wtedy, gdy skład był mieszany.[262,269,440,456]",
@@ -13448,7 +13499,7 @@ window.MRKS = {
     [
       "1973/74",
       "",
-      "II liga|Dziesięć wygranych i cztery porażki w czternastu znanych meczach.[284,285,286,270,271,272,273]",
+      "II liga|3. miejsce wśród ośmiu drużyn w grupie C. W 28 meczach 18 wygranych, bilans gier 186:122. Brakuje wyników sześciu spotkań z pierwszej rundy.[992]",
       4
     ],
     [
@@ -15301,6 +15352,26 @@ window.MRKS = {
     "882": [
       "Kto wszedł do I ligi w 1973 roku",
       "Telefon ze Stalowej Woli po turnieju mistrzów grup II ligi. Awansowały Stal Stalowa Wola i AZS Gliwice. Start Włocławek przegrał oba mecze. MRKS w tym turnieju nie grał."
+    ],
+    "988": [
+      "MRKS drugi po dwóch seriach",
+      "Po czterech meczach II ligi MRKS miał trzy zwycięstwa i bilans gier 31:13. Wyprzedzał go tylko Start Włocławek."
+    ],
+    "989": [
+      "Dwie porażki ze Ślęzą",
+      "Ślęza Wrocław pokonała MRKS 10:1 i 7:4. Po ośmiu meczach gdańszczanie byli na czwartym miejscu, z takim samym bilansem jak AZS Gdańsk."
+    ],
+    "990": [
+      "Dwa razy 11:0",
+      "MRKS pokonał Neptuna dwa razy po 11:0. Po szesnastu meczach był trzeci w grupie C. Gazeta wydrukowała „Neptun Stargard” zamiast Starogard."
+    ],
+    "991": [
+      "Ostatnia kolejka sezonu 1973/74",
+      "MRKS wygrał z Czarnymi Szczecin dwa razy po 10:1, a ze Startem Włocławek przegrał 3:8 i 2:9."
+    ],
+    "992": [
+      "Końcowa tabela II ligi 1973/74",
+      "MRKS zajął trzecie miejsce w grupie C. Wygrał 18 z 28 spotkań, a bilans gier miał 186:122. Przy wynikach ze Startem gazeta zapisała klub jako „MPKS”."
     ]
   },
   "matches": [
@@ -15546,13 +15617,25 @@ window.MRKS = {
     ],
     [
       "1973/74",
-      "1973-11",
+      "~1973-10-26",
       "m",
-      "Czarni Szczecin",
-      "w",
-      "8:3",
+      "Ślęza Wrocław",
+      "",
+      "1:10",
       "II liga",
-      "285",
+      "989",
+      "",
+      4
+    ],
+    [
+      "1973/74",
+      "~1973-10-26",
+      "m",
+      "Ślęza Wrocław",
+      "",
+      "4:7",
+      "II liga",
+      "989",
       "",
       4
     ],
@@ -15572,23 +15655,59 @@ window.MRKS = {
       "1973/74",
       "1973-11",
       "m",
-      "Start II Włocławek",
+      "Czarni Szczecin",
+      "w",
+      "8:3",
+      "II liga",
+      "285",
+      "",
+      4
+    ],
+    [
+      "1973/74",
+      "1973-11",
+      "m",
+      "Start Włocławek",
       "",
       "4:7",
       "II liga",
       "286",
-      "",
+      "„Dziennik Bałtycki” pisał o rezerwach Startu",
       4
     ],
     [
       "1973/74",
       "1973-11",
       "m",
-      "Start II Włocławek",
+      "Start Włocławek",
       "",
       "3:8",
       "II liga",
       "286",
+      "„Dziennik Bałtycki” pisał o rezerwach Startu",
+      4
+    ],
+    [
+      "1973/74",
+      "~1974-02-14",
+      "m",
+      "Neptun Starogard Gdański",
+      "",
+      "11:0",
+      "II liga",
+      "990",
+      "",
+      4
+    ],
+    [
+      "1973/74",
+      "~1974-02-14",
+      "m",
+      "Neptun Starogard Gdański",
+      "",
+      "11:0",
+      "II liga",
+      "990",
       "",
       4
     ],
@@ -15685,6 +15804,54 @@ window.MRKS = {
       "8:3",
       "II liga",
       "273",
+      "",
+      4
+    ],
+    [
+      "1973/74",
+      "~1974-05-10",
+      "m",
+      "Czarni Szczecin",
+      "",
+      "10:1",
+      "II liga",
+      "991",
+      "",
+      4
+    ],
+    [
+      "1973/74",
+      "~1974-05-10",
+      "m",
+      "Czarni Szczecin",
+      "",
+      "10:1",
+      "II liga",
+      "991",
+      "",
+      4
+    ],
+    [
+      "1973/74",
+      "~1974-05-10",
+      "m",
+      "Start Włocławek",
+      "",
+      "3:8",
+      "II liga",
+      "991,992",
+      "",
+      4
+    ],
+    [
+      "1973/74",
+      "~1974-05-10",
+      "m",
+      "Start Włocławek",
+      "",
+      "2:9",
+      "II liga",
+      "991,992",
       "",
       4
     ],
