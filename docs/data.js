@@ -52,14 +52,14 @@ window.MRKS = {
         "Teresa Zamiela i Grażyna Mioduszewska wygrały 3:0. Jacek Mielewczyk i Tadeusz Klimkowski z MRKS zagrali z Leszkiem Kucharskim, który reprezentował już SZS-AZS. Czternastoletni Polacy pokonali starszych o dwa i trzy lata przeciwników 5:4.[6,8,13]",
         "W sobotę 16 lutego 1974 roku MRKS pokonał AZS Gdańsk 9:2, a nazajutrz przegrał rewanż 5:6. W marcu dwa razy wygrał ze Ślęzą Wrocław, 6:5 i 7:4. Wiosną przywiózł dwa zwycięstwa z Chodzieży, 7:4 i 8:3. W Gorzowie po porażce z Wartą 4:7 wygrał rewanż 8:3.[270,271,272,273]",
         "W czerwcu 1974 roku juniorki MRKS zdobyły medal drużynowych mistrzostw Polski. Według „Głosu Nowej Huty” trzecią Wandę wyprzedziły MRKS i Start Włocławek. Nie wiemy, która z tych dwóch drużyn wygrała. Wśród juniorów zwyciężyła Wanda, a MRKS gazeta wymieniła za Startem i przed AZS Gdańsk.[611]",
-        "W kwietniu 1975 roku tenisistki MRKS zdobyły drużynowe wicemistrzostwo Polski. W turnieju grało 28 drużyn. Gdańszczanki wyprzedziła tylko Spójnia Warszawa, a trzecie miejsce zajęło Zagłębie Lubin, w którym grały Alicja Skrzypicka i Danuta Mania. Składu MRKS gazety nie podały.[382,383,453,454,458] Miejsca zawodów nie jesteśmy pewni. 14 kwietnia „Gazeta Krakowska” i „Nowiny Rzeszowskie” napisały, że grano w Lublinie, a „Dziennik Bałtycki”, że w Lubinie. „Echo Krakowa” dostało wiadomość o turnieju z Wrocławia, co wskazuje raczej na Lubin.[382,454,458,470] Rok później w Słupsku tytuł odebrał Spójni ROW Rybnik. W relacji z tego turnieju „Nowiny” wymieniły AZS Gdańsk, a o MRKS nie wspomniały.[455]",
+        "W kwietniu 1975 roku tenisistki MRKS zdobyły drużynowe wicemistrzostwo Polski. W turnieju grało 28 drużyn. Gdańszczanki wyprzedziła tylko Spójnia Warszawa, a trzecie miejsce zajęło Zagłębie Lubin, w którym grały Alicja Skrzypicka i Danuta Mania. Składu MRKS gazety nie podały.[382,383,453,454,458] Grano najpewniej w Lubinie. W sobotę 12 kwietnia „Dziennik Łódzki” zapowiadał zawody na „dziś i jutro w Lubinie” i wymieniał pięć łódzkich drużyn.[615] Lubin podał też „Dziennik Bałtycki”, a „Echo Krakowa” dostało wiadomość o turnieju z Wrocławia.[382,470] „Gazeta Krakowska” i „Nowiny Rzeszowskie” wydrukowały Lublin.[454,458] Rok później w Słupsku tytuł odebrał Spójni ROW Rybnik. W relacji z tego turnieju „Nowiny” wymieniły AZS Gdańsk, a o MRKS nie wspomniały.[455]",
         "Jeszcze w kwietniu 1975 roku w Gliwicach Teresa Zamiela z MRKS i piętnastoletnia Jolanta Szatko z krakowskiej Wandy zdobyły brązowy medal mistrzostw Polski seniorek w deblu.[435,436,444] Prasa zapowiadała te zawody na 25–27 kwietnia. Wiesław Pięta, autor książek o tenisie stołowym, wspominał sześć stołów marki Tajfun i pełne trybuny.[449,450,451]",
         "W maju 1975 roku Zamiela zdobyła w Gdyni dwa tytuły mistrzyni Polski juniorek. W czwartek 29 maja w sali Startu wygrała finał singla 2:0, a w deblu zwyciężyła razem z Szatko.[436,437,438] W lipcu obie znalazły się w składzie reprezentacji Polski na mistrzostwa Europy juniorów w Zagrzebiu.[439]",
         "Sezon 1975/76 drużyna MRKS zaczęła w II lidze od dziesięciu zwycięstw w dziesięciu meczach. W grudniu 1975 roku wyprzedzała Odrę Wrocław i Stal Stocznię Szczecin.[502,503] 6 i 7 marca 1976 roku grała w Szczecinie dwa mecze z drugą w tabeli Stalą. Pierwszy przegrała 8:9, drugi wygrała 9:8 i zachowała cztery punkty przewagi.[504]",
         "W maju 1976 roku we Włocławku mistrzowie grup II ligi walczyli o wejście do I ligi. MRKS przegrał z GKS Jastrzębie 1:17 i ze Startem Włocławek 2:16. Awansowali obaj rywale.[468] Rybnickie „Nowiny” zapowiedziały wtedy, że od nowego sezonu drużyny męskie i żeńskie będą grać w I i II lidze osobno.[440]",
         "Juniorom poszło lepiej. Na mistrzostwach Polski w Łomży drużyna MRKS zajęła drugie miejsce, za Startem Włocławek, a przed Siemianowiczanką. „Echo Krakowa” napisało o tym 3 czerwca, ale nazwisk gdańszczan nie podało.[469]",
         "Klimkowski po latach wspominał dwa starty w mistrzostwach Europy juniorów, w austriackim Mödling w 1976 roku i we francuskim Vichy rok później. Najtrudniej było mu wytrzymać napięcie w ćwierćfinałach, kiedy do medalu brakowało jednego zwycięstwa.[8] We wrześniu 1977 roku „Dziennik Bałtycki” napisał, że Klimkowski i Jacek Mielewczyk wzmocnili AZS WSWF Gdańsk, późniejszy AZS AWF. Obaj należeli do kadry narodowej juniorów.[528] W sezonie 1978/79 akademicy, których trenował Giersz, zostali drużynowymi mistrzami Polski.[339]",
-        "W sezonie 1976/77 MRKS miał w II lidze dwóch rywali z Trójmiasta, Arkę Gdynia i Konradię Gdańsk. Jesienią przegrał w Szczecinie ze Stalą Stocznią 8:10. Mielewczyk i Klimkowski zdobyli po trzy punkty, a Weisbrodt jeden.[507] Gdańszczanie przegrali też z Elektrykiem Toruń. Na ostatni mecz pierwszej rundy Odra Wrocław przyjechała do Gdańska, ale się na nim nie stawiła.[289] W styczniu 1977 roku pokonał Burzę Wrocław i Olimpię Grudziądz, oba razy 15:3, oraz Ślęzę Wrocław 11:7. Po pierwszej rundzie był czwarty wśród dziesięciu drużyn.[288,289]",
+        "W sezonie 1976/77 MRKS miał w II lidze dwóch rywali z Trójmiasta, Arkę Gdynia i Konradię Gdańsk. Jesienią przegrał w Szczecinie ze Stalą Stocznią 8:10. Mielewczyk i Klimkowski zdobyli po trzy punkty, a Weisbrodt jeden.[507] Gdańszczanie przegrali też z Elektrykiem Toruń. Na ostatni mecz pierwszej rundy Odra Wrocław przyjechała do Gdańska, ale się na nim nie stawiła.[289] W styczniu 1977 roku MRKS pokonał Burzę Wrocław i Olimpię Grudziądz, oba razy 15:3, oraz Ślęzę Wrocław 11:7. Po pierwszej rundzie był czwarty wśród dziesięciu drużyn.[288,289]",
         "Drugą rundę MRKS zaczął 6 lutego 1977 roku od wygranej z Konradią 13:5.[508] W tym samym miesiącu zakończył serię pięciu zwycięstw Arki, wygrywając z nią 12:6. Ryszard Weisbrodt i Jacek Mielewczyk zdobyli po cztery punkty. Gdynian prowadził Bogdan Niedziałkowski, kilka lat wcześniej zawodnik MRKS.[290] Na początku marca MRKS uległ liderowi, Stali Stoczni Szczecin, 7:11.[327] W kwietniu, po wygranej z Burzą 11:7, gdańszczanie zajmowali trzecie miejsce.[291] Na dwa mecze przed końcem byli czwarci, za Stalą Stocznią, Elektrykiem Toruń i Ślęzą Wrocław. Końcowej tabeli nie znaleźliśmy.[509]",
         "Kobiety grały wtedy po raz pierwszy w osobnych ligach. We wrześniu 1976 roku na turniej eliminacyjny do Gdańska przyjechało 70 drużyn. Dziesięć weszło do I ligi, a trzydzieści do trzech grup II ligi. „Życie Radomskie” wymieniło pierwszoligowców i MRKS wśród nich nie ma. Czy klub wystawił drużynę, nie wiemy.[501]",
         "W styczniu 1977 roku Mielewczyk i Klimkowski byli też najlepsi w wojewódzkim turnieju klasyfikacyjnym. Wśród seniorek druga była Magdalena Kucharska, wtedy zawodniczka AZS Gdańsk.[288]",
@@ -264,7 +264,7 @@ window.MRKS = {
       "date": "Ludzie sekcji",
       "title": "Od zawodnika do trenera",
       "body": [
-        "Ryszard Weisbrodt wspominał, że na początku pracy w pomorskim związku wspólnie z Aleksandrem Mielewczykiem chciał przyciągnąć do stołów młodszych graczy. Jednym ze sposobów było organizowanie turniejów dla różnych grup wiekowych. Sam łączył wtedy grę z pracą organizatora.[43] W 1998 roku „Dziennik Bałtycki” przedstawił go jako wieloletniego prezesa okręgowego związku. Od 1985 roku kierował też Radą Okręgowych Związków Sportowych w Gdańsku.[394] Na początku stycznia 2011 roku, po rezygnacji Andrzeja Kawy, objął obowiązki prezesa PZTS.[605] We wrześniu 2016 roku wybrano go na kolejną kadencję prezesa. W sierpniu 2020 roku PZTS przyznał mu tytuł członka honorowego. W listopadzie 2026 roku Weisbrodt i Karol Skolimowski odebrali medale z okazji 95-lecia związku.[496,495,497]",
+        "Ryszard Weisbrodt wspominał, że na początku pracy w pomorskim związku wspólnie z Aleksandrem Mielewczykiem chciał przyciągnąć do stołów młodszych graczy. Jednym ze sposobów było organizowanie turniejów dla różnych grup wiekowych. Sam łączył wtedy grę z pracą organizatora.[43] W 1998 roku „Dziennik Bałtycki” przedstawił go jako wieloletniego prezesa okręgowego związku. Od 1985 roku kierował też Radą Okręgowych Związków Sportowych w Gdańsku.[394] 29 stycznia 2000 roku dziesięć klubów, a wśród nich MRKS, powołało Pomorski Wojewódzki Związek Tenisa Stołowego. Weisbrodt został jego pierwszym prezesem.[616] Na początku stycznia 2011 roku, po rezygnacji Andrzeja Kawy, objął obowiązki prezesa PZTS.[605] We wrześniu 2016 roku wybrano go na kolejną kadencję prezesa. W sierpniu 2020 roku PZTS przyznał mu tytuł członka honorowego. W listopadzie 2026 roku Weisbrodt i Karol Skolimowski odebrali medale z okazji 95-lecia związku.[496,495,497]",
         "Sprawozdanie MRKS za sezon 2022/23 wymienia Weisbrodta jako koordynatora sekcji. Treningi prowadzili też Karol Skolimowski, Krystian Kreft, Bronisław Zygmanowski i Agnieszka Kaczmarek. Sprawozdanie za sezon 2019/20 wymienia również Martę Krajewską, która pracowała z grupą w programie „Sportowe Marzenia”.[33,36]",
         "W czerwcu 2023 roku na liście wyróżnionych podczas Gdańskiej Gali Sportu Młodzieżowego znaleźli się Rafał Formela, Adrianna Licbarska i Wiktoria Wróbel. Był na niej także trener Karol Skolimowski.[44]",
         "W sobotę 21 listopada 2026 roku w turnieju OMIDA OPEN na Zaspie zagrały 53 osoby. Wygrał Grzegorz Krzewski, a w kategorii powyżej 60 lat Bogdan Kwidziński. Od poniedziałku do piątku na treningi przy Meissnera 1 można przyprowadzić dzieci w wieku od sześciu do dwunastu lat.[14,45,46]"
@@ -3121,6 +3121,18 @@ window.MRKS = {
     [
       "„Głos Nowej Huty”, 14 VIII 1971, nr 32, s. 5, Pingpongiści przed ważną próbą.",
       "https://cyfrowa.biblioteka.krakow.pl/Content/2517/PDF/nr32_1971.pdf#page=5"
+    ],
+    [
+      "„Dziennik Łódzki”, 12–13 IV 1975, nr 84 (8182), s. 2, Tenis stołowy, zapowiedź drużynowych mistrzostw Polski kobiet.",
+      "https://bc.wbp.lodz.pl/Content/64051/Dziennik_Lodzki_1975_nr84a.pdf#page=2"
+    ],
+    [
+      "J. Strawiński, Analiza efektywności funkcjonowania PWZTS, AWFiS 2025, s. 21, kluby założycielskie.",
+      "https://awf.gdansk.sisco.info/uploaded_files/serwis_files/attachments/bip/435/c5514c4f72480a51.pdf#page=21"
+    ],
+    [
+      "J. Strawiński, Analiza efektywności funkcjonowania PWZTS, AWFiS 2025, s. 66, archiwum związku.",
+      "https://awf.gdansk.sisco.info/uploaded_files/serwis_files/attachments/bip/435/c5514c4f72480a51.pdf#page=66"
     ]
   ],
   "extra39": [
@@ -3173,7 +3185,8 @@ window.MRKS = {
   "notes": [
     "W katalogu Archiwum Państwowego w Gdańsku figurują akta klubu pod nazwą „Viktoria Klub Sportowy Gdańsk – Ostrów” z lat 1957–1969. Protokoły zebrań i sprawozdania za lata 1964–1965 mogłyby wyjaśnić, kiedy pojawiła się sekcja. W katalogu brak skanów.[59,75]",
     "W inwentarzu Prezydium Wojewódzkiej Rady Narodowej w Gdańsku figurują sprawozdania za lata 1957–1965 oraz materiały z imprez sportowych. Razem z aktami Victorii to siedem jednostek, które mogą pomóc ustalić, kiedy powstała sekcja.[59,75,76]",
-    "W Archiwum Państwowym w Gdańsku zachowały się także akta Gdańskiej Stoczni Remontowej z lat 1954–1989. Katalog wymienia 113 jednostek. Nie wiadomo, czy zawierają zdjęcia drużyny.[60]"
+    "W Archiwum Państwowym w Gdańsku zachowały się także akta Gdańskiej Stoczni Remontowej z lat 1954–1989. Katalog wymienia 113 jednostek. Nie wiadomo, czy zawierają zdjęcia drużyny.[60]",
+    "Pomorski Wojewódzki Związek Tenisa Stołowego ma archiwum z dokumentami od 1999 roku. Nie wiemy, co stało się z aktami wcześniejszego związku okręgowego.[617]"
   ],
   "pressNote": "Wycinki pochodzą z Bałtyckiej Biblioteki Cyfrowej i Jagiellońskiej Biblioteki Cyfrowej. Daty przy źródłach oznaczają daty publikacji. Wojewódzki Komitet Kultury Fizycznej w Gdańsku (WKKF) ogłaszał w „Biuletynie Urzędowym” terminarze, zweryfikowane wyniki i tabele. Numery stron odnoszą się do paginacji drukowanej.",
   "pressCap": {
@@ -6634,7 +6647,7 @@ window.MRKS = {
     ],
     [
       "IV 1975",
-      "Tenisistki MRKS zdobywają drużynowe wicemistrzostwo Polski.[382,454,458]",
+      "Tenisistki MRKS zdobywają drużynowe wicemistrzostwo Polski. Turniej zapowiedziano na 12 i 13 kwietnia w Lubinie.[382,454,458,615]",
       "kronika/4"
     ],
     [
@@ -6816,6 +6829,11 @@ window.MRKS = {
       "III 1999",
       "Mężczyźni wygrywają w Międzychodzie z Jeziorakiem 6:4 i kończą I ligę na piątym miejscu.[298]",
       "kronika/6"
+    ],
+    [
+      "29 I 2000",
+      "MRKS i dziewięć innych klubów powołują Pomorski Wojewódzki Związek Tenisa Stołowego. Pierwszym prezesem zostaje Ryszard Weisbrodt.[616]",
+      "kronika/15"
     ],
     [
       "24 V 2000",
@@ -7031,7 +7049,7 @@ window.MRKS = {
     ],
     [
       "Kto zdobył wicemistrzostwo Polski w 1975 roku?",
-      "Trzy gazety z 14 kwietnia podały kolejność drużyn, ale bez nazwisk gdańszczanek. Według dwóch grano w Lublinie, według „Dziennika Bałtyckiego” w Lubinie. „Echo Krakowa” dostało tę wiadomość z Wrocławia, co wskazuje na Lubin.[382,454,458,470] Przy Siarce Tarnobrzeg i Zagłębiu Lubin źródła wymieniają po dwie zawodniczki, więc drużyna MRKS mogła być równie mała.[453,458] W tym samym roku dla MRKS grała Teresa Zamiela, ale jej udziału w tym turnieju nic nie potwierdza. Szukamy protokołu, programu z nazwiskami albo podpisanego zdjęcia.[435,437] Sam podpis „Lubin 1975” na zdjęciu nie wystarczy. W grudniu tego roku „Nowiny” pisały o innych zawodach w Lubinie, o Puchar Zagłębia Miedziowego.[457]",
+      "Trzy gazety z 14 kwietnia podały kolejność drużyn, ale bez nazwisk gdańszczanek. Turniej zapowiedziano na 12 i 13 kwietnia w Lubinie. Dwie z tych gazet napisały „w Lublinie”, zapewne przez pomyłkę.[382,454,458,615] Przy Siarce Tarnobrzeg i Zagłębiu Lubin źródła wymieniają po dwie zawodniczki, więc drużyna MRKS mogła być równie mała.[453,458] W tym samym roku dla MRKS grała Teresa Zamiela, ale jej udziału w tym turnieju nic nie potwierdza. Szukamy protokołu, programu z nazwiskami albo podpisanego zdjęcia.[435,437] Sam podpis „Lubin 1975” na zdjęciu nie wystarczy. W grudniu tego roku „Nowiny” pisały o innych zawodach w Lubinie, o Puchar Zagłębia Miedziowego.[457]",
       "kronika/4"
     ],
     [
@@ -9309,6 +9327,12 @@ window.MRKS = {
   "news": [
     [
       "1 I 2027",
+      "Wicemistrzostwo z 1975 roku: najpewniej Lubin",
+      "Łódzka gazeta zapowiedziała turniej w sobotę rano, przed pierwszym meczem, i napisała „w Lubinie”. Kraków i Rzeszów podały po zawodach Lublin. Skład wicemistrzyń nadal pozostaje nieznany.[615,454,458]",
+      "kronika/4"
+    ],
+    [
+      "1 I 2027",
       "Medale młodzieży z 1973 i 1974 roku",
       "Nowohucki tygodnik opisał spartakiadę, na której Grażyna Mioduszewska wygrała singla, a Jacek Mielewczyk i Tadeusz Klimkowski byli drudzy w deblu. Rok później juniorki MRKS zdobyły medal drużynowych mistrzostw Polski.[611,612]",
       "kronika/4"
@@ -10111,8 +10135,8 @@ window.MRKS = {
         ],
         [
           "1975",
-          38,
-          "4, 10, 16, 22, 28, 34, 40, 45, 51, 57, 63, 68, 74–75, 79–80, 85–88, 91–92, 96–97, 101–102, 107–108, 113–114, 119–120, 125–126, 130–131, 135–136"
+          39,
+          "4, 10, 16, 22, 28, 34, 40, 45, 51, 57, 63, 68, 74–75, 79–80, 84–88, 91–92, 96–97, 101–102, 107–108, 113–114, 119–120, 125–126, 130–131, 135–136"
         ],
         [
           "1981",
@@ -10881,7 +10905,7 @@ window.MRKS = {
     ],
     "382": [
       "Wicemistrzostwo Polski kobiet dla MRKS Gdańsk",
-      "Według gdańskiej gazety 28 drużyn rywalizowało w Lubinie. „Gazeta Krakowska” i „Nowiny Rzeszowskie” z tego samego dnia podały Lublin. Przed MRKS znalazła się Spójnia Warszawa, za nim Zagłębie Lubin. Kolejne miejsca zajęły Siarka Tarnobrzeg, ROW Rybnik i Wanda Nowa Huta. Brakuje nazwisk wicemistrzyń, wyników ich spotkań oraz fotografii zespołu."
+      "Według gdańskiej gazety 28 drużyn rywalizowało w Lubinie. „Gazeta Krakowska” i „Nowiny Rzeszowskie” z tego samego dnia podały Lublin, a „Dziennik Łódzki” w sobotę przed turniejem Lubin. Przed MRKS znalazła się Spójnia Warszawa, za nim Zagłębie Lubin. Kolejne miejsca zajęły Siarka Tarnobrzeg, ROW Rybnik i Wanda Nowa Huta. Brakuje nazwisk wicemistrzyń, wyników ich spotkań oraz fotografii zespołu."
     ],
     "402": [
       "Sala ZKS Motława",
@@ -11442,6 +11466,10 @@ window.MRKS = {
     "614": [
       "MRKS w barażach o ekstraklasę",
       "Zapowiedź baraży, które miały potrwać do 5 września. Gazeta wymienia osiem drużyn: AZS Gliwice, Stal Stalowa Wola, Siemianowiczankę, Hutnika, Polonię Chodzież, Ursus, Unię Wodzisław i MRKS."
+    ],
+    "615": [
+      "„Dziś i jutro w Lubinie”",
+      "Sobotnia zapowiedź drużynowych mistrzostw Polski kobiet na 12 i 13 kwietnia 1975 roku. Redakcja wymieniła łódzkie drużyny: Włókniarza, AZS, ŁKS, Energetyka i LZS Załęcze. O MRKS nie pisała. Notatka powstała przed turniejem, więc miejsce nie pochodzi z depeszy o wynikach."
     ]
   },
   "matches": [
