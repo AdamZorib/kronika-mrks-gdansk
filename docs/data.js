@@ -71,7 +71,7 @@ window.MRKS = {
         "Wiosną 1979 roku w Starogardzie Gdańskim Małgorzata Kolbusz i Marlena Kolbusz zajęły drugie i trzecie miejsce w singlu seniorek w mistrzostwach okręgu. Razem zdobyły srebro w deblu. W maju ze Strzelina nadeszła wiadomość o tytule mistrzyń Polski juniorek młodszych dla MRKS. Wywalczyły go Marlena Kolbusz i Małgorzata Kattan.[9,10] W mistrzostwach województwa juniorów ta sama para wygrała debla. Małgorzata Kolbusz zwyciężyła w singlu i razem z Jackiem Maksoniem w mikście.[527] Aleksander Mielewczyk kierował tej wiosny polską ekipą na mistrzostwach świata w Phenianie.[531]",
         "W lipcu 1979 roku Marlena Kolbusz wygrała w Toruniu singla juniorek młodszych na VI Ogólnopolskiej Spartakiadzie Młodzieży. Był to jedyny medal województwa gdańskiego w tenisie stołowym. Małgorzata Kolbusz zajęła ósme miejsce w singlu juniorek, a w deblu z Jolantą Sołodkowicz czwarte.[621] W klasyfikacji klubów pingpongiści MRKS byli na tej spartakiadzie szóści w kraju.[622]",
         "W lutym 1980 roku odbyły się w Gdańsku mistrzostwa Wybrzeża juniorów młodszych. Tomasz Gajewski z MRKS był drugi, a jego klubowy kolega Sylwin Paszyński trzeci. Gazeta zapisała jego imię jako Sylwiusz. Wśród dziewcząt całe podium zajęły zawodniczki AZS WSWF. Wygrała Małgorzata Kucharska przed Ewą Góralską i Karoliną Kubiak.[266]",
-        "W sezonie 1979/80 tenisistki MRKS debiutowały w II lidze i zajęły piąte miejsce. Mężczyźni zaczęli te rozgrywki w całkiem nowym składzie, a skończyli na siódmym miejscu. W maju 1980 roku „Wieczór Wybrzeża” pisał też, że Marlena Kolbusz zdobyła w rozgrywkach juniorów tytuł mistrzyni Polski, a jej drużyna wygrała drużynowe mistrzostwa Polski. Nie podał daty zawodów.[310]",
+        "W sezonie 1979/80 tenisistki MRKS debiutowały w II lidze, w grupie dziesięciu drużyn.[678] Spółdzielcę Koszalin pokonały dwa razy, 7:3 u siebie i 6:4 na wyjeździe. W Koszalinie Marlena Kolbusz zdobyła trzy punkty, a Małgorzata Kolbusz jeden. Dwa kolejne gazeta przypisała zawodniczce o nazwisku Kapan. Z AZS Słupsk wygrały 9:1.[679,680,681] Zajęły piąte miejsce. Z ligi spadły trzy ostatnie drużyny.[310,682] Mężczyźni zaczęli te rozgrywki w całkiem nowym składzie, a skończyli na siódmym miejscu. W maju 1980 roku „Wieczór Wybrzeża” pisał też, że Marlena Kolbusz zdobyła w rozgrywkach juniorów tytuł mistrzyni Polski, a jej drużyna wygrała drużynowe mistrzostwa Polski. Nie podał daty zawodów.[310]",
         "W tym samym miesiącu MRKS wygrał trzy z czterech kategorii drużynowych mistrzostw juniorów i juniorów młodszych. Wśród juniorek zajął dwa pierwsze miejsca, a druga drużyna wyprzedziła pierwszą. Grano w sali Zasadniczej Szkoły Budowy Okrętów. Bez porażki skończyli turniej Małgorzata i Marlena Kolbusz, Jacek Maksoń, Zbigniew Matuszak i Tomasz Gajewski.[318]",
         "W czerwcu 1980 roku juniorki MRKS zajęły we Wrocławiu trzecie miejsce w drużynowych mistrzostwach Polski. Wyprzedziły je Budowlani Poznań i Wanda Kraków. Żaden inny zespół z Wybrzeża nie zdobył tam medalu.[526]",
         "W sierpniu 1980 roku „Dziennik Bałtycki” obejrzał cały MRKS. Klub miał około 500 zawodniczek i zawodników w pięciu sekcjach. Żeby odwiedzić wszystkie jego obiekty, trzeba było pokonać 54 kilometry. Obie drużyny tenisa stołowego grały w II lidze, kobiety na wyższym miejscu. Trenowały w sali ZSBO we Wrzeszczu, która robiła się już za ciasna. Aleksander Mielewczyk był wiceprezesem urzędującym klubu. Piłkarzy prowadził Bronisław Zygmanowski, zapewne ten sam, który później trenował tenisistów stołowych.[623]",
@@ -121,8 +121,8 @@ window.MRKS = {
         "Andrzej Truszczyński zaczynał w MKS Gdynia. W MRKS trenowali go Aleksander i Jacek Mielewczykowie oraz Ryszard Weisbrodt. „Dziennik Bałtycki” napisał po latach, że do Niemiec wyjechał w 1991 roku. Mecz z Pogonią opisany w marcu 1992 roku pokazuje, że punktował jeszcze wtedy dla Gdańska.[539,432] W maju 2014 roku w Auckland zdobył srebro mistrzostw świata weteranów. Grał w deblu z Krzysztofem Piotrowskim, a finał przegrali z parą chińską 2:3.[538]",
         "W kwietniu 1992 roku mistrzami Wybrzeża juniorów zostali Anna Smykowska i Piotr Szapski. Wojewnik zajęła drugie miejsce.[389] Dariusz Kich przeszedł potem do AZS AWF. W listopadzie zdobywał już dla niego punkty w I lidze.[521] W maju 1993 roku znalazł się wśród sportowców, którym Gdańsk przyznał stypendia.[390]",
         "Przed sezonem 1992/93 w obiektach MRKS trenowała sekcja AZS WSP Częstochowa.[536] Jesienią 1992 roku MRKS wygrał rundę wstępną w grupie B II ligi strefy pomorskiej. Z bilansem punktów 7:1 zakwalifikował się do dalszej gry o I ligę B.[433] W styczniu 1993 roku mężczyźni przegrali z Mlexerem Elbląg 6:10. Tenisistki zremisowały w Elblągu z Mlexerem 9:9, a w lutym uległy mu u siebie 5:10.[648,649]",
-        "Latem 1993 roku hala na Zaspie miała szesnaście stołów. Przez całe wakacje dzieci i młodzież mogły grać w niej bezpłatnie, codziennie oprócz niedziel od 10 do 14. Umówiły się na to klub i Urząd Miasta. Zgłoszenia przyjmował Aleksander Mielewczyk.[668] Wakacje zaczęły się 26 czerwca turniejem dla dzieci.[667]",
-        "W 1992 roku Dariusz Kich zdobył w Topolczanach dwa brązowe medale mistrzostw Europy kadetów, w deblu z Jackiem Baranowskim i w mikście z Wiolettą Matus. Źródło nie podaje, w którym klubie wtedy grał. Z Euromirexem Radom Dariusz Kich zdobywał potem złote medale ekstraklasy, a z Morlinami Ostróda awansował w 2001 roku do finału Pucharu Europy. Występował też w hiszpańskiej ekstraklasie.[584] Na mistrzostwach Polski seniorów Dariusz Kich dwa razy był z Matus trzeci w mikście, w 1998 i 1999 roku. W 2000 roku zdobył brąz w deblu z Grzegorzem Adamiakiem.[585,586]",
+        "Latem 1993 roku hala na Zaspie miała szesnaście stołów. Przez całe wakacje dzieci i młodzież mogły grać w niej bezpłatnie, codziennie oprócz niedziel od 10 do 14. Wyszło to z inicjatywy klubu i Urzędu Miasta. Zgłoszenia przyjmował Aleksander Mielewczyk.[668] Na 26 czerwca klub zapowiedział turniej dla dzieci „Pierwszy dzień wakacji”.[667] Rok później w turnieju pod tą samą nazwą zagrało 130 osób z dwunastu klubów. Juniorki wygrała Dzierzbicka przed Wojewnik.[673]",
+        "W 1992 roku Dariusz Kich zdobył w Topolczanach dwa brązowe medale mistrzostw Europy kadetów, w deblu z Jackiem Baranowskim i w mikście z Wiolettą Matus. Źródło nie podaje, w którym klubie wtedy grał. Z Euromirexem Radom Dariusz Kich zdobywał potem złote medale ekstraklasy. Gdy radomska drużyna się rozpadła, wrócił do Trójmiasta i w sezonie 1995/96 grał w AZS AWF.[584,675] Później z Morlinami Ostróda awansował w 2001 roku do finału Pucharu Europy. Występował też w hiszpańskiej ekstraklasie.[584] Na mistrzostwach Polski seniorów Dariusz Kich dwa razy był z Matus trzeci w mikście, w 1998 i 1999 roku. W 2000 roku zdobył brąz w deblu z Grzegorzem Adamiakiem.[585,586]",
         "Krzysztof Piński zdobył w 2013 roku w Krakowie dwa złote medale mistrzostw Polski weteranów, w singlu i w deblu z Ryszardem Grzelakiem z Elbląga.[595] W singlu był najlepszy także w 2021 i 2023 roku, a w maju 2026 roku w Ostródzie wygrał kategorię 55–59 lat.[596,597,598] Gdański trener Zbigniew Stefański wspominał, że Piński, Anna Smykowska i Dariusz Kich to wychowankowie MRKS.[583]"
       ]
     },
@@ -154,15 +154,15 @@ window.MRKS = {
         "W sezonie 1997/98 mężczyźni grali już w I lidze. W meczu ze Spójnią Paszel Świdwin, opisanym 1 grudnia 1997 roku, przegrywali już 1:5. Karol Skolimowski i Adrian Rybak wygrali po 2:0. Przy stanie 3:5 zwycięstwo gości przypieczętował Roman Sowiński, pokonując Piotra Chmielaka. W ostatniej grze Jarosz wygrał trzeciego seta 24:22. MRKS przegrał 4:6.[416]",
         "W styczniu 1998 roku tenisistki MRKS pokonały Skoczka Sopot 8:0. Po siedmiu meczach miały komplet czternastu punktów.[417] Wiosną wygrały swoją grupę II ligi. O pierwszym miejscu rozstrzygnął mecz z Koroną Koronowo na Zaspie, wygrany 8:6. Trzy punkty zdobyła Katarzyna Piastowska, dwa Agnieszka Chrząszcz, a po jednym Marta Augustyn i Marta Chybińska. Ósmy punkt dał debel Chybińskiej i Chrząszcz. Trzy z tych czterech zawodniczek były jeszcze juniorkami. Drużynę trenował Bronisław Zygmanowski. W ostatni weekend maja gdańszczanki miały zagrać we Wrocławiu w turnieju barażowym z Aparelem Łęczyca, AZS Kielce i miejscową Akademią Ekonomiczną. Awans dawały dwa pierwsze miejsca. Wyników nie znamy, ale awansu nie było, bo jesienią drużyna nadal grała w II lidze.[323,201,418]",
         "Na początku maja 1998 roku „Dziennik Bałtycki” podał wyniki drużynowych mistrzostw Wybrzeża rozegranych w hali MRKS. Gospodarze wygrali trzy z czterech kategorii młodzieżowych. W zwycięskich drużynach grali Marta Bastrzyk i Izabela Gleń, Paweł Lemański i Bartosz Jachimowicz oraz Marta Augustyn i Katarzyna Piastowska. Juniorzy zajęli drugie miejsce za AZS AWF.[317] Wcześniej, w marcu, Augustyn i Tomasz Jarosz wygrali mistrzostwa Gdańska szkół ponadpodstawowych. Adrian Rybak był drugi, a Jakub Wańkowicz piąty. Rok wcześniej, w sali MRKS, w tych samych zawodach zwyciężyli Augustyn i Piotr Chmielak.[326,337] W połowie maja juniorki MRKS zajęły w Ciechanowie miejsce 5–8 w drużynowych mistrzostwach Polski.[334]",
-        "W połowie maja 1998 roku mężczyźni zakończyli rozgrywki I ligi wygraną z Pogonią Siedlce 7:3. Zajęli szóste miejsce wśród ośmiu drużyn, z ośmioma punktami.[295] Żeby się w niej utrzymać, musieli jeszcze zagrać baraż z Naprzodem Rydułtowy. Pierwszy mecz, na wyjeździe, trzeba było przesunąć ze środy na niedzielę, bo Piotr Chmielak i Karol Skolimowski zdawali maturę. Wyjazd zaplanowano na sobotę na godzinę szesnastą. W składzie znaleźli się także Adrian Rybak, Tomasz Jarosz i Jakub Wańkowicz. W Rydułtowach gdańszczanie zremisowali 5:5. Rewanż wyznaczono na 30 maja o godzinie 11 w hali przy Meissnera na Zaspie.[17,201] MRKS wygrał 7:3 i utrzymał się w I lidze. Oba wyniki przypomniał we wrześniu Maciej Polny w „Dzienniku Bałtyckim”.[418] W tym samym roku Skolimowski zdobył w Częstochowie srebro młodzieżowych mistrzostw Polski w mikście.[84]",
+        "W połowie maja 1998 roku mężczyźni zakończyli rozgrywki I ligi wygraną z Pogonią Siedlce 7:3. Zajęli szóste miejsce wśród ośmiu drużyn, z ośmioma punktami.[295] Żeby się w niej utrzymać, musieli jeszcze zagrać baraż z siódmą drużyną grupy południowej, Naprzodem Rydułtowy.[671] Pierwszy mecz, na wyjeździe, trzeba było przesunąć ze środy na niedzielę, bo Piotr Chmielak i Karol Skolimowski zdawali maturę. Wyjazd zaplanowano na sobotę na godzinę szesnastą. W składzie znaleźli się także Adrian Rybak, Tomasz Jarosz i Jakub Wańkowicz. W Rydułtowach gdańszczanie zremisowali 5:5. Rewanż wyznaczono na 30 maja o godzinie 11 w hali przy Meissnera na Zaspie.[17,201] MRKS wygrał 7:3 i utrzymał się w I lidze. Oba wyniki przypomniał we wrześniu Maciej Polny w „Dzienniku Bałtyckim”.[418] W tym samym roku Skolimowski zdobył w Częstochowie srebro młodzieżowych mistrzostw Polski w mikście.[84]",
         "W sezonie 1998/99 drużyna mężczyzn nadal grała w I lidze, już pod nazwą DGT MRKS. W marcu 1999 roku pokonała w Gdańsku Ogrodnika Grójec 6:4, a w Warszawie SKS 40 8:2.[296,297] Na koniec wygrała w Międzychodzie z Jeziorakiem 6:4. Prowadziła już 5:1. Wańkowicz zdobył dwa punkty w singlu, Skolimowski i Jarosz po jednym. MRKS wygrał też oba deble. Rozgrywki zakończył na piątym miejscu wśród ośmiu drużyn, z czternastoma punktami.[298] W kwietniu Skolimowski i Adrian Rybak zdobyli srebro w deblu młodzieżowych mistrzostw Polski w Częstochowie. W singlu Rybak zajął szóste miejsce, a Skolimowski dziewiąte. Na Zaspie Marta Smętek wygrała w tym czasie strefowy turniej kadetek.[380] Miesiąc później Marta Bastrzyk zajęła w Biłgoraju drugie miejsce w singlu Ogólnopolskiej Olimpiady Młodzieży. Renata Krawczyk była trzecia w mikście.[395]",
         "Jesienią 1998 roku oba zespoły kobiet grały w II lidze. Pierwszy pokonał Noteć II Inowrocław 8:5 i w Ustce wygrał z miejscowym STS 8:4. W kolejnej rundzie walczył o awans, a rezerwy o miejsca 7–10.[418,419,420,421] W niedzielę 7 marca 1999 roku w Ustce padł remis 7:7. Trzy punkty zdobyła Marta Bastrzyk, dwa Sandra Partyka, po jednym Katarzyna Piastowska i Marta Augustyn.[422]",
-        "W hali grali też amatorzy. Cykl turniejów open zaproponował „Dziennikowi Bałtyckiemu” w 1993 roku Aleksander Mielewczyk. Gazeta objęła go patronatem, bo zagrać mógł każdy.[348] W pierwszym turnieju, na początku września, grało 41 osób. Wygrał Zbigniew Kucharski.[652] W październiku o mistrzostwo walczyli na Zaspie trójmiejscy dziennikarze. Prezesem MRKS był wtedy Włodzimierz Schmidt.[654] W sezonie 1993/94 odbyło się szesnaście turniejów, a sklasyfikowano 249 osób.[348] W marcu do czołówki po raz pierwszy weszła kobieta. Anna Smykowska, wtedy juniorka MRKS, zajęła czwarte miejsce. Wygrał Karol Skolimowski przed Tomaszem Jaroszem.[342] W całym cyklu zwyciężył Michał Górecki przed Skolimowskim.[346] Za seniora imprezy uchodził sześćdziesięciosiedmioletni Henryk Kopowski, który wykładał matematykę na Uniwersytecie Gdańskim. W tenisa stołowego zaczął grać po pięćdziesiątce.[348]",
-        "W sezonie 1994/95 wpisowe wynosiło 4 zł, a z turnieju odpadało się dopiero po czwartej porażce. Razem z Mielewczykiem zawody prowadzili Maria i Bronisław Zygmanowscy, Małgorzata i Aleksander Kichowie oraz Iwona Jarosz.[229] W lutym 1995 roku Mielewczyk dostał nagrodę wojewody za szkolenie i upowszechnianie sportu.[653] Rok później graczy podzielono na dwie grupy wiekowe. Wśród młodszych wygrał Kacper Kubisiak, a wśród starszych Zygmunt Dzięgielewski.[381] W trzecim turnieju sezonu 1996/97 zagrało 90 osób. Był to wówczas rekord sezonu.[412] Na każdy z szesnastu turniejów przychodziło około 70 osób.[222] Pod koniec marca 1997 roku z powodu remontu hali nie znano jeszcze dokładnych terminów dalszych turniejów. Najbliższy planowano na 5 kwietnia.[341]",
+        "W hali grali też amatorzy. Cykl turniejów open zaproponował „Dziennikowi Bałtyckiemu” w 1993 roku Aleksander Mielewczyk. Gazeta objęła go patronatem, bo zagrać mógł każdy.[348] W pierwszym turnieju, na początku września, grało 41 osób. Wygrał Zbigniew Kucharski.[652] W październiku o mistrzostwo walczyli na Zaspie trójmiejscy dziennikarze. Wygrał Włodzimierz Machnikowski z Polskiego Radia Gdańsk. Prezesem MRKS był wtedy Włodzimierz Schmidt.[654,674] Szósty turniej amatorów, w listopadzie, wygrał czternastoletni Karol Skolimowski.[677] W sezonie 1993/94 odbyło się szesnaście turniejów, a sklasyfikowano 249 osób.[348] W marcu do czołówki po raz pierwszy weszła kobieta. Anna Smykowska, wtedy juniorka MRKS, zajęła czwarte miejsce. Wygrał Karol Skolimowski przed Tomaszem Jaroszem.[342] W całym cyklu zwyciężył Michał Górecki przed Skolimowskim.[346] Za seniora imprezy uchodził sześćdziesięciosiedmioletni Henryk Kopowski, który wykładał matematykę na Uniwersytecie Gdańskim. W tenisa stołowego zaczął grać po pięćdziesiątce.[348]",
+        "W sezonie 1994/95 wpisowe wynosiło 4 zł, a z turnieju odpadało się dopiero po czwartej porażce. Razem z Mielewczykiem zawody prowadzili Maria i Bronisław Zygmanowscy, Małgorzata i Aleksander Kichowie oraz Iwona Jarosz.[229] Na ostatni turniej 1994 roku przyszły 64 osoby.[676] W lutym 1995 roku Mielewczyk dostał nagrodę wojewody za szkolenie i upowszechnianie sportu.[653] Rok później graczy podzielono na dwie grupy wiekowe. Wśród młodszych wygrał Kacper Kubisiak, a wśród starszych Zygmunt Dzięgielewski.[381] W trzecim turnieju sezonu 1996/97 zagrało 90 osób. Był to wówczas rekord sezonu.[412] Na każdy z szesnastu turniejów przychodziło około 70 osób.[222] Pod koniec marca 1997 roku z powodu remontu hali nie znano jeszcze dokładnych terminów dalszych turniejów. Najbliższy planowano na 5 kwietnia.[341]",
         "Aleksander Mielewczyk, który te zawody wymyślił, nie doczekał zakończenia cyklu w maju 1997 roku. Zmarł niedługo wcześniej. Prowadzenie turniejów przejęli Zygmanowski i Aleksander Kich, a prezes MRKS Stanisław Pszczółkowski obiecał, że klub nadal będzie użyczał hali.[325]",
         "W maju 1998 roku „Dziennik Bałtycki” przedstawił jednego z uczestników, Jacka Gąsiorowskiego z Elbląga. Przyjechał na piętnaście z szesnastu turniejów dla amatorów o puchar gazety. Cztery wygrał, cztery razy był drugi.[18]",
         "W 1999 roku cykl wygrał pięćdziesięciopięcioletni Eugeniusz Górecki, który najdłużej grał właśnie w MRKS. „Młodzi grają szybko, ale są niecierpliwi”, mówił gazecie.[300] W sezonie 1999/2000 sklasyfikowano 245 zawodników.[225] Wśród starszych zwyciężył Zbigniew Kucharski, który w 1969 roku jako junior MRKS wygrał zawody w Malborku.[47] Najlepszy z młodszych, Radosław Miklaszewski, pierwsze treningi odbył w MRKS, ale grał już w Konradii Gdańsk.[299] W maju 2005 roku skończyła się dwunasta edycja. Ostatni turniej w grupie do 40 lat wygrała Agnieszka Chrząszcz.[226]",
-        "W kwietniu 2000 roku Marta Smętek zdobyła cztery tytuły w mistrzostwach województwa młodzików i kadetów. Wygrała singla, debla i turniej drużynowy w parze z Sandrą Partyką oraz miksta z Piotrem Lahmannem. Paweł Dzierżek był drugi w singlu.[336] Mężczyźni zremisowali na początku miesiąca w I lidze z Jeziorakiem w Międzychodzie 5:5.[335]",
+        "W kwietniu 2000 roku Marta Smętek zdobyła cztery tytuły w mistrzostwach województwa młodzików i kadetów. Wygrała singla, debla i turniej drużynowy w parze z Sandrą Partyką oraz miksta z Piotrem Lahmannem. Paweł Dzierżek był drugi w singlu.[336] Mężczyźni zremisowali na początku miesiąca w I lidze z Jeziorakiem w Międzychodzie 5:5.[335] W majowych barażach nie grali ani o awans, ani o utrzymanie.[672]",
         "Wiosną 2000 roku Skolimowski, Wańkowicz i Alan Woś doszli do finału Pucharu Polski jako drużyna z I ligi. Wcześniej wygrali z AZS AWF Gdańsk 4:1, z PTS Pabianice 4:3 i z drużyną z Wysokiego Mazowieckiego 4:0.[208] Przed półfinałem z mistrzem Polski, Warriorem Ostróda, Zygmanowski mówił, że wygrana graniczyłaby z cudem. 24 maja na Zaspie gdańszczanie wygrali 4:0. Ostródzianie przyjechali bez trzech podstawowych zawodników. Woś i Skolimowski przegrali pierwsze sety swoich pojedynków, a potem obaj wygrali po 2:1. Wańkowicz pokonał Zbigniewa Prużanina 2:0. O awansie zdecydował debel Skolimowskiego i Wosia. Zwyciężyli 21:19 i 21:13.[208,423] W czerwcu przegrali na wyjeździe z Odrą Księginice 1:4. Woś był chory, a jedyny punkt zdobył Skolimowski.[208,209,210]",
         "W maju tego samego roku Woś, Filip Szymański i Paweł Lemański zostali drużynowymi wicemistrzami Polski juniorów. Tenisistki MRKS wróciły do I ligi. W barażu w Wierzbięcinie Agnieszka Chrząszcz, Marta Bastrzyk, Marta Smętek i Katarzyna Piastowska wygrały z miejscowym klubem 8:3.[208,209]",
         "W 2005 roku Anna Smykowska, wtedy zawodniczka KTS Tarnobrzeg, została w Gdańsku mistrzynią Polski seniorek w deblu. Grała z Darią Łuczakowską. Srebro zdobyła wtedy inna dawna zawodniczka MRKS, Marta Smętek, w parze z Xu Jie. Smykowska była wcześniej druga w deblu w 2000 i 2001 roku, a w 2004 roku trzecia w singlu.[586] W Pucharze Europy grała w zespole z Częstochowy, a zarazem go trenowała.[588]"
@@ -3359,6 +3359,54 @@ window.MRKS = {
     [
       "„Dziennik Bałtycki”, 25–26 III 1995, nr 72, s. 14, program imprez sportowych.",
       "https://bibliotekacyfrowa.eu/Content/58593/57419.pdf#page=14"
+    ],
+    [
+      "„Dziennik Polski”, 11 V 1998, nr 109, s. 70, I liga.",
+      "http://old.mbc.malopolska.pl/Content/141972/dp_1998_109_0001.pdf#page=70"
+    ],
+    [
+      "„Dziennik Polski”, 10 V 2000, nr 108, s. 24, I liga.",
+      "http://old.mbc.malopolska.pl/Content/142597/dp_2000_108_0001.pdf#page=24"
+    ],
+    [
+      "„Dziennik Bałtycki”, 29 VI 1994, nr 149, s. 20, Pierwszy dzień wakacji.",
+      "https://bibliotekacyfrowa.eu/Content/55738/56677.pdf#page=20"
+    ],
+    [
+      "„Dziennik Bałtycki”, 13 X 1993, nr 238, s. 16, Radiowe podium w dziennikarskim pingpongu.",
+      "https://bibliotekacyfrowa.eu/Content/62348/57542.pdf#page=16"
+    ],
+    [
+      "„Dziennik Bałtycki”, 29 I 1996, nr 24, s. 17, „Kucharz” nadrobi.",
+      "https://bibliotekacyfrowa.eu/Content/61463/PDF/57448-0001.pdf#page=17"
+    ],
+    [
+      "„Dziennik Bałtycki”, 5 I 1995, nr 4, s. 14, Ping-pong o puchar „DB”.",
+      "https://bibliotekacyfrowa.eu/Content/57806/57060.pdf#page=14"
+    ],
+    [
+      "„Dziennik Bałtycki”, 30 XI 1993, nr 277, s. 18, turniej o puchar „Dziennika Bałtyckiego”.",
+      "https://bibliotekacyfrowa.eu/Content/62445/57605.pdf#page=18"
+    ],
+    [
+      "„Głos Pomorza”, 14 IX 1979, nr 207, s. 12, Inauguracja nowego sezonu w II lidze i klasie „M”.",
+      "https://zbc.ksiaznica.szczecin.pl/Content/17603/DjVu/GP_1979_207.djvu"
+    ],
+    [
+      "„Głos Pomorza”, 8 I 1980, nr 6, s. 10, Na stołach pingpongowych.",
+      "https://zbc.ksiaznica.szczecin.pl/Content/17825/DjVu/GP_1980_6.djvu"
+    ],
+    [
+      "„Głos Pomorza”, 26 II 1980, nr 45, s. 10, tenis stołowy.",
+      "https://zbc.ksiaznica.szczecin.pl/Content/17898/DjVu/GP_1980_45.djvu"
+    ],
+    [
+      "„Głos Pomorza”, 1 IV 1980, nr 74, s. 10, W II lidze tenisa stołowego.",
+      "https://zbc.ksiaznica.szczecin.pl/Content/17932/DjVu/GP_1980_74.djvu"
+    ],
+    [
+      "„Głos Pomorza”, 30 IV 1980, nr 97, s. 12, Pingpongistki II ligi zakończyły sezon.",
+      "https://zbc.ksiaznica.szczecin.pl/Content/18009/DjVu/GP_1980_97.djvu"
     ]
   ],
   "extra39": [
@@ -9842,6 +9890,12 @@ window.MRKS = {
   "news": [
     [
       "1 I 2027",
+      "Pierwszy sezon tenisistek w II lidze",
+      "Mamy skład grupy i trzy wygrane mecze z sezonu 1979/80, z Koszalinem i Słupskiem. W jednym z nich trzy punkty zdobyła Marlena Kolbusz.[678,679,680,681]",
+      "kronika/4"
+    ],
+    [
+      "1 I 2027",
       "Medale i baraże z lat 1971–1974",
       "Zamiela i Mielewczyk zdobyli w 1973 roku srebro spartakiady w mikście. Drużynowe mistrzostwa juniorek z 1974 roku odbyły się w Kielcach, a trzy gazety wymieniają MRKS na pierwszym miejscu. W barażach z 1971 roku klub nie zagrał.[660,661,662,663]",
       "kronika/4"
@@ -10204,8 +10258,8 @@ window.MRKS = {
         ],
         [
           "1969",
-          258,
-          "1–82, 84–155, 205–308"
+          259,
+          "1–82, 84–155, 158, 205–308"
         ],
         [
           "1970",
@@ -10214,8 +10268,8 @@ window.MRKS = {
         ],
         [
           "1971",
-          240,
-          "1–124, 126–145, 215–310"
+          257,
+          "1–124, 126–145, 198–310"
         ],
         [
           "1972",
@@ -10224,48 +10278,48 @@ window.MRKS = {
         ],
         [
           "1973",
-          238,
-          "4–17, 19–59, 61–69, 71–150, 210–230, 232–275, 277–292, 294–300, 302–307"
+          267,
+          "4–17, 19–59, 61–69, 71–150, 162–182, 184–191, 210–230, 232–275, 277–292, 294–300, 302–307"
         ],
         [
           "1974",
-          201,
-          "1–34, 36–88, 90–110, 210, 212–275, 277–304"
+          243,
+          "1–34, 36–88, 90–110, 128–169, 210, 212–275, 277–304"
         ],
         [
           "1975",
-          198,
-          "1–22, 24–100, 103–135, 225–290"
+          286,
+          "1–22, 24–100, 103–213, 215–290"
         ],
         [
           "1976",
-          194,
-          "1–100, 102–132, 230–292"
+          290,
+          "1–100, 102–137, 139–292"
         ],
         [
           "1977",
-          246,
-          "1–114, 118–152, 200–296"
+          293,
+          "1–114, 118–296"
         ],
         [
           "1978",
-          227,
-          "1–154, 222–263, 265–295"
+          294,
+          "1–263, 265–295"
         ],
         [
           "1979",
-          235,
-          "1–10, 12–48, 50–61, 67–81, 83–150, 200–292"
+          287,
+          "1–61, 67–292"
         ],
         [
           "1980",
-          226,
-          "2–3, 5–13, 15–19, 21–42, 44–61, 63–64, 67–78, 80–92, 94–141, 143, 145–146, 148–150, 190–235, 237–247, 249–252, 254–260, 262–276, 279–284"
+          282,
+          "2–277, 279–284"
         ],
         [
           "1981",
-          222,
-          "1–7, 9–11, 13–15, 17–33, 35–63, 65–73, 75–82, 84–128, 130–156, 180–183, 186–204, 206–208, 210–214, 216–219, 221–259"
+          256,
+          "1–7, 9–162, 165–259"
         ],
         [
           "1982",
@@ -10289,58 +10343,58 @@ window.MRKS = {
         ],
         [
           "1986",
-          206,
-          "1–55, 57–63, 66–102, 104–140, 205–230, 233–258, 260–266, 268–278"
+          229,
+          "1–55, 57–63, 66–102, 104–140, 205–230, 233–258, 260–266, 268–288, 290–300, 302–303"
         ],
         [
           "1987",
-          160,
-          "52–53, 58–59, 64–75, 77–80, 82–83, 85–98, 100–130, 204–208, 210–241, 243–250, 252–265, 267–275, 277–299, 301–302"
+          216,
+          "1–31, 33–39, 41–54, 56–75, 77–80, 82–83, 85–98, 100–130, 204–208, 210–241, 243–250, 252–265, 267–275, 277–299, 301–302"
         ],
         [
           "1988",
-          186,
-          "1–56, 60–132, 205–227, 230–231, 236–237, 242–243, 248–249, 252, 254, 259–260, 263–266, 269–272, 276–278, 282–284, 288–290, 294–296, 300–301"
+          189,
+          "1–132, 205–227, 230–231, 236–237, 242–243, 248–249, 252, 254, 259–260, 263–266, 269–272, 276–278, 282–284, 288–290, 294–296, 300–301"
         ],
         [
           "1989",
-          139,
-          "2, 7–8, 10, 13–14, 19–20, 25–26, 31–32, 37–38, 43–44, 49–50, 54–55, 60–74, 76–125, 129–130, 205–208, 210–227, 230–231, 236–237, 242–243, 248–249, 253–254, 258–268, 270–271, 276–277, 282–283, 288–290"
+          196,
+          "2–55, 60–74, 76–125, 129–130, 205–208, 210–273, 276–277, 282–283, 288–290"
         ],
         [
           "1990",
-          189,
-          "1, 6–7, 10, 12–13, 18–19, 24–25, 30–31, 36–37, 42–43, 48–49, 54–55, 60–130, 204–209, 211–302"
+          220,
+          "1, 6–7, 9–34, 36–37, 39–51, 53–130, 204–209, 211–302"
         ],
         [
           "1991",
-          131,
-          "6–7, 10, 12–13, 18–19, 52–53, 58–128, 205–229, 234–235, 240–241, 246–247, 252–253, 257–258, 263, 268–269, 274–275, 280–281, 286–287, 292–293, 298–300, 302–303"
+          195,
+          "1–23, 52–53, 58–128, 205–303"
         ],
         [
           "1992",
-          177,
-          "1, 3–127, 205–229, 234–235, 240–241, 246–247, 252–253, 258–259, 264–265, 269–270, 275–276, 281–282, 287–288, 293–294, 299–300, 303–304"
+          226,
+          "1, 3–127, 205–304"
         ],
         [
           "1993",
-          62,
-          "10, 56–108, 113–114, 119–120, 125–126, 131, 290"
+          193,
+          "1–20, 22–30, 32–49, 56–108, 113–114, 119–120, 125–126, 131, 147–151, 205–284, 290"
         ],
         [
           "1994",
-          70,
-          "10, 60–128"
+          199,
+          "1–162, 203–208, 218–219, 224–225, 230–231, 236–237, 242–243, 248–250, 254, 259–260, 264–265, 268, 270–271, 276–277, 281–283, 288–289, 294–295, 300"
         ],
         [
           "1995",
-          69,
-          "60–128"
+          126,
+          "1–27, 31–33, 37–39, 43–45, 49–51, 55–57, 60–128, 212, 218, 224, 230, 236, 242, 248, 254, 259, 264, 270, 276, 282, 288, 294"
         ],
         [
           "1996",
-          81,
-          "50–130"
+          112,
+          "6–7, 12–13, 18–19, 24, 30, 36, 42, 48, 50–130, 205–209, 211, 217, 223, 229, 235, 241, 247, 253, 258, 269, 275, 281, 287, 293, 299"
         ],
         [
           "1997",
@@ -11035,7 +11089,7 @@ window.MRKS = {
     ],
     [
       "1979/80",
-      "II liga|5. miejsce w pierwszym sezonie na tym szczeblu.[310]",
+      "II liga|5. miejsce wśród dziesięciu drużyn, w pierwszym sezonie na tym szczeblu.[310,678]",
       "II liga|7. miejsce, w całkiem nowym składzie.[310]",
       4
     ],
@@ -12221,6 +12275,54 @@ window.MRKS = {
     "670": [
       "Ostatnia kolejka na Zaspie",
       "Mecz I ligi kobiet MRKS – MMKS Chełmno zapowiedziano na sobotę o 17, a strefowy turniej seniorów na niedzielę rano."
+    ],
+    "671": [
+      "Zasady walki o utrzymanie",
+      "Szósty i siódmy zespół obu grup I ligi mężczyzn grały baraże na krzyż. Naprzód Rydułtowy był siódmy na południu, więc trafił na MRKS, szósty na północy."
+    ],
+    "672": [
+      "Baraże bez MRKS",
+      "Gazeta podała pary walczące o awans i utrzymanie w I lidze mężczyzn. MRKS wśród nich nie ma."
+    ],
+    "673": [
+      "Sto trzydzieści osób na początek lata",
+      "W turnieju MRKS grały dziewczęta i chłopcy z dwunastu klubów. Juniorki wygrała Daria Dzierzbicka przed Anną Wojewnik. Latem 1993 roku na turnieje „Lata w mieście” przychodziło od 30 do 50 osób."
+    ],
+    "674": [
+      "Mistrzostwa dziennikarzy",
+      "Zawody w hali MRKS wygrał Włodzimierz Machnikowski z Polskiego Radia Gdańsk. Gazeta podziękowała prezesowi Schmidtowi, Weisbrodtowi, Mielewczykowi i państwu Zygmanowskim."
+    ],
+    "675": [
+      "Dariusz Kich wraca do Trójmiasta",
+      "Rozmowa z wychowankiem MRKS. Po rozpadzie Euromirexu Radom wrócił do Trójmiasta i grał w AZS AWF."
+    ],
+    "676": [
+      "Półmetek cyklu dla amatorów",
+      "Na ostatni turniej 1994 roku przyszły do hali MRKS 64 osoby. Po ośmiu turniejach prowadził Marcin Głowacki z Elbląga."
+    ],
+    "677": [
+      "Wygrywa czternastolatek",
+      "Szósty turniej otwarty w hali MRKS wygrał Karol Skolimowski. W sześciu turniejach zagrało 131 osób."
+    ],
+    "678": [
+      "Dziesięć drużyn na starcie",
+      "Skład grupy II ligi kobiet przed sezonem 1979/80. Obok MRKS są w niej drużyny ze Słupska, Koszalina, Szczecina, Chełmna, Włocławka, Ciołkówka, Poznania, Pabianic i Gorzowa."
+    ],
+    "679": [
+      "Wygrana na koniec pierwszej rundy",
+      "Tenisistki MRKS pokonały w Gdańsku Spółdzielcę Koszalin 7:3."
+    ],
+    "680": [
+      "Zwycięstwo w Koszalinie",
+      "Rundę rewanżową MRKS zaczął od wygranej ze Spółdzielcą 6:4. Marlena Kolbusz zdobyła trzy punkty, Małgorzata Kolbusz jeden. Dwa gazeta przypisała zawodniczce o nazwisku Kapan."
+    ],
+    "681": [
+      "Dziewięć do jednego",
+      "MRKS pokonał AZS Słupsk 9:1. Akademiczki były wtedy ostatnie w tabeli."
+    ],
+    "682": [
+      "Trzy drużyny spadają z ligi",
+      "Grupę II ligi kobiet wygrali Budowlani Poznań. Spadły AZS Słupsk, Stal Stocznia Szczecin i Włókniarz Pabianice. O MRKS artykuł nie wspomina."
     ]
   },
   "matches": [
@@ -12749,6 +12851,42 @@ window.MRKS = {
       "11:7",
       "II liga",
       "291",
+      "",
+      4
+    ],
+    [
+      "1979/80",
+      "~1980-01-08",
+      "k",
+      "Spółdzielca Koszalin",
+      "d",
+      "7:3",
+      "II liga",
+      "679",
+      "",
+      4
+    ],
+    [
+      "1979/80",
+      "1980-02-24",
+      "k",
+      "Spółdzielca Koszalin",
+      "w",
+      "6:4",
+      "II liga",
+      "680",
+      "",
+      4
+    ],
+    [
+      "1979/80",
+      "~1980-04-01",
+      "k",
+      "AZS Słupsk",
+      "",
+      "9:1",
+      "II liga",
+      "681",
       "",
       4
     ],
