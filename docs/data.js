@@ -43,8 +43,8 @@ window.MRKS = {
         "W Malborku w 1969 roku grało 131 zawodniczek i zawodników. Grażyna Mioduszewska wystąpiła w trzech grupach. Wśród dziewcząt wygrała przed klubową koleżanką Teresą Zamielą, a wśród juniorek i seniorek zajęła trzecie miejsca. Janusz Bilik był drugi w turnieju seniorów. Wśród młodzików Jacek Mielewczyk, Leszek Kucharski i Tadeusz Klimkowski zajęli miejsca od drugiego do czwartego. Gazeta przekręciła wszystkie trzy nazwiska. Wydrukowała „Milewczyk”, „Kuchowski” i „Klimowski”.[47] W styczniu 1970 roku Kucharska jako jedyna reprezentowała tenis stołowy wśród kandydatów w plebiscycie „Dziennika Bałtyckiego” na najlepszych sportowców Wybrzeża.[257] W kwietniu Leszek zajął czwarte miejsce wśród młodzików w ogólnopolskich zawodach w Szczecinie.[638]",
         "Magdalena Kucharska była trzykrotną indywidualną mistrzynią Polski z lat pięćdziesiątych. Pod koniec 1955 roku, jeszcze jako Skuratowicz, grała w kole Kolejarza przy gdańskim Przedsiębiorstwie Robót Drogowych.[308] W czerwcu 1965 roku M. Kucharska ze Startu Gdynia, najpewniej właśnie ona, zdobyła z drużyną okręgu gdańskiego wicemistrzostwo Polski.[658] Leszek został później olimpijczykiem, a w 1987 roku w parze z Andrzejem Grubbą zdobył brąz mistrzostw świata.[47,48,26] W maju 1982 roku Magdalena, już jako trenerka, odebrała w gdańskim Ratuszu Głównomiejskim Złoty Krzyż Zasługi. W imieniu wyróżnionych działaczy, trenerów i sportowców dziękował Weisbrodt.[236] W 1986 roku Kucharska wygrała wojewódzki finał turnieju amatorów.[321]",
         "W sezonie 1970/71 MRKS grał w II lidze i przyjmował rywali w sali Gdańskiej Stoczni Remontowej na Ostrowiu. W styczniu pokonał tam Energetyka Łódź 8:3. W lutym gazeta zapowiadała w tym samym miejscu mecz z Elektrykiem Toruń, ale jego wyniku nie znaleźliśmy. Na początku maja drużyna wygrała 10:1 z AZS Białystok.[258,259,260,261] W sierpniu „Głos Nowej Huty” wymienił MRKS wśród ośmiu zespołów, które miały zagrać w barażach o ekstraklasę.[614] We wrześniowym turnieju w Stalowej Woli grało jednak tylko sześć drużyn, bez MRKS. Dlaczego gdańszczan zabrakło, nie wiemy.[663] W następnym sezonie nadal byli w II lidze.[269,664]",
-        "W marcu 1972 roku MRKS wygrał obie konkurencje na mistrzostwach okręgu seniorów w Lęborku. Mistrzynią została trzynastoletnia Teresa Zamiela, a drugie miejsce zajęła jej klubowa koleżanka, czternastoletnia Grażyna Mioduszewska. Wśród mężczyzn zwyciężył Bogdan Niedziałkowski.[267] Pod koniec kwietnia drużyna MRKS przegrała w sali stoczni remontowej mecz II ligi z Polonią Warszawa 4:7. Dwa punkty zdobył Niedziałkowski, po jednym Zamiela i Weisbrodt. Kobiety i mężczyźni grali więc w jednym zespole.[268,269]",
-        "Jesienią 1972 roku MRKS wygrał cztery mecze II ligi. Na początku października pokonał Hutnika Warszawa 9:2 i 10:1, a w listopadzie dwa razy po 8:3 AZS Białystok. Zimą i wiosną gazeta zapowiadała w Gdańsku mecze z Tęczą i Eltą z Łodzi oraz z Neptunem Starogard Gdański. Ich wyników nie znaleźliśmy. W czerwcu 1973 roku MRKS wygrał oba spotkania z Elektrykiem Poznań, 7:4 i 8:3.[277,283,274,278,279,281] Końcowej tabeli nie mamy. W maju „Nowiny Rzeszowskie” i „Nowiny Gliwickie” zaliczyły MRKS do mistrzów grup, którzy powalczą o I ligę. W czerwcowym turnieju zagrał jednak Start Włocławek.[665,666,701] W marcu 1973 roku Ryszard Weisbrodt znalazł się wśród dziesięciorga trenerów i wychowawców wyróżnionych w województwie przez Związek Młodzieży Socjalistycznej. Klubów gazeta nie wymieniła.[275]",
+        "W marcu 1972 roku MRKS wygrał obie konkurencje na mistrzostwach okręgu seniorów w Lęborku. Mistrzynią została trzynastoletnia Teresa Zamiela, a drugie miejsce zajęła jej klubowa koleżanka, czternastoletnia Grażyna Mioduszewska. Wśród mężczyzn zwyciężył Bogdan Niedziałkowski.[267] Pod koniec kwietnia drużyna MRKS przegrała w sali stoczni remontowej mecz II ligi z Polonią Warszawa 4:7. Dwa punkty zdobył Niedziałkowski, po jednym Zamiela i Weisbrodt. Kobiety i mężczyźni grali więc w jednym zespole.[268,269] W tym samym roku Zamiela grała z Małgorzatą Urbańską w reprezentacji Polski na mistrzostwach Europy kadetek w Vejle. Lista PZTS podaje brązowy medal drużyny, a Urbańska wspominała czwarte miejsce.[887,888]",
+        "Jesienią 1972 roku MRKS wygrał cztery mecze II ligi. Na początku października pokonał Hutnika Warszawa 9:2 i 10:1, a w listopadzie dwa razy po 8:3 AZS Białystok. Zimą i wiosną gazeta zapowiadała w Gdańsku mecze z Tęczą i Eltą z Łodzi oraz z Neptunem Starogard Gdański. Ich wyników nie znaleźliśmy. W czerwcu 1973 roku MRKS wygrał oba spotkania z Elektrykiem Poznań, 7:4 i 8:3.[277,283,274,278,279,281] Końcowej tabeli nie mamy. W maju „Nowiny Rzeszowskie” i „Nowiny Gliwickie” zaliczyły MRKS do mistrzów grup, którzy powalczą o I ligę. W czerwcowym turnieju zagrał jednak Start Włocławek, a awans wywalczyły Stal Stalowa Wola i AZS Gliwice.[665,666,701,882] W marcu 1973 roku Ryszard Weisbrodt znalazł się wśród dziesięciorga trenerów i wychowawców wyróżnionych w województwie przez Związek Młodzieży Socjalistycznej. Klubów gazeta nie wymieniła.[275]",
         "Pod koniec czerwca 1973 roku juniorki i juniorzy MRKS zdobyli w Lublinie drużynowe mistrzostwo Polski. Turniej zaczął się w czwartek 28 czerwca rano, w sali gimnastycznej Szkoły Podstawowej nr 18 przy alei Długosza.[713] Startowało 35 drużyn. W meczu o pierwsze miejsce juniorki wygrały 3:1 z Siarką Tarnobrzeg, w której grały siostry Ewa i Bożena Olek. Juniorzy pokonali w swoim finale Karpaty Krosno 5:2. Wyniki podały „Nowiny Rzeszowskie”. Wymieniły zawodników obu pokonanych drużyn, ale nie gdańszczan.[688] Miesiąc wcześniej, na mistrzostwach Polski w Gliwicach, Tadeusz Klimkowski zajął drugie miejsce w singlu młodzików. Finał przegrał 11:21 i 19:21 ze Stefanem Dryszlem z miejscowego AZS. Debla Dryszel wygrał w parze z Leszkiem Kucharskim, którego gazeta zapisała już jako zawodnika AZS Gdańsk.[702]",
         "W lipcu w hali Wandy w Nowej Hucie odbyły się finały tenisa stołowego III Ogólnopolskiej Spartakiady Młodzieży. Grażyna Mioduszewska wygrała singla dziewcząt. W finale pokonała 2:1 Ewę Olek.[612,662,689] Jacek Mielewczyk i Tadeusz Klimkowski przegrali finał debla 1:2, a ostatniego seta 21:23. W mikście Mielewczyk i Teresa Zamiela zajęli drugie miejsce, po finale przegranym 1:2. „Gazeta Krakowska” pomyliła nazwisko gdańszczanki, podał je „Głos Nowej Huty”. Cała czwórka występowała jako reprezentacja Gdańska, bez nazw klubów.[612,662] Na pierwszej stronie tego samego numeru jest zdjęcie gdańskiego debla w czasie gry.[613]",
         "Pierwsza drużyna MRKS nadal grała w II lidze. We wrześniu 1973 roku wygrała w Starogardzie z Neptunem 8:3 i 10:1, a w listopadzie w Szczecinie dwa razy po 8:3 z Czarnymi. Pod koniec miesiąca dwukrotnie uległa rezerwom Startu Włocławek, 4:7 i 3:8.[284,285,286] W grudniu Bogdan Niedziałkowski był już zawodnikiem Arki Gdynia, która prowadziła w lidze okręgowej.[287]",
@@ -101,7 +101,7 @@ window.MRKS = {
         "We wrześniu 1984 roku Katarzyna Mielewczyk wygrała wojewódzki turniej klasyfikacyjny juniorek młodszych, a Izabela Kotarba była druga. Te same miejsca zajęły potem w turnieju makroregionu „Pomorze”, w którym grało 128 zawodniczek i zawodników.[214,215] W mistrzostwach województwa seniorów na 1985 rok debla wygrali Jacek Mielewczyk i Maksoń.[218] W marcu MRKS miał trzech juniorów w pierwszej czwórce turnieju klasyfikacyjnego. Zwyciężył Andrzej Truszczyński, trzeci był Grzegorz Rutkowski, a czwarty Piński. Juniorki młodsze wygrały drużynowo wojewódzką spartakiadę.[219,220]",
         "W lutym 1985 roku stoczniowe ognisko TKKF „Wyspa” zaprosiło amatorów na Grand Prix Gdańska. Zapowiedź w „Dzienniku Bałtyckim” wymieniała już dwanaście stołów w hali na Zaspie.[49]",
         "W maju tenisistki pojechały do Płocka na turniej trzech drużyn II ligi, ale Spółdzielca z Koszalina nie przyjechał. W sobotę po pierwszym secie meczu z WLKS Płock kierownik gdańszczanek przerwał grę. Nie zgadzał się na zmianę kolejności spotkań i powiedział, że zespół zagra dopiero w niedzielę. Sędzia przekonywał go przez pół godziny, a potem przyznał gospodyniom walkower. „Dziennik Bałtycki” przedrukował ostrą depeszę PAP „bez naszego komentarza”.[211] Jesienią drużyna przegrała dwa ligowe mecze z AZS AWF, 4:6 i 3:7. Gazeta umieściła je w III lidze. Kattan zdobyła w nich cztery punkty, a Ewa Kobylarz trzy.[221]",
-        "W sezonie 1985/86 mężczyźni wygrali wszystkie mecze pierwszej rundy ligi międzywojewódzkiej. Na początku marca 1986 roku prowadzili w tabeli z 18 punktami i bilansem gier 90:30, przed Mlexerem Elbląg. Druga drużyna kobiet była na tym szczeblu piąta.[331] Klub miał też zespoły w lidze okręgowej. Po pierwszej rundzie kobiety były tam trzecie, a mężczyźni drudzy w swojej grupie. Końcowych tabel nie znaleźliśmy.[313,315] Wiosną MRKS próbował odzyskać swojego wychowanka Tadeusza Klimkowskiego. Grał on w Pogoni Lębork, która właśnie spadła z ekstraklasy, i według „Głosu Pomorza” był w niej najlepszy. Klimkowski kończył wtedy studia na gdańskiej AWF i chciał zostać w Lęborku jeszcze przez sezon.[693]",
+        "W sezonie 1985/86 mężczyźni wygrali wszystkie mecze pierwszej rundy ligi międzywojewódzkiej. Na początku marca 1986 roku prowadzili w tabeli z 18 punktami i bilansem gier 90:30, przed Mlexerem Elbląg. Druga drużyna kobiet była na tym szczeblu piąta.[331] Klub miał też zespoły w lidze okręgowej. Po pierwszej rundzie kobiety były tam trzecie, a mężczyźni drudzy w swojej grupie. Końcowych tabel nie znaleźliśmy.[313,315] Wiosną MRKS próbował odzyskać swojego wychowanka Tadeusza Klimkowskiego. Grał on w Pogoni Lębork, która właśnie spadła z ekstraklasy, i według „Głosu Pomorza” był w niej najlepszy. Klimkowski kończył wtedy studia na gdańskiej AWF i chciał zostać w Lęborku jeszcze przez sezon.[693] Później przez wiele lat trenował młodzież we Francji i napisał książkę „Szansa na sukces”.[889]",
         "W styczniu 1986 roku Kobylarz i Truszczyński zajęli trzecie miejsca w wojewódzkim turnieju klasyfikacyjnym, a Piński był czwarty. W strefowym turnieju seniorów Piński zajął drugie miejsce, a Kobylarz czwarte.[330] Miesiąc później w eliminacjach do mistrzostw Polski seniorów Izabela Kubicka i Piński zajęli drugie miejsca. Truszczyński wygrał debla w parze z Piotrem Frąckowiakiem z AZS AWF. W marcowym turnieju młodzieży K. Pułaski był najlepszy wśród juniorów i wśród juniorów młodszych. W strefowym turnieju młodzieży w Gdańsku drugie miejsca zajęli I. Olczak wśród juniorek młodszych i Rutkowski wśród juniorów.[312,314,316,321]",
         "Na początku 1987 roku wojewódzki turniej klasyfikacyjny seniorów wygrał Zbigniew Stefański z AZS AWF. Za nim byli trzej zawodnicy MRKS, Truszczyński, Rutkowski i Piński.[643] W lutym Janusz Woźniak przedstawił klub w „Dzienniku Bałtyckim”. W pięciu sekcjach trenowało 507 osób pod opieką 23 trenerów i instruktorów. Siedmiu z nich miało pełne etaty. Pieniądze dawały Morski Port Handlowy i Gdańska Stocznia Remontowa. Według gazety najstarszy zawodnik sekcji tenisa stołowego miał 17 lat, a najstarsza zawodniczka 16. Kobiety grały w tym czasie w lidze międzywojewódzkiej.[642] Jesienią przegrały w Słupsku z tamtejszym MKS 6:10, a w ósmej kolejce z MKS Lębork 5:10.[694,696]",
         "W sezonie 1986/87 mężczyźni grali już w II lidze. W grudniu przegrali dwa razy z drugą drużyną AZS AWF, 5:10 i 3:10, a potem dwa razy z Sanem Poznań. Po pierwszej rundzie byli czwarci wśród sześciu drużyn.[695,697] W Lęborku po porażce 5:10 wygrali z Pogonią 10:8. Piński wygrał w tych meczach dwie i trzy gry.[698] Po dwóch zwycięstwach 10:7 nad Stellą Gniezno mieli w lutym tyle samo punktów co Pogoń. Prowadziły rezerwy AZS AWF, ale nie miały prawa awansu, więc o baraże walczyły MRKS i Pogoń.[699] W dwóch ostatnich kolejkach MRKS zremisował z akademikami 9:9, wygrał z nimi 10:6, a San pokonał 10:4 i 10:3. Skończył sezon na drugim miejscu z 23 punktami. Pogoń miała o trzy mniej.[322,350,700] Turniej rozegrano w maju w Chrzanowie. MRKS przegrał wszystkie mecze, z Wawelem Wirek 1:10, a z Wartą Gorzów i Bronią Radom po 3:10. Awansował Wawel.[467]",
@@ -131,14 +131,14 @@ window.MRKS = {
       "date": "1993–2000",
       "title": "Najpierw matura",
       "body": [
-        "W grudniu 1992 roku Anna Smykowska wygrała w Świdwinie turniej kadetek.[404,434] W maju 1993 roku została w Ciechanowie mistrzynią Polski kadetek. W finale pokonała Kingę Stefańską z Katowic 2:1, a trzeciego seta wygrała 23:21. Drugie złoto zdobyła z Anną Wojewnik w turnieju drużynowym, a srebro w deblu z Anną Sukiennik z Wrocławia. Karol Skolimowski i Zbigniew Kaczmarek z Łodzi zajęli trzecie miejsce w deblu kadetów. Młodych zawodników MRKS trenowali Ryszard Weisbrodt i Aleksander Kich.[391]",
+        "W grudniu 1992 roku Anna Smykowska wygrała w Świdwinie turniej kadetek.[404,434] W maju 1993 roku została w Ciechanowie mistrzynią Polski kadetek. W finale pokonała Kingę Stefańską z Katowic 2:1, a trzeciego seta wygrała 23:21. Drugie złoto zdobyła z Anną Wojewnik w turnieju drużynowym, a srebro w deblu z Anną Sukiennik z Wrocławia. Karol Skolimowski i Zbigniew Kaczmarek z Łodzi zajęli trzecie miejsce w deblu kadetów. Młodych zawodników MRKS trenowali Ryszard Weisbrodt i Aleksander Kich.[391] W tym samym roku Smykowska zdobyła w Lublanie z reprezentacją Polski drużynowy brąz mistrzostw Europy kadetek.[887]",
         "W roku szkolnym 1993/94 MRKS i okręgowy związek zorganizowały w hali jedenaście turniejów dla dzieci. Średnio w każdym grało około 120 uczniów. Ostatni turniej, w Dniu Dziecka, wyłonił mistrzów gdańskich szkół podstawowych.[50] Zawody indywidualne prowadził Bronisław Zygmanowski, a pomagali mu Aleksander Mielewczyk i Aleksander Kich. Wśród najlepszych dziewcząt w obu grupach wiekowych były Agnieszka Chrząszcz, Katarzyna Piastowska, Marta Chybińska i Marta Augustyn. Cztery lata później grały razem w drużynie MRKS, która wygrała grupę II ligi. W starszej grupie chłopców zwyciężył Karol Skolimowski.[351,323]",
         "W lutym 1994 roku w obu finałach singla mistrzostw Wybrzeża seniorów grali tylko zawodnicy MRKS. Smykowska pokonała Małgorzatę Lindner, a Radosław Miklaszewski Skolimowskiego, po 2:0. Smykowska wygrała też debla z Darią Dzierzbicką i miksta ze Skolimowskim. W turnieju zabrakło najlepszych z AZS AWF.[650] W czerwcu prezydent Gdańska wręczył Smykowskiej stypendium dla młodych sportowców.[651]",
         "Tenisistki grały w tym sezonie w II lidze. W marcu 1994 roku podejmowały w Gdańsku lidera, Mlexer Elbląg, i wygrały 10:3. Anna Smykowska zdobyła 3,5 punktu, Daria Dzierzbicka i Anna Wojewnik po 2,5, a Małgorzata Lindner 1,5. Nazwisko Dzierzbickiej gazeta drukowała w tych latach jako „Dzierbicka”. Drużyna oparta na juniorkach wyszła na pierwsze miejsce. Oba zespoły zapewniły sobie grę w barażach o I ligę.[342,344]",
         "W kwietniu 1994 roku „Dziennik Bałtycki” napisał, że cztery szesnastolatki z MRKS „szturmują I ligę”. Były to Dzierzbicka, Lindner, Smykowska i Wojewnik, a prowadził je Ryszard Weisbrodt. W pierwszym turnieju barażowym, rozegranym na Zaspie, pokonały AZS Kielce 10:1, drugi zespół Spółdzielcy Płock 10:6 i Kormoran Morliny Ostróda 10:3.[345] W maju, także u siebie, wygrały z Hermesem Łomża 10:7 i z Tarnovią Tarnów 10:8, a przegrały z drużyną z Jastrzębia. Zajęły drugie miejsce i weszły do finału baraży.[349] Według relacji gdańskiej mecz z Jastrzębiem zakończył się wynikiem 2:10. Rybnickie „Nowiny” podają 3:10.[349,407]",
         "Finał rozegrano w maju w Sulęcinie. O dwa miejsca w I lidze walczyły cztery drużyny. Gdańszczanki przegrały wszystkie mecze: z Gorzovią Gorzów 3:10, z SKS 43 Katowice 5:10 i z JKTS Jastrzębie 4:10. Zajęły ostatnie miejsce, a awansowały Gorzovia i JKTS.[625,407]",
         "Drugą szansę dostały na początku września w Mysłowicach. Pokonały SKS 40 Warszawa 8:4. Smykowska zdobyła trzy punkty, Wojewnik dwa, a Dzierzbicka jeden. Po jednym dołożyły oba deble. Przed ostatnim spotkaniem, z 09 Mysłowice, obie drużyny były już pewne awansu i MRKS przegrał je 2:8.[626] Trener Bronisław Zygmanowski mówił potem, że miał kłopoty ze składem. Dwie zawodniczki wróciły do treningów tuż przed turniejem, a dwie właśnie zmieniły okładziny i przestawiały się na inny sposób gry. „Nikt nam tego awansu nie podarował” – dodał.[626] „Dziennik Bałtycki” wrócił do tego sukcesu w 1996 roku, w kolejnej rozmowie z trenerem.[411]",
-        "W marcu 1994 roku na Zaspie odbył się też strefowy turniej młodzieży z Pomorza. Wśród juniorek zwyciężyła Wojewnik, a Dzierzbicka zajęła trzecie miejsce. Wojewnik awansowała do finału mistrzostw Polski. Jakub Martwicki, zapisany w gazecie jako Markwicki, był czwarty wśród kadetów.[340] Na początku maja gazeta podała, że kadet Michał Lemański wygrał mistrzostwa makroregionu, a MRKS zwyciężył w nich drużynowo.[347] W mistrzostwach Wybrzeża juniorek całe podium singla zajęły Dzierzbicka, Lindner i Wojewnik. Dzierzbicka wygrała też debla z Dobrolińską i miksta z Martwickim.[349] W tym samym sezonie pierwsza drużyna mężczyzn zajęła szóste miejsce w grupie finałowej II ligi strefy pomorskiej. Zremisowała m.in. z Elektrykiem Toruń 9:9.[405,406]",
+        "W marcu 1994 roku na Zaspie odbył się też strefowy turniej młodzieży z Pomorza. Wśród juniorek zwyciężyła Wojewnik, a Dzierzbicka zajęła trzecie miejsce. Wojewnik awansowała do finału mistrzostw Polski. Jakub Martwicki, zapisany w gazecie jako Markwicki, był czwarty wśród kadetów.[340] Na początku maja gazeta podała, że kadet Michał Lemański wygrał mistrzostwa makroregionu, a MRKS zwyciężył w nich drużynowo.[347] W mistrzostwach Wybrzeża juniorek całe podium singla zajęły Dzierzbicka, Lindner i Wojewnik. Dzierzbicka wygrała też debla z Dobrolińską i miksta z Martwickim.[349] W czerwcu Dzierzbicka i Smykowska zajęły w Łowiczu czwarte miejsce w drużynowych mistrzostwach Polski juniorek.[890] W tym samym sezonie pierwsza drużyna mężczyzn zajęła szóste miejsce w grupie finałowej II ligi strefy pomorskiej. Zremisowała m.in. z Elektrykiem Toruń 9:9.[405,406]",
         "Jesienią 1994 roku MRKS miał dwie drużyny kobiet w dwóch ligach. Pierwsza grała w I lidze, a rezerwy w II. W grudniu drugą drużynę zapowiadano w Słupsku na meczu z AZS WSP.[408,16] We wrześniu pierwszy zespół przegrał u siebie z Konfeksem Legnica 4:8 i zremisował w Chełmnie 7:7. Potem przyszły kolejne porażki i po pięciu kolejkach był ostatni, z jednym punktem.[627,476,479] W październiku rezerwy wygrały w II lidze z Agro-Kociewiem 8:0.[636]",
         "W listopadzie drużyna grała na Zaspie dzień po dniu. W piątek przegrała z Górnikiem 09 Mysłowice 4:8, w sobotę z Gorzovią 3:8. W strefowym turnieju klasyfikacyjnym seniorek Wojewnik zajęła pierwsze miejsce, a Dzierzbicka czwarte.[628] W grudniowych derbach AZS AWF wygrał 8:2. Lindner zdobyła dla MRKS punkt w singlu i drugi w deblu z Wojewnik.[629]",
         "W styczniu 1995 roku MRKS przegrał w Gorzowie z liderem 3:8. Wojewnik pokonała tam Martę Orzechowską, a w drugim secie oddała jej jeden punkt. Po dziesięciu meczach gdańszczanki miały wciąż jeden punkt i ostatnie miejsce.[630] Tydzień później na Zaspie odniosły pierwsze ligowe zwycięstwo w tym sezonie, 8:1 z Lewartem Lubartów.[631] W Częstochowie uległy AZS WSP 5:8, a we Wrocławiu zremisowały z AZS 7:7.[632,633]",
@@ -146,17 +146,17 @@ window.MRKS = {
         "W marcu 1995 roku tenisistki MRKS niespodziewanie wygrały w Legnicy z wyżej notowanym Konfeksem 8:6. Smykowska i Wojewnik zdobyły po trzy punkty, a Dzierzbicka i Lindner po jednym. Na dwie kolejki przed końcem były dziewiąte.[377]",
         "Potem wygrały zaległe spotkanie z Górnikiem w Mysłowicach. Wyniku gazeta nie podała, ale z bilansu gier w końcowej tabeli wychodzi 8:3. Mimo to w ostatniej kolejce nie wszystko zależało od nich. Musiały pokonać u siebie Chełmno, a Konfeks musiał wygrać we Wrocławiu.[16]",
         "Na Zaspie zespół Bronisława Zygmanowskiego pokonał rywalki z Chełmna 8:2. Daria Dzierzbicka, Anna Smykowska i Małgorzata Lindner wygrały po dwa single. Gdańszczanki zdobyły też oba punkty w deblach. Z Wrocławia nadeszła wiadomość o wygranej Konfeksu 8:6. MRKS zajął ósme miejsce wśród dziesięciu drużyn i utrzymał się w lidze. Wygrał cztery mecze, zremisował dwa, a przegrał dwanaście.[16]",
-        "W tym samym miesiącu Dzierzbicka zajęła drugie miejsce w mistrzostwach Wybrzeża seniorek, a Wojewnik wygrała na Zaspie strefowy turniej juniorek. Wśród juniorów zwyciężył Skolimowski.[378] Smykowska i Skolimowski doszli też do finałów strefowego turnieju seniorów. Smykowska dostała dziką kartę na mistrzostwa Polski w Katowicach. Miała tam zagrać razem z Wojewnik.[379]",
+        "W tym samym miesiącu Dzierzbicka zajęła drugie miejsce w mistrzostwach Wybrzeża seniorek, a Wojewnik wygrała na Zaspie strefowy turniej juniorek. Wśród juniorów zwyciężył Skolimowski.[378] Smykowska i Skolimowski doszli też do finałów strefowego turnieju seniorów. Smykowska dostała dziką kartę na mistrzostwa Polski w Katowicach. Miała tam zagrać razem z Wojewnik.[379] W maju obie były czwarte w turnieju drużynowym juniorek na Ogólnopolskiej Olimpiadzie Młodzieży w Brzegu Dolnym.[891]",
         "W następnym sezonie tenisistki MRKS długo trzymały się środka tabeli. Jesienią wygrały w Koninie z Iskrą 8:5 i u siebie z AZS PW Wrocław 8:6.[541,543] W listopadzie, po remisie 7:7 w Łodzi z AKTS, były piąte wśród dziewięciu drużyn. Potem uległy Stali Zawadzkie 2:8. Punkt zdobyła Anna Wojewnik, drugi dołożyły w deblu Anna Smykowska i Aleksandra Pawelczuk.[409,482] Pierwszą rundę zakończyły na szóstym miejscu z siedmioma punktami. W drugiej nie zdobyły już żadnego.[546,548]",
         "W styczniu 1996 roku w hali na Zaspie gdańszczanki przegrały z Iskrą Konin 5:8. Pawelczuk wygrała dwie gry, Smykowska i Wojewnik po jednej. Wojewnik zwyciężyła też w parze z Małgorzatą Lindner.[409,410] W marcu przegrały na Zaspie ze Stalą Zawadzkie 1:8 i z Bronowianką II Kraków 4:8. Spadły na ostatnie, dziewiąte miejsce.[292,293] Żeby mieć jeszcze szansę na utrzymanie, musiały wygrać w Przemyślu z Nurtem. Smykowska zdobyła dwa punkty w singlu, Anna Wojewnik i Aleksandra Pawelczuk po jednym, a Smykowska z Wojewnik wygrały też debla. MRKS przegrał jednak 5:8 i spadł z I ligi. Do ósmego Górnika 09 Mysłowice zabrakło dwóch punktów.[294,548]",
-        "W sezonie 1995/96 mężczyźni zajęli czwarte miejsce w II lidze. Rok wcześniej mieli kłopoty z utrzymaniem. W zespole grali Kacper Kubisiak i Tomasz Jarosz.[227] W styczniu 1996 roku Anna Smykowska zajęła drugie miejsce w ogólnopolskim turnieju klasyfikacyjnym juniorek w Brzegu Dolnym.[549] W maju wygrała w Olkuszu singla Ogólnopolskiej Olimpiady Młodzieży. W deblu z Patrycją Molik z Mysłowic zdobyła srebro.[228] W tym samym miesiącu drużyny MRKS wygrały eliminacje makroregionu juniorek, juniorów, kadetek i młodzików. Indywidualnie zwyciężyli Tomasz Jarosz wśród juniorów i Łukasz Luchowski wśród młodzików.[392] Rok później Smykowska grała już w Górniku Mysłowice, a w sezonie 1997/98 Aleksandra Pawelczuk w pierwszoligowym Mlexerze Elbląg.[393,512] W październiku 1996 roku okręgowy związek wybierał władze w budynku torów łuczniczych MRKS w Brzeźnie. Mielewczyk podał tam, że przez cztery lata najwięcej imprez w okręgu, około 35, zorganizował MRKS.[863]",
+        "W sezonie 1995/96 mężczyźni zajęli czwarte miejsce w II lidze. Rok wcześniej mieli kłopoty z utrzymaniem. W zespole grali Kacper Kubisiak i Tomasz Jarosz.[227] W styczniu 1996 roku Anna Smykowska zajęła drugie miejsce w ogólnopolskim turnieju klasyfikacyjnym juniorek w Brzegu Dolnym.[549] W maju wygrała w Olkuszu singla Ogólnopolskiej Olimpiady Młodzieży. W deblu z Patrycją Molik z Mysłowic zdobyła srebro.[228] W tym samym roku we Frydku-Mistku wywalczyła z reprezentacją Polski drużynowy brąz mistrzostw Europy juniorek.[887] W tym samym miesiącu drużyny MRKS wygrały eliminacje makroregionu juniorek, juniorów, kadetek i młodzików. Indywidualnie zwyciężyli Tomasz Jarosz wśród juniorów i Łukasz Luchowski wśród młodzików.[392] Rok później Smykowska grała już w Górniku Mysłowice, a w sezonie 1997/98 Aleksandra Pawelczuk w pierwszoligowym Mlexerze Elbląg.[393,512] W październiku 1996 roku okręgowy związek wybierał władze w budynku torów łuczniczych MRKS w Brzeźnie. Mielewczyk podał tam, że przez cztery lata najwięcej imprez w okręgu, około 35, zorganizował MRKS.[863]",
         "W styczniu 1997 roku, po zwycięstwie 8:0 nad Elektrykiem II Toruń, mężczyźni prowadzili w II lidze. W lutym pokonali Gwiazdę Bydgoszcz 8:1, a w marcu w Leśnicach Tęczę Nowa Wieś Lęborska 8:6. Po siedemnastu kolejkach zajmowali drugie miejsce.[413,414,415] Kobiety grały w II lidze. W lutym przegrały u siebie z Mlexerem Elbląg 5:8. Po jedenastu meczach były trzecie wśród pięciu drużyn, za Mlexerem i Koroną Koronowo.[858,580] W mistrzostwach Wybrzeża, rozegranych tej zimy w hali MRKS, Marta Chybińska wygrała singla przed Agnieszką Chrząszcz, a miksta razem ze Skolimowskim.[839] Katarzyna Piastowska wygrała na Zaspie strefowy turniej seniorek i miała jechać na mistrzostwa Polski do Krakowa, ale wykluczyła ją kontuzja.[832,833]",
-        "Zimą 1997 roku odnawiano halę MRKS przed Ogólnopolską Olimpiadą Młodzieży. Miała dostać nową podłogę i pole gry dłuższe o metr. Część pieniędzy pochodziła z budżetu wojewody.[856,857] Turniej olimpiady rozegrano w niej w maju. Adrian Rybak, Karol Skolimowski, Jakub Wańkowicz i Andrzej Lasota pokonali w meczu o brąz Jedynkę Łódź 4:3.[224] Kilka dni wcześniej z mistrzostw Polski młodzików w Brennej wrócili z medalami Marta Bastrzyk, Bartosz Jachimowicz i Maciej Ludwiczak. Seniorzy walczyli w tym czasie o I ligę. W ćwierćfinale baraży w Ożarowie zajęli drugie miejsce. Przegrali z Izolatorem Boguchwała 0:6, a Wawel Wirek i Alit Ożarów pokonali po 6:0. Po trzy punkty zdobyli w tym turnieju Karol Skolimowski, Tomasz Jarosz i Piotr Chmielak.[223]",
+        "Zimą 1997 roku odnawiano halę MRKS przed Ogólnopolską Olimpiadą Młodzieży. Miała dostać nową podłogę i pole gry dłuższe o metr. Część pieniędzy pochodziła z budżetu wojewody.[856,857] Turniej olimpiady rozegrano w niej w maju. Adrian Rybak, Karol Skolimowski, Jakub Wańkowicz i Andrzej Lasota pokonali w meczu o brąz Jedynkę Łódź 4:3.[224] Skolimowski wygrał też miksta z Wiolettą Świniuch z Bronowianki Kraków, a w deblu był trzeci z Piotrem Kołacińskim, wtedy zawodnikiem z Żuromina.[892] Kilka dni wcześniej z mistrzostw Polski młodzików w Brennej wrócili z medalami Marta Bastrzyk, Bartosz Jachimowicz i Maciej Ludwiczak. Seniorzy walczyli w tym czasie o I ligę. W ćwierćfinale baraży w Ożarowie zajęli drugie miejsce. Przegrali z Izolatorem Boguchwała 0:6, a Wawel Wirek i Alit Ożarów pokonali po 6:0. Po trzy punkty zdobyli w tym turnieju Karol Skolimowski, Tomasz Jarosz i Piotr Chmielak.[223]",
         "W sezonie 1997/98 mężczyźni grali już w I lidze. Zaczęli od porażek w Siedlcach 4:6, w Grudziądzu 3:7 i u siebie z kadrą juniorów PZTS 1:9. Po trzech kolejkach zajmowali ostatnie miejsce.[841,842,840] W meczu ze Spójnią Paszel Świdwin, opisanym 1 grudnia 1997 roku, przegrywali już 1:5. Karol Skolimowski i Adrian Rybak wygrali po 2:0. Przy stanie 3:5 zwycięstwo gości przypieczętował Roman Sowiński, pokonując Piotra Chmielaka. W ostatniej grze Jarosz wygrał trzeciego seta 24:22. MRKS przegrał 4:6.[416] Pierwszy punkt w tym sezonie zdobył kilka dni później w Elblągu, gdzie zremisował z Mlexerem 5:5.[843]",
         "W styczniu 1998 roku tenisistki MRKS pokonały Skoczka Sopot 8:0. Po siedmiu meczach miały komplet czternastu punktów.[417] W pierwszej części sezonu wygrały też w Koronowie z Koroną, najgroźniejszym rywalem, 8:5.[846] Wiosną wygrały swoją grupę II ligi. O pierwszym miejscu rozstrzygnął mecz z Koroną Koronowo na Zaspie, wygrany 8:6. Trzy punkty zdobyła Katarzyna Piastowska, dwa Agnieszka Chrząszcz, a po jednym Marta Augustyn i Marta Chybińska. Ósmy punkt dał debel Chybińskiej i Chrząszcz. Trzy z tych czterech zawodniczek były jeszcze juniorkami. Drużynę trenował Bronisław Zygmanowski. W ostatni weekend maja gdańszczanki miały zagrać we Wrocławiu w turnieju barażowym z Aparelem Łęczyca, AZS Kielce i miejscową Akademią Ekonomiczną. Awans dawały dwa pierwsze miejsca. Wyników nie znamy, ale awansu nie było, bo jesienią drużyna nadal grała w II lidze.[323,201,418]",
-        "Na początku maja 1998 roku „Dziennik Bałtycki” podał wyniki drużynowych mistrzostw Wybrzeża rozegranych w hali MRKS. Gospodarze wygrali trzy z czterech kategorii młodzieżowych. W zwycięskich drużynach grali Marta Bastrzyk i Izabela Gleń, Paweł Lemański i Bartosz Jachimowicz oraz Marta Augustyn i Katarzyna Piastowska. Juniorzy zajęli drugie miejsce za AZS AWF.[317] Wcześniej, w marcu, Augustyn i Tomasz Jarosz wygrali mistrzostwa Gdańska szkół ponadpodstawowych. Adrian Rybak był drugi, a Jakub Wańkowicz piąty. Rok wcześniej, w sali MRKS, w tych samych zawodach zwyciężyli Augustyn i Piotr Chmielak.[326,337] W połowie maja juniorki MRKS zajęły w Ciechanowie miejsce 5–8 w drużynowych mistrzostwach Polski.[334] Przed wyjazdem gazeta wymieniła w składzie Katarzynę Piastowską i Martę Augustyn.[850] Tej samej wiosny w hali na Zaspie rozegrano mistrzostwa Wojska Polskiego i mistrzostwa Wybrzeża weteranów.[849,851]",
+        "Na początku maja 1998 roku „Dziennik Bałtycki” podał wyniki drużynowych mistrzostw Wybrzeża rozegranych w hali MRKS. Gospodarze wygrali trzy z czterech kategorii młodzieżowych. W zwycięskich drużynach grali Marta Bastrzyk i Izabela Gleń, Paweł Lemański i Bartosz Jachimowicz oraz Marta Augustyn i Katarzyna Piastowska. Juniorzy zajęli drugie miejsce za AZS AWF.[317] Wcześniej, w marcu, Augustyn i Tomasz Jarosz wygrali mistrzostwa Gdańska szkół ponadpodstawowych. Adrian Rybak był drugi, a Jakub Wańkowicz piąty. Rok wcześniej, w sali MRKS, w tych samych zawodach zwyciężyli Augustyn i Piotr Chmielak.[326,337] W połowie maja juniorki MRKS zajęły w Ciechanowie miejsce 5–8 w drużynowych mistrzostwach Polski.[334] Przed wyjazdem gazeta wymieniła w składzie Katarzynę Piastowską i Martę Augustyn.[850] Tydzień później w Brennej Marta Smętek zdobyła brąz w singlu mistrzostw Polski młodziczek. W turnieju drużynowym zajęła z Sandrą Partyką czwarte miejsce.[893] Tej samej wiosny w hali na Zaspie rozegrano mistrzostwa Wojska Polskiego i mistrzostwa Wybrzeża weteranów.[849,851]",
         "W połowie maja 1998 roku mężczyźni zakończyli rozgrywki I ligi wygraną z Pogonią Siedlce 7:3. Zajęli szóste miejsce wśród ośmiu drużyn, z ośmioma punktami.[295] Żeby się w niej utrzymać, musieli jeszcze zagrać baraż z siódmą drużyną grupy południowej, Naprzodem Rydułtowy.[671] Pierwszy mecz, na wyjeździe, trzeba było przesunąć ze środy na niedzielę, bo Piotr Chmielak i Karol Skolimowski zdawali maturę. Wyjazd zaplanowano na sobotę na godzinę szesnastą. W składzie znaleźli się także Adrian Rybak, Tomasz Jarosz i Jakub Wańkowicz. W Rydułtowach gdańszczanie zremisowali 5:5. Rewanż wyznaczono na 30 maja o godzinie 11 w hali przy Meissnera na Zaspie.[17,201] MRKS wygrał 7:3 i utrzymał się w I lidze. Oba wyniki przypomniał we wrześniu Maciej Polny w „Dzienniku Bałtyckim”.[418] W tym samym roku Skolimowski zdobył w Częstochowie srebro młodzieżowych mistrzostw Polski w mikście.[84]",
-        "W sezonie 1998/99 drużyna mężczyzn nadal grała w I lidze, już pod nazwą DGT MRKS. W październiku 1998 roku zremisowała u siebie z Jeziorakiem Międzychód 5:5, a w grudniu pokonała SKS 40 Warszawa 6:4. Po pierwszej rundzie była szósta.[859,862] Pod koniec lutego 1999 roku Katarzyna Piastowska i Karol Skolimowski wygrali na Zaspie strefowy turniej seniorów i zakwalifikowali się do mistrzostw Polski w Jastrzębiu-Zdroju.[852] W marcu drużyna pokonała w Gdańsku Ogrodnika Grójec 6:4, a w Warszawie SKS 40 8:2.[296,297] Na koniec wygrała w Międzychodzie z Jeziorakiem 6:4. Prowadziła już 5:1. Wańkowicz zdobył dwa punkty w singlu, Skolimowski i Jarosz po jednym. MRKS wygrał też oba deble. Rozgrywki zakończył na piątym miejscu wśród ośmiu drużyn, z czternastoma punktami.[298] W kwietniu Skolimowski i Adrian Rybak zdobyli srebro w deblu młodzieżowych mistrzostw Polski w Częstochowie. W singlu Rybak zajął szóste miejsce, a Skolimowski dziewiąte. Na Zaspie Marta Smętek wygrała w tym czasie strefowy turniej kadetek.[380] Miesiąc później Marta Bastrzyk zajęła w Biłgoraju drugie miejsce w singlu Ogólnopolskiej Olimpiady Młodzieży. Renata Krawczyk była trzecia w mikście.[395]",
+        "W sezonie 1998/99 drużyna mężczyzn nadal grała w I lidze, już pod nazwą DGT MRKS. W październiku 1998 roku zremisowała u siebie z Jeziorakiem Międzychód 5:5, a w grudniu pokonała SKS 40 Warszawa 6:4. Po pierwszej rundzie była szósta.[859,862] Pod koniec lutego 1999 roku Katarzyna Piastowska i Karol Skolimowski wygrali na Zaspie strefowy turniej seniorów i zakwalifikowali się do mistrzostw Polski w Jastrzębiu-Zdroju.[852] W marcu drużyna pokonała w Gdańsku Ogrodnika Grójec 6:4, a w Warszawie SKS 40 8:2.[296,297] Na koniec wygrała w Międzychodzie z Jeziorakiem 6:4. Prowadziła już 5:1. Wańkowicz zdobył dwa punkty w singlu, Skolimowski i Jarosz po jednym. MRKS wygrał też oba deble. Rozgrywki zakończył na piątym miejscu wśród ośmiu drużyn, z czternastoma punktami.[298] W kwietniu Skolimowski i Adrian Rybak zdobyli srebro w deblu młodzieżowych mistrzostw Polski w Częstochowie. W singlu Rybak zajął szóste miejsce, a Skolimowski dziewiąte. Na Zaspie Marta Smętek wygrała w tym czasie strefowy turniej kadetek.[380] Miesiąc później Marta Bastrzyk zajęła w Biłgoraju drugie miejsce w singlu Ogólnopolskiej Olimpiady Młodzieży. Trzecie miejsce zajęła też w deblu z Magdaleną Cichocką z Mrągowa.[395,894] Pod koniec maja Smętek została w Ciechanowie podwójną mistrzynią Polski młodziczek. Wygrała singla, a debla razem z Małgorzatą Sadowską z Chełmna.[895]",
         "Jesienią 1998 roku oba zespoły kobiet grały w II lidze. Pierwszy pokonał Noteć II Inowrocław 8:5 i w Ustce wygrał z miejscowym STS 8:4. W kolejnej rundzie walczył o awans, a rezerwy o miejsca 7–10.[418,419,420,421] W niedzielę 7 marca 1999 roku w Ustce padł remis 7:7. Trzy punkty zdobyła Marta Bastrzyk, dwa Sandra Partyka, po jednym Katarzyna Piastowska i Marta Augustyn.[422]",
         "W hali grali też amatorzy. Cykl turniejów open zaproponował „Dziennikowi Bałtyckiemu” w 1993 roku Aleksander Mielewczyk. Gazeta objęła go patronatem, bo zagrać mógł każdy.[348] W pierwszym turnieju, na początku września, grało 41 osób. Wygrał Zbigniew Kucharski.[652] W październiku o mistrzostwo walczyli na Zaspie trójmiejscy dziennikarze. Wygrał Włodzimierz Machnikowski z Polskiego Radia Gdańsk. Prezesem MRKS był wtedy Włodzimierz Schmidt.[654,674] Szósty turniej amatorów, w listopadzie, wygrał czternastoletni Karol Skolimowski.[677] W sezonie 1993/94 odbyło się szesnaście turniejów, a sklasyfikowano 249 osób.[348] W marcu do czołówki po raz pierwszy weszła kobieta. Anna Smykowska, wtedy juniorka MRKS, zajęła czwarte miejsce. Wygrał Karol Skolimowski przed Tomaszem Jaroszem.[342] W całym cyklu zwyciężył Michał Górecki przed Skolimowskim.[346] Za seniora imprezy uchodził sześćdziesięciosiedmioletni Henryk Kopowski, który wykładał matematykę na Uniwersytecie Gdańskim. W tenisa stołowego zaczął grać po pięćdziesiątce.[348]",
         "W sezonie 1994/95 wpisowe wynosiło 4 zł, a z turnieju odpadało się dopiero po czwartej porażce. Razem z Mielewczykiem zawody prowadzili Maria i Bronisław Zygmanowscy, Małgorzata i Aleksander Kichowie oraz Iwona Jarosz.[229] Na ostatni turniej 1994 roku przyszły 64 osoby.[676] W lutym 1995 roku Mielewczyk dostał nagrodę wojewody za szkolenie i upowszechnianie sportu.[653] Rok później graczy podzielono na dwie grupy wiekowe. Wśród młodszych wygrał Kacper Kubisiak, a wśród starszych Zygmunt Dzięgielewski.[381] W trzecim turnieju sezonu 1996/97 zagrało 90 osób, a w czwartym, w listopadzie, 104. Grano wtedy do dziewiątej wieczorem.[412,864] Na każdy z szesnastu turniejów przychodziło około 70 osób.[222] Pod koniec marca 1997 roku z powodu remontu hali nie znano jeszcze dokładnych terminów dalszych turniejów. Najbliższy planowano na 5 kwietnia.[341]",
@@ -166,7 +166,7 @@ window.MRKS = {
         "W kwietniu 2000 roku Marta Smętek zdobyła cztery tytuły w mistrzostwach województwa młodzików i kadetów. Wygrała singla, debla i turniej drużynowy w parze z Sandrą Partyką oraz miksta z Piotrem Lahmannem. Paweł Dzierżek był drugi w singlu.[336] W mistrzostwach gdańskich szkół ponadpodstawowych cztery pierwsze miejsca wśród dziewcząt zajęły zawodniczki MRKS: Marta Bastrzyk, Agnieszka Chrząszcz, Katarzyna Piastowska i Marta Augustyn.[854] Mężczyźni zaczęli ten sezon I ligi od remisu 5:5 z Elektrykiem Toruń, a pierwszą rundę skończyli na piątym miejscu.[866,867] Na początku kwietnia zremisowali z Jeziorakiem w Międzychodzie 5:5.[335] W majowych barażach nie grali ani o awans, ani o utrzymanie.[672]",
         "Wiosną 2000 roku Skolimowski, Wańkowicz i Alan Woś doszli do finału Pucharu Polski jako drużyna z I ligi. Wcześniej wygrali z AZS AWF Gdańsk 4:1, z PKTS Pabianice 4:3 i z KTS Wysokie Mazowieckie 4:0.[208,853] Przed półfinałem z mistrzem Polski, Warriorem Ostróda, Zygmanowski mówił, że wygrana graniczyłaby z cudem. 24 maja na Zaspie gdańszczanie wygrali 4:0. Ostródzianie przyjechali bez trzech podstawowych zawodników. Woś i Skolimowski przegrali pierwsze sety swoich pojedynków, a potem obaj wygrali po 2:1. Wańkowicz pokonał Zbigniewa Prużanina 2:0. O awansie zdecydował debel Skolimowskiego i Wosia. Zwyciężyli 21:19 i 21:13.[208,423] W czerwcu przegrali na wyjeździe z Odrą Księginice 1:4. Woś był chory, a jedyny punkt zdobył Skolimowski.[208,209,210]",
         "W maju tego samego roku Woś, Filip Szymański i Paweł Lemański zostali drużynowymi wicemistrzami Polski juniorów. Tenisistki MRKS wróciły do I ligi. W barażu w Wierzbięcinie Agnieszka Chrząszcz, Marta Bastrzyk, Marta Smętek i Katarzyna Piastowska wygrały z miejscowym klubem 8:3.[208,209]",
-        "W 2005 roku Anna Smykowska, wtedy zawodniczka KTS Tarnobrzeg, została w Gdańsku mistrzynią Polski seniorek w deblu. Grała z Darią Łuczakowską. Srebro zdobyła wtedy inna dawna zawodniczka MRKS, Marta Smętek, w parze z Xu Jie. Smykowska była wcześniej druga w deblu w 2000 i 2001 roku, a w 2004 roku trzecia w singlu.[586] W Pucharze Europy grała w zespole z Częstochowy, a zarazem go trenowała.[588]"
+        "W 2005 roku Anna Smykowska, wtedy zawodniczka KTS Tarnobrzeg, została w Gdańsku mistrzynią Polski seniorek w deblu. Grała z Darią Łuczakowską. Srebro zdobyła wtedy inna dawna zawodniczka MRKS, Marta Smętek, w parze z Xu Jie. Smykowska była wcześniej druga w deblu w 2000 i 2001 roku, a w 2004 roku trzecia w singlu.[586] W Pucharze Europy grała w zespole z Częstochowy, a zarazem go trenowała.[588] Smętek opowiadała, że trafiła do MRKS, kiedy zobaczyła w telewizji fragment meczu kobiecej drużyny klubu. W 2023 roku trenowała sportowców z niepełnosprawnościami.[906]"
       ]
     },
     {
@@ -177,7 +177,7 @@ window.MRKS = {
         "Na początku Natalia z boku przyglądała się grze starszej o cztery lata siostry, Sandry. Sama zaczęła trenować jako siedmiolatka. Jej pierwszym trenerem był Aleksander Mielewczyk. Po jego śmierci w lutym 1997 roku zajęcia przejął Bronisław Zygmanowski. Kiedy Natalia miała lekcje po południu, trener specjalnie przyjeżdżał rano. Do hali przywoził ją dziadek.[20] W październiku 2019 roku minister sportu i turystyki wyróżnił Zygmanowskiego na gali „Pierwszy Trener” za pracę z Partyką.[498] W marcu 1997 roku „Dziennik Bałtycki” podał skład dwunastoosobowej kadry województwa na mistrzostwa Polski niepełnosprawnych we Władysławowie. Była w nim siedmioletnia Natalia. Jak wtedy zagrała, nie wiemy.[343] Rok później w Radomiu zajęła w tych mistrzostwach szóste miejsce w singlu kobiet. Przy jej nazwisku gazeta wymieniała dwa kluby, MRKS i Zryw Wejherowo.[324] We wrześniu 1998 roku „Dziennik Bałtycki” napisał o złocie, które zdobyła w Białymstoku w drużynowych mistrzostwach Polski niepełnosprawnych. Grała w zespole Startu Gdańsk, ale gazeta zaznaczyła, że trenuje w MRKS.[860]",
         "W listopadzie 1998 roku w hali MRKS zapowiedziano pierwszy ogólnopolski memoriał Mielewczyka dla kadetów i juniorów. Przy tej okazji miała zostać odsłonięta tablica pamiątkowa trenera.[861] W czwartej edycji w 2001 roku najlepszym juniorem został siedemnastoletni Alan Woś z MRKS. Wśród juniorek startowała Sandra Partyka.[19,24]",
         "Sezon 2000/01 tenisistki MRKS zaczęły w I lidze od czterech porażek. Piąty mecz wygrały walkowerem, bo Jedynka Łódź nie dojechała do Gdańska. Pierwsze zwycięstwo przy stole odniosły w listopadzie w Chorzowie, 6:4 z AKS.[780,784] Potem pokonały jeszcze Broń Radom 8:2, a wiosną AKS i Jedynkę, oba zespoły po 7:3. Zajęły piąte miejsce w grupie północnej. Trenerem był Aleksander Kich.[553,557,558,781,788] W lutym 2001 roku Katarzyna Piastowska została mistrzynią Wybrzeża seniorek. Chrząszcz i Świniarska wygrały debla, a Chrząszcz i Skolimowski miksta.[792] W następnym sezonie siostry grały w jednej drużynie. Trener Kacper Kubisiak miał tylko cztery zawodniczki. Obok Sandry i dwunastoletniej Natalii były to Agnieszka Chrząszcz i Marzena Świniarska. W listopadzie w Inowrocławiu przegrywały 0:2, a potem wygrały sześć gier z rzędu i cały mecz 6:4.[181,183] W styczniu w jeden weekend wygrały po 7:3 z wrocławską Akademią Ekonomiczną i w Radomiu z Bronią.[876] W marcu zajęły pierwsze miejsce w grupie północnej i zagrały o ekstraklasę z AZS Kielce. Pierwszy mecz przegrały 0:10, więc rewanż w Gdańsku był już formalnością. Przegrały go 1:9.[187,189,567] W sezonie 2002/03 zajęły czwarte miejsce wśród ośmiu drużyn. Szansę na kolejny baraż straciły w marcu, po porażce 1:9 u siebie z LUKS Stawiguda.[772,773]",
-        "Natalia miała jedenaście lat, gdy w 2000 roku zagrała w Sydney na igrzyskach paralimpijskich.[21] W lipcu 2004 roku przywiozła z Budapesztu cztery medale mistrzostw Europy kadetek. Wygrała singiel i mikst, w którym po raz pierwszy grała z Czechem Františkiem Plackiem.[22,194] We wrześniu w Atenach reprezentowała MRKS i Start Wejherowo. Turniej singlowy igrzysk paralimpijskich w klasie 10 wygrała bez straty seta. Została najmłodszą mistrzynią paralimpijską w historii tenisa stołowego. Drugi medal, srebrny, zdobyła w drużynie.[21,22,195] W październiku przeszła w Warszawie eliminacje turnieju Pro Tour i zdobyła pierwsze punkty w światowym rankingu seniorek. W tym samym miesiącu w Funchal wywalczyła z reprezentacją Europy drużynowe wicemistrzostwo świata kadetek.[799,802] Do 2024 roku zdobyła na igrzyskach dwanaście medali.[20,21]"
+        "Natalia miała jedenaście lat, gdy w 2000 roku zagrała w Sydney na igrzyskach paralimpijskich.[21] Rok wcześniej w Pieszczanach zdobyła z drużyną złoto mistrzostw Europy niepełnosprawnych. W 2002 roku w Tajpej została mistrzynią świata w singlu i w drużynie, a rok później w Zagrzebiu powtórzyła oba zwycięstwa w mistrzostwach Europy.[899,900] Wśród pełnosprawnych rówieśniczek w październiku 2001 roku wygrała w Wałczu ogólnopolski turniej klasyfikacyjny bez straty seta.[901] W 2003 roku w Nowym Sadzie zdobyła z Martą Gołotą srebro mistrzostw Europy kadetek w deblu.[887] W lipcu 2004 roku przywiozła z Budapesztu cztery medale mistrzostw Europy kadetek. Wygrała singiel i mikst, w którym po raz pierwszy grała z Czechem Františkiem Plackiem.[22,194] We wrześniu w Atenach reprezentowała MRKS i Start Wejherowo. Turniej singlowy igrzysk paralimpijskich w klasie 10 wygrała bez straty seta. Została najmłodszą mistrzynią paralimpijską w historii tenisa stołowego. Drugi medal, srebrny, zdobyła w drużynie.[21,22,195] W październiku przeszła w Warszawie eliminacje turnieju Pro Tour i zdobyła pierwsze punkty w światowym rankingu seniorek. W tym samym miesiącu w Funchal wywalczyła z reprezentacją Europy drużynowe wicemistrzostwo świata kadetek.[799,802] W plebiscycie „Dziennika Bałtyckiego” na najlepszych sportowców województwa za 2004 rok zajęła siódme miejsce.[903] Do 2024 roku zdobyła na igrzyskach dwanaście medali.[20,21] W grudniu tego roku odebrała w Dworze Artusa Medal Księcia Mściwoja II.[904] W listopadzie 2026 roku w tajlandzkiej Pattayi została mistrzynią świata w singlu w klasie 10.[905,900]"
       ]
     },
     {
@@ -187,28 +187,28 @@ window.MRKS = {
         "Pierwszy mecz męskiej drużyny MRKS w ekstraklasie trwał ponad trzy godziny. We wrześniu 2001 roku przeciwko wicemistrzom Polski, Odrze Księginice, zagrali Piotr Kołaciński, Alan Woś i Karol Skolimowski. Trener Bronisław Zygmanowski postawił na zawodników, którzy w maju wywalczyli awans. W sezonie 2000/01 przegrali w I lidze jeden mecz, w Międzychodzie z Jeziorakiem 3:7.[784,781,786] Zajęli pierwsze miejsce w grupie północnej, a w barażu z AZS WSP Częstochowa zremisowali na wyjeździe 5:5 i u siebie wygrali 9:1.[23,202,203] „Dziennik Polski” podał wynik pierwszego meczu jako 6:4 dla MRKS.[559] Najstarsi, Skolimowski i Kołaciński, mieli po 21 lat.[23,202,203]",
         "Z Odrą gdańszczanie przegrali 2:4. Oba punkty zdobyli w pięciosetowych pojedynkach z Wojciechem Kołodziejczykiem. Woś prowadził już 2:0, zanim przeciwnik wyrównał. Kołaciński musiał odrabiać straty po dwóch przegranych setach. Trzy następne wygrał na przewagi.[23] W październiku w Zielonej Górze za Kołacińskiego, który miał praktyki studenckie, zadebiutował osiemnastoletni Filip Szymański. MRKS przegrał tam 0:4.[488]",
         "Z Pabianicami i Gliwicami gdańszczanie przegrali u siebie dopiero w siódmej grze, po 3:4.[561,564] Pierwsze punkty zdobyli w szóstej kolejce. MRKS pokonał wtedy u siebie Alumn Płock 4:3. W grudniu wygrał w Siedlcach z Pogonią 4:2. Woś wygrał tam oba single, a w parze ze Skolimowskim także debla. Ostatni punkt zdobył Skolimowski po pięciu setach. Pierwszą rundę beniaminek zakończył na ósmym miejscu.[182,184,565]",
-        "W rundzie rewanżowej zespół nie wygrał ani razu. W styczniu w Ostródzie Woś i Skolimowski prowadzili w deblu 2:0 w setach i 7:3 w trzecim, ale tę grę przegrali, a mecz skończył się wynikiem 1:4.[489] W Płocku Woś miał dwie piłki meczowe w grze z Jackiem Wandachowiczem i przegrał piątego seta 13:15. Na początku marca w Pabianicach gdańszczanie wygrali dwie pierwsze gry i przegrali cztery następne.[490] Po porażce 2:4 u siebie z tą samą Pogonią stracili szansę na utrzymanie. Skończyli sezon na ostatnim, dziesiątym miejscu.[186,188,190] Na początku marca 2002 roku w nowej hali przy Meissnera, po drugiej stronie ulicy, zaplanowano mistrzostwa Polski seniorów. „Dziennik Bałtycki” zapowiadał je jako pierwszą imprezę w tym obiekcie. Woś i Kołaciński znaleźli się na liście rozstawionych.[777]",
+        "W rundzie rewanżowej zespół nie wygrał ani razu. W styczniu w Ostródzie Woś i Skolimowski prowadzili w deblu 2:0 w setach i 7:3 w trzecim, ale tę grę przegrali, a mecz skończył się wynikiem 1:4.[489] W Płocku Woś miał dwie piłki meczowe w grze z Jackiem Wandachowiczem i przegrał piątego seta 13:15. Na początku marca w Pabianicach gdańszczanie wygrali dwie pierwsze gry i przegrali cztery następne.[490] Po porażce 2:4 u siebie z tą samą Pogonią stracili szansę na utrzymanie. Skończyli sezon na ostatnim, dziesiątym miejscu.[186,188,190] Na początku marca 2002 roku w nowej hali przy Meissnera, po drugiej stronie ulicy, zaplanowano mistrzostwa Polski seniorów. „Dziennik Bałtycki” zapowiadał je jako pierwszą imprezę w tym obiekcie. Woś i Kołaciński znaleźli się na liście rozstawionych.[777] W listopadzie 2005 roku ośrodek związku, do którego należy ta hala, otrzymał imię Andrzeja Grubby.[908]",
         "W sezonie 2002/03 MRKS grał w I lidze w składzie Woś, Skolimowski, Paweł Michna i Filip Szymański. Gdańszczanie przegrali tylko jeden z siedemnastu meczów, w listopadzie u siebie z SKS 40 Warszawa 4:6. Zajęli drugie miejsce, punkt za tą drużyną.[765,772] W Pucharze Polski przegrali z Odrą Księginice 0:4.[733] W barażu o ekstraklasę gdańszczanie wygrali u siebie z Bolesławcem 7:3 i zremisowali na wyjeździe 5:5.[204] We wrześniu 2003 roku, już w ekstraklasie, pokonali zespoły z Oławy i Gliwic. Oba mecze skończyły się wynikiem 4:3, a decydującą grę za każdym razem wygrywał Michna. W Gliwicach Woś wcześniej obronił dwie piłki meczowe.[25,192,193] W lutym wygrali z Gliwicami także u siebie, 4:2, a dwa tygodnie później pokonali SKS 40 Warszawa 4:0.[487,499]",
         "We wrześniu 2003 roku przy Meissnera odbył się też pierwszy w sezonie wojewódzki turniej klasyfikacyjny seniorów. Wygrali go Aleksandra Pawelczuk z AZS AWFiS i Andrzej Makowski z Pogoni Lębork. Dalej w czołówce byli głównie gospodarze. Agnieszka Chrząszcz zajęła drugie miejsce, a Natalia Partyka trzecie. Wśród mężczyzn drugi był Szymański, trzeci Michna, a piąty Skolimowski. W punktacji drużynowej MRKS wygrał u kobiet i u mężczyzn.[533]",
         "W październiku 2003 roku gdańszczanie mieli na wyjazdowy mecz z Odrą Księginice kilka metrów. Zawodnicy Odry trenowali w hali PZTS przy Meissnera. Tam przyjęli gdańszczan i wygrali 4:0.[198,199] Rozgrywki MRKS zakończył na siódmym miejscu. Wygrał siedem z osiemnastu meczów.[206,573] Przed sezonem 2004/05 Woś wyjechał do Szwecji. Zastąpił go dziewiętnastoletni Maciej Pietkiewicz z AZS Wrocław, a drużyna przyjęła nazwę nowego sponsora, Pocztex MRKS.[793] Pod koniec stycznia wygrała w Nowej Wsi Lęborskiej z wiceliderem, Tęczą, 4:2. Było to jej trzecie zwycięstwo z rzędu i dało czwarte miejsce.[807] Sezon skończyła na szóstym.[26]",
         "Jesienią 2003 roku do kobiecej drużyny przyszła Anna Januszyk, wielokrotna mistrzyni Polski i wychowanka gdańskiego AZS AWF. Wróciła do miasta po jedenastu latach i grała obok Natalii i Sandry Partyk oraz Agnieszki Chrząszcz. Pierwszy mecz sezonu w I lidze gdańszczanki przegrały ze Spójnią w Warszawie 4:6. Sześć następnych wygrały.[197,198,200] W kwietniu 2004 roku pokonały Spójnię u siebie 6:4 i zajęły pierwsze miejsce w grupie. W barażu o ekstraklasę zremisowały w Łodzi z Eltą 5:5.[205,206] W rewanżu 2 maja przy Meissnera prowadziły 5:3, gdy Natalia Partyka wygrała z Turalską i dała drużynie awans. Skończyło się wynikiem 6:4. Dla Januszyk był to ostatni mecz w karierze.[206,207]",
         "W sezonie 2004/05 w ekstraklasie grały również tenisistki MRKS. W listopadzie wygrały w Mysłowicach z Górnikiem 09 3:2. W ostatniej grze Agnieszka Chrząszcz pokonała byłą mistrzynię Polski Patrycję Molik.[803] W kwietniu przegrały u siebie z Nadarzynem 0:3 i było już pewne, że zagrają w barażu.[815] Rozgrywki skończyły na siódmym miejscu wśród ośmiu drużyn.[575,577,738] O utrzymanie walczyły w barażu z Górnikiem Polkowice. Pierwszy mecz przegrały 1:3. W rewanżu Natalia Partyka zdobyła dwa punkty i gdańszczanki wygrały 3:2, ale przez gorszy bilans obu meczów drużyna wróciła do I ligi.[22,27] W lutym 2005 roku Partyka zdobyła w hali MRKS trzy tytuły w mistrzostwach województwa seniorów, w singlu, w deblu z Chrząszcz i w mikście z Szymańskim.[811] W marcu na mistrzostwach Polski w Gdańsku doszła do 1/8 finału.[814]",
         "Zawodnicy z ligowego składu stawali też na podium młodzieżowych mistrzostw Polski. W 2004 roku w Brzegu Dolnym Woś i Szymański zdobyli razem brąz w deblu. Szymański był trzeci również w mikście. Dwa lata później w Czarnkowie Zbigniew Grześlak zajął drugie miejsce w deblu i trzecie w mikście. Brąz w mikście zdobył też Maciej Pietkiewicz.[84] W klasyfikacji klubów PZTS liczą się punkty wszystkich kategorii wiekowych, od dzieci do seniorów. MRKS był w niej drugi w sezonach 2001/02 i 2002/03, a w sezonie 2003/04 zajął pierwsze miejsce w kraju przed Odrą Księginice. W dwóch następnych był trzeci.[716,717,718,719,720]",
-        "W sezonie 2005/06 kobiety przegrały wszystkie czternaście meczów i spadły z I ligi.[352,354] Mężczyźni zajęli w ekstraklasie piąte miejsce, ale w czerwcu 2006 roku klub wycofał drużynę z rozgrywek.[464,93] Jeszcze w kwietniu „Dziennik Bałtycki” pisał, że sekcja liczy ponad 80 zawodników. Około 60 z nich stanęło z trenerami do wspólnego zdjęcia w hali na Zaspie.[817] Jesienią obie drużyny grały w II lidze. Pierwszy sezon kobiety skończyły na drugim miejscu, a mężczyźni na czwartym.[354,353]",
+        "W sezonie 2005/06 kobiety przegrały wszystkie czternaście meczów i spadły z I ligi.[352,354] Mężczyźni zajęli w ekstraklasie piąte miejsce, ale w czerwcu 2006 roku klub wycofał drużynę z rozgrywek.[464,93] Jeszcze w kwietniu „Dziennik Bałtycki” pisał, że sekcja liczy ponad 80 zawodników. Około 60 z nich stanęło z trenerami do wspólnego zdjęcia w hali na Zaspie.[817] Licencje miały w tym sezonie 73 osoby, a pięć lat wcześniej 42.[909] Jesienią obie drużyny grały w II lidze. Pierwszy sezon kobiety skończyły na drugim miejscu, a mężczyźni na czwartym.[354,353]",
         "Wiosną 2009 roku obie drużyny, pod nazwą Budros-MRKS, wygrały swoje grupy II ligi. Kobiety z czternastu meczów wygrały trzynaście, a jeden zremisowały. Mężczyźni wygrali wszystkie dwadzieścia.[357,358] Skolimowski wygrał w lidze 43 z 44 pojedynków i był najlepszy w jej rankingu. Paulina Ściblak wygrała w lidze kobiet wszystkie dwadzieścia swoich gier.[744,745] W barażu o I ligę dwa razy pokonali rezerwy Trasko Ostrzeszów, 8:2 i 7:3. W obu meczach wystąpili Skolimowski, Tomasz Wiśniewski, Paweł Lemański i Przemysław Perzyński.[106,140]",
         "W następnym sezonie obie drużyny grały w I lidze. Mężczyźni zajęli w grupie północnej piąte miejsce.[360] W ogólnej klasyfikacji klubów PZTS za ten sezon MRKS był drugi w kraju, za Nadarzynem, a w młodzieżowej piąty.[492,22] Rocznik dolnośląskiego związku drukuje tabelę młodzieżową po korekcie punktów i w niej MRKS jest siódmy.[724] Kobiety utrzymały się po barażu z drużyną Rafaello z Kazimierzy Wielkiej, wygranym 8:2 i 9:1.[359]",
         "Latem 2010 roku do II ligi awansowała druga drużyna mężczyzn. W barażach w Laskowicach pokonała Echo Biesowice 8:1 i gospodarzy 8:0.[534]",
         "Filipa Szymańskiego wypatrzył na zawodach szkolnych Aleksander Mielewczyk i zaprosił do klubu.[589] Po odejściu z MRKS Szymański grał między innymi w Niemczech. W 2009 roku Szymański został z Moniką Pietkiewicz mistrzem Polski seniorów w mikście. Srebro w tym samym finale zdobył Alan Woś z Antoniną Szymańską. Rok później Szymański i Szymon Malicki wygrali debla.[586,587] W styczniu 2024 roku w Meksyku Szymański zdobył brąz mistrzostw świata w ping-pongu, w konkurencji, w której zawodnik sam wybiera rakietkę.[590] W grudniu 2026 roku w Da Nang Szymański pięć razy stanął na podium Pucharu Świata w grze rakietkami bez profesjonalnych okładzin.[591]",
-        "Piotr Kołaciński i Alan Woś zostali trenerami. Kołaciński przez dziesięć lat prowadził Dekorglass Działdowo. W 2018 roku odszedł jako trener zdobywców Pucharu ETTU.[600] W 2025 roku razem ze Skolimowskim wszedł do zarządu pomorskiego związku.[601] Reprezentacja Polski juniorek, którą trenował Woś, zdobyła w lipcu 2024 roku w Szwecji brązowy medal drużynowych mistrzostw Europy.[599]"
+        "Piotr Kołaciński i Alan Woś zostali trenerami. Kołaciński przez dziesięć lat prowadził Dekorglass Działdowo. W 2018 roku odszedł jako trener zdobywców Pucharu ETTU.[600] W 2025 roku razem ze Skolimowskim wszedł do zarządu pomorskiego związku.[601] Paweł Michna był później trenerem GKS Sierakowice i kadry wojewódzkiej.[910] Reprezentacja Polski juniorek, którą trenował Woś, zdobyła w lipcu 2024 roku w Szwecji brązowy medal drużynowych mistrzostw Europy.[599]"
       ]
     },
     {
       "date": "2002–2012",
       "title": "Od młodzika do juniora",
       "body": [
-        "W styczniu 2002 roku siedemnastoletni Alan Woś zajął ósme miejsce w Nowym Sadzie, gdzie grało dwunastu najlepszych juniorów Europy.[185] W maju w Olkuszu został mistrzem Polski juniorów w singlu i mikście. W finale singla pokonał Jakuba Perka 3:1. Miksta wygrał z Renatą Krawczyk z Wrocławia.[568] W czerwcu na międzynarodowym turnieju we Władysławowie był trzeci w singlu i w deblu.[22,185,191] W mistrzostwach Polski młodziczek w 2002 roku Natalia Partyka wygrała singla i debla, a drużyna MRKS turniej drużynowy.[22]",
+        "W styczniu 2002 roku siedemnastoletni Alan Woś zajął ósme miejsce w Nowym Sadzie, gdzie grało dwunastu najlepszych juniorów Europy.[185] Zaczynał w Stroniu Śląskim. Od czterech lat trenował w gdańskim ośrodku PZTS, a w MRKS grał trzeci sezon.[913] Latem 2001 roku wystąpił w Terni w drużynie juniorów na mistrzostwach Europy. Marta Smętek grała tam w drużynie kadetek.[912] W maju w Olkuszu został mistrzem Polski juniorów w singlu i mikście. W finale singla pokonał Jakuba Perka 3:1. Miksta wygrał z Renatą Krawczyk z Wrocławia.[568] W deblu był trzeci z Pawłem Chudobą z Odry Księginice.[896] W czerwcu na międzynarodowym turnieju we Władysławowie był trzeci w singlu i w deblu.[22,185,191] W mistrzostwach Polski młodziczek w 2002 roku Natalia Partyka wygrała singla i debla, a drużyna MRKS turniej drużynowy.[22] Partnerką Partyki w deblu była A. Jaworska z Księginic.[898] W czerwcu wygrała też w hali MRKS mistrzostwa międzywojewódzkie.[902] We wrześniu 2001 roku na zawody wojewódzkie na Zaspie przyszło 98 młodzików i 97 kadetów. W grudniu 2003 roku w turnieju żaków Marcin Ściblak był drugi, a Tomasz Wiśniewski trzeci wśród 68 zawodników.[914,915]",
         "W maju 2005 roku w finale mistrzostw Polski juniorek Partyka przegrała trzy pierwsze sety z Martą Gołotą z Krakowa. Cztery następne wygrała i zdobyła tytuł. Z tych samych zawodów przywiozła srebro w deblu i mikście. Latem przeszła do beniaminka ekstraklasy z Ornety.[85,89]",
-        "Rok później trzynastoletnia Klaudia Kusińska wygrała na Ogólnopolskiej Olimpiadzie Młodzieży w Ostródzie singiel, debel i mikst. W finale singla pokonała 4:1 Magdalenę Szczerkowską z Nadarzyna, swoją partnerkę z debla. W turnieju drużynowym MRKS uległ w finale Nadarzynowi 1:3. Jedyny punkt zdobyła Kusińska.[90,91]",
+        "Rok później trzynastoletnia Klaudia Kusińska wygrała na Ogólnopolskiej Olimpiadzie Młodzieży w Ostródzie singiel, debel i mikst. W finale singla pokonała 4:1 Magdalenę Szczerkowską z Nadarzyna, swoją partnerkę z debla. W turnieju drużynowym MRKS uległ w finale Nadarzynowi 1:3. Jedyny punkt zdobyła Kusińska.[90,91] W lipcu obie finalistki zdobyły w Sarajewie srebro mistrzostw Europy kadetek w deblu.[887]",
         "Tydzień po tych finałach Tomasz Wiśniewski i Marcin Ściblak zdobyli drużynowy Puchar Polski młodzików. Ostatni punkt dał Wiśniewski po pięciu setach z Jędrzejem Małolepszym. Wygrał też turniej singlowy. W 2008 roku obaj gdańszczanie zostali drużynowymi mistrzami Polski kadetów, a Wiśniewski ponownie spotkał się z Małolepszym, tym razem w finale singla. Zwyciężył 4:2.[92,98,101]",
         "Dwa tygodnie później Filip Gajewski i Damian Kreft doszli do drużynowego finału Pucharu Polski młodzików. Przegrali 1:3 z Bogorią Grodzisk Mazowiecki. Punkt zdobył Kreft, wygrywając 3:2 z Marcinem Sankowskim. Gajewski razem z Michałem Bańkoszem wygrał debla. Rok później to samo zrobili Kreft i Patryk Zatówka.[102,103,105]",
         "W finale drużynowych mistrzostw Polski juniorów w 2010 roku grały dwa kluby z Gdańska. Ściblak, Wiśniewski i Mateusz Dykowski po trzech grach przegrywali z AZS-AWFiS 1:2. Wiśniewski pokonał Łukasza Nadolskiego, w piątym secie 11:2. Ściblak wygrał z Mateuszem Troką 3:0 i MRKS zdobył tytuł.[108] Wiśniewski wygrał w tych mistrzostwach także debla. Grał z Konradem Kulpą z Lublina. W finale przegrywali 0:2, a trzy następne sety wygrali.[459]",
@@ -222,7 +222,7 @@ window.MRKS = {
       "title": "Z Ostródy do Raszkowa",
       "body": [
         "W styczniu 2013 roku tenisistki MRKS, grające pod nazwą EUROSTYL MRKS Gdańsk, przegrały 1:4 półfinał Drużynowego Pucharu Polski kobiet z zespołem z Częstochowy, który potem zdobył trofeum. W meczu o trzecie miejsce gdańszczanki pokonały Brzostowiankę Brzostek 4:2.[28] Mężczyźni grali w tym sezonie w I lidze. Z ośmiu jesiennych meczów, których wyniki znamy, wygrali trzy, w tym derby z AZS-AWFiS 7:3.[463] W marcu w Częstochowie Marcin Ściblak i Konrad Kulpa z Torunia zdobyli srebro młodzieżowych mistrzostw Polski w deblu. Dwa lata wcześniej zmierzyli się w decydującej grze finału juniorów.[111,84,118] W maju Agnieszka Kaczmarek doszła do finału singla mistrzostw Polski juniorek. Uległa w nim Natalii Bajor 1:4.[119] W czerwcu na Ogólnopolskiej Olimpiadzie Młodzieży w Radomsku Robert Wołowiecki zajął trzecie miejsce w deblu kadetów. Jego partnerem był Filip Kujawa ze Stelli Gniezno.[461]",
-        "W sezonie 2013/14 Kaczmarek wygrała 29 z 33 ligowych pojedynków i prowadziła w rankingu grupy północnej I ligi. W marcu gdańszczanki zagrały w finałach Pucharu Polski. Po porażkach 1:4 z Bronowianką Kraków i Galaxy Białystok zajęły czwarte miejsce.[494] W lidze były drugie i zagrały o ekstraklasę z zespołem z Gdowa.[141,153] W pierwszym meczu, 24 maja w Gdowie, prowadziły 4:2, ale skończył się on remisem 5:5.[153,609,746] Tydzień później wygrały w Gdańsku 10:0. Punkty w rewanżu zdobyły Kaczmarek, Agata Duda, Aleksandra Rzeszutek i Honorata Olczak. Mężczyźni zajęli w tym samym sezonie ostatnie miejsce w swojej grupie I ligi i spadli do II ligi.[141,154,153,120,152] W klasyfikacji klubów PZTS MRKS był pierwszy w kraju dwa sezony z rzędu, 2012/13 i 2013/14. W drugim z nich wyprzedził Bronowiankę Kraków o 151 punktów.[22,727]",
+        "W sezonie 2013/14 Kaczmarek wygrała 29 z 33 ligowych pojedynków i prowadziła w rankingu grupy północnej I ligi. W marcu gdańszczanki zagrały w finałach Pucharu Polski. Po porażkach 1:4 z Bronowianką Kraków i Galaxy Białystok zajęły czwarte miejsce.[494] W lidze były drugie i zagrały o ekstraklasę z zespołem z Gdowa.[141,153] W pierwszym meczu, 24 maja w Gdowie, prowadziły 4:2, ale skończył się on remisem 5:5.[153,609,746] Tydzień później wygrały w Gdańsku 10:0. Punkty w rewanżu zdobyły Kaczmarek, Agata Duda, Aleksandra Rzeszutek i Honorata Olczak. Mężczyźni zajęli w tym samym sezonie ostatnie miejsce w swojej grupie I ligi i spadli do II ligi.[141,154,153,120,152] W klasyfikacji klubów PZTS MRKS był pierwszy w kraju dwa sezony z rzędu, 2012/13 i 2013/14. W drugim z nich wyprzedził Bronowiankę Kraków o 151 punktów.[22,727] 30 czerwca 2014 roku klub i „Gazeta Gdańska” zaprosiły do hali uczniów na wakacyjny turniej. W meczu pokazowym zagrali Leszek Kucharski i Barbara Rompa.[916]",
         "W 2014 roku na młodzieżowych mistrzostwach Polski w Ostródzie Kaczmarek zdobyła brąz w singlu i srebro w deblu.[29] W 2015 roku z kolejnej edycji mistrzostw Marta Krajewska przywiozła dwa złote medale, za debla i miksta. W mikście drugie miejsce zajęła Honorata Olczak, a trzecie Damian Kreft. Brąz Krefta klub zalicza do swojego dorobku, choć tabela PZTS podaje przy jego nazwisku AZS-AWFiS.[29,84]",
         "W sezonie 2014/15 gdańszczanki przegrały w ekstraklasie wszystkie osiemnaście meczów. Najbliżej wygranej były w listopadzie 2014 roku z Polkowicami i w kwietniu 2015 roku w Częstochowie. Oba spotkania skończyły się wynikiem 2:3. Po spadku od razu wygrały grupę północną I ligi, z jedną porażką w całym sezonie.[142,143] W marcu 2016 roku, jeszcze przed końcem rozgrywek, były już pewne pierwszego miejsca. Karierę zakończyła wtedy Aleksandra Rzeszutek, która wcześniej grała między innymi w AZS AWFiS i Skoczku Sopot. Dziękował jej wiceprezes klubu Jan Strawiński.[535] W barażu o ekstraklasę zagrał jednak drugi w tabeli Chrobry Międzyzdroje. Powodu nie znamy. W następnym sezonie gdańszczanki zajęły w I lidze trzecie miejsce.[142,143,144,369]",
         "W kwietniu 2015 roku w hali na Zaspie rozegrano turniej finałowy Drużynowego Pucharu Polski kobiet. Gospodynie przegrały półfinał z Optimą Lublin 0:4, a w meczu o trzecie miejsce pokonały LUKS Chełmno 4:3.[367] Mężczyźni po spadku zajęli w II lidze trzecie miejsce. Rok później ją wygrali, ale klub zrezygnował z baraży o I ligę. Zagrał w nich Remus Kościerzyna.[366,368,749] W sezonie 2018/19 znów byli w niej na trzecim miejscu.[462]",
@@ -269,20 +269,20 @@ window.MRKS = {
       "body": [
         "Sezon 2019/20 przerwała pandemia. PZTS ułożył końcową tabelę według stosunku punktów do rozegranych meczów i MRKS zajął w grupie północnej I ligi kobiet drugie miejsce.[146] Klubowe sprawozdanie podaje trzecie.[230] Rok później tę grupę wygrał. Wiktoria Wróbel zwyciężyła w 34 z 36 pojedynków.[147,155] Klub zrezygnował jednak z baraży o ekstraklasę. W sprawozdaniu wyjaśnił, że Wróbel planowała występy w innej drużynie w najwyższej klasie rozgrywkowej.[40]",
         "Przez dwa następne sezony gdańszczanki zajmowały czwarte miejsce, a w sezonie 2023/24 trzecie.[148,149,150] Rok później były piąte. Klubowe sprawozdanie podaje za ten sezon trzecie miejsce, ale przyjęliśmy końcową tabelę PZTS.[151,234] W sezonie 2025/26 wróciły na trzecią pozycję. Z osiemnastu meczów wygrały dwanaście, zremisowały dwa, a cztery przegrały. Agnieszka Kaczmarek grała w pierwszej drużynie w każdym z trzynastu sezonów od 2013/14 do 2025/26. W ekstraklasie i I lidze wygrała w tym czasie 242 z 377 pojedynków. Jej wyniki z każdego sezonu są na stronie „Kto grał w lidze”.[141,41]",
-        "Mężczyźni grali w tych latach w II lidze. W sezonie 2019/20, zakończonym z powodu pandemii po pierwszej rundzie, byli ósmi wśród czternastu drużyn. Mateusz Dykowski wygrał wszystkie 26 ligowych pojedynków.[754,755] W czerwcu 2021 roku przegrali 4:6 mecz barażowy z trzecią drużyną AZS-AWFiS.[756] W sezonach 2021/22 i 2022/23 zajęli piąte miejsce, a w następnym czwarte. W sezonie 2024/25 byli dziewiąci wśród dwunastu i spadli do III ligi.[230,231,232,233,234,758] Rok później zajęli w niej czwarte miejsce. Jesienią 2026 roku przegrali tylko jeden z ośmiu meczów i kończyli rok na trzeciej pozycji.[375,376] W klasyfikacji klubów PZTS w sezonach od 2019/20 do 2025/26 MRKS był między siódmym a trzynastym miejscem w kraju.[731]",
+        "Mężczyźni grali w tych latach w II lidze. W sezonie 2019/20, zakończonym z powodu pandemii po pierwszej rundzie, byli ósmi wśród czternastu drużyn. Mateusz Dykowski wygrał wszystkie 26 ligowych pojedynków.[754,755] W czerwcu 2021 roku przegrali 4:6 mecz barażowy z trzecią drużyną AZS-AWFiS.[756] W sezonach 2021/22 i 2022/23 zajęli piąte miejsce, a w następnym czwarte. W sezonie 2024/25 byli dziewiąci wśród dwunastu i spadli do III ligi.[230,231,232,233,234,758] Rok później zajęli w niej czwarte miejsce. Jesienią 2026 roku przegrali tylko jeden z ośmiu meczów i kończyli rok na trzeciej pozycji.[375,376] W klasyfikacji klubów PZTS w sezonach od 2019/20 do 2025/26 MRKS był między siódmym a trzynastym miejscem w kraju.[731] W sezonie 2024/25 miał 85 licencjonowanych zawodników.[909]",
         "Krystian Kreft z trzecioligowej drużyny MRKS zdobył w styczniu 2026 roku srebro mistrzostw świata w ping-pongu, czyli w grze rakietkami bez profesjonalnych okładzin. W Brazylii przegrał finał jednej z konkurencji 1:2 z Francuzem Xavierem Raynalem. Paweł Lemański, który trenował wtedy w MRKS, był trzeci wśród zawodników po czterdziestce.[593,594] W 2019 roku w Budapeszcie obaj wywalczyli drużynowy brąz mistrzostw Europy.[592]",
-        "19 września 2026 roku przy dwóch stołach stanęły naprzeciwko siebie pierwsza i druga drużyna kobiet MRKS. W pierwszej kolejce I ligi Julia Czaja z drugiej drużyny pokonała Agnieszkę Kaczmarek 3:1. Drugi punkt dla rezerw zdobyła Karolina Białk, wygrywając z Sylwią Rajkowską piątego seta 13:11. Pierwszy zespół wygrał cały mecz 8:2.[42]",
-        "Druga drużyna awansowała do I ligi w poprzednim sezonie. Kapitanką została Julia Witkowska, a do składu dołączyła na stałe Martyna Stosio z GKTS Gdańsk. Dzień po derbach pierwszy zespół wygrał w Olsztynie z rezerwami AZS UWM 7:3. Drugi przegrał z AZS-AWFiS Gdańsk 2:8.[80,83] Jesienią Wiktoria Wróbel i Rafał Formela doszli do ćwierćfinałów turniejów Grand Prix Polski.[497]"
+        "19 września 2026 roku przy dwóch stołach stanęły naprzeciwko siebie pierwsza i druga drużyna kobiet MRKS. W pierwszej kolejce I ligi Julia Czaja z drugiej drużyny pokonała Agnieszkę Kaczmarek 3:1. Drugi punkt dla rezerw zdobyła Karolina Białk, wygrywając z Sylwią Rajkowską piątego seta 13:11. Pierwszy zespół wygrał cały mecz 8:2.[42] Zagrała w nim Liliana Wollschlaeger, która przed sezonem przyszła z GKTS Gdańsk.[80]",
+        "Druga drużyna awansowała do I ligi w poprzednim sezonie. Kapitanką została Julia Witkowska, a do składu dołączyła na stałe Martyna Stosio z GKTS Gdańsk. Dzień po derbach pierwszy zespół wygrał w Olsztynie z rezerwami AZS UWM 7:3. Drugi przegrał z AZS-AWFiS Gdańsk 2:8.[80,83] Jesienią Wiktoria Wróbel i Rafał Formela doszli do ćwierćfinałów turniejów Grand Prix Polski.[497] 9 grudnia na gali w Przystani Ołowianka klub podsumował rok czterech sekcji, w tym tenisa stołowego.[917]"
       ]
     },
     {
       "date": "Ludzie sekcji",
       "title": "Od zawodnika do trenera",
       "body": [
-        "Ryszard Weisbrodt wspominał, że na początku pracy w pomorskim związku wspólnie z Aleksandrem Mielewczykiem chciał przyciągnąć do stołów młodszych graczy. Jednym ze sposobów było organizowanie turniejów dla różnych grup wiekowych. Sam łączył wtedy grę z pracą organizatora.[43] W 1998 roku „Dziennik Bałtycki” przedstawił go jako wieloletniego prezesa okręgowego związku. Od 1985 roku kierował też Radą Okręgowych Związków Sportowych w Gdańsku. W czerwcu 1993 roku wybrano go na kolejną kadencję.[394,667] 29 stycznia 2000 roku dziesięć klubów, a wśród nich MRKS, powołało Pomorski Wojewódzki Związek Tenisa Stołowego. Weisbrodt został jego pierwszym prezesem.[616] Na początku stycznia 2011 roku, po rezygnacji Andrzeja Kawy, objął obowiązki prezesa PZTS.[605] We wrześniu 2016 roku wybrano go na kolejną kadencję prezesa. W sierpniu 2020 roku PZTS przyznał mu tytuł członka honorowego. W listopadzie 2026 roku Weisbrodt i Karol Skolimowski odebrali medale z okazji 95-lecia związku.[496,495,497]",
+        "Ryszard Weisbrodt wspominał, że na początku pracy w pomorskim związku wspólnie z Aleksandrem Mielewczykiem chciał przyciągnąć do stołów młodszych graczy. Jednym ze sposobów było organizowanie turniejów dla różnych grup wiekowych. Sam łączył wtedy grę z pracą organizatora.[43] W 1998 roku „Dziennik Bałtycki” przedstawił go jako wieloletniego prezesa okręgowego związku. Od 1985 roku kierował też Radą Okręgowych Związków Sportowych w Gdańsku. W czerwcu 1993 roku wybrano go na kolejną kadencję.[394,667] 29 stycznia 2000 roku dziesięć klubów, a wśród nich MRKS, powołało Pomorski Wojewódzki Związek Tenisa Stołowego. Weisbrodt został jego pierwszym prezesem.[616] Sam podał w ankiecie, że kierował nim do 2021 roku, a prezesem Pomorskiej Federacji Sportu był przez dwadzieścia lat.[911] Na początku stycznia 2011 roku, po rezygnacji Andrzeja Kawy, objął obowiązki prezesa PZTS.[605] We wrześniu 2016 roku wybrano go na kolejną kadencję prezesa. W sierpniu 2020 roku PZTS przyznał mu tytuł członka honorowego. W listopadzie 2026 roku Weisbrodt i Karol Skolimowski odebrali medale z okazji 95-lecia związku.[496,495,497]",
         "Sprawozdanie MRKS za sezon 2022/23 wymienia Weisbrodta jako koordynatora sekcji. Treningi prowadzili też Karol Skolimowski, Krystian Kreft, Bronisław Zygmanowski i Agnieszka Kaczmarek. Sprawozdanie za sezon 2019/20 wymienia również Martę Krajewską, która pracowała z grupą w programie „Sportowe Marzenia”.[33,36]",
-        "W czerwcu 2023 roku na liście wyróżnionych podczas Gdańskiej Gali Sportu Młodzieżowego znaleźli się Rafał Formela, Adrianna Licbarska i Wiktoria Wróbel. Był na niej także trener Karol Skolimowski.[44]",
-        "W sobotę 21 listopada 2026 roku w turnieju OMIDA OPEN na Zaspie zagrały 53 osoby. Wygrał Grzegorz Krzewski, a w kategorii powyżej 60 lat Bogdan Kwidziński. Od poniedziałku do piątku na treningi przy Meissnera 1 można przyprowadzić dzieci w wieku od sześciu do dwunastu lat.[14,45,46]"
+        "W czerwcu 2023 roku na liście wyróżnionych podczas Gdańskiej Gali Sportu Młodzieżowego znaleźli się Rafał Formela, Adrianna Licbarska i Wiktoria Wróbel. Był na niej także trener Karol Skolimowski.[44] W innych latach miasto wyróżniało też Maję Miklaszewską, Maksymiliana Alota, Beatę Traczyk-Kępę i Sylwię Rajkowską oraz trenerów Bronisława Zygmanowskiego i Krystiana Krefta.[918,919,920] W lutym 2025 roku Formela otrzymał od miasta tytuł „Nadziei roku 2024” w tenisie stołowym.[921]",
+        "W sobotę 21 listopada 2026 roku w turnieju OMIDA OPEN na Zaspie zagrały 53 osoby. Wygrał Grzegorz Krzewski, a w kategorii powyżej 60 lat Bogdan Kwidziński. Jesienią odbyło się sześć takich turniejów. Ostatni wygrał Mariusz Orliński, a w klasyfikacji cyklu prowadził Krzysztof Konkel.[925] W kwietniu 2023 roku w hali rozegrano mistrzostwa Polski księży.[924] W listopadzie 2022 i w grudniu 2023 roku obchodzono tu Narodowy Dzień Tenisa Stołowego. Za drugim razem przyszło kilkaset dzieci, a turniej do lat 15 wygrał Piotr Nowaczyk z MRKS.[922,923] Od poniedziałku do piątku na treningi przy Meissnera 1 można przyprowadzić dzieci w wieku od sześciu do dwunastu lat.[14,45,46]"
       ]
     }
   ],
@@ -4204,6 +4204,182 @@ window.MRKS = {
     [
       "„Dziennik Bałtycki”, 27 I 2003, nr 22, s. 24, I liga tenisa stołowego.",
       "https://bibliotekacyfrowa.eu/Content/73530/78361.pdf#page=24"
+    ],
+    [
+      "„Przegląd Sportowy”, 18 VI 1973, nr 103, s. 5, turniej o wejście do I ligi tenisa stołowego w Stalowej Woli.",
+      "https://mbc.cyfrowemazowsze.pl/Content/131946/00140213_-_Przeglad-Sportowy-1973-nr-103-5882-18-VI-_P-703.pdf#page=5"
+    ],
+    [
+      "„Dziennik Bałtycki”, 9 IX 1961, nr 216, s. 3, Dziś walne zebranie Okręgowego Związku Tenisa Stołowego.",
+      "https://bibliotekacyfrowa.eu/Content/21376/PDF/23060-0001.pdf#page=3"
+    ],
+    [
+      "„Dziennik Bałtycki”, 19 X 1961, nr 250, s. 5, Plenum WKKFiT.",
+      "https://bibliotekacyfrowa.eu/Content/22536/PDF/23167-0001.pdf#page=5"
+    ],
+    [
+      "„Dziennik Bałtycki”, 11 XI 1961, nr 270, s. 3, Pingpongiści Polonii Gdańsk na czele ligi okręgowej.",
+      "https://bibliotekacyfrowa.eu/Content/22557/PDF/23193-0001.pdf#page=3"
+    ],
+    [
+      "„Dziennik Bałtycki”, 28 XI 1961, nr 284, s. 4, turniej o puchar Malborka.",
+      "https://bibliotekacyfrowa.eu/Content/22602/PDF/23207-0001.pdf#page=4"
+    ],
+    [
+      "Archiwum PZTS, T. Pasternak, Medaliści mistrzostw świata i Europy kadetów i juniorów.",
+      "https://archiwum.pzts.pl/archiwum-wynikow/medalisci-mistrzostw-swiata-i-europy-kadetow-i-juniorow"
+    ],
+    [
+      "WP SportoweFakty, O maleńkim Ślesinie usłyszała Europa, 13 IV 2023.",
+      "https://sportowefakty.wp.pl/tenis-stolowy/1054841/o-malenkim-slesinie-uslyszala-europa"
+    ],
+    [
+      "Pogoń Lębork, Szansa na sukces, 10 XII 2020.",
+      "http://www.pogonlebork-ts.pl/?p=6365"
+    ],
+    [
+      "PZTS, komunikat nr 105/93/94, mistrzostwa Polski juniorów w Łowiczu, czerwiec 1994. Skan Lubuskiego OZTS, s. 55 pliku.",
+      "https://lozts.com.pl/wyniki/archiwum/archiwum_90/ZG_1993_94.pdf#page=55"
+    ],
+    [
+      "PZTS, komunikat nr 97/94/95, Ogólnopolska Olimpiada Młodzieży w Brzegu Dolnym, maj 1995. Skan Lubuskiego OZTS, s. 111–115 pliku.",
+      "https://lozts.com.pl/wyniki/archiwum/archiwum_90/ZG_1994_95.pdf#page=111"
+    ],
+    [
+      "PZTS, komunikat nr 133/96/97, Ogólnopolska Olimpiada Młodzieży w Gdańsku, maj 1997. Skan Lubuskiego OZTS, s. 110–114 pliku.",
+      "https://lozts.com.pl/wyniki/archiwum/archiwum_90/ZG_1996_97.pdf#page=112"
+    ],
+    [
+      "PZTS, komunikat nr 134/97/98, mistrzostwa Polski młodzików w Brennej, maj 1998. Skan Lubuskiego OZTS, s. 218–221 pliku.",
+      "https://lozts.com.pl/wyniki/archiwum/archiwum_90/ZG_1997_98.pdf#page=218"
+    ],
+    [
+      "PZTS, komunikat nr 96/98/99, Ogólnopolska Olimpiada Młodzieży w Biłgoraju, maj 1999. Skan Lubuskiego OZTS, s. 99–103 pliku.",
+      "https://lozts.com.pl/wyniki/archiwum/archiwum_90/ZG_1998_99.pdf#page=100"
+    ],
+    [
+      "PZTS, komunikat nr 114/98/99, mistrzostwa Polski młodzików w Ciechanowie, maj 1999. Skan Lubuskiego OZTS, s. 133–135 pliku.",
+      "https://lozts.com.pl/wyniki/archiwum/archiwum_90/ZG_1998_99.pdf#page=133"
+    ],
+    [
+      "Dolnośląski OZTS, Medaliści mistrzostw Polski juniorów z Dolnego Śląska, zestawienie do 2021 roku.",
+      "https://dozts.pl/wp-content/uploads/2021/06/medale-DSL-juniorow-do-2021.pdf"
+    ],
+    [
+      "Dolnośląski OZTS, Medaliści mistrzostw Polski kadetów z Dolnego Śląska, zestawienie do 2021 roku.",
+      "https://dozts.pl/wp-content/uploads/2021/06/medale-DSL-kadetow-do-2021-1.pdf"
+    ],
+    [
+      "Dolnośląski OZTS, Medaliści mistrzostw Polski młodzików z Dolnego Śląska, zestawienie do 2021 roku.",
+      "https://dozts.pl/wp-content/uploads/2021/05/medale-DSL-mlodzikow-do-2021.pdf"
+    ],
+    [
+      "Polski Komitet Paralimpijski, Natalia Partyka, profil.",
+      "https://paralympic.org.pl/sportowcy/natalia-partyka/"
+    ],
+    [
+      "ITTF, baza wyników paratenisa stołowego, Natalia Partyka.",
+      "https://para-stats.ittf.com/profiles/1522"
+    ],
+    [
+      "Trojmiasto.pl, „Stołowy” serial z Natalią, 23 X 2001.",
+      "https://www.trojmiasto.pl/sport/Stolowy-serial-z-Natalia-n908.html"
+    ],
+    [
+      "Trojmiasto.pl, Międzywojewódzkie mistrzostwa młodzików w tenisie stołowym, 5 VI 2002.",
+      "https://www.trojmiasto.pl/sport/Miedzywojewodzkie-mistrzostwa-mlodzikow-w-tenisie-stolowym-n3775.html"
+    ],
+    [
+      "Trojmiasto.pl, Sylwia Gruchała najlepsza w Pomorskiem, 10 I 2005.",
+      "https://www.trojmiasto.pl/sport/Sylwia-Gruchala-najlepsza-w-Pomorskiem-n14817.html"
+    ],
+    [
+      "Radio Gdańsk, relacja o gdańskich odznaczeniach, 2 XII 2024.",
+      "https://radiogdansk.pl/wiadomosci/region/trojmiasto/2024/12/02/kto-otrzyma-najwazniejsze-gdanskie-odznaczenia-miasto-wymienia-piec-osob-i-kod/"
+    ],
+    [
+      "WP SportoweFakty, Trzy złote medale Polaków w mistrzostwach świata, 20 XI 2026.",
+      "https://sportowefakty.wp.pl/tenis-stolowy/1285115/trzy-zlote-medale-polakow-w-mistrzostwach-swiata"
+    ],
+    [
+      "WP SportoweFakty, Marta Smętek: Polska potęgą w rywalizacji niepełnosprawnych, 9 IV 2023.",
+      "https://sportowefakty.wp.pl/tenis-stolowy/1054286/marta-smetek-polska-potega-w-rywalizacji-niepelnosprawnych"
+    ],
+    [
+      "Trojmiasto.pl, MRKS DGT zagra z Politechniką Fourmen, 27 II 2002.",
+      "https://www.trojmiasto.pl/sport/MRKS-DGT-zagra-z-Politechnika-Fourmen-n2715.html"
+    ],
+    [
+      "Trojmiasto.pl, Centrum im. Grubby, 30 X 2005.",
+      "https://www.trojmiasto.pl/sport/Centrum-im-Grubby-n17640.html"
+    ],
+    [
+      "J. Strawiński, Analiza efektywności funkcjonowania PWZTS, AWFiS 2025, tab. 4 i 18, liczba licencji w klubach.",
+      "https://awf.gdansk.sisco.info/uploaded_files/serwis_files/attachments/bip/435/c5514c4f72480a51.pdf#page=33"
+    ],
+    [
+      "J. Strawiński, Analiza efektywności funkcjonowania PWZTS, AWFiS 2025, ankieta Pawła Michny.",
+      "https://awf.gdansk.sisco.info/uploaded_files/serwis_files/attachments/bip/435/c5514c4f72480a51.pdf#page=333"
+    ],
+    [
+      "J. Strawiński, Analiza efektywności funkcjonowania PWZTS, AWFiS 2025, ankieta Ryszarda Weisbrodta.",
+      "https://awf.gdansk.sisco.info/uploaded_files/serwis_files/attachments/bip/435/c5514c4f72480a51.pdf#page=341"
+    ],
+    [
+      "Trojmiasto.pl, Renata Krawczyk (AZS AWF) na podium, 24 VII 2001.",
+      "https://www.trojmiasto.pl/sport/Renata-Krawczyk-AZS-AWF-na-podium-n1370.html"
+    ],
+    [
+      "Trojmiasto.pl, Alan Woś zagra w Nowym Sadzie, 24 I 2002.",
+      "https://www.trojmiasto.pl/sport/Alan-Wos-zagra-w-Nowym-Sadzie-n2325.html"
+    ],
+    [
+      "Trojmiasto.pl, MRKS Gdańsk areną tenisa młodzieżowego, 11 IX 2001.",
+      "https://www.trojmiasto.pl/sport/MRKS-Gdansk-arena-tenisa-mlodziezowego-n636.html"
+    ],
+    [
+      "Trojmiasto.pl, Żacy przy stołach, 18 XII 2003.",
+      "https://www.trojmiasto.pl/sport/Zacy-przy-stolach-n10326.html"
+    ],
+    [
+      "Wybrzeże24, Pierwszy dzień wakacji z ping pongiem i Energą, lipiec 2014.",
+      "https://wybrzeze24.pl/sport/pierwszy-dzien-wakacji-z-ping-pongiem-i-energa"
+    ],
+    [
+      "MRKS Gdańsk, Sportowe podsumowanie roku 2026, 19 XII 2026.",
+      "https://www.mrks.pl/2026/12/19/sportowe-podsumowanie-roku-2026-r/"
+    ],
+    [
+      "Trojmiasto.pl, IX Gdańska Gala Sportu Młodzieżowego, 30 III 2017.",
+      "https://www.trojmiasto.pl/sport/IX-Gdanska-Gala-Sportu-Mlodziezowego-Pieniadze-dla-sportowcow-trenerow-i-klubow-n111433.html"
+    ],
+    [
+      "Trojmiasto.pl, Gdańska Gala Sportu Młodzieżowego, 22 III 2024.",
+      "https://www.trojmiasto.pl/sport/Gdanska-Gala-Sportu-Mlodziezowego-Niemal-200-laureatow-podzielilo-167-tys-zlotych-n187609.html"
+    ],
+    [
+      "Trojmiasto.pl, 18. Gdańska Gala Sportu Młodzieżowego, 15 IV 2026.",
+      "https://www.trojmiasto.pl/sport/18-Gdanska-Gala-Sportu-Mlodziezowego-265-tysiecy-zlotych-na-nagrody-n218031.html"
+    ],
+    [
+      "Urząd Miejski w Gdańsku, Gdańsk nagrodził najlepszych sportowców, 12 II 2025.",
+      "https://media.gdansk.pl/komunikaty/847471/gdansk-nagrodzil-najlepszych-sportowcow"
+    ],
+    [
+      "MRKS Gdańsk, Narodowy Dzień Tenisa Stołowego w naszej hali, 14 XI 2022.",
+      "https://www.mrks.pl/2022/11/14/narodowy-dzien-tenisa-stolowego-w-naszej-hali-przy-u-meissnera/"
+    ],
+    [
+      "Wybrzeże24, Święto tenisa stołowego, 6 XII 2023.",
+      "https://wybrzeze24.pl/sport/swieto-tenisa-stolowego"
+    ],
+    [
+      "Radio Gdańsk, XXXI Międzynarodowe Mistrzostwa Polski Księży w tenisie stołowym, 15 III 2023.",
+      "https://radiogdansk.pl/patronaty/2023/03/15/xxxi-miedzynarodowe-mistrzostwa-polski-ksiezy-w-tenisie-stolowym/"
+    ],
+    [
+      "MRKS Gdańsk, Mariusz Orliński wygrał 6. turniej „OMIDA OPEN”, 29 XII 2026.",
+      "https://www.mrks.pl/2026/12/29/mariusz-orlinski-wygral-6-turniej-omida-open-krzysztof-konkel-nowym-liderem-klasyfikacji-open/"
     ]
   ],
   "extra39": [
@@ -4217,11 +4393,15 @@ window.MRKS = {
     ],
     [
       "9 września 1961",
-      "Okręgowy związek zebrał się po raz pierwszy od 1957 roku. Z referatu, który przytoczył w październiku „Dziennik Bałtycki”, wynika, że w województwie ze 129 sekcji zostało 15, a z 2017 zawodników 200. Nie wiemy, czy wśród tych piętnastu była Victoria. Mógłby to wyjaśnić protokół zebrania albo załącznik do referatu.[690]"
+      "Okręgowy związek zebrał się po raz pierwszy od 1957 roku. Walne zebranie zwołano do świetlicy Gdańskiego Przedsiębiorstwa Robót Drogowych przy ulicy Długiej 81/83.[883] Z referatu, który przytoczył w październiku „Dziennik Bałtycki”, wynika, że w województwie ze 129 sekcji zostało 15, a z 2017 zawodników 200. Nie wiemy, czy wśród tych piętnastu była Victoria. Mógłby to wyjaśnić protokół zebrania albo załącznik do referatu.[690]"
     ],
     [
       "20 października 1961",
-      "Plenum Wojewódzkiego Komitetu Kultury Fizycznej i Turystyki przyjęło uchwałę o rozwoju sportu w województwie gdańskim w latach 1962–1965. Wiceprzewodniczący komitetu Wacław Jurkiewicz omówił w referacie 22 dyscypliny. „Dziennik Bałtycki” szeroko streścił referat, ale postanowień uchwały nie podał.[690]"
+      "Plenum Wojewódzkiego Komitetu Kultury Fizycznej i Turystyki przyjęło uchwałę o rozwoju sportu w województwie gdańskim w latach 1962–1965. Wiceprzewodniczący komitetu Wacław Jurkiewicz omówił w referacie 22 dyscypliny. „Dziennik Bałtycki” szeroko streścił referat, ale postanowień uchwały nie podał.[690] Obrady zwołano do sali herbowej Prezydium Wojewódzkiej Rady Narodowej.[884]"
+    ],
+    [
+      "Listopad 1961",
+      "Konradia Gdańsk wygrała z Wisłą Tczew 5:1 i po sześciu meczach zajmowała w III lidze drugie miejsce za Polonią.[885] Pod koniec miesiąca zdobyła puchar Malborka. Grali w niej Mikołajczyk, Śmigiel i Zwoliński.[886] O tych trzech zawodnikach nic więcej nie wiemy. W Konradii grał też Ryszard Weisbrodt, zanim trafił do Motławy.[56,4]"
     ],
     [
       "10–11 grudnia 1961",
@@ -5639,6 +5819,18 @@ window.MRKS = {
       "391"
     ],
     [
+      "1993",
+      "mistrzostwa Europy kadetów, Lublana",
+      "m",
+      "drużyna",
+      3,
+      [
+        "Anna Smykowska"
+      ],
+      "w reprezentacji Polski",
+      "887"
+    ],
+    [
       "1996",
       "Ogólnopolska Olimpiada Młodzieży, Olkusz",
       "j",
@@ -5661,6 +5853,18 @@ window.MRKS = {
       ],
       "z Patrycją Molik z Górnika Mysłowice",
       "228"
+    ],
+    [
+      "1996",
+      "mistrzostwa Europy juniorów, Frydek-Mistek",
+      "m",
+      "drużyna",
+      3,
+      [
+        "Anna Smykowska"
+      ],
+      "w reprezentacji Polski",
+      "887"
     ],
     [
       "1997",
@@ -5715,6 +5919,30 @@ window.MRKS = {
       "223"
     ],
     [
+      "1997",
+      "Ogólnopolska Olimpiada Młodzieży, Gdańsk",
+      "j",
+      "mikst",
+      1,
+      [
+        "Karol Skolimowski"
+      ],
+      "z Wiolettą Świniuch z Krakowa",
+      "892"
+    ],
+    [
+      "1997",
+      "Ogólnopolska Olimpiada Młodzieży, Gdańsk",
+      "j",
+      "debel",
+      3,
+      [
+        "Karol Skolimowski"
+      ],
+      "z Piotrem Kołacińskim z Żuromina",
+      "892"
+    ],
+    [
       "1998",
       "młodzieżowe mistrzostwa Polski, Częstochowa",
       "j",
@@ -5725,6 +5953,18 @@ window.MRKS = {
       ],
       "z Wioletą Świniuch z Krakowa",
       "84"
+    ],
+    [
+      "1998",
+      "mistrzostwa Polski młodzików, Brenna",
+      "j",
+      "singiel",
+      3,
+      [
+        "Marta Smętek"
+      ],
+      "",
+      "893"
     ],
     [
       "1999",
@@ -5755,13 +5995,49 @@ window.MRKS = {
       "1999",
       "Ogólnopolska Olimpiada Młodzieży, Biłgoraj",
       "j",
-      "mikst",
+      "debel",
       3,
       [
-        "Renata Krawczyk"
+        "Marta Bastrzyk"
       ],
-      "z Pawłem Chudobą z Nowego Targu",
-      "395"
+      "z Magdaleną Cichocką z Mrągowa",
+      "894"
+    ],
+    [
+      "1999",
+      "mistrzostwa Polski młodzików, Ciechanów",
+      "j",
+      "singiel",
+      1,
+      [
+        "Marta Smętek"
+      ],
+      "",
+      "895"
+    ],
+    [
+      "1999",
+      "mistrzostwa Polski młodzików, Ciechanów",
+      "j",
+      "debel",
+      1,
+      [
+        "Marta Smętek"
+      ],
+      "z Małgorzatą Sadowską z Chełmna",
+      "895"
+    ],
+    [
+      "1999",
+      "mistrzostwa Europy niepełnosprawnych, Pieszczany",
+      "m",
+      "drużyna",
+      1,
+      [
+        "Natalia Partyka"
+      ],
+      "klasa 10",
+      "899,900"
     ],
     [
       "2000",
@@ -5812,8 +6088,8 @@ window.MRKS = {
       [
         "Alan Woś"
       ],
-      "gazeta nie podaje partnerki",
-      "208"
+      "z Darią Łuczakowską z Wrocławia",
+      "208,896"
     ],
     [
       "2001",
@@ -5826,6 +6102,42 @@ window.MRKS = {
       ],
       "z Agnieszką Kiezik, imię Marta za tabelą PZTS",
       "84"
+    ],
+    [
+      "2001",
+      "Ogólnopolska Olimpiada Młodzieży",
+      "j",
+      "mikst",
+      3,
+      [
+        "Marta Smętek"
+      ],
+      "z Piotrem Chmielem z Księginic",
+      "897"
+    ],
+    [
+      "2001",
+      "mistrzostwa Europy niepełnosprawnych, Frankfurt",
+      "m",
+      "drużyna",
+      1,
+      [
+        "Natalia Partyka"
+      ],
+      "klasa 10",
+      "899,900"
+    ],
+    [
+      "2001",
+      "mistrzostwa Europy niepełnosprawnych, Frankfurt",
+      "m",
+      "singiel",
+      2,
+      [
+        "Natalia Partyka"
+      ],
+      "klasa 10",
+      "899,900"
     ],
     [
       "2002",
@@ -5872,8 +6184,8 @@ window.MRKS = {
       [
         "Natalia Partyka"
       ],
-      "",
-      "22"
+      "z A. Jaworską z Księginic",
+      "22,898"
     ],
     [
       "2002",
@@ -5898,6 +6210,42 @@ window.MRKS = {
       ],
       "z Krzysztofem Stamirowskim z Zielonej Góry",
       "84"
+    ],
+    [
+      "2002",
+      "mistrzostwa Polski juniorów, Olkusz",
+      "j",
+      "debel",
+      3,
+      [
+        "Alan Woś"
+      ],
+      "z Pawłem Chudobą z Księginic",
+      "896"
+    ],
+    [
+      "2002",
+      "mistrzostwa świata niepełnosprawnych, Tajpej",
+      "m",
+      "singiel",
+      1,
+      [
+        "Natalia Partyka"
+      ],
+      "klasa 10",
+      "899,900"
+    ],
+    [
+      "2002",
+      "mistrzostwa świata niepełnosprawnych, Tajpej",
+      "m",
+      "drużyna",
+      1,
+      [
+        "Natalia Partyka"
+      ],
+      "klasa 10",
+      "899,900"
     ],
     [
       "2003",
@@ -5946,6 +6294,54 @@ window.MRKS = {
       ],
       "z Mileną Feliks z Krakowa",
       "84,436"
+    ],
+    [
+      "2003",
+      "mistrzostwa Europy niepełnosprawnych, Zagrzeb",
+      "m",
+      "singiel",
+      1,
+      [
+        "Natalia Partyka"
+      ],
+      "klasa 10",
+      "899,900"
+    ],
+    [
+      "2003",
+      "mistrzostwa Europy niepełnosprawnych, Zagrzeb",
+      "m",
+      "drużyna",
+      1,
+      [
+        "Natalia Partyka"
+      ],
+      "klasa 10",
+      "899,900"
+    ],
+    [
+      "2003",
+      "mistrzostwa Europy niepełnosprawnych, Zagrzeb",
+      "m",
+      "singiel",
+      2,
+      [
+        "Natalia Partyka"
+      ],
+      "turniej open",
+      "899,900"
+    ],
+    [
+      "2003",
+      "mistrzostwa Europy kadetów, Nowy Sad",
+      "m",
+      "debel",
+      2,
+      [
+        "Natalia Partyka"
+      ],
+      "z Martą Gołotą",
+      "887"
     ],
     [
       "2004",
@@ -6273,6 +6669,18 @@ window.MRKS = {
       ],
       "z Sylwią Olendzką z Ornety",
       "84"
+    ],
+    [
+      "2006",
+      "mistrzostwa Europy kadetów, Sarajewo",
+      "m",
+      "debel",
+      2,
+      [
+        "Klaudia Kusińska"
+      ],
+      "z Magdaleną Szczerkowską z Nadarzyna",
+      "887"
     ],
     [
       "2007",
@@ -7801,17 +8209,19 @@ window.MRKS = {
   ],
   "medalLead": "Zebraliśmy miejsca na podium mistrzostw świata, Europy i Polski, igrzysk paralimpijskich oraz Pucharu Polski. Mistrzostwa Polski kadetów rozgrywano też pod nazwą Ogólnopolskiej Olimpiady Młodzieży. Numer źródła stoi przy nazwie zawodów.",
   "medalNotes": [
-    "Za lata 2002–2010 mamy zestawienie, które z mistrzostw krajowych podaje tylko złote medale.[22] Uzupełniliśmy je relacjami z turniejów i tabelami PZTS z młodzieżowych mistrzostw Polski.[84] Relacje często wymieniają samych finalistów, dlatego brązowych medali z lat 1996–2013 może brakować. Medale z lat 1973–2000 znamy głównie z ówczesnych gazet. Relacje z 1990 i 1991 roku nie mówią wprost, że Dariusz Kich zdobył brąz, a potem złoto w singlu. Wynika to z budowy zdań.[384,397] Od 2018 roku wszystkie medale mistrzostw Polski sprawdziliśmy w komunikatach PZTS. Nie mamy tylko wyników żaków po 2021 roku.",
+    "Za lata 2002–2010 mamy zestawienie, które z mistrzostw krajowych podaje tylko złote medale.[22] Uzupełniliśmy je relacjami z turniejów i tabelami PZTS z młodzieżowych mistrzostw Polski.[84] Relacje często wymieniają samych finalistów, dlatego brązowych medali z lat 2000–2013 może brakować. Medale z lat 1973–2000 znamy głównie z ówczesnych gazet. Mistrzostwa z lat 1996–1999 sprawdziliśmy też w komunikatach PZTS. Nie mamy tylko komunikatów z młodzieżowych mistrzostw z 1996 roku i z turnieju drużynowego młodzików z 1999 roku.[892,893,895] Relacje z 1990 i 1991 roku nie mówią wprost, że Dariusz Kich zdobył brąz, a potem złoto w singlu. Wynika to z budowy zdań.[384,397] Od 2018 roku wszystkie medale mistrzostw Polski sprawdziliśmy w komunikatach PZTS. Nie mamy tylko wyników żaków po 2021 roku.",
     "Zestawienie datuje na 2005 rok trzy złote medale Klaudii Kusińskiej z Ogólnopolskiej Olimpiady Młodzieży i zwycięstwo Tomasza Wiśniewskiego wśród młodzików. Według relacji z zawodów oboje wygrali w maju 2006 roku. Przyjęliśmy tę datę.[22,91,92]",
     "Trzech złotych medali z tego zestawienia nie wpisaliśmy, bo relacje podają inne wyniki. W mistrzostwach młodziczek w 2005 roku Kusińska zajęła drugie miejsce. Drużynowe mistrzostwo kadetek zdobyły w 2005 roku Księginice, a w 2006 roku Nadarzyn po finale z MRKS.[22,87,88,90]",
     "W 2018 i 2019 roku klub podawał w dwóch sprawozdaniach różne medale. Rozstrzygają to komunikaty PZTS. Rafał Formela był w 2018 roku drugi w deblu żaków. Adrianna Licbarska zajęła w 2019 roku w deblu kadetek miejsce 5–8, a w mikście odpadła w pierwszej rundzie, dlatego tych medali tu nie ma.[30,32,158,160]",
-    "Medale Natalii Partyki obejmują lata, w których według zestawienia reprezentowała MRKS. Latem 2005 roku przeszła do Ornety. Późniejsze złoto i srebro z Pekinu przypisano Startowi Wejherowo.[22,89]",
+    "Medale Natalii Partyki obejmują lata, w których według zestawienia reprezentowała MRKS, i wcześniejsze, kiedy trenowała na Zaspie. W krajowych zawodach niepełnosprawnych występowała w klubach Startu, a wykazy medali mistrzostw świata i Europy nie podają klubu.[899] Latem 2005 roku przeszła do Ornety. Późniejsze złoto i srebro z Pekinu przypisano Startowi Wejherowo.[22,89]",
     "Tabela PZTS wymienia Martę Chrząszcz w 2001 roku i Agnieszkę Chrząszcz w 2003 roku. W obu parach grała Agnieszka Kiezik, a relacje z ligi z sezonu 2001/02 wymieniają tylko Agnieszkę Chrząszcz. Prawdopodobnie chodzi o jedną zawodniczkę. Tabela kilka razy zapisuje też nazwisko Zbigniewa Grześlaka jako Grzelak.[84,181,187]",
     "Tomasz Wiśniewski zdobył w 2013 roku brąz młodzieżowych mistrzostw Polski w deblu jako zawodnik niezrzeszony, dlatego nie ma tu tego medalu. Brąz Damiana Krefta w mikście z 2015 roku klub zalicza do swojego dorobku. Tabela PZTS podaje przy nim AZS-AWFiS.[29,84]",
     "W deblu młodzieżowych mistrzostw Polski w 2006 roku źródła się różnią. Tabela PZTS daje srebro Zbigniewowi Grześlakowi i Pawłowi Chudobie. „Dziennik Bałtycki” pisał, że srebro zdobyli Maciej Pietkiewicz i Tomasz Sposób z Ostródy, a Grześlak z Chudobą brąz. W tabeli zostawiliśmy wersję PZTS, choć jeden z zawodników występuje w niej jednocześnie na pierwszym i trzecim miejscu.[84,830]",
     "„Wieczór Wybrzeża” pisał w maju 1980 roku o tytule mistrzyni Polski Marleny Kolbusz w rozgrywkach juniorów. Nie podał daty zawodów, a innego źródła nie znaleźliśmy, dlatego tego medalu tu nie ma. Miesiąc później juniorki były w drużynowych mistrzostwach Polski trzecie.[310,526]",
     "W maju 1969 roku „Dziennik Bałtycki” nazwał Zbigniewa Kucharskiego wicemistrzem Polski młodzików. Nie wiemy, kiedy i w jakich barwach zdobył ten medal, dlatego nie ma go w tabeli.[264]",
-    "Juniorki MRKS stały na podium drużynowych mistrzostw Polski w czerwcu 1974 roku w Kielcach. Były pierwsze albo drugie, przed Wandą Nowa Huta. Trzy gazety wymieniają je przed Startem Włocławek, ale żadna nie podaje miejsc wprost. Dlatego tego medalu nie ma jeszcze w tabeli.[611,660,661]"
+    "Juniorki MRKS stały na podium drużynowych mistrzostw Polski w czerwcu 1974 roku w Kielcach. Były pierwsze albo drugie, przed Wandą Nowa Huta. Trzy gazety wymieniają je przed Startem Włocławek, ale żadna nie podaje miejsc wprost. Dlatego tego medalu nie ma jeszcze w tabeli.[611,660,661]",
+    "Brązu Renaty Krawczyk w mikście z Ogólnopolskiej Olimpiady Młodzieży w 1999 roku nie ma już w tabeli. Według komunikatu PZTS zajęła drugie miejsce i grała w AZS AWF Gdańsk.[395,894]",
+    "Lista medalistów mistrzostw Europy kadetów i juniorów nie podaje klubów. Anna Smykowska w 1993 i 1996 roku, Natalia Partyka w 2003 roku i Klaudia Kusińska wiosną 2006 roku grały w MRKS. Brązu kadetek z Vejle z 1972 roku nie wpisaliśmy, bo Małgorzata Urbańska wspominała czwarte miejsce.[887,888]"
   ],
   "calendar": [
     [
@@ -8363,12 +8773,12 @@ window.MRKS = {
     ],
     [
       "Których medali młodzieżowych jeszcze brakuje?",
-      "Medale z lat 1996–2013 znamy głównie z relacji, które często wymieniają tylko finalistów. Szukamy pełnych komunikatów z zawodów, dyplomów i list wyników.[22,84]",
+      "Medale z lat 2000–2013 znamy głównie z relacji, które często wymieniają tylko finalistów. Szukamy pełnych komunikatów z zawodów, dyplomów i list wyników.[22,84]",
       "medale"
     ],
     [
       "Kiedy kadetki zdobyły drużynowe mistrzostwo Polski?",
-      "Jedno z opracowań przypisuje MRKS złoto w 2005 i 2006 roku. Relacje z obu turniejów wymieniają innych zwycięzców. Możliwe, że chodzi o wcześniejsze zawody.[22,87,90]",
+      "Jedno z opracowań przypisuje MRKS złoto w 2005 i 2006 roku. Relacje z obu turniejów wymieniają innych zwycięzców. W latach 1996–1999 tytuł też zdobywały inne kluby. Zwyciężczyń z lat 2000–2004 nie znamy.[22,87,90,897]",
       "medale"
     ],
     [
@@ -9860,6 +10270,48 @@ window.MRKS = {
       [
         "sklady"
       ]
+    ],
+    [
+      "Wollschlaeger Liliana",
+      [
+        "kronika/14"
+      ]
+    ],
+    [
+      "Urbańska Małgorzata",
+      [
+        "kronika/4"
+      ]
+    ],
+    [
+      "Świniuch Wioletta",
+      [
+        "kronika/6"
+      ]
+    ],
+    [
+      "Chudoba Paweł",
+      [
+        "kronika/9"
+      ]
+    ],
+    [
+      "Nowaczyk Piotr",
+      [
+        "kronika/15"
+      ]
+    ],
+    [
+      "Konkel Krzysztof",
+      [
+        "kronika/15"
+      ]
+    ],
+    [
+      "Orliński Mariusz",
+      [
+        "kronika/15"
+      ]
     ]
   ],
   "gallery": [
@@ -10967,6 +11419,12 @@ window.MRKS = {
     ]
   ],
   "news": [
+    [
+      "1 I 2027",
+      "Dwadzieścia medali, których nie było w kronice",
+      "Skany komunikatów PZTS i związkowe listy medalistów pozwoliły uzupełnić tabelę. Są w niej teraz złoto Karola Skolimowskiego z 1997 roku, dwa tytuły Marty Smętek z 1999 roku i medale Natalii Partyki z mistrzostw świata i Europy w latach 1999–2003.[892,895,899]",
+      "medale"
+    ],
     [
       "1 I 2027",
       "Pożegnanie Aleksandra Mielewczyka",
@@ -14198,6 +14656,26 @@ window.MRKS = {
     "881": [
       "Zwycięstwa nad Spójnią i Bronią",
       "Mężczyźni MRKS DGT pokonali u siebie Spójnię Warszawa 8:2, a kobiety wygrały w Radomiu z Bronią 9:1."
+    ],
+    "883": [
+      "Walne zebranie przy Długiej",
+      "Zapowiedź zebrania sprawozdawczo-wyborczego okręgowego związku tenisa stołowego. Miało się zacząć tego dnia o 14.30. Klubów gazeta nie wymieniła."
+    ],
+    "884": [
+      "Obrady w sali herbowej",
+      "Zapowiedź zebrania Podkomitetu Sportu na 20 października, na godzinę 11. Miało ocenić działalność sportową i omówić założenia dla poszczególnych dyscyplin na lata 1961–1965."
+    ],
+    "885": [
+      "Polonia przed Konradią",
+      "Tabela III ligi po sześciu meczach. Polonia i Konradia miały po 12 punktów, Polonia lepszy bilans gier. W Tczewie Konradia wygrała z Wisłą 5:1."
+    ],
+    "886": [
+      "Puchar Malborka dla Konradii",
+      "Gazeta pisze „Conradia” i wymienia Mikołajczyka, Śmigiela i Zwolińskiego. Drugi był Start Malbork, trzecia Polonia Gdańsk."
+    ],
+    "882": [
+      "Kto wszedł do I ligi w 1973 roku",
+      "Telefon ze Stalowej Woli po turnieju mistrzów grup II ligi. Awansowały Stal Stalowa Wola i AZS Gliwice. Start Włocławek przegrał oba mecze. MRKS w tym turnieju nie grał."
     ]
   },
   "matches": [
@@ -17407,6 +17885,18 @@ window.MRKS = {
     ],
     [
       "2001/02",
+      "2001-10-25",
+      "m",
+      "Alumn Płock",
+      "d",
+      "4:3",
+      "ekstraklasa",
+      "182",
+      "mecz rozegrany awansem, data z zapowiedzi",
+      8
+    ],
+    [
+      "2001/02",
       "~2001-10-29",
       "k",
       "KU AZS UE II Wrocław",
@@ -17416,18 +17906,6 @@ window.MRKS = {
       "874",
       "wynik z różnicy tabel, klub nazywał się wtedy AZS AE",
       7
-    ],
-    [
-      "2001/02",
-      "~2001-11-04",
-      "m",
-      "Alumn Płock",
-      "d",
-      "4:3",
-      "ekstraklasa",
-      "182",
-      "",
-      8
     ],
     [
       "2001/02",
@@ -17467,7 +17945,7 @@ window.MRKS = {
     ],
     [
       "2001/02",
-      "~2001-11-19",
+      "2001-11-17",
       "m",
       "AZS Gliwice",
       "d",
@@ -17551,19 +18029,7 @@ window.MRKS = {
     ],
     [
       "2001/02",
-      "2002-02",
-      "m",
-      "Alumn Płock",
-      "w",
-      "1:4",
-      "ekstraklasa",
-      "186",
-      "",
-      8
-    ],
-    [
-      "2001/02",
-      "~2002-02-05",
+      "2002-02-02",
       "m",
       "Odra Księginice",
       "w",
@@ -17584,6 +18050,18 @@ window.MRKS = {
       "877",
       "",
       7
+    ],
+    [
+      "2001/02",
+      "2002-02-12",
+      "m",
+      "Alumn Płock",
+      "w",
+      "1:4",
+      "ekstraklasa",
+      "186",
+      "data z zapowiedzi",
+      8
     ],
     [
       "2001/02",
@@ -17620,6 +18098,18 @@ window.MRKS = {
       "878",
       "drużyna grała jako Cekol II",
       7
+    ],
+    [
+      "2001/02",
+      "2002-02-27",
+      "m",
+      "AZS PW Wrocław",
+      "d",
+      "0:4",
+      "ekstraklasa",
+      "907",
+      "data z zapowiedzi, wynik z różnicy tabel",
+      8
     ],
     [
       "2001/02",
@@ -18235,14 +18725,14 @@ window.MRKS = {
     ],
     [
       "2003/04",
-      "~2003-11-18",
+      "2003-11-15",
       "m",
       "SKS 40 Warszawa",
       "w",
       "4:1",
       "ekstraklasa",
       "820",
-      "mecz zaległy",
+      "",
       8
     ],
     [
@@ -18259,14 +18749,14 @@ window.MRKS = {
     ],
     [
       "2003/04",
-      "~2003-11-24",
+      "2003-11-18",
       "m",
       "AZS PW Wrocław",
       "d",
       "4:1",
       "ekstraklasa",
       "570",
-      "",
+      "mecz rozegrany awansem",
       8
     ],
     [
