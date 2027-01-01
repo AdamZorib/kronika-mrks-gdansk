@@ -91,7 +91,7 @@ window.MRKS = {
         "Jesienią grały już w I lidze. Pierwsze cztery mecze przegrały, dwa z Włókniarzem Łódź po 2:8 i dwa ze Spójnią Warszawa, 3:7 i 1:9.[474,475] W dwóch następnych, z Pogonią Siedlce, zremisowały 5:5 i zwyciężyły 7:3. Marlena Kolbusz zdobyła w tych spotkaniach pięć punktów w singlu. Małgorzata Kolbusz dołożyła trzy punkty, Małgorzata Kucharska dwa, a Małgorzata Kattan jeden. Jeden punkt przyniosła też wygrana Kucharskiej i Marleny Kolbusz w deblu.[12] W połowie października w Tarnobrzegu uległy Siarce 3:7 i 2:8. Kucharska pokonała dwa razy Bożenę Świetlicką i wygrała oba deble w parze z M. Kolbusz. Gazeta nie podała, czy chodzi o Marlenę, czy o Małgorzatę. Rzeszowskie „Nowiny” przedstawiły Kucharską jako szesnastoletnią siostrę Leszka Kucharskiego.[473]",
         "Pod koniec listopada MRKS przegrał z AZS Gliwice 1:9 i 2:8, a w grudniu dwa razy uległ u siebie 2:8 Motorowi Lublin. Po dwunastu meczach miał trzy punkty, wszystkie ze spotkań z Pogonią. W styczniu przegrał jeszcze dwa razy po 1:9 z GKS Jastrzębie.[500] W tabeli wyprzedzał tylko drużynę z Siedlec i trafił do grupy walczącej o utrzymanie.[12,240,241,242,244]",
         "O miejscach w tej grupie miały rozstrzygnąć cztery turnieje. Pierwszy odbył się w lutym 1983 roku w Siedlcach. MRKS przegrał z Siarką Tarnobrzeg 2:8 i z AZS Gliwice, ale wyniku drugiego meczu gazeta nie podała.[610] Z tabel wynika, że pokonał wtedy Pogoń Siedlce.[247,500] W marcu, w turnieju w Gdańsku, przegrał 1:9 z AZS Gliwice i 3:7 z Siarką Tarnobrzeg, a Pogoń pokonał 8:2. Gazeta uznała wtedy spadek MRKS i Pogoni za przesądzony. Pod koniec miesiąca w Gliwicach padły dokładnie te same wyniki. W kwietniu, w ostatnim turnieju w Tarnobrzegu, gdańszczanki jeszcze raz wygrały z drużyną z Siedlec, tym razem 7:3. Skończyły sezon na siódmym miejscu.[247,248,471,472]",
-        "Jesienią 1983 roku tenisistki wróciły do II ligi. W listopadzie „Głos Pomorza” opisał dwa mecze w Gdańsku ze Spółdzielcą Koszalin. Po remisie 5:5 MRKS wygrał 8:2.[403] W lutym 1984 roku gdańszczanki były trzecie wśród sześciu drużyn, za Startem Włocławek i Wartą Gorzów.[685] W marcu przywiozły z Koszalina remis 5:5 i zwycięstwo 7:3.[686]",
+        "Jesienią 1983 roku tenisistki wróciły do II ligi. W listopadzie „Głos Pomorza” opisał dwa mecze w Gdańsku ze Spółdzielcą Koszalin. Po remisie 5:5 MRKS wygrał 8:2.[403] W lutym 1984 roku gdańszczanki były trzecie wśród sześciu drużyn, za Startem Włocławek i Wartą Gorzów.[685] W marcu przywiozły z Koszalina remis 5:5 i zwycięstwo 7:3.[686] Skończyły sezon na trzecim miejscu, z 21 punktami. Do I ligi awansował Start.[687]",
         "W regionie te same zawodniczki należały do czołówki. W styczniu 1983 roku wojewódzki turniej klasyfikacyjny wygrała Kucharska przed Marleną Kolbusz i Kattan. Wśród mężczyzn wygrał Jacek Maksoń, a drugi był Sylwin Paszyński, także z MRKS. Trzy tygodnie później Marlena Kolbusz była najlepsza w turnieju strefowym. W mistrzostwach województwa w Starogardzie Gdańskim Kucharska zdobyła złoto w mikście ze Zbigniewem Kucharskim z AZS AWF, srebro w deblu z Kattan i brąz w singlu. Kattan była w singlu druga.[243,245,246]",
         "Rok później, znów w Starogardzie, Ewa Kobylarz wygrała miksta z Janem Łowieckim z AZS AWF. Karolina Kubiak była w singlu druga, a Kattan trzecia. Razem zajęły trzecie miejsce w deblu.[249] W kwietniu 1984 roku wojewódzki turniej juniorek wygrała Izabella Korycka, wcześniej zawodniczka AZS AWF. Wśród juniorek młodszych Izabela Kotarba była druga, a Katarzyna Mielewczyk trzecia.[246,250]",
         "Jedną z sal tamtego czasu zapamiętał dziennikarz Radia Gdańsk. Na mecze Jacka Mielewczyka, syna trenera Aleksandra i podstawowego zawodnika trzecioligowej drużyny, chodził do sali ZSBO przy ówczesnej ulicy Karola Marksa.[13,24] Był to Zespół Szkół Budownictwa Okrętowego we Wrzeszczu.[304] W 1981 roku „Wieczór Wybrzeża” nazwał tę salę „salą sportową MRKS”, a w listopadzie 1982 roku zapowiedziano tam ligowe mecze z AZS Gliwice.[305,302]",
@@ -3423,6 +3423,10 @@ window.MRKS = {
     [
       "„Głos Pomorza”, 5 III 1984, nr 55, s. 7, Ze stołów pingpongowych.",
       "https://bibliotekacyfrowa.eu/Content/4979/Image001.pdf#page=7"
+    ],
+    [
+      "„Głos Pomorza”, 27 III 1984, nr 74, s. 7, Porażki Spółdzielcy w Poznaniu.",
+      "https://bibliotekacyfrowa.eu/Content/5079/Image001.pdf#page=7"
     ]
   ],
   "extra39": [
@@ -6930,7 +6934,7 @@ window.MRKS = {
     ],
     [
       "1968/69",
-      "Mistrzostwo ligi międzywojewódzkiej i awans do II ligi.[1,3]",
+      "Motława wygrywa z Czarnymi Szczecin 6:5 i 9:2, zdobywa mistrzostwo ligi międzywojewódzkiej i awansuje do II ligi.[637,1,3]",
       "kronika/3"
     ],
     [
@@ -6954,6 +6958,11 @@ window.MRKS = {
       "kronika/4"
     ],
     [
+      "VII 1973",
+      "Na spartakiadzie w Nowej Hucie Grażyna Mioduszewska wygrywa singla. Jacek Mielewczyk jest drugi w deblu z Tadeuszem Klimkowskim i w mikście z Teresą Zamielą.[612,662]",
+      "kronika/4"
+    ],
+    [
       "I 1974",
       "W Lubinie Teresa Zamiela i Grażyna Mioduszewska zajmują piąte miejsce w deblu w indywidualnych mistrzostwach Polski.[7]",
       "kronika/4"
@@ -6966,6 +6975,11 @@ window.MRKS = {
     [
       "II 1974",
       "MRKS i AZS Gdańsk dzielą się punktami w derbach II ligi. Pierwszy mecz wygrywa MRKS 9:2, rewanż AZS 6:5.[270]",
+      "kronika/4"
+    ],
+    [
+      "VI 1974",
+      "W Kielcach juniorki MRKS zajmują pierwsze lub drugie miejsce w drużynowych mistrzostwach Polski.[611,660,661]",
       "kronika/4"
     ],
     [
@@ -7027,6 +7041,11 @@ window.MRKS = {
       "VI 1980",
       "Juniorki MRKS zajmują we Wrocławiu trzecie miejsce w drużynowych mistrzostwach Polski.[526]",
       "kronika/4"
+    ],
+    [
+      "XII 1981",
+      "Tenisistki MRKS i Spółdzielcy Koszalin prowadzą w II lidze z dorobkiem po 19 punktów.[684]",
+      "kronika/5"
     ],
     [
       "VI 1982",
@@ -9906,6 +9925,12 @@ window.MRKS = {
   "news": [
     [
       "1 I 2027",
+      "Tenisistki przed I ligą i po niej",
+      "W sezonie awansu, jesienią 1981 roku, MRKS szedł łeb w łeb ze Spółdzielcą Koszalin. Po spadku z I ligi skończył sezon 1983/84 na trzecim miejscu w II lidze. Poprawiliśmy też opis awansu z 1994 roku w „Historii w trzy minuty”.[684,687,626]",
+      "kronika/5"
+    ],
+    [
+      "1 I 2027",
       "Pierwszy sezon tenisistek w II lidze",
       "Mamy skład grupy i trzy wygrane mecze z sezonu 1979/80, z Koszalinem i Słupskiem. W jednym z nich trzy punkty zdobyła Marlena Kolbusz.[678,679,680,681]",
       "kronika/4"
@@ -10914,28 +10939,43 @@ window.MRKS = {
       [
         [
           "1977",
-          12,
-          "230, 236, 242, 248, 254, 260, 266, 272, 278, 281, 287, 293"
+          98,
+          "199–296"
         ],
         [
           "1978",
-          49,
-          "1, 7, 13, 19, 25, 30–31, 36–37, 43, 47, 53, 59, 65, 71, 75, 81, 87, 93, 99, 105, 215–217, 219–220, 225–226, 230, 232, 236–237, 242–243, 248–249, 254, 259–260, 265–266, 270–271, 276, 281–282, 287–288, 293"
+          131,
+          "1–54, 59–60, 65–66, 71–72, 75–76, 81–82, 87–88, 93–94, 96–105, 200–201, 205–207, 211–213, 215–220, 223–226, 230, 232, 236–238, 242–244, 248–250, 254–255, 259–261, 265–267, 270–273, 276, 278–279, 281–282, 284–285, 287–288, 290–291, 293"
         ],
         [
           "1979",
-          199,
-          "1–3, 6–7, 12–13, 16, 21–22, 27–28, 33–34, 38–40, 44–46, 50, 52, 55–56, 58, 60–140, 200–292"
+          213,
+          "1–3, 6–8, 12–17, 21–23, 27–29, 33–35, 38–41, 44–47, 50–53, 55–140, 199–292"
         ],
         [
           "1980",
-          220,
-          "1–87, 89–93, 95–126, 128–140, 200–282"
+          232,
+          "1–87, 89–93, 95–126, 128–140, 187, 189–282"
         ],
         [
           "1981",
-          134,
-          "1–51, 53–100, 106, 160–164, 167–195"
+          204,
+          "1–51, 53–106, 160–164, 167–258, 260–261"
+        ],
+        [
+          "1982",
+          111,
+          "1–40, 42–112"
+        ],
+        [
+          "1983",
+          85,
+          "225–309"
+        ],
+        [
+          "1984",
+          87,
+          "20–51, 53–97, 241, 247, 253, 259, 265, 270, 276, 282, 288, 294"
         ]
       ]
     ],
@@ -11219,7 +11259,7 @@ window.MRKS = {
     ],
     [
       "1983/84",
-      "II liga|W lutym 1984 roku 3. miejsce wśród sześciu drużyn. Końcowej tabeli nie znamy.[685]",
+      "II liga|3. miejsce wśród sześciu drużyn, 21 punktów.[687]",
       "",
       5
     ],
@@ -11533,7 +11573,7 @@ window.MRKS = {
     [
       "1993–2000",
       "Turnieje na Zaspie",
-      "W roku szkolnym 1993/94 w hali odbyło się jedenaście turniejów dla uczniów. W każdym grało średnio około 120 dzieci.[50] Wiosną cztery szesnastolatki z MRKS przeszły przez baraże i awansowały do I ligi.[345,349,407,411] W 2000 roku mężczyźni zagrali w finale Pucharu Polski i przegrali z Odrą Księginice 1:4.[210]",
+      "W roku szkolnym 1993/94 w hali odbyło się jedenaście turniejów dla uczniów. W każdym grało średnio około 120 dzieci.[50] Cztery szesnastolatki z MRKS przegrały w maju finał baraży o I ligę, ale we wrześniu w Mysłowicach wywalczyły awans.[345,625,626] W 2000 roku mężczyźni zagrali w finale Pucharu Polski i przegrali z Odrą Księginice 1:4.[210]",
       "kronika/6",
       0
     ],
@@ -12445,6 +12485,10 @@ window.MRKS = {
     "686": [
       "Remis i wygrana w Koszalinie",
       "Tenisistki MRKS zremisowały ze Spółdzielcą 5:5, a nazajutrz wygrały 7:3."
+    ],
+    "687": [
+      "Końcowa tabela II ligi",
+      "MRKS zajął trzecie miejsce w grupie kobiet z 21 punktami, za Startem Włocławek i Wartą Gorzów. Start awansował, a Stoczniowiec Barlinek spadł."
     ]
   },
   "matches": [
