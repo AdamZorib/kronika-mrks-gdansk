@@ -113,9 +113,9 @@ window.MRKS = {
         "Jesienią 1990 roku tenisistki grały w strefie pomorskiej II ligi. W pierwszym turnieju, w Elblągu, przegrały z Mlexerem 2:4.[519] W drugim uległy rezerwom AZS AWF 0:6 i Mlexerowi 1:5. W tabeli gazeta wymieniła je na trzecim miejscu, za obiema tymi drużynami.[520] W październiku Jacek Mielewczyk i Krzysztof Piński pokazali tenis stołowy na otwarciu sportowego roku szkolnego w Szkole Podstawowej nr 92 na Zaspie.[519] W 1998 roku Mielewczyk został dyrektorem gdańskiego zespołu szkół nr 26, w którym działała Gdańska Szkoła Floretu. Prowadził też klub UKS Atena. Zmarł 8 maja 2016 roku.[537]",
         "W styczniu 1991 roku „Głos Pomorza” podał, że po pierwszej rundzie MRKS z 34 punktami zajmował drugie miejsce za Pogonią Lębork. Potwierdził to „Dziennik Bałtycki”. Tenisistki były wtedy trzecie, za Mlexerem i rezerwami AZS AWF.[429,646] W lutym „Dziennik Bałtycki” umieścił gdańszczan na siódmym miejscu. Dwa dni później redakcja przeprosiła za publikację nieaktualnych tabel.[399,400] Pod koniec marca MRKS przegrał w Lęborku mecz lidera z wiceliderem 1:10. Jedyny punkt zdobył w deblu. O I ligę walczyła dalej Pogoń. Końcowej tabeli nie znamy.[707]",
         "Na początku stycznia 1991 roku okręgowy związek urządził w hali MRKS turniej szkół podstawowych. Przyszło 196 uczennic i uczniów z 41 szkół. Wśród klas szóstych wygrała Daria Dzierzbicka, a wśród siódmych Dariusz Kich.[655] W tym samym miesiącu kierownik klubu Włodzimierz Schmidt powiedział „Dziennikowi Bałtyckiemu”, że MRKS stracił dwóch poważnych sponsorów, port i Gdańską Stocznię Remontową. Stocznia przekazała klubowi obiekty i nadal starała się pomagać. MRKS nie miał długów i szukał nowych sponsorów.[981]",
-        "W lutym 1991 roku Truszczyński zajął drugie miejsce w wojewódzkich eliminacjach do mistrzostw Polski seniorów, a D. Kich trzecie. Potem Truszczyński wygrał turniej strefowy. W decydującym meczu pokonał 2:1 Krzysztofa Pińskiego, grającego już w Pogoni Lębork. Ostatniego seta wygrał 21:19. Wśród kobiet trzecia była Małgorzata Kich.[400,401]",
+        "W lutym 1991 roku Truszczyński zajął drugie miejsce w wojewódzkich eliminacjach do mistrzostw Polski seniorów, a D. Kich trzecie. Potem Truszczyński wygrał turniej strefowy. W decydującym meczu pokonał 2:1 Krzysztofa Pińskiego, grającego już w Pogoni Lębork. Ostatniego seta wygrał 21:19. Wśród kobiet trzecia była Małgorzata Kich.[400,401] Strefowy turniej juniorów wygrali w tym czasie A. Królczyk i D. Kich z MRKS.[401]",
         "W marcu 1991 roku Joanna Dobrolińska z MRKS wygrała strefowy turniej klasyfikacyjny juniorek młodszych. W rankingu po trzech turniejach prowadziła jej klubowa koleżanka Anna Smykowska, a wśród chłopców Dariusz Kich.[332] Na krajowych listach za sezon 1990/91 byli też z MRKS juniorzy Dariusz Redzimski, Radosław Miklaszewski, Robert Sak i Dariusz Zastróżny oraz juniorki Anna Błażek, Agnieszka Królczyk i Ilona Gajkowska.[961]",
-        "W kwietniu 1991 roku MRKS wystawił w mistrzostwach Wybrzeża po trzy drużyny juniorów i juniorek młodszych. W obu kategoriach zajęły one całe podium. Singla juniorek wygrała Anna Błażek. Wśród juniorek młodszych trzy pierwsze miejsca zajęły Daria Dzierzbicka, Dobrolińska i Anna Wojewnik.[387]",
+        "W kwietniu 1991 roku MRKS wystawił w mistrzostwach Wybrzeża po trzy drużyny juniorów i juniorek młodszych. W obu kategoriach zajęły one całe podium. Singla juniorek wygrała Anna Błażek. Wśród juniorek młodszych trzy pierwsze miejsca zajęły Daria Dzierzbicka, Dobrolińska i Anna Wojewnik.[387] Pary MRKS wygrały trzy deble: Miklaszewski z Redzimskim, Dzierzbicka z Wojewnik i Kich ze Smykowskim. W singlu juniorów drugi był Sak, a trzeci Redzimski.[387]",
         "W maju 1991 roku w hali MRKS rozegrano młodzieżowe mistrzostwa strefy pomorskiej. Wśród juniorek zwyciężyła Błażek, wśród juniorów Radosław Miklaszewski, oboje z MRKS. Deble w młodszych kategoriach wygrali Smykowska z Dobrolińską oraz Dariusz Kich z Tadeuszem Smykowskim. Zawody były też eliminacją do finałów ogólnopolskiej spartakiady młodzieży.[333]",
         "Kilkanaście dni później Dariusz Kich zdobył złoty medal Ogólnopolskiej Spartakiady Młodzieży. W deblu wywalczył srebro z klubowym kolegą Smykowskim. Gazeta nazwała go Krzysztofem, ale listy PZTS wymieniają w MRKS tylko Tadeusza Smykowskiego.[397,934] Sezon 1989/90 w kategorii juniorów młodszych Szapski skończył na trzecim miejscu w kraju, a Kich na piątym.[933] W sezonach 1990/91 i 1991/92 Kich był pierwszy na krajowej liście kadetów.[934,935]",
         "W styczniu 1992 roku Pogoń Lębork wygrała u siebie z MRKS 10:4. Na półmetku II ligi gdańszczanie byli trzeci.[430,431] Trzecie były też tenisistki. Obie drużyny weszły do czołowej czwórki, która grała dalej o udział w barażach do I ligi.[647] W lutym mężczyźni zremisowali w Toruniu z Elektrykiem 9:9. W pierwszej rundzie przegrali z nim u siebie 3:10, więc „Głos Pomorza” uznał ten wynik za dużą niespodziankę.[711] W marcu wygrali rewanż z Pogonią 10:2. Dariusz Kich zdobył 3,5 punktu, Piotr Szapski 3, Andrzej Truszczyński 2,5, a R. Sak 1. W tej samej relacji „Głos Słupski” odnotował porażkę z Mlexerem Elbląg 7:10.[432] MRKS skończył sezon na trzecim miejscu z 16 punktami, o jeden za Elektrykiem Toruń. Do baraży o I ligę weszły Pogoń i Elektryk.[708]",
@@ -174,7 +174,7 @@ window.MRKS = {
       "title": "Śladami Sandry",
       "body": [
         "„Sala MRKS-u Gdańsk to miejsce, gdzie stawiałam pierwsze sportowe kroki” – wspominała Natalia Partyka w rozmowie z Pawłem Tabędzkim. Rozmawiali po drugiej stronie ulicy Meissnera, w hali Polskiego Związku Tenisa Stołowego.[20]",
-        "Na początku Natalia z boku przyglądała się grze starszej o cztery lata siostry, Sandry. Sama zaczęła trenować jako siedmiolatka. Jej pierwszym trenerem był Aleksander Mielewczyk. Po jego śmierci w lutym 1997 roku zajęcia przejął Bronisław Zygmanowski. Kiedy Natalia miała lekcje po południu, trener specjalnie przyjeżdżał rano. Do hali przywoził ją dziadek.[20] W marcu 1997 roku „Dziennik Bałtycki” podał skład dwunastoosobowej kadry województwa na mistrzostwa Polski niepełnosprawnych we Władysławowie. Była w nim siedmioletnia Natalia. Jak wtedy zagrała, nie wiemy.[343] Rok później w Radomiu zajęła w tych mistrzostwach szóste miejsce w singlu kobiet. Przy jej nazwisku gazeta wymieniała dwa kluby, MRKS i Zryw Wejherowo.[324] We wrześniu 1998 roku „Dziennik Bałtycki” napisał o złocie, które zdobyła w Białymstoku w drużynowych mistrzostwach Polski niepełnosprawnych. Grała w zespole Startu Gdańsk, ale gazeta zaznaczyła, że trenuje w MRKS.[860] W październiku 2019 roku minister sportu i turystyki wyróżnił Zygmanowskiego na gali „Pierwszy Trener” za pracę z Partyką.[498]",
+        "Na początku Natalia z boku przyglądała się grze starszej o cztery lata siostry, Sandry. Sama zaczęła trenować jako siedmiolatka. Jej pierwszym trenerem był Aleksander Mielewczyk. Po jego śmierci w lutym 1997 roku zajęcia przejął Bronisław Zygmanowski. Kiedy Natalia miała lekcje po południu, trener specjalnie przyjeżdżał rano. Do hali przywoził ją dziadek.[20] Pod koniec 1996 roku Sandra zajęła drugie miejsce w mistrzostwach gdańskich szkół podstawowych, po pięciu turniejach w hali MRKS. Wśród dziewcząt z klas szóstych i młodszych wyprzedziła ją Marta Bastrzyk z tej samej szkoły. W pozostałych grupach wygrali Agnieszka Chrząszcz, Bartosz Jachimowicz i Filip Szymański.[983] W marcu 1997 roku „Dziennik Bałtycki” podał skład dwunastoosobowej kadry województwa na mistrzostwa Polski niepełnosprawnych we Władysławowie. Była w nim siedmioletnia Natalia. Jak wtedy zagrała, nie wiemy.[343] Rok później w Radomiu zajęła w tych mistrzostwach szóste miejsce w singlu kobiet. Przy jej nazwisku gazeta wymieniała dwa kluby, MRKS i Zryw Wejherowo.[324] We wrześniu 1998 roku „Dziennik Bałtycki” napisał o złocie, które zdobyła w Białymstoku w drużynowych mistrzostwach Polski niepełnosprawnych. Grała w zespole Startu Gdańsk, ale gazeta zaznaczyła, że trenuje w MRKS.[860] W październiku 2019 roku minister sportu i turystyki wyróżnił Zygmanowskiego na gali „Pierwszy Trener” za pracę z Partyką.[498]",
         "W listopadzie 1998 roku w hali MRKS zapowiedziano pierwszy ogólnopolski memoriał Mielewczyka dla kadetów i juniorów. Przy tej okazji miała zostać odsłonięta tablica pamiątkowa trenera.[861] W czwartej edycji w 2001 roku najlepszym juniorem został siedemnastoletni Alan Woś z MRKS. Wśród juniorek startowała Sandra Partyka.[19,24]",
         "Sezon 2000/01 tenisistki MRKS zaczęły w I lidze od czterech porażek. Piąty mecz wygrały walkowerem, bo Jedynka Łódź nie dojechała do Gdańska. Pierwsze zwycięstwo przy stole odniosły w listopadzie w Chorzowie, 6:4 z AKS.[780,784] Potem pokonały jeszcze Broń Radom 8:2, a wiosną AKS i Jedynkę, oba zespoły po 7:3. Zajęły piąte miejsce w grupie północnej. Trenerem był Aleksander Kich.[553,557,558,781,788] W lutym 2001 roku Katarzyna Piastowska została mistrzynią Wybrzeża seniorek. Agnieszka Chrząszcz i Marzena Świniarska wygrały debla, a Chrząszcz i Skolimowski miksta.[792] W następnym sezonie Sandra i Natalia grały w jednej drużynie. Trener Kacper Kubisiak miał tylko cztery zawodniczki. Obok Sandry i dwunastoletniej Natalii były to Agnieszka Chrząszcz i Marzena Świniarska. W listopadzie w Inowrocławiu przegrywały 0:2, a potem wygrały sześć gier z rzędu i cały mecz 6:4.[181,183] W styczniu w jeden weekend wygrały po 7:3 z wrocławską Akademią Ekonomiczną i w Radomiu z Bronią.[876] W marcu zajęły pierwsze miejsce w grupie północnej i zagrały o ekstraklasę z AZS Kielce. Pierwszy mecz przegrały 0:10, więc rewanż w Gdańsku był już formalnością. Przegrały go 1:9.[187,189,567] W sezonie 2002/03 zajęły czwarte miejsce wśród ośmiu drużyn. Szansę na kolejny baraż straciły w marcu, po porażce 1:9 u siebie z LUKS Stawiguda.[772,773]",
         "Natalia miała jedenaście lat, gdy w 2000 roku zagrała w Sydney na igrzyskach paralimpijskich.[21] Rok wcześniej w Pieszczanach zdobyła z drużyną złoto mistrzostw Europy niepełnosprawnych. W 2002 roku w Tajpej została mistrzynią świata w singlu i w drużynie, a rok później w Zagrzebiu powtórzyła oba zwycięstwa w mistrzostwach Europy.[899,900] Wśród pełnosprawnych rówieśniczek wiosną 2001 roku wygrała mistrzostwa Polski młodziczek w singlu. W deblu z Katarzyną Grzybowską była druga, a w turnieju drużynowym trzecia.[967] W październiku wygrała w Wałczu ogólnopolski turniej klasyfikacyjny bez straty seta.[901] W maju 2003 roku przywiozła z Włoszczowy cztery medale Ogólnopolskiej Olimpiady Młodzieży. Z Natalią Bąk z Nadarzyna wygrała debla. Trzecie miejsca zajęła w singlu, w mikście z Patrykiem Chojnowskim i w drużynie z Justyną Kaciniel.[969] W tym samym roku w Nowym Sadzie zdobyła z Martą Gołotą srebro mistrzostw Europy kadetek w deblu.[887] W maju 2004 roku w Gnieźnie zdobyła kolejne cztery medale Ogólnopolskiej Olimpiady Młodzieży. Z Joanną Ściblak i Aleksandrą Dzierżek wygrała turniej drużynowy, w finale 3:2 z Nadarzynem. Złoto wywalczyła też w deblu z Natalią Bąk i w mikście z Patrykiem Chojnowskim. W finale singla prowadziła z Bąk 3:1 w setach, ale przegrała 3:4.[982] W lipcu przywiozła z Budapesztu cztery medale mistrzostw Europy kadetek. Wygrała singiel i mikst, w którym po raz pierwszy grała z Czechem Františkiem Plackiem.[22,194] We wrześniu w Atenach reprezentowała MRKS i Start Wejherowo. Turniej singlowy igrzysk paralimpijskich w klasie 10 wygrała bez straty seta. Została najmłodszą mistrzynią paralimpijską w historii tenisa stołowego. Drugi medal, srebrny, zdobyła w drużynie.[21,22,195] W październiku przeszła w Warszawie eliminacje turnieju Pro Tour i zdobyła pierwsze punkty w światowym rankingu seniorek. W tym samym miesiącu w Funchal wywalczyła z reprezentacją Europy drużynowe wicemistrzostwo świata kadetek.[799,802] W plebiscycie „Dziennika Bałtyckiego” na najlepszych sportowców województwa za 2004 rok zajęła siódme miejsce.[903] Do 2024 roku zdobyła na igrzyskach dwanaście medali.[20,21] W grudniu tego roku odebrała w Dworze Artusa Medal Księcia Mściwoja II.[904] W listopadzie 2026 roku w tajlandzkiej Pattayi została mistrzynią świata w singlu w klasie 10.[905,900]"
@@ -207,7 +207,7 @@ window.MRKS = {
       "title": "Od młodzika do juniora",
       "body": [
         "W styczniu 2002 roku siedemnastoletni Alan Woś zajął ósme miejsce w Nowym Sadzie, gdzie grało dwunastu najlepszych juniorów Europy.[185] Zaczynał w Stroniu Śląskim. Od czterech lat trenował w gdańskim ośrodku PZTS, a w MRKS grał trzeci sezon.[913] W maju 2001 roku w Drzonkowie wygrał mistrzostwa Polski juniorów w mikście z Katarzyną Gieryń ze Stawigudy. Filip Szymański był tam trzeci w singlu, a z Pawłem Lemańskim drugi w deblu. We trzech zajęli drugie miejsce w turnieju drużynowym.[967] W tym samym miesiącu Marta Smętek zdobyła w Zawadzkiem trzy brązowe medale Ogólnopolskiej Olimpiady Młodzieży, w singlu, deblu i mikście.[966,967] Latem Woś wystąpił w Terni w drużynie juniorów na mistrzostwach Europy. Smętek grała tam w drużynie kadetek.[912] W maju 2002 roku w Olkuszu Woś został mistrzem Polski juniorów w singlu i mikście. W finale singla pokonał Jakuba Perka 3:1. Miksta wygrał z Renatą Krawczyk z Wrocławia.[568] W deblu był trzeci z Pawłem Chudobą z Odry Księginice.[896] W czerwcu na międzynarodowym turnieju we Władysławowie był trzeci w singlu i w deblu.[22,185,191] W mistrzostwach Polski młodziczek w 2002 roku Natalia Partyka wygrała singla i debla, a drużyna MRKS turniej drużynowy.[22] Do finałów w Brzegu Dolnym awansowały z półfinału także Marta Detlof i Justyna Kociniel, w 2003 roku zapisana jako Kaciniel.[970,969] Partnerką Partyki w deblu była A. Jaworska z Księginic.[898] W czerwcu wygrała też w hali MRKS mistrzostwa międzywojewódzkie.[902] We wrześniu 2001 roku na zawody wojewódzkie na Zaspie przyszło 98 młodzików i 97 kadetów. W grudniu 2003 roku w turnieju żaków Marcin Ściblak był drugi, a Tomasz Wiśniewski trzeci wśród 68 zawodników.[914,915]",
-        "W maju 2005 roku w finale mistrzostw Polski juniorek Partyka przegrała trzy pierwsze sety z Martą Gołotą z Krakowa. Cztery następne wygrała i zdobyła tytuł. Z tych samych zawodów przywiozła srebro w deblu i mikście. Latem przeszła do beniaminka ekstraklasy z Ornety.[85,89]",
+        "W maju 2005 roku w finale mistrzostw Polski juniorek Partyka przegrała trzy pierwsze sety z Martą Gołotą z Krakowa. Cztery następne wygrała i zdobyła tytuł. Z tych samych zawodów przywiozła srebro w deblu i mikście. Latem przeszła do beniaminka ekstraklasy z Ornety.[85,89] W czerwcu 2005 roku we Władysławowie Tomasz Wiśniewski wygrał finał ogólnopolskiej akcji „Andrzej Grubba i Poczta Polska dzieciom” przed klubowym kolegą Marcinem Ściblakiem. Wśród dziewcząt druga była Klaudia Kusińska. Grali tam dwunastolatkowie wyłonieni w ośmiu okręgach.[985]",
         "Rok później trzynastoletnia Klaudia Kusińska wygrała na Ogólnopolskiej Olimpiadzie Młodzieży w Ostródzie singiel, debel i mikst. W finale singla pokonała 4:1 Magdalenę Szczerkowską z Nadarzyna, swoją partnerkę z debla. W turnieju drużynowym MRKS uległ w finale Nadarzynowi 1:3. Jedyny punkt zdobyła Kusińska.[90,91] W lipcu Kusińska i Szczerkowska zdobyły w Sarajewie srebro mistrzostw Europy kadetek w deblu.[887]",
         "Tydzień po tych finałach, jeszcze w maju 2006 roku, Tomasz Wiśniewski i Marcin Ściblak zdobyli drużynowy Puchar Polski młodzików. Ostatni punkt dał Wiśniewski po pięciu setach z Jędrzejem Małolepszym. Wygrał też turniej singlowy. W 2008 roku obaj gdańszczanie zostali drużynowymi mistrzami Polski kadetów, a Wiśniewski ponownie spotkał się z Małolepszym, tym razem w finale singla. Zwyciężył 4:2.[92,98,101]",
         "Dwa tygodnie później Filip Gajewski i Damian Kreft doszli do drużynowego finału Pucharu Polski młodzików. Przegrali 1:3 z Bogorią Grodzisk Mazowiecki. Punkt zdobył Kreft, wygrywając 3:2 z Marcinem Sankowskim. Gajewski razem z Michałem Bańkoszem wygrał debla. Rok później to samo zrobili Kreft i Patryk Zatówka.[102,103,105]",
@@ -4608,6 +4608,26 @@ window.MRKS = {
     [
       "„Dziennik Bałtycki”, 17 V 2004, nr 114, s. 47 pliku, Czterokrotnie na podium.",
       "https://bibliotekacyfrowa.eu/Content/76148/81945.pdf#page=47"
+    ],
+    [
+      "„Dziennik Bałtycki”, 21–22 XII 1996, nr 298, s. 14, Po pięciu turniejach.",
+      "https://bibliotekacyfrowa.eu/Content/62727/PDF/58189.pdf#page=14"
+    ],
+    [
+      "„Dziennik Bałtycki”, 23 V 2005, nr 118, s. 57 pliku, Partyka mistrzynią.",
+      "https://bibliotekacyfrowa.eu/Content/78952/85568.pdf#page=57"
+    ],
+    [
+      "„Dziennik Bałtycki”, 9 VI 2005, nr 132, s. 49 pliku, Gratulacje mistrza.",
+      "https://bibliotekacyfrowa.eu/Content/78977/85905.pdf#page=49"
+    ],
+    [
+      "„Dziennik Bałtycki”, 10 VI 2005, nr 133, s. 36, Pocztex MRKS o utrzymanie.",
+      "https://bibliotekacyfrowa.eu/Content/78978/85906.pdf#page=36"
+    ],
+    [
+      "Lubelskie Centrum Dokumentacji Historii Sportu UMCS, Lucjan Piątek – kronikarz lubelskiego sportu, 11 V 2026.",
+      "https://historiasportu.umcs.lublin.pl/2026/05/lucjan-piatek-kronikarz-lubelskiego-sportu/"
     ]
   ],
   "extra39": [
@@ -6916,7 +6936,7 @@ window.MRKS = {
     ],
     [
       "2005",
-      "mistrzostwa Polski juniorów",
+      "mistrzostwa Polski juniorów, Ostróda",
       "j",
       "singiel",
       1,
@@ -6924,11 +6944,11 @@ window.MRKS = {
         "Natalia Partyka"
       ],
       "",
-      "85"
+      "85,984"
     ],
     [
       "2005",
-      "mistrzostwa Polski juniorów",
+      "mistrzostwa Polski juniorów, Ostróda",
       "j",
       "debel",
       2,
@@ -6940,7 +6960,7 @@ window.MRKS = {
     ],
     [
       "2005",
-      "mistrzostwa Polski juniorów",
+      "mistrzostwa Polski juniorów, Ostróda",
       "j",
       "mikst",
       2,
@@ -6952,7 +6972,7 @@ window.MRKS = {
     ],
     [
       "2005",
-      "mistrzostwa Polski juniorów",
+      "mistrzostwa Polski juniorów, Ostróda",
       "j",
       "debel",
       3,
@@ -9226,7 +9246,7 @@ window.MRKS = {
     ],
     [
       "Kto grał w młodzieżowych drużynach z lat 1973–1980?",
-      "W czerwcu 1973 roku juniorki i juniorzy MRKS zdobyli w Lublinie drużynowe mistrzostwo Polski.[688] „Kurier Lubelski” napisał o rozpoczęciu turnieju, ale na stronach sportowych do 3 lipca nie podał wyników.[713] Rok później w Kielcach juniorki zajęły pierwsze lub drugie miejsce w drużynowych mistrzostwach Polski.[611,661] Wyniki mogło podać kieleckie „Słowo Ludu”. Juniorzy MRKS zdobyli drużynowe wicemistrzostwo Polski w Łomży w 1976 roku i w Nysie rok później. Juniorki były trzecie we Wrocławiu w 1980 roku. Gazety podały tylko kolejność drużyn. Szukamy nazwisk, dyplomów i zdjęć.[469,525,526]",
+      "W czerwcu 1973 roku juniorki i juniorzy MRKS zdobyli w Lublinie drużynowe mistrzostwo Polski.[688] „Kurier Lubelski” napisał o rozpoczęciu turnieju, ale na stronach sportowych do 3 lipca nie podał wyników.[713] Relacja mogła trafić do kronik lubelskiego sportu Lucjana Piątka. Większość z nich jest dostępna w czytelni Instytutu Historii UMCS w Lublinie.[987] Rok później w Kielcach juniorki zajęły pierwsze lub drugie miejsce w drużynowych mistrzostwach Polski.[611,661] Wyniki mogło podać kieleckie „Słowo Ludu”. Juniorzy MRKS zdobyli drużynowe wicemistrzostwo Polski w Łomży w 1976 roku i w Nysie rok później. Juniorki były trzecie we Wrocławiu w 1980 roku. Gazety podały tylko kolejność drużyn. Szukamy nazwisk, dyplomów i zdjęć.[469,525,526]",
       "kronika/4"
     ],
     [
@@ -12570,8 +12590,8 @@ window.MRKS = {
         ],
         [
           "1991",
-          195,
-          "1–23, 52–53, 58–128, 205–303"
+          227,
+          "1–128, 205–303"
         ],
         [
           "1992",
@@ -12580,13 +12600,13 @@ window.MRKS = {
         ],
         [
           "1993",
-          193,
-          "1–20, 22–30, 32–49, 56–108, 113–114, 119–120, 125–126, 131, 147–151, 205–284, 290"
+          215,
+          "1–20, 22–30, 32–131, 147–151, 205–284, 290"
         ],
         [
           "1994",
-          199,
-          "1–162, 203–208, 218–219, 224–225, 230–231, 236–237, 242–243, 248–250, 254, 259–260, 264–265, 268, 270–271, 276–277, 281–283, 288–289, 294–295, 300"
+          260,
+          "1–162, 203–300"
         ],
         [
           "1995",
@@ -12595,8 +12615,8 @@ window.MRKS = {
         ],
         [
           "1996",
-          196,
-          "3–130, 205–209, 211–213, 215, 217–219, 221, 223–225, 227, 229–231, 233, 235–237, 239, 241–243, 245, 247–249, 251, 253–256, 258–260, 262, 264–265, 267, 269–271, 273, 275–277, 279, 281–283, 285, 287–289, 291, 293–295, 297, 299–301, 304"
+          225,
+          "3–130, 205–213, 215–301, 304"
         ],
         [
           "1997",
@@ -12610,8 +12630,8 @@ window.MRKS = {
         ],
         [
           "1999",
-          194,
-          "3–4, 6, 8–10, 12, 14–16, 18, 20–22, 24, 50–81, 85–131, 205–212, 214–230, 232–306"
+          195,
+          "3–4, 6, 8–10, 12, 14–16, 18, 20–22, 24–25, 50–81, 85–131, 205–212, 214–230, 232–306"
         ],
         [
           "2000",
@@ -12620,28 +12640,28 @@ window.MRKS = {
         ],
         [
           "2001",
-          93,
-          "6–8, 12–14, 18–20, 24–26, 30–32, 36–38, 42–44, 48–50, 54–56, 60–62, 66–68, 72–74, 78–82, 84–87, 89–90, 95–96, 101, 105–106, 111–112, 117–118, 123–124, 129, 135, 140, 146, 205–206, 211–212, 217–218, 223, 229–230, 235–236, 241–242, 247–248, 253–254, 258–259, 264–265, 270–271, 276–277, 282–283, 288–289, 294–295"
+          139,
+          "6–8, 12–14, 18–20, 24–26, 30–32, 36–38, 42–44, 48–50, 54–56, 60–62, 66–68, 72–74, 78–82, 84–87, 89–90, 95–96, 100–158, 205–206, 211–212, 217–218, 223, 229–230, 235–236, 241–242, 247–248, 253–254, 258–259, 264–265, 270–271, 276–277, 282–283, 288–289, 294–295"
         ],
         [
           "2002",
-          76,
-          "5–6, 11–12, 17–18, 23–24, 29–30, 35–36, 41–42, 47–48, 53–54, 59–60, 65–66, 71–72, 76–77, 82, 94–96, 100–101, 104, 110, 116, 122, 133, 139, 145, 204–205, 210–211, 216–217, 222–223, 228–230, 234–236, 240–242, 246–247, 252–253, 257–258, 262–263, 268–270, 274–275, 280–281, 286–287, 292–293, 298"
+          116,
+          "5–6, 11–12, 17–18, 23–24, 29–30, 35–36, 41–42, 47–48, 53–54, 59–60, 65–66, 71–72, 76–77, 82, 94–96, 100–126, 128–129, 131–150, 204–205, 210–211, 216–217, 222–223, 228–230, 234–236, 240–242, 246–247, 252–253, 257–258, 262–263, 268–270, 274–275, 280–281, 286–287, 292–293, 298"
         ],
         [
           "2003",
-          107,
-          "5, 10–12, 16–18, 22–24, 28–30, 34–36, 40–42, 46–47, 52–53, 58–59, 64–65, 70–71, 76–77, 82–83, 88–89, 93–94, 99–110, 115–116, 121–122, 127–128, 133, 139, 144, 150, 203–205, 209–211, 215–217, 221–223, 227–229, 233–235, 239–241, 245–247, 251–253, 256–258, 262–263, 267–269, 273–275, 279–281, 285–287, 291–293, 297"
+          135,
+          "5, 10–12, 16–18, 22–24, 28–30, 34–36, 40–42, 46–47, 52–53, 58–59, 64–65, 70–71, 76–77, 82–83, 88–89, 93–94, 99–113, 115–134, 136–150, 203–205, 209–211, 215–217, 221–223, 227–229, 233–235, 239–241, 245–247, 251–253, 256–258, 262–263, 267–269, 273–275, 279–281, 285–287, 291–293, 297"
         ],
         [
           "2004",
-          74,
-          "3–4, 9–10, 15–16, 21–22, 51–52, 57–58, 63–64, 69–70, 75–76, 81–82, 86–87, 92–93, 98–99, 102–103, 108–109, 114–115, 120–121, 126–127, 209–211, 215–217, 221–223, 227–229, 233–235, 239–241, 245–247, 251–253, 256–258, 262–264, 267–269, 273–275, 279–280"
+          114,
+          "3–4, 9–10, 15–16, 21–22, 51–52, 57–58, 63–64, 69–70, 75–76, 81–82, 86–87, 92–93, 98–123, 125–150, 209–211, 215–217, 221–223, 227–229, 233–235, 239–241, 245–247, 251–253, 256–258, 262–264, 267–269, 273–275, 279–280"
         ],
         [
           "2005",
-          72,
-          "2, 7–8, 13–14, 19–20, 25–26, 31–32, 37–38, 43–44, 49–50, 55–56, 61–62, 67–68, 72–73, 78–79, 84–85, 90–91, 96–97, 102, 107–108, 113–114, 119–120, 124–125, 131, 136–137, 142, 148, 207–208, 213–214, 219–220, 226, 243–244, 249–250, 255, 260–261, 265–266, 271–272, 277–278, 283–284, 289–290, 296"
+          103,
+          "2, 7–8, 13–14, 19–20, 25–26, 31–32, 37–38, 43–44, 49–50, 55–56, 61–62, 67–68, 72–73, 78–79, 84–85, 90–91, 96–102, 104–129, 131–142, 144, 148, 207–208, 213–214, 219–220, 226, 243–244, 249–250, 255, 260–261, 265–266, 271–272, 277–278, 283–284, 289–290, 296"
         ],
         [
           "2006",
@@ -20014,25 +20034,25 @@ window.MRKS = {
     ],
     [
       "2004/05",
-      "~2005-06-13",
+      "~2005-06-10",
       "k",
       "Górnik Polkowice",
       "w",
       "1:3",
       "baraż o utrzymanie w ekstraklasie",
-      "27",
+      "27,986",
       "",
       8
     ],
     [
       "2004/05",
-      "~2005-06-13",
+      "2005-06-11",
       "k",
       "Górnik Polkowice",
       "d",
       "3:2",
       "baraż o utrzymanie w ekstraklasie",
-      "27",
+      "27,986",
       "",
       8
     ],
