@@ -363,6 +363,15 @@ dialog::backdrop{background:#031a24ca}
 .medals li a,.more,.calendar p a{text-decoration:underline;text-decoration-color:#9aa79f;text-underline-offset:3px}
 .medals li a:hover,.more:hover{color:var(--brick);text-decoration-color:currentColor}
 .medals small{display:block;font-size:16px;color:var(--muted);margin-left:82px}
+.games li strong{display:block;font:700 22px/1.15 var(--title);letter-spacing:0}
+.games small{margin-left:0}
+.games .win{background:var(--sea);color:#fff}
+.games .draw{border-color:var(--ink)}
+.games .loss{background:#e9e1cf;color:var(--ink)}
+.games .medal{font:700 19px/1 var(--title);letter-spacing:.02em;padding:5px 8px}
+@media(min-width:741px){.games .year{grid-template-columns:200px 1fr}}
+.rival>h2{font-size:25px;line-height:1.1}
+.rival h3{font-size:20px}
 .gap{margin:64px 0 0}
 .gap~.note{margin:20px 0}
 .mentions{display:flex;flex-wrap:wrap;gap:6px;align-items:center}

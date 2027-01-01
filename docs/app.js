@@ -62,7 +62,7 @@ function home(){
  <div class="cards">${[1,3,5].map(n=>viewCard(view(n))).join('')}</div></section>
  <section class="wrap lists"><div class="shelf"><h2>Sprawdź wynik lub nazwisko</h2></div>
  <div class="list">
-  ${[['medale',D.medals.length,'1975–2026','Medale i tytuły'],['sezony',D.seasons.length,'1965–2026','Sezon po sezonie'],['kalendarium',D.calendar.length,'1953–2026','Kalendarium'],['osoby',D.people.length,'od A do Z','Indeks osób'],['sale',D.halls.length,'od Ostrowia do Zaspy','Gdzie grała sekcja'],['pytania',D.questions.length,'Pomóż w kwerendzie','Czego jeszcze nie wiemy'],['nowosci',D.news.length,'Zmiany z '+D.news[0][0],'Co nowego w kronice']]
+  ${[['medale',D.medals.length,'1975–2026','Medale i tytuły'],['sezony',D.seasons.length,'1965–2026','Sezon po sezonie'],['mecze',D.matches.length,'Wyniki i rywale','Mecz po meczu'],['kalendarium',D.calendar.length,'1953–2026','Kalendarium'],['osoby',D.people.length,'od A do Z','Indeks osób'],['sale',D.halls.length,'od Ostrowia do Zaspy','Gdzie grała sekcja'],['pytania',D.questions.length,'Pomóż w kwerendzie','Czego jeszcze nie wiemy'],['nowosci',D.news.length,'Zmiany z '+D.news[0][0],'Co nowego w kronice']]
    .map(([k,n,t,h])=>`<a href="#${k}"><b>${n}</b><span>${t}</span><h2>${h}</h2>${arrow}</a>`).join('')}
  </div></section>
  <aside class="call"><div class="wrap"><div><div class="meta">Kwerenda prasowa &nbsp; / &nbsp; 1953–${lastScan}</div><h2>${checked.toLocaleString('pl-PL')} przejrzanych numerów gazet i biuletynów</h2></div><a class="btn" href="#roczniki">Zobacz wykaz numerów ${arrow}</a></div></aside>`;
@@ -82,7 +82,7 @@ function tile(pic,alt,date){
 }
 function chapters(){
  return `<section class="wrap content">${section('15 rozdziałów','Kronika',D.intro)}
- <nav class="shortcuts" aria-label="Przekroje kroniki"><a href="#skrot">Historia w trzy minuty</a><a href="#sezony">Sezon po sezonie</a><a href="#kalendarium">Kalendarium</a><a href="#sale">Gdzie grała sekcja</a><a href="#poczatki">Kiedy powstała sekcja?</a></nav>
+ <nav class="shortcuts" aria-label="Przekroje kroniki"><a href="#skrot">Historia w trzy minuty</a><a href="#sezony">Sezon po sezonie</a><a href="#mecze">Mecz po meczu</a><a href="#kalendarium">Kalendarium</a><a href="#sale">Gdzie grała sekcja</a><a href="#poczatki">Kiedy powstała sekcja?</a></nav>
  <div class="list">${D.chapters.map(({date,title},i)=>`<a href="#kronika/${i+1}"><b>${pad(i+1)}</b><span>${date}</span><h2>${esc(title)}</h2>${arrow}</a>`).join('')}</div>
  ${local?`<div class="cta">${download}</div>`:''}</section>`;
 }
@@ -187,6 +187,7 @@ uses('kalendarium',...D.calendar.map(c=>c[1]));
 uses('skrot',...D.short.map(c=>c[2]));
 uses('sezony',D.seasonNote,...D.seasons.flatMap(s=>[s[1],s[2]]));
 uses('sale',...D.halls.map(h=>h[2]));
+uses('mecze',...D.matches.map(r=>`[${r[7]}]`));
 uses('pytania',...D.questions.map(q=>q[1]));
 // grupa wynika z początku opisu bibliograficznego
 const shelves=[['','Wszystkie',/./],['gazety','Gazety',/„(Dziennik Bałtycki|Głos Słupski|Wieczór Wybrzeża|Gazeta Gdańska|Przegląd Sportowy|Głos Pomorza|Głos Wybrzeża|Głos Koszaliński \/ Głos Słupski|Nowiny|Głos Nowej Huty|Dziennik Popularny|Dziennik Łódzki|Konkrety|Życie Radomskie|Wiadomości Lubińskie|Gazeta Krakowska|Nowiny Rzeszowskie)”/],['archiwa','Biuletyny i archiwa',/^(WKKF|AP w|Archiwum)/],['pzts','PZTS',/^PZTS/],['pwzts','Pomorski związek',/^Pomorski/],['pingpong','Pingpong.com.pl',/^Pingpong/],['trojmiasto','Trojmiasto.pl',/^Trojmiasto/],['klub','Klub',/^MRKS/],['inne','Pozostałe',/^/]];
@@ -270,8 +271,44 @@ main.addEventListener('click',e=>{
  main.querySelector('.medals').innerHTML=medalList(rows)||'<p class="note">W tych latach nie mamy takich miejsc na podium.</p>';
  $('#count').textContent=tally(rows);
 });
-const kinds={archiwum:'Archiwum prasy',skrot:'Skrót',osoby:'Indeks osób',sezony:'Sezony',sale:'Sale',medale:'Medale',kalendarium:'Kalendarium',pytania:'Pytania',kronika:'Rozdział',ludzie:'Portret',zdjecia:'Fotografia',prasa:'Wycinki',poczatki:'Początki'};
-const titleOf=path=>{const [k,n]=path.split('/');return k==='kronika'?D.chapters[n-1].title:k==='ludzie'?names[n-1]:k==='zdjecia'?D.gallery[n-1].title:k==='prasa'?D.papers[n-1].title:({skrot:'Historia w trzy minuty',sezony:'Sezon po sezonie',sale:'Gdzie grała sekcja',medale:'Medale i tytuły',kalendarium:'Kalendarium',pytania:'Czego jeszcze nie wiemy'})[k]||'Kiedy powstała sekcja?';};
+// Mecz po meczu. Wynik zawsze zapisujemy od strony MRKS.
+const gameTeams=[['','Wszystkie drużyny'],['k','Kobiety'],['m','Mężczyźni'],['j','Młodzież']];
+const squadName=k=>gameTeams.find(s=>s[0]===k)[1];
+const roman=['','I','II','III','IV','V','VI','VII','VIII','IX','X','XI','XII'];
+const matchDay=t=>{const [y,m,d]=t.replace('~','').split('-');return (t[0]==='~'?'relacja z ':'')+[d&&+d,m&&roman[+m],y].filter(Boolean).join(' ');};
+const venue={d:'u siebie',w:'na wyjeździe'};
+const outcome=score=>{const [a,b]=score.split(':').map(Number);return !(a>=b)?'loss':a>b?'win':'draw';};
+const matchLine=([season,when,,rival,at,,event,refs,note],byRival)=>[byRival&&season,when&&matchDay(when),venue[at],event,note].filter(Boolean);
+const balance=rows=>[['win','wygrane'],['draw','remisy'],['loss','porażki']].map(([k,t])=>[t,rows.filter(r=>outcome(r[5])===k).length]).filter(([,n])=>n).map(p=>p.join(' ')).join(' • ');
+function matchList(rows,byRival){
+ const at=byRival?3:0,groups=[...new Set(rows.map(r=>r[at]))].map(k=>[k,rows.filter(r=>r[at]===k)]);
+ if(byRival)groups.sort((a,b)=>b[1].length-a[1].length||a[0].localeCompare(b[0],'pl'));else groups.sort((a,b)=>b[0].localeCompare(a[0]));
+ return groups.map(([k,set])=>`<section class="year${byRival?' rival':''}"><h2>${esc(k[0].toUpperCase()+k.slice(1))}</h2><div>${['k','m','j'].map(q=>{
+  const own=set.filter(r=>r[2]===q);
+  return own.length?`<h3>${squadName(q)}</h3><ul>${own.map(r=>`<li><b class="medal ${outcome(r[5])}">${esc(r[5])}</b><span>${byRival?'':`<strong>${esc(r[3])}</strong>`}<small>${tidy(matchLine(r,byRival).join(' • '))}${cite('['+r[7]+']')}</small></span></li>`).join('')}</ul>`:'';
+ }).join('')}</div></section>`).join('');
+}
+function results(){
+ const all=D.matches;
+ return `<section class="wrap content sources"><a class="back" href="#kronika">← Kronika</a>
+ ${section(D.seasons[0][0]+' – '+D.seasons[D.seasons.length-1][0],'Mecz po meczu',D.matchNote)}
+ <div class="filters" role="group" aria-label="Drużyna">${gameTeams.map(([k,t])=>`<button type="button" data-squad="${k}" aria-pressed="${!k}">${t}</button>`).join('')}</div>
+ <div class="filters" role="group" aria-label="Układ listy">${[['','Według sezonów'],['r','Według rywali']].map(([k,t])=>`<button type="button" data-by="${k}" aria-pressed="${!k}">${t}</button>`).join('')}</div>
+ <p class="meta" id="count" role="status">Mecze • ${all.length} • ${balance(all)}</p>
+ <div class="medals games">${matchList(all)}</div>
+ ${sheet('mecze','meczów')}
+ <a class="related" href="#sezony"><span class="meta">Ligi i miejsca</span>Sezon po sezonie ${arrow}</a></section>`;
+}
+main.addEventListener('click',e=>{
+ const b=e.target.closest('[data-squad],[data-by]');if(!b)return;
+ b.parentElement.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
+ const on=k=>main.querySelector(`[data-${k}][aria-pressed="true"]`).dataset[k];
+ const rows=D.matches.filter(r=>!on('squad')||r[2]===on('squad'));
+ main.querySelector('.games').innerHTML=matchList(rows,!!on('by'));
+ $('#count').textContent='Mecze • '+rows.length+' • '+balance(rows);
+});
+const kinds={mecze:'Mecze',archiwum:'Archiwum prasy',skrot:'Skrót',osoby:'Indeks osób',sezony:'Sezony',sale:'Sale',medale:'Medale',kalendarium:'Kalendarium',pytania:'Pytania',kronika:'Rozdział',ludzie:'Portret',zdjecia:'Fotografia',prasa:'Wycinki',poczatki:'Początki'};
+const titleOf=path=>{const [k,n]=path.split('/');return k==='kronika'?D.chapters[n-1].title:k==='ludzie'?names[n-1]:k==='zdjecia'?D.gallery[n-1].title:k==='prasa'?D.papers[n-1].title:({skrot:'Historia w trzy minuty',mecze:'Mecz po meczu',sezony:'Sezon po sezonie',sale:'Gdzie grała sekcja',medale:'Medale i tytuły',kalendarium:'Kalendarium',pytania:'Czego jeszcze nie wiemy'})[k]||'Kiedy powstała sekcja?';};
 const mentions=paths=>paths.map(p=>{const [k,n]=p.split('/');return `<a href="#${p}" title="${esc(titleOf(p))}">${kinds[k]}${n?' '+n:''}</a>`;}).join('');
 // Zdania o osobie. Nazwiska odmieniamy, a rodzeństwo rozróżniamy po imieniu w akapicie.
 const L='a-ząćęłńóśźżA-ZĄĆĘŁŃÓŚŹŻ';
@@ -511,6 +548,7 @@ function seasons(chosen){
  <p class="note">Bilans meczów kobiet od sezonu 2013/14 podajemy w <a class="more" href="#kronika/14">rozdziale 14</a>.</p>
  <p class="note">${cite(D.seasonNote)}</p>
  ${sheet('sezony','sezonów')}
+ <a class="related" href="#mecze"><span class="meta">Wyniki i rywale</span>Mecz po meczu ${arrow}</a>
  <a class="related" href="#roczniki"><span class="meta">Prasa</span>Zobacz, których roczników jeszcze nie sprawdziliśmy ${arrow}</a>
  <a class="related" href="#pytania"><span class="meta">Kwerenda</span>Masz tabelę, dyplom albo protokół z brakujących lat? ${arrow}</a></section>`;
 }
@@ -571,7 +609,7 @@ function questions(){
  <div class="cta">${link('https://www.mrks.pl/kontakt/','Skontaktuj się z klubem','btn')}</div></article>`;
 }
 const routes = {
- medale:[medals,human,D.people.length],kalendarium:[calendar],sezony:[seasons,seasons,2100],sale:[halls],osoby:[persons,human,D.people.length],pytania:[questions],skrot:[brief],apel:[appeal],nowosci:[news],
+ medale:[medals,human,D.people.length],kalendarium:[calendar],sezony:[seasons,seasons,2100],sale:[halls],mecze:[results],osoby:[persons,human,D.people.length],pytania:[questions],skrot:[brief],apel:[appeal],nowosci:[news],
  start:[home],kronika:[chapters,chapter,D.chapters.length],ludzie:[people,person,D.photos.length],
  zdjecia:[gallery,gallery,views.length],prasa:[press,paper,D.papers.length],zrodla:[sources,sources,D.sources.length-1],
  archiwum:[pressArchive,archiveDetail,D.sources.length-1],roczniki:[issues],poczatki:[origins]
@@ -596,7 +634,7 @@ function route(){
  if(key&&k!==key&&key!=='tresc'&&key!=='gora'||id&&!n||!id&&/[^/]/.test(rest))main.insertAdjacentHTML('afterbegin','<p class="wrap lost">Nie ma strony o takim adresie. Skorzystaj z tej albo z wyszukiwarki.</p>');
  document.title=(k==='start'?'Od Motławy do MRKS • Tenis stołowy w Gdańsku':main.querySelector('h1').textContent+' • MRKS Gdańsk');
  nav.querySelectorAll('a').forEach(a=>{
-  const active=({poczatki:'kronika',skrot:'kronika',kalendarium:'kronika',sezony:'kronika',sale:'kronika',pytania:'kronika',apel:'kronika',osoby:'ludzie',roczniki:'archiwum',prasa:'archiwum'})[k]||k;
+  const active=({poczatki:'kronika',skrot:'kronika',kalendarium:'kronika',sezony:'kronika',mecze:'kronika',sale:'kronika',pytania:'kronika',apel:'kronika',osoby:'ludzie',roczniki:'archiwum',prasa:'archiwum'})[k]||k;
   if(a.hash==='#'+active) a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');
  });
  const was=history.state;leaving=false;
@@ -817,6 +855,7 @@ entry('skrot','Kronika','Historia w trzy minuty',D.short.map(([a,b,c])=>a+'. '+b
 entry('medale','Kronika','Medale i tytuły',[D.medalLead,...D.medalNotes]);
 entry('kalendarium','Kronika','Kalendarium',D.calendar.map(([a,b])=>a+' '+b));
 entry('sezony','Kronika','Sezon po sezonie',D.seasons.flatMap(([s,w,m])=>[w&&`${s}, kobiety: ${w.replace('|',' ')}`,m&&`${s}, mężczyźni: ${m.replace('|',' ')}`].filter(Boolean)));
+entry('mecze','Kronika','Mecz po meczu',D.matches.map(r=>`${squadName(r[2])}, ${r[3]} ${r[5]}, ${matchLine(r,true).join(', ')}`),'wyniki spotkań z rywalami');
 entry('sale','Kronika','Gdzie grała sekcja',D.halls.map(([a,b,c])=>`${b}, ${a}. ${c}`));
 entry('pytania','Kwerenda','Czego jeszcze nie wiemy',D.questions.flatMap(([a,b])=>[a,b]),'kontakt zgłoś wyślij zdjęcie wspomnienie');
 entry('apel','Kwerenda',D.appeal.title,[...D.appeal.body,...D.appeal.steps]);
