@@ -69,8 +69,8 @@
 1982/83;28 XI 1982;kobiety;AZS Gliwice;u siebie; 2:8;I liga;;240, 302;;5
 1982/83;XII 1982;kobiety;Motor Lublin;u siebie; 2:8;I liga;;241;;5
 1982/83;XII 1982;kobiety;Motor Lublin;u siebie; 2:8;I liga;;241;;5
-1982/83;I 1983;kobiety;GKS Jastrzębie;; 1:9;I liga;;500;;5
-1982/83;I 1983;kobiety;GKS Jastrzębie;; 1:9;I liga;;500;;5
+1982/83;I 1983;kobiety;GKS Jastrzębie;na wyjeździe; 1:9;I liga;;500, 871;;5
+1982/83;I 1983;kobiety;GKS Jastrzębie;na wyjeździe; 1:9;I liga;;500, 871;;5
 1982/83;relacja z 22 II 1983;kobiety;Siarka Tarnobrzeg;; 2:8;I liga, turniej grupy spadkowej;turniej w Siedlcach;610;;5
 1982/83;III 1983;kobiety;AZS Gliwice;u siebie; 1:9;I liga, turniej grupy spadkowej;;247;;5
 1982/83;III 1983;kobiety;Siarka Tarnobrzeg;u siebie; 3:7;I liga, turniej grupy spadkowej;;247;;5
@@ -169,6 +169,7 @@
 1994/95;25 II 1995;kobiety;AZS AWF Gdańsk;u siebie; 3:8;I liga;;635;;6
 1994/95;III 1995;kobiety;Konfeks Legnica;na wyjeździe; 8:6;I liga;;377;;6
 1994/95;III 1995;kobiety;Górnik 09 Mysłowice;na wyjeździe; 8:3;I liga;wynik obliczony z końcowej tabeli, gazeta podała tylko zwycięstwo;16;;6
+1994/95;relacja z 14 III 1995;kobiety;Mlexer Elbląg;; 2:8;II liga;druga drużyna MRKS, gazeta nie podała szczebla;855;;6
 1994/95;25 III 1995;kobiety;MMKS Chełmno;u siebie; 8:2;I liga;;16, 670;;6
 1995/96;relacja z 18 IX 1995;kobiety;Bronowianka II Kraków;na wyjeździe; 4:8;I liga;;481;;6
 1995/96;relacja z 25 IX 1995;kobiety;Lewart Lubartów;u siebie; 8:0;I liga;wynik anulowany, Lewart wycofał się z ligi;540, 543;;6
@@ -188,121 +189,210 @@
 1995/96;III 1996;kobiety;Nurt Przemyśl;na wyjeździe; 5:8;I liga;;294;;6
 1996/97;I 1997;mężczyźni;Elektryk II Toruń;; 8:0;II liga;;413;;6
 1996/97;II 1997;mężczyźni;Gwiazda Bydgoszcz;; 8:1;II liga;;414;;6
+1996/97;14 II 1997;kobiety;Mlexer Elbląg;u siebie; 5:8;II liga;mecz zaległy;858;;6
 1996/97;III 1997;mężczyźni;Tęcza Nowa Wieś Lęborska;na wyjeździe; 8:6;II liga;;415;;6
 1996/97;V 1997;mężczyźni;Izolator Boguchwała;; 0:6;baraże o I ligę;turniej w Ożarowie;223;;6
 1996/97;V 1997;mężczyźni;Wawel Wirek;; 6:0;baraże o I ligę;turniej w Ożarowie;223;;6
 1996/97;V 1997;mężczyźni;Alit Ożarów;na wyjeździe; 6:0;baraże o I ligę;;223;;6
 1996/97;V 1997;młodzież;Jedynka Łódź;u siebie; 4:3;Ogólnopolska Olimpiada Młodzieży, mecz o 3. miejsce;;224;;6
-1997/98;;mężczyźni;Mlexer Elbląg;; 4:6;I liga;druga runda;512;;6
-1997/98;relacja z 1 XII 1997;mężczyźni;Spójnia Paszel Świdwin;u siebie; 4:6;I liga;;416;;6
+1997/98;11 IX 1997;mężczyźni;Pogoń Siedlce;na wyjeździe; 4:6;I liga;mecz rozegrany awansem;841;;6
+1997/98;relacja z 24 IX 1997;mężczyźni;Olimpia Grudziądz;na wyjeździe; 3:7;I liga;2. kolejka, weekend 20–21 września;842;;6
+1997/98;relacja z 30 IX 1997;mężczyźni;Kadra juniorów PZTS;u siebie; 1:9;I liga;3. kolejka;840;;6
+1997/98;29 XI 1997;mężczyźni;Spójnia Paszel Świdwin;u siebie; 4:6;I liga;;416, 844;;6
+1997/98;relacja z 4 XII 1997;mężczyźni;Mlexer Elbląg;na wyjeździe; 5:5;I liga;mecz rozegrany awansem;843;;6
 1997/98;I 1998;kobiety;Skoczek Sopot;; 8:0;II liga;;417;;6
+1997/98;14 I 1998;mężczyźni;Olimpia Grudziądz;u siebie; 3:7;I liga;;845;;6
+1997/98;7 II 1998;mężczyźni;Mlexer Elbląg;u siebie; 4:6;I liga;data z zapowiedzi;512, 847;;6
+1997/98;relacja z 11 II 1998;kobiety;Korona Koronowo;na wyjeździe; 8:5;II liga;przed 11 lutego, dokładnej daty nie znamy;846;;6
+1997/98;relacja z 18 III 1998;mężczyźni;Kadra juniorów PZTS;na wyjeździe; 1:9;I liga;mecz rozegrany awansem w Oliwie;848;;6
 1997/98;relacja z 1 IV 1998;kobiety;Korona Koronowo;u siebie; 8:6;II liga;;323;;6
 1997/98;V 1998;mężczyźni;Pogoń Siedlce;u siebie; 7:3;I liga;;295;;6
 1997/98;V 1998;mężczyźni;Naprzód Rydułtowy;na wyjeździe; 5:5;baraż o utrzymanie w I lidze;;201, 418;;6
 1997/98;V 1998;mężczyźni;Naprzód Rydułtowy;u siebie; 7:3;baraż o utrzymanie w I lidze;;418;;6
-1998/99;;mężczyźni;Mlexer Elbląg;; 3:7;I liga;druga runda;512;;6
 1998/99;relacja z 25 IX 1998;kobiety;Noteć II Inowrocław;; 8:5;II liga;;419;;6
+1998/99;3 X 1998;mężczyźni;Jeziorak Międzychód;u siebie; 5:5;I liga;;859;;6
 1998/99;relacja z 24 XI 1998;kobiety;STS Ustka;na wyjeździe; 8:4;II liga;;420;;6
 1998/99;relacja z 24 XI 1998;mężczyźni;MMKS I Chełmno;; 2:8;II liga;druga drużyna MRKS;420;;6
+1998/99;12 XII 1998;mężczyźni;SKS 40 Warszawa;u siebie; 6:4;I liga;7. kolejka;862;;6
+1998/99;20 I 1999;mężczyźni;Mlexer Elbląg;na wyjeździe; 3:7;I liga;;512, 865;;6
 1998/99;7 III 1999;kobiety;STS Ustka;na wyjeździe; 7:7;II liga, grupa finałowa;;422;;6
 1998/99;III 1999;mężczyźni;Ogrodnik Grójec;u siebie; 6:4;I liga;;296;;6
 1998/99;III 1999;mężczyźni;SKS 40 Warszawa;na wyjeździe; 8:2;I liga;;297;;6
 1998/99;III 1999;mężczyźni;Jeziorak Międzychód;na wyjeździe; 6:4;I liga;;298;;6
+1999/2000;relacja z 15 IX 1999;mężczyźni;Elektryk Toruń;u siebie; 5:5;I liga;1. kolejka;866;;6
+1999/2000;27 XI 1999;mężczyźni;Jeziorak Międzychód;u siebie; 6:4;I liga;7. kolejka;867;;6
+1999/2000;relacja z 19 I 2000;mężczyźni;Ogrodnik Grójec;u siebie; 6:4;I liga;początek rundy rewanżowej;868;;6
+1999/2000;relacja z 28 I 2000;mężczyźni;Pogoń Siedlce;na wyjeździe; 3:7;I liga;zapowiedziany prawdopodobnie na 26 stycznia;869;;6
 1999/2000;IV 2000;mężczyźni;Jeziorak Międzychód;na wyjeździe; 5:5;I liga;;335;;6
-1999/2000;relacja z 24 V 2000;mężczyźni;AZS AWF Gdańsk;; 4:1;Puchar Polski;;208;;6
-1999/2000;relacja z 24 V 2000;mężczyźni;PTS Pabianice;; 4:3;Puchar Polski;;208;;6
-1999/2000;relacja z 24 V 2000;mężczyźni;drużyna z Wysokiego Mazowieckiego;; 4:0;Puchar Polski;;208;;6
+1999/2000;relacja z 22 IV 2000;mężczyźni;AZS AWF Gdańsk;; 4:1;Puchar Polski;szczebel wojewódzki;208, 853;;6
+1999/2000;relacja z 22 IV 2000;mężczyźni;PKTS Pabianice;u siebie; 4:3;Puchar Polski;;208, 853;;6
+1999/2000;relacja z 22 IV 2000;mężczyźni;KTS Wysokie Mazowieckie;na wyjeździe; 4:0;Puchar Polski;;208, 853;;6
 1999/2000;24 V 2000;mężczyźni;Warrior Morliny Ostróda;u siebie; 4:0;Puchar Polski, półfinał;;423;;6
 1999/2000;VI 2000;mężczyźni;Odra Księginice;na wyjeździe; 1:4;Puchar Polski, finał;;210;;6
 1999/2000;V 2000;kobiety;drużyna z Wierzbięcina;na wyjeździe; 8:3;baraż o I ligę;;209;;6
-2000/01;relacja z 11 IX 2000;kobiety;Ośrodek PZTS Kraków;u siebie; 3:7;I liga;;550;;7
-2000/01;relacja z 2 X 2000;kobiety;AZS PW IV Wrocław;na wyjeździe; 4:6;I liga;;551;;7
-2000/01;relacja z 9 X 2000;kobiety;GLKS Nadarzyn;u siebie; 4:6;I liga;;552;;7
-2000/01;relacja z 16 X 2000;kobiety;AZS WSP II Częstochowa;na wyjeździe; 3:7;I liga;;553;;7
+2000/01;relacja z 11 IX 2000;kobiety;Ośrodek PZTS Kraków;u siebie; 3:7;I liga;;550, 778;;7
+2000/01;relacja z 11 IX 2000;mężczyźni;Tivoli Poznań;u siebie; 9:1;I liga;1. kolejka, dawny San Poznań;778;;8
+2000/01;relacja z 2 X 2000;kobiety;AZS PW IV Wrocław;na wyjeździe; 4:6;I liga;;551, 782;;7
+2000/01;relacja z 4 X 2000;mężczyźni;Elektryk Toruń;na wyjeździe; 6:4;I liga;2. kolejka;782;;8
+2000/01;relacja z 9 X 2000;kobiety;GLKS Nadarzyn;u siebie; 4:6;I liga;;552, 783;;7
+2000/01;relacja z 11 X 2000;mężczyźni;Tęcza Nowa Wieś Lęborska;u siebie; 7:3;I liga;3. kolejka;783;;8
+2000/01;relacja z 16 X 2000;kobiety;AZS WSP II Częstochowa;na wyjeździe; 3:7;I liga;;553, 779;;7
+2000/01;relacja z 17 X 2000;mężczyźni;Mlexer Elbląg;na wyjeździe; 8:2;I liga;4. kolejka;779;;8
+2000/01;21 X 2000;mężczyźni;Morliny II Ostróda;u siebie; 6:4;I liga;5. kolejka;780;;8
+2000/01;relacja z 23 X 2000;kobiety;Jedynka Łódź;u siebie; 10:0;I liga;walkower, rywalki nie dojechały, wynik z różnicy tabel;781;;7
+2000/01;21 XI 2000;kobiety;AKS Chorzów;na wyjeździe; 6:4;I liga;;784;;7
+2000/01;21 XI 2000;mężczyźni;Jeziorak Międzychód;na wyjeździe; 3:7;I liga;;784;;8
+2000/01;relacja z 5 XII 2000;mężczyźni;Chrobry Międzyzdroje;na wyjeździe; 7:3;I liga;7. kolejka;781;;8
+2000/01;relacja z 5 XII 2000;kobiety;Broń Radom;na wyjeździe; 8:2;I liga;7. kolejka;781;;7
 2000/01;relacja z 22 I 2001;kobiety;GLKS Nadarzyn;na wyjeździe; 4:6;I liga;;554;;7
 2000/01;relacja z 29 I 2001;kobiety;AZS WSP II Częstochowa;u siebie; 3:7;I liga;;555;;7
-2000/01;relacja z 12 III 2001;kobiety;Ośrodek PZTS Kraków;na wyjeździe; 1:9;I liga;;556;;7
-2000/01;relacja z 26 III 2001;kobiety;AKS Chorzów;u siebie; 7:3;I liga;;557;;7
+2000/01;relacja z 19 II 2001;mężczyźni;Mlexer Elbląg;u siebie; 5:5;I liga;;785;;8
+2000/01;22 II 2001;kobiety;AZS PW IV Wrocław;u siebie; 4:6;I liga;wynik z różnicy tabel, data z zapowiedzi;791;;7
+2000/01;relacja z 12 III 2001;kobiety;Ośrodek PZTS Kraków;na wyjeździe; 1:9;I liga;;556, 791;;7
+2000/01;relacja z 12 III 2001;mężczyźni;Chrobry Międzyzdroje;u siebie; 8:2;I liga;11. kolejka;790;;8
+2000/01;relacja z 26 III 2001;kobiety;AKS Chorzów;u siebie; 7:3;I liga;;557, 787;;7
+2000/01;relacja z 28 III 2001;mężczyźni;Tęcza Nowa Wieś Lęborska;na wyjeździe; 5:5;I liga;12. kolejka;786;;8
+2000/01;31 III 2001;mężczyźni;Elektryk Toruń;u siebie; 5:5;I liga;;202, 788;;8
+2000/01;1 IV 2001;mężczyźni;Jeziorak Międzychód;u siebie; 6:4;I liga;;202, 788;;8
 2000/01;relacja z 3 IV 2001;kobiety;Jedynka Łódź;na wyjeździe; 7:3;I liga;;202, 558;;8
-2000/01;relacja z 3 IV 2001;mężczyźni;Elektryk Toruń;u siebie; 5:5;I liga;;202;;8
-2000/01;relacja z 3 IV 2001;mężczyźni;Jeziorak Międzychód;u siebie; 6:4;I liga;;202;;8
+2000/01;3 IV 2001;kobiety;Broń Radom;u siebie; 4:6;I liga;ostatnia kolejka, data z zapowiedzi;788;;7
+2000/01;4 IV 2001;mężczyźni;Gaz Polski ZSMP Zielona Góra;u siebie; 0:4;Puchar Polski, szczebel centralny;;789;;8
 2000/01;relacja z 15 V 2001;mężczyźni;AZS WSP Częstochowa;na wyjeździe; 5:5;baraż o ekstraklasę;„Dziennik Polski” podał 6:4;202, 203, 559;;8
 2000/01;V 2001;mężczyźni;AZS WSP Częstochowa;u siebie; 9:1;baraż o ekstraklasę;;203;;8
 2001/02;IX 2001;mężczyźni;Odra Księginice;u siebie; 2:4;ekstraklasa;;23;;8
 2001/02;IX 2001;kobiety;Jedynka Łódź;na wyjeździe; 7:3;I liga;;181;;7
 2001/02;relacja z 24 IX 2001;mężczyźni;Olimpia Unia Grudziądz;na wyjeździe; 2:4;ekstraklasa;;560;;8
+2001/02;relacja z 24 IX 2001;kobiety;Broń Radom;u siebie; 6:4;I liga;;872;;7
 2001/02;relacja z 1 X 2001;mężczyźni;PKTS Pabianice;u siebie; 3:4;ekstraklasa;;561;;8
 2001/02;8 X 2001;mężczyźni;Gaz Polski ZSMP Zielona Góra;na wyjeździe; 0:4;ekstraklasa;;488;;8
-2001/02;relacja z 29 X 2001;mężczyźni;Legiz Morliny Ostróda;u siebie; 0:4;ekstraklasa;;562;;8
+2001/02;relacja z 17 X 2001;mężczyźni;Legiz Morliny Ostróda;u siebie; 0:4;ekstraklasa;;562, 873;;8
+2001/02;relacja z 29 X 2001;kobiety;KU AZS UE II Wrocław;na wyjeździe; 1:9;I liga;wynik z różnicy tabel, klub nazywał się wtedy AZS AE;874;;7
 2001/02;relacja z 4 XI 2001;mężczyźni;Alumn Płock;u siebie; 4:3;ekstraklasa;;182;;8
 2001/02;relacja z 12 XI 2001;kobiety;Noteć Inowrocław;na wyjeździe; 6:4;I liga;wynik z sumy punktów zawodniczek;183;;7
 2001/02;relacja z 12 XI 2001;mężczyźni;AZS PW Wrocław;na wyjeździe; 1:4;ekstraklasa;;563;;8
+2001/02;relacja z 12 XI 2001;kobiety;Gorzovia Gorzów;; 4:6;I liga;wynik z różnicy tabel;183;;7
 2001/02;relacja z 19 XI 2001;mężczyźni;AZS Gliwice;u siebie; 3:4;ekstraklasa;;564;;8
+2001/02;relacja z 20 XI 2001;kobiety;LUKS II Stawiguda;u siebie; 4:6;I liga;wynik z różnicy tabel, drużyna grała jako Cekol II;875;;7
 2001/02;XII 2001;mężczyźni;Pogoń Siedlce;na wyjeździe; 4:2;ekstraklasa;;184, 565;;8
+2001/02;19 I 2002;kobiety;KU AZS UE II Wrocław;u siebie; 7:3;I liga;klub nazywał się wtedy AZS AE;876;;7
+2001/02;20 I 2002;kobiety;Broń Radom;na wyjeździe; 7:3;I liga;;876, 776;;7
 2001/02;relacja z 21 I 2002;mężczyźni;Legiz Morliny Ostróda;na wyjeździe; 1:4;ekstraklasa;;489;;8
 2001/02;relacja z 21 I 2002;mężczyźni;Gaz Polski ZSMP Zielona Góra;u siebie; 0:4;ekstraklasa;;489;;8
 2001/02;II 2002;mężczyźni;Alumn Płock;na wyjeździe; 1:4;ekstraklasa;;186;;8
 2001/02;relacja z 5 II 2002;mężczyźni;Odra Księginice;na wyjeździe; 0:4;ekstraklasa;;578;;8
+2001/02;relacja z 12 II 2002;kobiety;Noteć Inowrocław;u siebie; 7:3;I liga;;877;;7
 2001/02;relacja z 18 II 2002;mężczyźni;AZS Gliwice;na wyjeździe; 1:4;ekstraklasa;;566;;8
+2001/02;relacja z 19 II 2002;kobiety;Gorzovia Gorzów;na wyjeździe; 8:2;I liga;;878;;7
+2001/02;relacja z 19 II 2002;kobiety;LUKS II Stawiguda;na wyjeździe; 6:4;I liga;drużyna grała jako Cekol II;878;;7
 2001/02;relacja z 11 III 2002;mężczyźni;PKTS Pabianice;na wyjeździe; 2:4;ekstraklasa;;490;;8
 2001/02;24 III 2002;mężczyźni;Pogoń Siedlce;u siebie; 2:4;ekstraklasa;;188;;8
 2001/02;III 2002;kobiety;Jedynka Łódź;u siebie; 9:1;I liga;;187;;7
 2001/02;relacja z 10 IV 2002;kobiety;AZS Kielce;na wyjeździe; 0:10;baraż o ekstraklasę;;189, 567;;7
 2001/02;relacja z 10 IV 2002;mężczyźni;Tęcza Nowa Wieś Lęborska;; 3:4;Puchar Polski, eliminacje w województwie;;189;;8
 2001/02;IV 2002;mężczyźni;Olimpia Unia Grudziądz;u siebie; 0:4;ekstraklasa;;190;;8
+2001/02;relacja z 11 IV 2002;kobiety;Jedynka Łódź;na wyjeździe; 4:1;Puchar Polski, 1/8 finału;;879;;7
 2001/02;relacja z 22 IV 2002;kobiety;AZS Kielce;u siebie; 1:9;baraż o ekstraklasę;;567;;7
+2002/03;X 2002;mężczyźni;Morliny II Ostróda;na wyjeździe; 5:5;I liga;3. lub 4. kolejka, wynik z różnicy tabel;764;;8
+2002/03;X 2002;mężczyźni;ITR Iława;; 8:2;I liga;3. lub 4. kolejka, wynik z różnicy tabel;764;;8
+2002/03;;mężczyźni;Pogoń Siedlce;na wyjeździe; 8:2;I liga;16. kolejka, luty lub marzec 2003, wynik z różnicy tabel;773;;8
+2002/03;;mężczyźni;ITR Iława;; 6:4;I liga;14. kolejka, wynik z różnicy tabel;771;;8
+2002/03;;mężczyźni;MMKS Chełmno;u siebie; 9:1;I liga;11. kolejka, wynik z różnicy tabel;880;;8
+2002/03;relacja z 17 IX 2002;kobiety;Broń Radom;u siebie; 7:3;I liga;1. kolejka;762;;7
+2002/03;relacja z 17 IX 2002;mężczyźni;Ogrodnik Grójec;na wyjeździe; 9:1;I liga;1. kolejka;762;;8
+2002/03;relacja z 24 IX 2002;mężczyźni;PKTS Pabianice;u siebie; 10:0;I liga;2. kolejka;763;;8
+2002/03;relacja z 28 X 2002;mężczyźni;MMKS Chełmno;na wyjeździe; 9:1;I liga;5. kolejka;764;;8
+2002/03;relacja z 28 X 2002;kobiety;MMKS Chełmno;na wyjeździe; 9:1;I liga;mecz awansem, drużyna grała jako Adriana;764;;7
+2002/03;relacja z 4 XI 2002;mężczyźni;SKS 40 Warszawa;u siebie; 4:6;I liga;6. kolejka;765;;8
+2002/03;relacja z 12 XI 2002;kobiety;LUKS Stawiguda;na wyjeździe; 5:5;I liga;6. kolejka;766;;7
+2002/03;relacja z 12 XI 2002;mężczyźni;Elektryk Toruń;u siebie; 7:3;I liga;7. kolejka;766;;8
+2002/03;16 XI 2002;kobiety;Noteć Inowrocław;u siebie; 5:5;I liga;wynik z różnicy tabel, data z zapowiedzi;768;;7
+2002/03;relacja z 25 XI 2002;mężczyźni;Spójnia Warszawa;na wyjeździe; 10:0;I liga;8. kolejka;767;;8
+2002/03;relacja z 2 XII 2002;mężczyźni;Pogoń Siedlce;u siebie; 8:2;I liga;9. kolejka;768;;8
+2002/03;relacja z 2 XII 2002;kobiety;Gorzovia Gorzów;u siebie; 5:5;I liga;7. kolejka;768;;7
 2002/03;;mężczyźni;Odra Księginice;; 0:4;Puchar Polski, szczebel centralny;;733;;8
+2002/03;I 2003;kobiety;Jedynka Łódź;; 7:3;I liga;8. kolejka, wynik z różnicy tabel;880;;7
+2002/03;relacja z 7 I 2003;mężczyźni;Ogrodnik Grójec;u siebie; 8:2;I liga;10. kolejka;769;;8
+2002/03;relacja z 22 I 2003;kobiety;Noteć Inowrocław;na wyjeździe; 6:4;I liga;9. kolejka;880;;7
+2002/03;relacja z 22 I 2003;mężczyźni;PKTS Pabianice;na wyjeździe; 10:0;I liga;12. kolejka, tabele z końca sezonu nie obejmują tego meczu;880;;8
+2002/03;relacja z 27 I 2003;mężczyźni;Spójnia Warszawa;u siebie; 8:2;I liga;13. kolejka;881;;8
+2002/03;relacja z 27 I 2003;kobiety;Broń Radom;na wyjeździe; 9:1;I liga;10. kolejka;881;;7
+2002/03;relacja z 17 II 2003;kobiety;MMKS Chełmno;u siebie; 5:5;I liga;11. kolejka, drużyna grała jako Adriana;771;;7
+2002/03;relacja z 17 II 2003;mężczyźni;Morliny II Ostróda;u siebie; 7:3;I liga;15. kolejka;771;;8
+2002/03;relacja z 10 III 2003;kobiety;Spójnia Warszawa;; 3:7;I liga;12. kolejka, wynik z różnicy tabel;773;;7
+2002/03;relacja z 10 III 2003;kobiety;LUKS Stawiguda;u siebie; 1:9;I liga;13. kolejka;773;;7
+2002/03;relacja z 10 III 2003;mężczyźni;Elektryk Toruń;na wyjeździe; 8:2;I liga;17. kolejka;773;;8
+2002/03;relacja z 18 III 2003;mężczyźni;SKS 40 Warszawa;na wyjeździe; 5:5;I liga;18. kolejka;772;;8
+2002/03;relacja z 18 III 2003;kobiety;Gorzovia Gorzów;na wyjeździe; 2:8;I liga;14. kolejka;772;;7
+2002/03;relacja z 24 III 2003;kobiety;AZS AWF Gdańsk;u siebie; 0:4;Puchar Polski, eliminacje w okręgu;MRKS I, turniej w hali MRKS;774;;7
+2002/03;relacja z 24 III 2003;kobiety;AZS AWF Gdańsk;u siebie; 1:4;Puchar Polski, eliminacje w okręgu;MRKS II, turniej w hali MRKS;774;;7
 2002/03;relacja z 29 IV 2003;mężczyźni;TOP Bolesławiec;u siebie; 7:3;baraż o ekstraklasę;;204;;8
 2002/03;relacja z 29 IV 2003;mężczyźni;TOP Bolesławiec;na wyjeździe; 5:5;baraż o ekstraklasę;;204;;8
 2003/04;IX 2003;mężczyźni;Erjot Triada Oława;u siebie; 4:3;ekstraklasa;;192;;8
 2003/04;20 IX 2003;mężczyźni;Ceramika Gliwice;na wyjeździe; 4:3;ekstraklasa;;193;;8
-2003/04;X 2003;mężczyźni;Odra Księginice;na wyjeździe; 0:4;ekstraklasa;grano w Gdańsku, w hali PZTS;198, 199;;8
+2003/04;28 IX 2003;mężczyźni;Pogoń Lębork;u siebie; 1:4;ekstraklasa;3. kolejka;818;;8
 2003/04;X 2003;kobiety;Spójnia Warszawa;na wyjeździe; 4:6;I liga;;198;;8
+2003/04;X 2003;mężczyźni;Odra Księginice;na wyjeździe; 0:4;ekstraklasa;mecz zaległy, grano w Gdańsku, w hali PZTS;198, 199;;8
+2003/04;relacja z 20 X 2003;mężczyźni;ZKS Zielona Góra;u siebie; 2:4;ekstraklasa;5. kolejka;819;;8
 2003/04;relacja z 27 X 2003;mężczyźni;Morliny Ostróda;na wyjeździe; 1:4;ekstraklasa;;569;;8
+2003/04;relacja z 29 X 2003;kobiety;LUKS Stawiguda;na wyjeździe; 7:3;I liga;3. kolejka;795;;8
+2003/04;relacja z 18 XI 2003;mężczyźni;SKS 40 Warszawa;na wyjeździe; 4:1;ekstraklasa;mecz zaległy;820;;8
+2003/04;relacja z 18 XI 2003;kobiety;Noteć Inowrocław;u siebie; 9:1;I liga;;820;;8
 2003/04;relacja z 24 XI 2003;mężczyźni;AZS PW Wrocław;u siebie; 4:1;ekstraklasa;;570;;8
-2003/04;relacja z 8 XII 2003;mężczyźni;Olimpia Unia Grudziądz;u siebie; 0:4;ekstraklasa;;571;;8
+2003/04;6 XII 2003;mężczyźni;Olimpia Unia Grudziądz;u siebie; 0:4;ekstraklasa;;571, 200, 821;;8
+2003/04;relacja z 10 XII 2003;kobiety;Jedynka Łódź;u siebie; 9:1;I liga;;821;;8
 2003/04;relacja z 13 I 2004;mężczyźni;Olimpia Unia Grudziądz;na wyjeździe; 1:4;ekstraklasa;;484;;8
-2003/04;relacja z 20 I 2004;mężczyźni;ZKS Zielona Góra;na wyjeździe; 0:4;ekstraklasa;;485;;8
+2003/04;relacja z 19 I 2004;mężczyźni;ZKS Zielona Góra;na wyjeździe; 2:4;ekstraklasa;„Dziennik Bałtycki” podał wszystkie gry, źródło 485 ma wynik 0:4;485, 822;;8
+2003/04;relacja z 26 I 2004;kobiety;LUKS Stawiguda;u siebie; 4:6;I liga;10. kolejka;823;;8
 2003/04;relacja z 2 II 2004;mężczyźni;Pogoń Lębork;na wyjeździe; 2:4;ekstraklasa;;572;;8
 2003/04;relacja z 10 II 2004;mężczyźni;Odra Księginice;na wyjeździe; 1:4;ekstraklasa;;486;;8
 2003/04;relacja z 24 II 2004;mężczyźni;Ceramika Gliwice;u siebie; 4:2;ekstraklasa;;487;;8
-2003/04;relacja z 9 III 2004;mężczyźni;SKS 40 Warszawa;u siebie; 4:0;ekstraklasa;;499;;8
+2003/04;relacja z 8 III 2004;mężczyźni;SKS 40 Warszawa;u siebie; 4:0;ekstraklasa;;499, 824;;8
+2003/04;relacja z 8 III 2004;kobiety;Gorzovia Gorzów;u siebie; 7:3;I liga;13. kolejka;824;;8
+2003/04;relacja z 23 III 2004;mężczyźni;Erjot Triada Oława;na wyjeździe; 4:2;ekstraklasa;16. kolejka;825;;8
 2003/04;IV 2004;kobiety;Spójnia Warszawa;u siebie; 6:4;I liga;;205;;8
 2003/04;IV 2004;kobiety;Elta Łódź;na wyjeździe; 5:5;baraż o ekstraklasę;;206;;8
+2003/04;relacja z 5 IV 2004;mężczyźni;Morliny Ostróda;u siebie; 1:4;ekstraklasa;17. kolejka;826;;8
 2003/04;relacja z 19 IV 2004;mężczyźni;AZS PW Wrocław;na wyjeździe; 2:4;ekstraklasa;MRKS formalnie jako gość, grano w Gdańsku;573, 206;;8
 2003/04;2 V 2004;kobiety;Elta Łódź;u siebie; 6:4;baraż o ekstraklasę;;206, 207;;8
+2004/05;;kobiety;Ośrodek PZTS Kraków;; 2:3;ekstraklasa;grupa o miejsca 5–8, wiosna 2005, wynik z różnicy tabel;815;;8
 2004/05;11 IX 2004;kobiety;GLKS Nadarzyn;na wyjeździe; 1:3;ekstraklasa;;574, 736;;8
-2004/05;11 IX 2004;mężczyźni;Olimpia Unia Grudziądz;u siebie; 3:4;ekstraklasa;1. kolejka;734;;8
-2004/05;18 IX 2004;mężczyźni;Odra Księginice;na wyjeździe; 0:4;ekstraklasa;2. kolejka;734;;8
-2004/05;18 IX 2004;kobiety;Bronowianka Kraków;u siebie; 0:3;ekstraklasa;2. kolejka;736;;8
-2004/05;28 IX 2004;kobiety;AZS Częstochowa;na wyjeździe; 0:3;ekstraklasa;3. kolejka;736;;8
-2004/05;9 X 2004;mężczyźni;ZKS Zielona Góra;u siebie; 4:1;ekstraklasa;;579, 734;;8
-2004/05;23 X 2004;mężczyźni;Morliny Ostróda;na wyjeździe; 4:2;ekstraklasa;4. kolejka;734;;8
+2004/05;11 IX 2004;mężczyźni;Olimpia Unia Grudziądz;u siebie; 3:4;ekstraklasa;1. kolejka;734, 793;;8
+2004/05;18 IX 2004;mężczyźni;Odra Księginice;na wyjeździe; 0:4;ekstraklasa;2. kolejka;734, 794;;8
+2004/05;28 IX 2004;kobiety;AZS Częstochowa;na wyjeździe; 0:3;ekstraklasa;3. kolejka;736, 796;;8
+2004/05;1 X 2004;kobiety;Bronowianka Kraków;u siebie; 0:3;ekstraklasa;mecz przełożony z 2. kolejki;736, 797;;8
+2004/05;9 X 2004;mężczyźni;ZKS Zielona Góra;u siebie; 4:1;ekstraklasa;;579, 734, 798;;8
+2004/05;23 X 2004;mężczyźni;Morliny Ostróda;na wyjeździe; 4:2;ekstraklasa;4. kolejka;734, 800;;8
 2004/05;23 X 2004;kobiety;Siarka Tarnobrzeg;u siebie; 0:3;ekstraklasa;4. kolejka;736;;8
-2004/05;30 X 2004;mężczyźni;AZS Gliwice;u siebie; 4:0;ekstraklasa;5. kolejka;734;;8
-2004/05;30 X 2004;kobiety;Ośrodek PZTS Kraków;u siebie; 3:1;ekstraklasa;5. kolejka;736;;8
+2004/05;30 X 2004;mężczyźni;AZS Gliwice;u siebie; 4:0;ekstraklasa;5. kolejka;734, 801;;8
+2004/05;30 X 2004;kobiety;Ośrodek PZTS Kraków;u siebie; 3:1;ekstraklasa;5. kolejka;736, 803;;8
 2004/05;7 XI 2004;kobiety;Górnik 09 Mysłowice;na wyjeździe; 3:2;ekstraklasa;;575, 736;;8
-2004/05;7 XI 2004;mężczyźni;Neckermann Warszawa;u siebie; 1:4;ekstraklasa;6. kolejka;734;;8
-2004/05;27 XI 2004;mężczyźni;Pogoń Lębork;na wyjeździe; 2:4;ekstraklasa;7. kolejka;734;;8
+2004/05;7 XI 2004;mężczyźni;Neckermann Warszawa;u siebie; 1:4;ekstraklasa;6. kolejka;734, 804;;8
+2004/05;27 XI 2004;mężczyźni;Pogoń Lębork;na wyjeździe; 2:4;ekstraklasa;7. kolejka;734, 806;;8
 2004/05;27 XI 2004;kobiety;KU AZS UE Wrocław;u siebie; 0:3;ekstraklasa;7. kolejka, klub nazywał się wtedy AZS AE;736;;8
-2004/05;1 XII 2004;mężczyźni;Tęcza Nowa Wieś Lęborska;u siebie; 3:4;ekstraklasa;8. kolejka;734;;8
-2004/05;11 XII 2004;mężczyźni;TOP Bolesławiec;na wyjeździe; 4:0;ekstraklasa;9. kolejka;734;;8
+2004/05;1 XII 2004;mężczyźni;Tęcza Nowa Wieś Lęborska;u siebie; 3:4;ekstraklasa;8. kolejka;734, 807;;8
+2004/05;11 XII 2004;mężczyźni;TOP Bolesławiec;na wyjeździe; 4:0;ekstraklasa;9. kolejka;734, 805;;8
 2004/05;11 XII 2004;kobiety;Siarka Tarnobrzeg;na wyjeździe; 0:3;ekstraklasa;8. kolejka;737;;8
 2004/05;15 XII 2004;kobiety;AZS Częstochowa;u siebie; 0:3;ekstraklasa;9. kolejka;737;;8
-2004/05;8 I 2005;mężczyźni;Neckermann Warszawa;na wyjeździe; 3:4;ekstraklasa;10. kolejka;735;;8
-2004/05;15 I 2005;mężczyźni;AZS Gliwice;na wyjeździe; 4:1;ekstraklasa;11. kolejka;735;;8
-2004/05;22 I 2005;mężczyźni;Pogoń Lębork;u siebie; 4:1;ekstraklasa;12. kolejka;735;;8
-2004/05;29 I 2005;mężczyźni;Tęcza Nowa Wieś Lęborska;na wyjeździe; 4:2;ekstraklasa;13. kolejka;735;;8
-2004/05;29 I 2005;kobiety;Bronowianka Kraków;na wyjeździe; 0:3;ekstraklasa;10. kolejka;737;;8
+2004/05;15 I 2005;mężczyźni;AZS Gliwice;na wyjeździe; 4:1;ekstraklasa;11. kolejka;735, 805;;8
+2004/05;22 I 2005;mężczyźni;Pogoń Lębork;u siebie; 4:1;ekstraklasa;12. kolejka;735, 806;;8
+2004/05;29 I 2005;mężczyźni;Tęcza Nowa Wieś Lęborska;na wyjeździe; 4:2;ekstraklasa;13. kolejka;735, 807;;8
+2004/05;relacja z 7 II 2005;mężczyźni;Neckermann Warszawa;na wyjeździe; 3:4;ekstraklasa;mecz zaległy z 10. kolejki;735, 808;;8
 2004/05;12 II 2005;kobiety;Ośrodek PZTS Kraków;na wyjeździe; 1:3;ekstraklasa;;576, 737;;8
-2004/05;12 II 2005;mężczyźni;Odra Księginice;u siebie; 3:4;ekstraklasa;14. kolejka;735;;8
-2004/05;19 II 2005;mężczyźni;Morliny Ostróda;u siebie; 4:2;ekstraklasa;15. kolejka;735;;8
-2004/05;19 II 2005;kobiety;GLKS Nadarzyn;u siebie; 1:3;ekstraklasa;12. kolejka;737;;8
-2004/05;26 II 2005;kobiety;Górnik 09 Mysłowice;u siebie; 3:1;ekstraklasa;14. kolejka;737;;8
+2004/05;12 II 2005;mężczyźni;Odra Księginice;u siebie; 3:4;ekstraklasa;14. kolejka;735, 809;;8
+2004/05;13 II 2005;kobiety;Bronowianka Kraków;na wyjeździe; 0:3;ekstraklasa;10. kolejka, mecz rozegrany później;737, 810;;8
+2004/05;19 II 2005;mężczyźni;Morliny Ostróda;u siebie; 4:2;ekstraklasa;15. kolejka;735, 810;;8
+2004/05;19 II 2005;kobiety;GLKS Nadarzyn;u siebie; 1:3;ekstraklasa;12. kolejka;737, 810;;8
+2004/05;relacja z 28 II 2005;mężczyźni;TOP Bolesławiec;u siebie; 4:1;ekstraklasa;;812;;8
+2004/05;2 III 2005;kobiety;KU AZS UE Wrocław;u siebie; 2:3;ekstraklasa;druga runda, grano w Gdańsku, choć mecz wyznaczono we Wrocławiu, klub nazywał się wtedy AZS AE;813;;8
+2004/05;3 III 2005;kobiety;Górnik 09 Mysłowice;u siebie; 3:1;ekstraklasa;14. kolejka;737, 813;;8
 2004/05;9 III 2005;mężczyźni;ZKS Zielona Góra;na wyjeździe; 4:3;ekstraklasa;17. kolejka;735;;8
 2004/05;IV 2005;mężczyźni;Olimpia Unia Grudziądz;na wyjeździe; 0:4;ekstraklasa;;26;;8
+2004/05;relacja z 12 IV 2005;kobiety;GLKS Nadarzyn;u siebie; 0:3;ekstraklasa;grupa o miejsca 5–8, mecz zaległy;815;;8
 2004/05;relacja z 13 VI 2005;kobiety;Górnik Polkowice;na wyjeździe; 1:3;baraż o utrzymanie w ekstraklasie;;27;;8
 2004/05;relacja z 13 VI 2005;kobiety;Górnik Polkowice;u siebie; 3:2;baraż o utrzymanie w ekstraklasie;;27;;8
+2005/06;relacja z 9 XI 2005;kobiety;Gorzovia Gorzów;na wyjeździe; 0:10;I liga;5. kolejka;828;;8
+2005/06;relacja z 14 XII 2005;mężczyźni;Odra Księginice;u siebie; 0:4;ekstraklasa;zaległy mecz 8. kolejki;829;;8
+2005/06;relacja z 14 XII 2005;mężczyźni;Tęcza Nowa Wieś Lęborska;u siebie; 1:4;ekstraklasa;pierwsza runda, wynik z różnicy tabel;831;;8
 2005/06;;mężczyźni;Pogoń Lębork;u siebie; 4:0;ekstraklasa;1. kolejka;;https://pingpong.com.pl/liga-profesjonalna/ciezka-przeprawa-ostrody/;8
 2005/06;;mężczyźni;Neckermann Warszawa;na wyjeździe; 4:0;ekstraklasa;2. kolejka;;https://pingpong.com.pl/liga-profesjonalna/pewne-zwyciestwa-faworytow/;8
 2005/06;;mężczyźni;Olimpia Unia Grudziądz;na wyjeździe; 1:4;ekstraklasa;3. kolejka;;https://pingpong.com.pl/liga-profesjonalna/ekstraklasa-grudziadz-lepszy-od-gdanska/;8
