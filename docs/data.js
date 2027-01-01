@@ -5,10 +5,10 @@ window.MRKS = {
       "title": "Od Victorii do Motławy",
       "body": [
         "Stoczniowy klub, z którego wyrósł MRKS, miał siedzibę przy ulicy Na Ostrowiu 1. Od 1984 roku sekcja gra przy Meissnera 1 na Zaspie, w hali urządzonej z pomocą Gdańskiej Stoczni Remontowej.[2,14]",
-        "W 1953 roku przy stoczni powstało Koło Sportowe „Kolejarz-Ostrów”. Jego radzie przewodniczył inżynier Jerzy Perko. Cztery lata później, 25 lutego 1957 roku, 21 członków koła przyjęło statut Klubu Sportowego „Victoria”. Pierwszym prezesem został Perko, a wiceprezesami Antoni Czarnowski i Henryk Dąbrowski.[1]",
+        "W 1953 roku przy stoczni powstało Koło Sportowe „Kolejarz-Ostrów”. Jego radzie przewodniczył inżynier Jerzy Perko. Cztery lata później, 25 lutego 1957 roku, 21 członków koła przyjęło statut Klubu Sportowego „Victoria”. Pierwszym prezesem został Perko, a wiceprezesami Antoni Czarnowski i Henryk Dąbrowski.[1] Nowa nazwa nie przyjęła się od razu. W styczniu 1958 roku „Dziennik Bałtycki” zapowiedział towarzyski mecz hokeistów Kolejarza Ostrów ze Stocznią Północną.[965]",
         "Najstarszy wynik drużyny z Ostrowia, jaki znaleźliśmy, pochodzi z boksu. W listopadzie 1955 roku w świetlicy Stoczni Remontowej Kolejarz-Ostrów wygrał ze Stalą Gdańsk 12:8 w meczu klasy B. „Głos Wybrzeża” podał wyniki wszystkich walk. Za najładniejszą uznał zwycięstwo Madejskiego z Kolejarza nad Piernickim.[307]",
         "W niedzielę 21 lutego 1965 roku na godz. 10 zwołano walne zebranie Victorii w klubie „Akwen” przy Wałach Piastowskich 24. Członkowie wybrali nową nazwę. Od 1 maja wszyscy zawodnicy Victorii reprezentowali już Motławę. Siedziba pozostała na Ostrowiu. Na czele klubu stanął Stanisław Arasimowicz.[1,2,73]",
-        "Nie wiadomo, czy tenisiści stołowi grali już w Kolejarzu-Ostrowie lub Victorii. Tabela klasy wojewódzkiej z grudnia 1953 roku obejmuje sześć drużyn, ale koła z Ostrowia wśród nich nie ma.[306] Potem dyscyplina w województwie podupadła. Między 1957 a 1961 rokiem liczba sekcji spadła ze 129 do 15.[690] Pod koniec 1961 roku w III lidze okręgu grało dwanaście drużyn. Tyle samo było ich w klasie okręgowej w styczniu 1964 roku. Victorii nie ma w żadnej z tych tabel.[714,656] W sezonie 1965/66 Motława miała drużynę juniorów. Dokładnej daty powołania sekcji nie znamy.[1,3,62]"
+        "Nie wiadomo, czy tenisiści stołowi grali już w Kolejarzu-Ostrowie lub Victorii. Tabela klasy wojewódzkiej z grudnia 1953 roku obejmuje sześć drużyn, ale koła z Ostrowia wśród nich nie ma.[306] Potem dyscyplina w województwie podupadła. Między 1957 a 1961 rokiem liczba sekcji spadła ze 129 do 15.[690] Pod koniec 1961 roku w III lidze okręgu grało dwanaście drużyn. Tyle samo było ich w klasie okręgowej w styczniu 1964 roku. Victorii nie ma w żadnej z tych tabel.[714,656] Przeszukaliśmy też automatycznie ponad sześćset numerów „Dziennika Bałtyckiego” z lat 1957–1965. Na wzmiankę o tenisie stołowym w klubie z Ostrowia nie trafiliśmy. W sezonie 1965/66 Motława miała drużynę juniorów. Dokładnej daty powołania sekcji nie znamy.[1,3,62]"
       ]
     },
     {
@@ -41,7 +41,7 @@ window.MRKS = {
       "body": [
         "Już w listopadzie 1969 roku w Malborku zawodnicy MRKS wygrali obie konkurencje seniorskie. Wśród kobiet zwyciężyła Magdalena Skuratowicz-Kucharska, wśród mężczyzn Ryszard Weisbrodt. Najlepszym juniorem był syn Magdaleny, Zbigniew. W maju tego roku gazeta przedstawiała go jako wicemistrza Polski młodzików i lidera ogólnopolskiej listy w tej kategorii.[264] Młodszy syn Magdaleny, Leszek, reprezentował MRKS od 1969 do 1973 roku. W tenisa stołowego grała też ich siostra Małgorzata.[47,48]",
         "W Malborku w 1969 roku grało 131 zawodniczek i zawodników. Grażyna Mioduszewska wystąpiła w trzech grupach. Wśród dziewcząt wygrała przed klubową koleżanką Teresą Zamielą, a wśród juniorek i seniorek zajęła trzecie miejsca. Janusz Bilik był drugi w turnieju seniorów. Wśród młodzików Jacek Mielewczyk, Leszek Kucharski i Tadeusz Klimkowski zajęli miejsca od drugiego do czwartego. Gazeta przekręciła wszystkie trzy nazwiska. Wydrukowała „Milewczyk”, „Kuchowski” i „Klimowski”.[47] W styczniu 1970 roku Kucharska jako jedyna reprezentowała tenis stołowy wśród kandydatów w plebiscycie „Dziennika Bałtyckiego” na najlepszych sportowców Wybrzeża.[257] W kwietniu Leszek zajął czwarte miejsce wśród młodzików w ogólnopolskich zawodach w Szczecinie.[638]",
-        "Magdalena Kucharska była trzykrotną indywidualną mistrzynią Polski z lat pięćdziesiątych. Zestawienie mistrzów podaje lata 1955, 1958 i 1959.[958] Pod koniec 1955 roku, jeszcze jako Skuratowicz, grała w kole Kolejarza przy gdańskim Przedsiębiorstwie Robót Drogowych.[308] W marcu 1957 roku reprezentowała Gedanię, która w drużynowych mistrzostwach Polski zajęła trzecie miejsce. Nie przegrała wtedy żadnej gry.[939] Jesienią 1958 roku wygrała ogólnopolski turniej w Lublinie, a w styczniu 1959 roku zdobyła dla Gedanii dwa tytuły mistrzyni Polski, w singlu i w mikście z Waldemarem Roslanem. Gazeta pisała już o niej Skuratowicz-Kucharska.[940,941,958] Kilkanaście dni później zwyciężyła w mistrzostwach Wybrzeża. Najlepszy wśród mężczyzn był Niedziałkowski, najpewniej ten sam, który w latach siedemdziesiątych grał w MRKS.[942] W styczniu 1965 roku M. Kucharska ze Startu Gdynia, najpewniej właśnie ona, wygrała mistrzostwa okręgu, a w czerwcu zdobyła z drużyną okręgu wicemistrzostwo Polski.[943,658] Jesienią Skuratowicz-Kucharska wywalczyła prawo startu w międzynarodowych mistrzostwach Polski w Krakowie.[944] Jej syn Leszek został później olimpijczykiem, a w 1987 roku w parze z Andrzejem Grubbą zdobył brąz mistrzostw świata.[47,48,26] W maju 1982 roku Magdalena, już jako trenerka, odebrała w gdańskim Ratuszu Głównomiejskim Złoty Krzyż Zasługi. W imieniu wyróżnionych działaczy, trenerów i sportowców dziękował Weisbrodt.[236] W 1986 roku Kucharska wygrała wojewódzki finał turnieju amatorów.[321]",
+        "Magdalena Kucharska była trzykrotną indywidualną mistrzynią Polski z lat pięćdziesiątych. Zestawienie mistrzów podaje lata 1955, 1958 i 1959.[958] Pod koniec 1955 roku, jeszcze jako Skuratowicz, grała w kole Kolejarza przy gdańskim Przedsiębiorstwie Robót Drogowych.[308] W marcu 1957 roku reprezentowała Gedanię, która w drużynowych mistrzostwach Polski zajęła trzecie miejsce. Nie przegrała wtedy żadnej gry.[939] Jesienią 1958 roku wygrała ogólnopolski turniej w Lublinie, a w styczniu 1959 roku zdobyła dla Gedanii dwa tytuły mistrzyni Polski, w singlu i w mikście z Waldemarem Roslanem. Gazeta pisała już o niej Skuratowicz-Kucharska.[940,941,958] Kilkanaście dni później zwyciężyła w mistrzostwach Wybrzeża. Najlepszy wśród mężczyzn był Niedziałkowski, najpewniej ten sam, który w latach siedemdziesiątych grał w MRKS.[942] W lutym 1963 roku oboje grali w pierwszoligowym Starcie Gdynia i zdobyli po punkcie w wygranym 6:1 meczu z Drukarzem Warszawa.[964] W styczniu 1965 roku M. Kucharska ze Startu Gdynia, najpewniej właśnie ona, wygrała mistrzostwa okręgu, a w czerwcu zdobyła z drużyną okręgu wicemistrzostwo Polski.[943,658] Jesienią Skuratowicz-Kucharska wywalczyła prawo startu w międzynarodowych mistrzostwach Polski w Krakowie.[944] Jej syn Leszek został później olimpijczykiem, a w 1987 roku w parze z Andrzejem Grubbą zdobył brąz mistrzostw świata.[47,48,26] W maju 1982 roku Magdalena, już jako trenerka, odebrała w gdańskim Ratuszu Głównomiejskim Złoty Krzyż Zasługi. W imieniu wyróżnionych działaczy, trenerów i sportowców dziękował Weisbrodt.[236] W 1986 roku Kucharska wygrała wojewódzki finał turnieju amatorów.[321]",
         "W sezonie 1970/71 MRKS grał w II lidze i przyjmował rywali w sali Gdańskiej Stoczni Remontowej na Ostrowiu. W styczniu pokonał tam Energetyka Łódź 8:3. W lutym gazeta zapowiadała w tym samym miejscu mecz z Elektrykiem Toruń, ale jego wyniku nie znaleźliśmy. Na początku maja drużyna wygrała 10:1 z AZS Białystok.[258,259,260,261] W sierpniu „Głos Nowej Huty” wymienił MRKS wśród ośmiu zespołów, które miały zagrać w barażach o ekstraklasę.[614] We wrześniowym turnieju w Stalowej Woli grało jednak tylko sześć drużyn, bez MRKS. Dlaczego gdańszczan zabrakło, nie wiemy.[663] W następnym sezonie nadal byli w II lidze.[269,664]",
         "W marcu 1972 roku MRKS wygrał obie konkurencje na mistrzostwach okręgu seniorów w Lęborku. Mistrzynią została trzynastoletnia Teresa Zamiela, a drugie miejsce zajęła jej klubowa koleżanka, czternastoletnia Grażyna Mioduszewska. Wśród mężczyzn zwyciężył Bogdan Niedziałkowski.[267] Pod koniec kwietnia drużyna MRKS przegrała w sali stoczni remontowej mecz II ligi z Polonią Warszawa 4:7. Dwa punkty zdobył Niedziałkowski, po jednym Zamiela i Weisbrodt. Kobiety i mężczyźni grali więc w jednym zespole.[268,269] W tym samym roku Zamiela grała z Małgorzatą Urbańską w reprezentacji Polski na mistrzostwach Europy kadetek w Vejle. Lista PZTS podaje brązowy medal drużyny, a Urbańska wspominała czwarte miejsce.[887,888]",
         "Jesienią 1972 roku MRKS wygrał cztery mecze II ligi. Na początku października pokonał Hutnika Warszawa 9:2 i 10:1, a w listopadzie dwa razy po 8:3 AZS Białystok. Zimą i wiosną gazeta zapowiadała w Gdańsku mecze z Tęczą i Eltą z Łodzi oraz z Neptunem Starogard Gdański. Ich wyników nie znaleźliśmy. W czerwcu 1973 roku MRKS wygrał oba spotkania z Elektrykiem Poznań, 7:4 i 8:3.[277,283,274,278,279,281] Końcowej tabeli nie mamy. W maju „Nowiny Rzeszowskie” i „Nowiny Gliwickie” zaliczyły MRKS do mistrzów grup, którzy powalczą o I ligę. W czerwcowym turnieju zagrał jednak Start Włocławek, a awans wywalczyły Stal Stalowa Wola i AZS Gliwice.[665,666,701,882] W marcu 1973 roku Ryszard Weisbrodt znalazł się wśród dziesięciorga trenerów i wychowawców wyróżnionych w województwie przez Związek Młodzieży Socjalistycznej. Klubów gazeta nie wymieniła.[275]",
@@ -4532,6 +4532,14 @@ window.MRKS = {
     [
       "PZTS, komunikat, drużynowe mistrzostwa Polski juniorek i juniorów, maj 1995. Skan Lubuskiego OZTS, s. 115 pliku.",
       "https://lozts.com.pl/wyniki/archiwum/archiwum_90/ZG_1994_95.pdf#page=115"
+    ],
+    [
+      "„Dziennik Bałtycki”, 5 II 1963, nr 30, s. 3, Drugi sukces pingpongistów Startu.",
+      "https://bibliotekacyfrowa.eu/Content/23968/PDF/24805-0001.pdf#page=3"
+    ],
+    [
+      "„Dziennik Bałtycki”, 4 I 1958, nr 3, s. 6, Dziś hokeiści Stoczni Północnej grają z Kolejarzem Ostrów.",
+      "https://bibliotekacyfrowa.eu/Content/12759/15619-0001.pdf#page=6"
     ]
   ],
   "extra39": [
@@ -4553,7 +4561,7 @@ window.MRKS = {
     ],
     [
       "Listopad 1961",
-      "Konradia Gdańsk wygrała z Wisłą Tczew 5:1 i po sześciu meczach zajmowała w III lidze drugie miejsce za Polonią.[885] Pod koniec miesiąca zdobyła puchar Malborka. Grali w niej Mikołajczyk, Śmigiel i Zwoliński.[886] O tych trzech zawodnikach nic więcej nie wiemy. W Konradii grał też Ryszard Weisbrodt, zanim trafił do Motławy.[56,4]"
+      "Konradia Gdańsk wygrała z Wisłą Tczew 5:1 i po sześciu meczach zajmowała w III lidze drugie miejsce za Polonią. W pełnej tabeli dwunastu drużyn nie ma Victorii.[885] Pod koniec miesiąca zdobyła puchar Malborka. Grali w niej Mikołajczyk, Śmigiel i Zwoliński.[886] O tych trzech zawodnikach nic więcej nie wiemy. W Konradii grał też Ryszard Weisbrodt, zanim trafił do Motławy.[56,4]"
     ],
     [
       "10–11 grudnia 1961",
@@ -8922,7 +8930,7 @@ window.MRKS = {
   "questions": [
     [
       "Kiedy powstała sekcja?",
-      "Nie odnaleźliśmy uchwały o jej powołaniu ani wzmianki o pierwszym treningu. Najwcześniejszy ślad to wynik juniorów Motławy z sezonu 1965/66. Seniorów w tabeli ligi okręgowej z marca 1966 roku jeszcze nie ma.[3,265]",
+      "Nie odnaleźliśmy uchwały o jej powołaniu ani wzmianki o pierwszym treningu. Najwcześniejszy ślad to wynik juniorów Motławy z sezonu 1965/66. Seniorów w tabeli ligi okręgowej z marca 1966 roku jeszcze nie ma.[3,265] W ponad sześciuset numerach „Dziennika Bałtyckiego” z lat 1957–1965 nie znaleźliśmy żadnej wzmianki o sekcji.",
       "poczatki"
     ],
     [
@@ -8967,7 +8975,7 @@ window.MRKS = {
     ],
     [
       "Kiedy kadetki zdobyły drużynowe mistrzostwo Polski?",
-      "Jedno z opracowań przypisuje MRKS złoto w 2005 i 2006 roku. Relacje z obu turniejów wymieniają innych zwycięzców. W latach 1996–1999 tytuł też zdobywały inne kluby. Zwyciężczyń z lat 2000–2004 nie znamy.[22,87,90,897]",
+      "W 1993 roku tytuł dla MRKS wywalczyły Anna Smykowska i Anna Wojewnik.[391] Jedno z opracowań przypisuje klubowi także złoto w 2005 i 2006 roku. Relacje z obu turniejów wymieniają innych zwycięzców. W latach 1996–1999 tytuł też zdobywały inne kluby. Zwyciężczyń z lat 2000–2004 nie znamy.[22,87,90,897]",
       "medale"
     ],
     [
@@ -12093,6 +12101,41 @@ window.MRKS = {
     [
       "„Dziennik Bałtycki”",
       [
+        [
+          "1957",
+          79,
+          "1, 5–7, 11–13, 17–19, 23, 25, 29–31, 35–37, 41–43, 55, 59–60, 65–67, 71–73, 77–79, 83–85, 89–91, 95–97, 234–235, 239–241, 245–247, 251–253, 257–259, 262–264, 268, 274–276, 280–282, 286–288, 292–294, 298–300, 304–305, 307–308"
+        ],
+        [
+          "1958",
+          88,
+          "1–6, 10–12, 16–18, 22–24, 28–30, 34–36, 40–42, 46–48, 52–54, 58–60, 64–66, 70–72, 76–78, 82–84, 88–90, 94–96, 234, 238–240, 244–246, 250–252, 256–258, 261–263, 267, 273–275, 279–281, 285–287, 291–293, 297–299, 303–305, 308–309"
+        ],
+        [
+          "1959",
+          46,
+          "3–5, 9–11, 15–17, 21–23, 27–29, 33, 35, 39–41, 45–47, 51–53, 57–59, 63–65, 69–71, 76–77, 81–83, 87–89, 93–95"
+        ],
+        [
+          "1962",
+          84,
+          "1–2, 6–8, 12–14, 18–20, 24–26, 30–32, 36–38, 42–44, 48–50, 54–56, 60–62, 66–68, 72–74, 78–80, 84–86, 90–92, 96–97, 235–236, 240–242, 246–248, 252–254, 258–260, 263–265, 269, 275–277, 281–283, 287–289, 293–295, 299–301, 305, 309"
+        ],
+        [
+          "1963",
+          67,
+          "1, 5–7, 11–13, 17–19, 23–25, 29–31, 35–37, 41–43, 47–49, 53–55, 59–61, 65, 234–235, 239–241, 245–247, 251–253, 257–259, 262–264, 274–276, 280–282, 286–288, 292–294, 298–300, 304–305, 308"
+        ],
+        [
+          "1964",
+          84,
+          "4–6, 10–12, 16–18, 22–24, 28–30, 34–36, 40–42, 46–48, 52–54, 58–60, 64–66, 70–72, 76–78, 82–84, 88–90, 94–96, 238–240, 244–246, 250–252, 256–258, 262–263, 269, 273–275, 279–281, 285–287, 291–293, 297–299, 303–305, 307–309"
+        ],
+        [
+          "1965",
+          100,
+          "2–4, 8–10, 14–16, 20–22, 26–28, 32–34, 38–40, 56–58, 62–64, 68–70, 74–76, 80–82, 86–88, 92–94, 98, 206–210, 212, 214–216, 218–219, 221–222, 224, 227–228, 230, 232–234, 238–240, 244–246, 250–252, 254, 257–258, 262–264, 268–270, 274–276, 280–282, 286–288, 292–294, 298–300, 304–306, 309"
+        ],
         [
           "1966",
           308,

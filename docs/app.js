@@ -68,7 +68,7 @@ function home(){
  <aside class="call"><div class="wrap"><div><div class="meta">Kwerenda prasowa &nbsp; / &nbsp; 1953–${lastScan}</div><h2>${checked.toLocaleString('pl-PL')} przejrzanych numerów gazet i biuletynów</h2></div><a class="btn" href="#roczniki">Zobacz wykaz numerów ${arrow}</a></div></aside>`;
 }
 const key=path=>path.split('/')[0];
-// Wybór z lat 1953–1965 i późniejsze roczniki przeszukane automatycznie.
+// Wybór z lat 1953–1965 i roczniki przeszukane automatycznie.
 const checked=D.issues.length+D.scanned.reduce((s,[,years])=>s+years.reduce((a,r)=>a+r[1],0),0);
 const lastScan=Math.max(...D.scanned.flatMap(([,years])=>years.map(r=>+r[0])));
 const viewCard=v=>`<a href="#zdjecia/${v.n}" class="feature"><div class="tile${v.top?' top':''}"><img loading="lazy" src="${esc(v.src)}" alt="${esc(v.alt)}"></div><span class="meta">${esc(v.stamp)}</span><h3>${esc(v.title)} ${arrow}</h3></a>`;
@@ -213,17 +213,17 @@ main.addEventListener('click',e=>{
 function issues(){
  const sets=[['db','„Dziennik Bałtycki”',106],['wk','„Biuletyn Urzędowy” WKKF w Gdańsku',31]];
  return `<section class="wrap content sources"><a class="back" href="#zrodla">← Źródła</a>
- ${section('Kwerenda prasowa • 1953–'+lastScan,'Sprawdzone numery','Najpierw wybór z roczników 1953–1965, niżej późniejsze lata przeszukane automatycznie. Przeszukaliśmy tekst rozpoznany ze skanów, a najważniejsze wzmianki sprawdziliśmy na obrazie stron. Błędy odczytu mogły utrudnić znalezienie nazwisk. Każdy numer otwiera skan w bibliotece cyfrowej.')}
+ ${section('Kwerenda prasowa • 1953–'+lastScan,'Sprawdzone numery','Najpierw wybór z roczników 1953–1965 z odsyłaczami do skanów, niżej numery z lat 1957–'+lastScan+' przeszukane automatycznie. Przeszukaliśmy tekst rozpoznany ze skanów, a najważniejsze wzmianki sprawdziliśmy na obrazie stron. Błędy odczytu mogły utrudnić znalezienie nazwisk. Numery z pierwszego wykazu otwierają skan w bibliotece cyfrowej.')}
  ${sets.map(([id,title,count])=>{
  const files=D.issues.filter(row=>row[0]===id);
  return `<div class="issues"><h2>${title} <small>(${count})</small></h2>${[...new Set(files.map(r=>r[1]))].map(y=>
  `<div><b>${y}</b><div>${files.filter(r=>r[1]===y).map(([k,year,no,u])=>link(u,no+(u.includes('27475-')?'¹':u.includes('27481-')?'²':''))).join('')}</div></div>`).join('')}</div>`;
  }).join('')}
  <p class="note">¹ Skan nr 271 z 1965 roku zaczyna się stroną z nr 270. Od drugiej strony zawiera wydanie z 14–15 listopada.<br>² Na pierwszej stronie wydania z 21–22 listopada 1965 roku widnieje numer 272, a na s. 2 wydrukowano 277 (6652).</p>
- <div class="issues ranges"><h2>Późniejsze lata</h2>
+ <div class="issues ranges"><h2>Numery przeszukane automatycznie</h2>
  <p>Te numery przeszukaliśmy automatycznie. Program szukał w tekście ze skanów nazw Motława i MRKS oraz nazwisk znanych z kroniki. Wiadomości, które trafiły do rozdziałów, sprawdziliśmy na obrazie strony. Części numerów nie udało się pobrać. Brak trafienia nie znaczy, że gazeta milczała, bo na słabych skanach program myli litery.</p></div>
  ${D.scanned.map(([title,years])=>`<div class="issues ranges"><h2>${title} <small>(${years.reduce((s,r)=>s+r[1],0)})</small></h2>
- ${withGaps(years).map(([y,n,list])=>n?`<div><b>${y}</b><div><strong>${n} ${plural(n,'numer','numery','numerów')}</strong> • nr ${esc(list).replace(/–/g,'\u2060–\u2060')}</div></div>`:`<div class="none"><b>${y.replace('–','–<wbr>')}</b><div>nie przeszukano</div></div>`).join('')}</div>`).join('')}
+ ${withGaps(years).map(([y,n,list])=>n?`<div><b>${y}</b><div><strong>${n} ${plural(n,'numer','numery','numerów')}</strong> • nr ${esc(list).replace(/–/g,'\u2060–\u2060')}</div></div>`:`<div class="none"><b>${y.replace('–','–<wbr>')}</b><div>nie przeszukano automatycznie</div></div>`).join('')}</div>`).join('')}
  <div class="issues ranges"><h2>Czego jeszcze nie sprawdziliśmy</h2>
  <p>„Głos Wybrzeża” też drukował wyniki tenisa stołowego. Skany z lat 1947–2005 ma ${link('https://pbc.gda.pl/','Pomorska Biblioteka Cyfrowa')}. Numery z czasów Motławy i MRKS udostępnia tylko w sieci Uniwersytetu Gdańskiego. Przejrzeliśmy otwarte wydania poniedziałkowe i wtorkowe z lat 1953–1955. Jest w nich mecz bokserów Kolejarza-Ostrowa, ale o tenisie stołowym na Ostrowiu nic nie znaleźliśmy. Jeśli masz dostęp do sieci uniwersytetu, ${`<a href="#pytania">zobacz, czego szukamy</a>`}.</p></div></section>`;
 }
