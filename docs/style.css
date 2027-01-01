@@ -50,7 +50,7 @@ button svg,.dl svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-w
 h1,h2,h3{font-family:var(--title);font-weight:800;letter-spacing:-.025em;line-height:1.04;text-wrap:balance}
 .hero h1{text-transform:uppercase;font-size:min(9.42vw,142px);line-height:.87;letter-spacing:-.028em;margin:clamp(22px,1.9vw,30px) 0 clamp(25px,2.1vw,36px) -.026em;white-space:nowrap}
 .hero h1 em{font-style:normal;color:var(--red)}
-.hero p{max-width:min(36vw,534px);font-size:clamp(18px,1.55vw,23.5px);line-height:1.43;text-wrap:pretty;letter-spacing:-.012em}
+.hero p{max-width:min(36vw,534px);font-size:clamp(18px,1.55vw,23.5px);line-height:1.43;letter-spacing:-.012em}
 .cta{gap:clamp(22px,2.25vw,42px);margin-top:clamp(22px,2.1vw,34px);flex-wrap:wrap}
 .btn,.dl{gap:9px;width:fit-content;white-space:nowrap}
 .btn{background:var(--ink);color:var(--paper);padding:0 24px;min-height:56px;gap:24px;font-size:21px;transition:background .16s ease}
@@ -102,7 +102,7 @@ footer a:last-child{font-family:Arial;font-size:24px}
 .reader{width:min(calc(100% - var(--gutter)*2),760px);margin:auto}
 .pagehead{margin-bottom:45px}
 .pagehead h1,.reader>h1{font-size:clamp(54px,6.6vw,102px);margin:18px 0 22px;line-height:.98;letter-spacing:-.03em}
-.pagehead p{font-size:clamp(20px,1.8vw,27px);line-height:1.43;max-width:66ch;letter-spacing:-.01em;text-wrap:pretty}
+.pagehead p{font-size:clamp(20px,1.8vw,27px);line-height:1.43;max-width:66ch;letter-spacing:-.01em}
 .crumb,.pager,.dialogtop{justify-content:space-between}
 .crumb,.sources>.back{margin-bottom:42px}
 .back{display:inline-block}
@@ -114,7 +114,7 @@ footer a:last-child{font-family:Arial;font-size:24px}
 .reader li{margin-block:5px}
 .reader li a:hover{text-decoration:underline}
 .reader li:target{background:#ffdf88}
-.prose{font-size:clamp(19px,1.58vw,22px);line-height:1.64;letter-spacing:-.008em;text-wrap:pretty;hyphens:auto}
+.prose{font-size:clamp(19px,1.58vw,22px);line-height:1.64;letter-spacing:-.008em;hyphens:auto}
 .prose p{margin:0 0 1.25em}
 .prose h2{margin:42px 0 14px;font-size:clamp(30px,3vw,42px)}
 .initial>p:first-child:first-letter{font:800 4.2em/.89 var(--title);float:left;color:var(--red);margin:3px 9px 5px 0}
@@ -147,7 +147,7 @@ sup a:hover{color:white;background:var(--brick)}
 .plate span{position:absolute;right:9px;bottom:9px;color:white;background:var(--ink);font:26px/40px Arial,sans-serif;width:40px}
 .plate:hover span{background:var(--brick)}
 figure{margin-bottom:34px}
-figcaption,.refs a,.by,#viewer p,#matches p{font:16px/1.55 var(--font);color:var(--muted);display:block;text-wrap:pretty}
+figcaption,.refs a,.by,#viewer p,#matches p{font:16px/1.55 var(--font);color:var(--muted);display:block}
 figcaption{padding:12px 0;border-bottom:1px solid var(--line)}
 figcaption .meta,.by{margin-block:6px}
 .by{font-size:15px}
@@ -518,7 +518,7 @@ mark{background:#f6dfae;color:inherit;padding:0 1px}
 /* Wykres szczebli na stronie #sezony */
 .chart{margin:0 0 54px;border-top:2px solid var(--ink);padding-top:22px}
 .chart h2{font-size:clamp(30px,3vw,42px)}
-.chart>p{margin:10px 0 24px;max-width:70ch;text-wrap:pretty}
+.chart>p{margin:10px 0 24px;max-width:70ch}
 .plot{position:relative}
 .chart .plot>svg{display:block;width:100%;height:auto;font:700 15px/1 var(--title);forced-color-adjust:none;background:var(--paper)}
 .chart .plot>.tall{display:none}
