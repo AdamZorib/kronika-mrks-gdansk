@@ -86,6 +86,7 @@ window.MRKS = {
         "W lipcu 1979 roku Marlena Kolbusz wygrała w Toruniu singla juniorek młodszych na VI Ogólnopolskiej Spartakiadzie Młodzieży. Był to jedyny medal województwa gdańskiego w tenisie stołowym. Małgorzata Kolbusz zajęła ósme miejsce w singlu juniorek, a w deblu z Jolantą Sołodkowicz czwarte.[621] W klasyfikacji klubów pingpongiści MRKS byli na tej spartakiadzie szóści w kraju.[622]",
         "W lutym 1980 roku odbyły się w Gdańsku mistrzostwa Wybrzeża juniorów młodszych. Tomasz Gajewski z MRKS był drugi, a jego klubowy kolega Paszyński trzeci. Gazeta i komunikat PZTS podają imię Paszyńskiego jako Sylwiusz, późniejsze relacje jako Sylwin.[931] Wśród dziewcząt całe podium zajęły zawodniczki AZS WSWF. Wygrała Małgorzata Kucharska przed Ewą Góralską i Karoliną Kubiak.[266]",
         "W sezonie 1979/80 tenisistki MRKS debiutowały w II lidze, w grupie dziesięciu drużyn.[678] Spółdzielcę Koszalin pokonały dwa razy, 7:3 u siebie i 6:4 na wyjeździe. W Koszalinie Marlena Kolbusz zdobyła trzy punkty, a Małgorzata Kolbusz jeden. Dwa kolejne gazeta przypisała zawodniczce o nazwisku Kapan. Z AZS Słupsk wygrały 9:1.[679,680,681] Zajęły piąte miejsce. Z ligi spadły trzy ostatnie drużyny.[310,682] Mężczyźni zaczęli te rozgrywki w całkiem nowym składzie, a skończyli na siódmym miejscu. W maju 1980 roku „Wieczór Wybrzeża” pisał też, że Marlena Kolbusz zdobyła w rozgrywkach juniorów tytuł mistrzyni Polski, a jej drużyna wygrała drużynowe mistrzostwa Polski. Nie podał daty zawodów.[310]",
+        "W maju 1980 roku w hali uczelni sportowej w Oliwie rozegrano II międzynarodowe mistrzostwa Gdańska. MRKS był wśród zapowiedzianych klubów, razem z zespołami z Budapesztu, Wiednia i Prenzlau.[1135] W turnieju drużynowym mężczyzn wygrał gdański AZS. O zawodnikach MRKS relacja nie wspomina.[1136]",
         "W maju 1980 roku MRKS wygrał trzy z czterech kategorii drużynowych mistrzostw juniorów i juniorów młodszych. Wśród juniorek zajął dwa pierwsze miejsca, a druga drużyna wyprzedziła pierwszą. Grano w sali Zasadniczej Szkoły Budowy Okrętów. Bez porażki skończyli turniej Małgorzata i Marlena Kolbusz, Jacek Maksoń, Zbigniew Matuszak i Tomasz Gajewski.[318]",
         "W czerwcu 1980 roku juniorki MRKS zajęły we Wrocławiu trzecie miejsce w drużynowych mistrzostwach Polski. Wyprzedziły je Budowlani Poznań i Wanda Kraków. Żaden inny zespół z Wybrzeża nie zdobył tam medalu.[526]",
         "W sierpniu 1980 roku „Dziennik Bałtycki” obejrzał cały MRKS. Klub miał około 500 zawodniczek i zawodników w pięciu sekcjach. Żeby odwiedzić wszystkie jego obiekty, trzeba było pokonać 54 kilometry. Obie drużyny tenisa stołowego grały w II lidze, kobiety na wyższym miejscu. Trenowały we Wrzeszczu, w sali Zespołu Szkół Budownictwa Okrętowego (ZSBO), która robiła się już za ciasna. Na czele zarządu stał Zbigniew Kordek, dyrektor ze zjednoczenia stoczni remontowych, a wiceprezesem urzędującym był Aleksander Mielewczyk. Piłkarzy prowadził Bronisław Zygmanowski, zapewne ten sam, który później trenował tenisistów stołowych.[623] Jeszcze na początku czerwca prezesem był Jan Polak.[1109]",
@@ -109,7 +110,7 @@ window.MRKS = {
         "O miejscach w tej grupie miały rozstrzygnąć cztery turnieje. Pierwszy odbył się w lutym 1983 roku w Siedlcach. MRKS przegrał z Siarką Tarnobrzeg 2:8 i z AZS Gliwice, ale wyniku drugiego meczu gazeta nie podała.[610] Z tabel wynika, że pokonał wtedy Pogoń Siedlce.[247,500] W marcu, w turnieju w Gdańsku, przegrał 1:9 z AZS Gliwice i 3:7 z Siarką Tarnobrzeg, a Pogoń pokonał 8:2. Gazeta uznała wtedy spadek MRKS i Pogoni za przesądzony. Pod koniec miesiąca w Gliwicach padły dokładnie te same wyniki. W kwietniu, w ostatnim turnieju w Tarnobrzegu, gdańszczanki jeszcze raz wygrały z drużyną z Siedlec, tym razem 7:3. Skończyły sezon na siódmym miejscu.[247,248,471,472]",
         "Jesienią 1983 roku tenisistki wróciły do II ligi. W listopadzie „Głos Pomorza” opisał dwa mecze w Gdańsku ze Spółdzielcą Koszalin. Po remisie 5:5 MRKS wygrał 8:2.[403] W lutym 1984 roku gdańszczanki były trzecie wśród sześciu drużyn, za Startem Włocławek i Wartą Gorzów.[685] W marcu przywiozły z Koszalina remis 5:5 i zwycięstwo 7:3.[686] Skończyły sezon na trzecim miejscu, z 21 punktami. Do I ligi awansował Start.[687]",
         "W regionie te same zawodniczki należały do czołówki. W styczniu 1982 roku Marlena i Małgorzata Kolbusz zajęły dwa pierwsze miejsca w wojewódzkim turnieju klasyfikacyjnym seniorek. Trzecia była Małgorzata Kucharska, wtedy jeszcze bez klubu. Jacek Maksoń zajął drugie miejsce wśród seniorów. Juniorki młodsze wygrała Karolina Kubiak, a Ewa Kobylarz była trzecia.[994] W turnieju juniorów trzecie miejsce zajął T. Gajewski, najpewniej Tomasz.[993]",
-        "W styczniu 1983 roku wojewódzki turniej klasyfikacyjny wygrała Kucharska przed Marleną Kolbusz i Kattan. Wśród mężczyzn wygrał Jacek Maksoń, a drugi był Sylwin Paszyński, także z MRKS. Trzy tygodnie później Marlena Kolbusz była najlepsza w turnieju strefowym. W mistrzostwach województwa w Starogardzie Gdańskim Kucharska zdobyła złoto w mikście ze Zbigniewem Kucharskim z AZS AWF, srebro w deblu z Kattan i brąz w singlu. Kattan była w singlu druga.[243,245,246] W marcu Karolina Kubiak wygrała okręgowy turniej juniorek.[303] Krzysztof Piński był drugi w strefowym turnieju juniorów młodszych. Czwarte miejsce zajął tam Andrzej Truszczyński, wtedy z MKS Gdynia.[1077]",
+        "W styczniu 1983 roku wojewódzki turniej klasyfikacyjny wygrała Kucharska przed Marleną Kolbusz i Kattan. Wśród mężczyzn wygrał Jacek Maksoń, a drugi był Sylwin Paszyński, także z MRKS. Trzy tygodnie później Marlena Kolbusz była najlepsza w turnieju strefowym. W mistrzostwach województwa w Starogardzie Gdańskim Kucharska zdobyła złoto w mikście ze Zbigniewem Kucharskim z AZS AWF, srebro w deblu z Kattan i brąz w singlu. Kattan była w singlu druga. Maksoń zajął trzecie miejsca w singlu, w deblu z Tomaszem Gajewskim i w mikście z Kattan.[243,245,246] W marcu Karolina Kubiak wygrała okręgowy turniej juniorek.[303] Krzysztof Piński był drugi w strefowym turnieju juniorów młodszych. Czwarte miejsce zajął tam Andrzej Truszczyński, wtedy z MKS Gdynia.[1077]",
         "W lutym 1983 roku w Gdyni odbyły się pierwsze szkolne igrzyska makroregionu pomorskiego. Wystartowało 106 dziewcząt i chłopców z pięciu województw. Katarzyna Mielewczyk ze szkoły nr 69 w Gdańsku zajęła trzecie miejsce w średniej grupie wiekowej. To zapewne późniejsza zawodniczka MRKS.[1130]",
         "W styczniu 1983 roku, po pierwszej rundzie gdańskiej ligi okręgowej sezonu 1982/83, druga drużyna mężczyzn MRKS była trzecia wśród ośmiu zespołów. Z Orlętami Reda wygrała 18:0, a z rezerwami AZS AWF przegrała 4:14.[1078] Na koniec sezonu MRKS zajął w tej lidze czwarte miejsce wśród dziewięciu zespołów. Numeru drużyny gazeta już nie podała. Miała 16 punktów i bilans gier 164:106.[1079]",
         "W styczniu 1984 roku, znów w Starogardzie, Ewa Kobylarz wygrała miksta z Janem Łowieckim z AZS AWF. Karolina Kubiak była w singlu druga, a Kattan trzecia. Razem zajęły trzecie miejsce w deblu.[249] W kwietniu 1984 roku wojewódzki turniej juniorek wygrała Izabella Korycka, wcześniej zawodniczka AZS AWF. Wśród juniorek młodszych Izabela Kotarba była druga, a Katarzyna Mielewczyk trzecia.[246,250] W strefowym turnieju Korycka i Mielewczyk były piąte w swoich kategoriach. Wśród juniorów młodszych Grzegorz Rutkowski zajął trzecie miejsce, a Krzysztof Piński czwarte.[1097] W maju Kotarba i Zbigniew Matuszak wygrali swoje grupy na turnieju w Wejherowie. MRKS zajął tam drugie miejsce wśród 24 zespołów.[1000]",
@@ -136,7 +137,8 @@ window.MRKS = {
         "Pod koniec marca 1990 roku MRKS przegrał w II lidze ze Stalą Stocznią Szczecin 3:10 i z Wartą Gorzów 7:10. W kwietniu pokonał w Gdańsku Pogoń Lębork 10:5, a z Mlexerem Elbląg wygrał 10:1. Zebrał 12 punktów, tyle samo co rezerwy AZS AWF. Obie gdańskie drużyny, Pogoń i Mlexer trafiły do grupy spadkowej.[705,706] Na 12 maja w Oliwie zapowiedziano dwa kolejne spotkania MRKS. Gdańszczanie pokonali Pogoń Lębork 10:6 i AZS AWF II Gdańsk 10:5. Przed ostatnim turniejem prowadzili w grupie spadkowej z szesnastoma punktami.[386,428]",
         "We wrześniu 1984 roku Katarzyna Mielewczyk wygrała wojewódzki turniej klasyfikacyjny juniorek młodszych, a Izabela Kotarba była druga. Te same miejsca zajęły potem w turnieju makroregionu „Pomorze”, w którym grało 128 zawodniczek i zawodników.[214,215] W grudniu w turnieju klasyfikacyjnym grało 120 osób. Kotarba wygrała wśród juniorek młodszych i była trzecia wśród juniorek, a w grupie juniorów zwyciężył Piński.[1029] W turnieju strefowym Kotarba i Piński też byli pierwsi.[1098] W marcu 1985 roku MRKS miał trzech juniorów w pierwszej czwórce turnieju klasyfikacyjnego. Zwyciężył Andrzej Truszczyński, trzeci był Grzegorz Rutkowski, a czwarty Piński. Juniorki młodsze wygrały drużynowo wojewódzką spartakiadę.[219,220] W drużynowych mistrzostwach okręgu juniorzy MRKS zajęli drugie miejsce, za AZS AWF.[1045]",
         "W kwietniu 1985 roku Krzysztof Piński został mistrzem województwa juniorów. Wśród juniorek wygrała Katarzyna Mielewczyk, a wśród juniorek młodszych Izabela Kotarba. Razem zwyciężyły w deblu juniorek młodszych, a Kotarba z Pińskim w mikście juniorów.[1053] Pod koniec miesiąca na Zaspie przez trzy dni grano w eliminacjach makroregionu pomorskiego do Ogólnopolskiej Spartakiady Młodzieży i drużynowych mistrzostw Polski. Kotarba i Mielewczyk wygrały debla, a drużyna MRKS turniej juniorek młodszych. Drugie miejsca zajęli Piński w singlu, Piński z Grzegorzem Rutkowskim w deblu i zespół juniorów.[1054] Na spartakiadzie w maju Mielewczyk i Kotarba były szóste w deblu.[1055]",
-        "We wrześniu 1984 roku Jacek Mielewczyk zajął drugie miejsce w pierwszym w sezonie wojewódzkim turnieju klasyfikacyjnym seniorów. Wśród kobiet druga była Małgorzata Kattan, a trzecia Ewa Kobylarz.[1028] W mistrzostwach województwa seniorów na 1985 rok debla wygrali Jacek Mielewczyk i Maksoń.[218] W styczniu 1985 roku w Gdańsku Mielewczyk był drugi w eliminacjach mistrzostw Polski dla makroregionu pomorskiego. Dwaj najlepsi zdobywali prawo startu w finałach w Gorzowie. Był też drugi w deblu z Maksoniem i w mikście z M. Kucharską.[1030] W lutym pojechał na te mistrzostwa.[1133] W marcu wygrał trzeci turniej okręgowy, a M. Kucharska była trzecia wśród kobiet. Gazeta podała tylko inicjał, więc mogła to być Magdalena albo Małgorzata.[1056] W tym samym miesiącu zwyciężył też w strefowym turnieju seniorów w Gdańsku, a Kobylarz była czwarta wśród seniorek.[1001]",
+        "We wrześniu 1984 roku Jacek Mielewczyk zajął drugie miejsce w pierwszym w sezonie wojewódzkim turnieju klasyfikacyjnym seniorów. Wśród kobiet druga była Małgorzata Kattan, a trzecia Ewa Kobylarz.[1028] W mistrzostwach województwa seniorów na 1985 rok debla wygrali Jacek Mielewczyk i Maksoń. W singlu zajęli trzecie i czwarte miejsce. Kobylarz była trzecia w singlu i druga w deblu z Kattan.[218]",
+        "W styczniu 1985 roku w Gdańsku Jacek Mielewczyk był drugi w eliminacjach mistrzostw Polski dla makroregionu pomorskiego. Dwaj najlepsi zdobywali prawo startu w finałach w Gorzowie. Był też drugi w deblu z Maksoniem i w mikście z M. Kucharską.[1030] W lutym pojechał na te mistrzostwa.[1133] W marcu wygrał trzeci turniej okręgowy, a M. Kucharska była trzecia wśród kobiet. Gazeta podała tylko inicjał, więc mogła to być Magdalena albo Małgorzata.[1056] W tym samym miesiącu zwyciężył też w strefowym turnieju seniorów w Gdańsku, a Kobylarz była czwarta wśród seniorek.[1001]",
         "W lipcu 1985 roku w „specjalistycznej hali MRKS”, jak nazwała ją gazeta, spotkały się reprezentacje okręgów Gdańska i Rostocku. Kobiety z Gdańska przegrały 7:11, a mężczyźni wygrali 12:6. W turnieju indywidualnym Magdalena Kucharska zajęła trzecie miejsce wśród kobiet. Wśród mężczyzn drugi był Andrzej Truszczyński, piąty Piński, a szósty Rutkowski.[1003,1004]",
         "We wrześniu 1985 roku Jacek Mielewczyk wygrał wojewódzki turniej klasyfikacyjny seniorów, a Magdalena Kucharska była druga wśród seniorek. I. Gradowska zajęła trzecie miejsce wśród juniorek młodszych.[1005] W pierwszym w sezonie turnieju juniorów Katarzyna Mielewczyk zajęła drugie miejsce, Izabela Kotarba trzecie, a Piński czwarte.[1088] W strefowym turnieju juniorów dwa pierwsze miejsca zajęli Rutkowski i Truszczyński.[1006] Pod koniec miesiąca w sali MRKS Katarzyna Mielewczyk, Piński i Piotr Sikora byli drudzy w swoich kategoriach turnieju wojewódzkiego.[1007] W październiku i listopadzie Ewa Kobylarz dwa razy była druga wśród seniorek, najpierw w województwie, potem w turnieju strefowym na Zaspie. W pierwszym z nich Rutkowski zajął trzecie miejsce, a Piński czwarte.[1058,1059]",
         "W styczniu 1986 roku Kobylarz i Truszczyński zajęli trzecie miejsca w wojewódzkim turnieju klasyfikacyjnym, a Piński był czwarty. W strefowym turnieju seniorów Piński zajął drugie miejsce, a Kobylarz czwarte.[330] Miesiąc później w eliminacjach do mistrzostw Polski seniorów Izabela Kubicka i Piński zajęli drugie miejsca. Truszczyński wygrał debla w parze z Piotrem Frąckowiakiem z AZS AWF. W marcowym turnieju młodzieży K. Pułaski był najlepszy wśród juniorów i wśród juniorów młodszych. W strefowym turnieju młodzieży w Gdańsku drugie miejsca zajęli I. Olczak wśród juniorek młodszych i Rutkowski wśród juniorów.[312,314,316,321] W maju juniorzy MRKS zajęli czwarte miejsce w drużynowych mistrzostwach Polski, tuż za AZS AWF Gdańsk.[932]",
@@ -5332,6 +5334,14 @@ window.MRKS = {
     [
       "Wyspiarz Niebieski, 1 VII 2016, awans Chrobrego Międzyzdroje do ekstraklasy kobiet.",
       "https://wyspiarzniebieski.pl/fotoreportaz/827,1,jedyna-wyspiarska-druzyna-w-topowych-rozgrywkach-8-2-i-awans-do-ekstraklasy.html"
+    ],
+    [
+      "„Dziennik Bałtycki”, 2 V 1980, nr 99, s. 2, MM Gdańska w tenisie stołowym.",
+      "https://bibliotekacyfrowa.eu/Content/43772/outimg-0001.pdf#page=2"
+    ],
+    [
+      "„Dziennik Bałtycki”, 5 V 1980, nr 101, s. 6, Niespodzianki w MM Gdańska.",
+      "https://bibliotekacyfrowa.eu/Content/46085/40335.pdf#page=6"
     ]
   ],
   "extra39": [
@@ -12818,6 +12828,12 @@ window.MRKS = {
   "news": [
     [
       "2 I 2027",
+      "Mistrzostwa województwa 1983 i 1985",
+      "Dopisaliśmy kolejne miejsca Jacka Maksonia, Ewy Kobylarz i Jacka Mielewczyka oraz międzynarodowe mistrzostwa Gdańska z maja 1980 roku.",
+      "kronika/5"
+    ],
+    [
+      "2 I 2027",
       "Prezes związku od 1972 roku",
       "Ryszard Weisbrodt kierował okręgowym związkiem tenisa stołowego co najmniej do 1996 roku. Dopisaliśmy też wynik barażu z 2016 roku, w którym zamiast MRKS zagrał Chrobry Międzyzdroje.",
       "kronika/15"
@@ -16876,6 +16892,14 @@ window.MRKS = {
     "1133": [
       "Jacek Mielewczyk jedzie na mistrzostwa Polski",
       "Gazeta przedstawiła szanse zawodników AZS AWF i dodała, że do Gorzowa pojechał też J. Mielewczyk z MRKS."
+    ],
+    "1135": [
+      "MRKS na liście uczestników",
+      "Do hali WSWF w Oliwie miały przyjechać kluby z Węgier, NRD, Austrii i kilku polskich miast. Gazeta wymieniła też MRKS."
+    ],
+    "1136": [
+      "Grubba i Kucharski przegrywają w Oliwie",
+      "Obaj odpadli z zawodnikami niżej notowanymi. Drużynowo wygrał AZS WSWF Gdańsk, a wśród kobiet zespół z Budapesztu."
     ]
   },
   "matches": [
@@ -31254,19 +31278,19 @@ window.MRKS = {
     ],
     [
       5,
-      50,
+      51,
       "Amatorzy w hali na Zaspie",
       "Stoczniowe ognisko „Wyspa”, turnieje strażaków i mistrzostwa Polski amatorów."
     ],
     [
       5,
-      67,
+      68,
       "Smykowska, Kich i druga liga",
       "Lata 1990–1993, złoto Dariusza Kicha na spartakiadzie i utrata dwóch sponsorów."
     ],
     [
       5,
-      82,
+      83,
       "Kich i Piński po latach",
       "Medale mistrzostw Europy kadetów, ekstraklasy i mistrzostw Polski weteranów."
     ],
