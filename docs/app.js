@@ -196,7 +196,7 @@ uses('medale',D.medalLead,...D.medalNotes,...D.medals.map(m=>`[${m[7]}]`));
 uses('kalendarium',...D.calendar.map(c=>c[1]));
 uses('skrot',...D.short.map(c=>c[2]));
 uses('sezony',D.seasonNote,...D.seasons.flatMap(s=>[s[1],s[2]]));
-uses('sale',...D.halls.map(h=>h[2]));
+uses('sale',...D.places.map(p=>p[4]),...D.halls.map(h=>h[2]));
 uses('mecze',...D.matches.map(r=>`[${r[7].split(',').filter(n=>/^\d+$/.test(n))}]`));
 uses('sklady',...D.lineups.map(r=>`[${r[3]}]`));
 D.questions.forEach(q=>uses('pytania/'+q[3],q[1]));
@@ -758,9 +758,21 @@ main.addEventListener('change',e=>{
  keep();leaving=true;location.hash=dayPath(dayCode(m,d));
 });
 main.addEventListener('submit',e=>{if(e.target.matches('.seek'))e.preventDefault();});
+// Mapa: linia brzegu i kolej z OpenStreetMap, punkty w kolejności listy pod rysunkiem.
+function placesMap(){
+ const {size:[w,h],water,rail}=D.map,names=[[516,36,'Zatoka Gdańska','sea'],[600,222,'Nowy Port'],[100,255,'Zaspa'],[175,560,'Wrzeszcz'],[588,660,'Ostrów'],[392,846,'Śródmieście']];
+ return `<figure class="places" aria-labelledby="mapa-tytul"><h2 id="mapa-tytul">Miejsca na mapie</h2>
+ <div class="cols"><svg viewBox="0 0 ${w} ${h}" role="img" aria-label="Mapa Gdańska od Zaspy i Nowego Portu po Śródmieście. Sześć ponumerowanych punktów opisuje lista pod rysunkiem.">
+ <path class="water" fill-rule="evenodd" d="${water}"/><path class="rail" d="${rail}"/>
+ ${names.map(([x,y,t,c])=>`<text x="${x}" y="${y}"${c?` class="${c}"`:''}>${t}</text>`).join('')}
+ ${D.places.map(([x,y],i)=>`<g class="pin"><circle cx="${x}" cy="${y}" r="27"/><text x="${x}" y="${y+12}">${i+1}</text></g>`).join('')}</svg>
+ <ol>${D.places.map(([,,when,name,text])=>`<li><span class="meta">${esc(when)}</span><h3>${esc(name)}</h3>${para(text)}</li>`).join('')}</ol></div>
+ <figcaption>${tidy('Punkty stoją według dzisiejszych adresów, a na Ostrowiu i przy Załogowej w przybliżeniu. Linia brzegu i tory też są dzisiejsze.')} Dane mapy: <a href="https://www.openstreetmap.org/copyright">© autorzy OpenStreetMap</a>, ODbL.</figcaption></figure>`;
+}
 function halls(){
  return `<article class="reader"><div class="crumb"><a href="#kronika">← Kronika</a></div>
  ${section('Miejsca','Gdzie grała sekcja','Od stoczniowej sali na Ostrowiu przez szkoły do hali na Zaspie. Zebraliśmy to, co o miejscach gry mówią gazety, klub i radiowe wspomnienie.')}
+ ${placesMap()}
  <div class="prose">${D.halls.map(([when,name,text,pic])=>`<h2>${esc(name)}</h2><span class="meta">${esc(when)}</span>${text.split('\n').map(para).join('')}${pic?figure(view(pic)):''}`).join('')}</div>
  <a class="related" href="#pytania"><span class="meta">Kwerenda</span>Masz zdjęcie sali albo drużyny z tamtych lat? ${arrow}</a>
  <a class="related" href="#zdjecia"><span class="meta">Fotografie</span>Miejsca i ludzie ${arrow}</a></article>`;
@@ -1101,7 +1113,7 @@ entry('mecze','Kronika','Mecz po meczu',D.matches.map(r=>`${squadName(r[2])}, ${
 [...rivals].map(([s,name])=>[s,name,D.matches.filter(r=>r[3]===name)]).sort((a,b)=>b[2].length-a[2].length).forEach(([s,name,rows])=>entry('mecze/'+s,'Rywal • '+games(rows.length),name,[`${name}: ${balance(rows)}`,...rows.map(r=>`${name} ${r[5]}, ${squadName(r[2])}, ${matchLine(r,true).join(', ')}`).reverse()],'MRKS mecze wyniki bilans'));
 entry('sklady','Kronika','Kto grał w lidze',D.lineups.map(r=>`${r[0]}, ${r[2]}, ${squadName(r[1])}: ${r[5].map(p=>p[0]).join(', ')}`),'składy drużyn i bilanse zawodników');
 entry('rekordy','Kronika','Rekordy',['Najdłuższe serie zwycięstw, najlepszy sezon w singlu, najwięcej wygranych i medali'],'rekord statystyki najlepszy najlepsza najwięcej seria ranking skuteczność');
-entry('sale','Kronika','Gdzie grała sekcja',D.halls.map(([a,b,c])=>`${b}, ${a}. ${c}`));
+entry('sale','Kronika','Gdzie grała sekcja',[...D.places.map(p=>`${p[3]}, ${p[2]}. ${p[4]}`),...D.halls.map(([a,b,c])=>`${b}, ${a}. ${c}`)],'mapa miejsca adres gdzie');
 entry('pytania','Kwerenda','Czego jeszcze nie wiemy',D.questions.map(q=>q[0]),'kontakt zgłoś wyślij oddać przekazać podarować udostępnić zdjęcie fotografia album dokument pamiątka dyplom skan wspomnienie adres mail email e-mail telefon');
 D.questions.forEach(([q,a,,mark,seek])=>entry('pytania/'+mark,'Pytanie',q,[seek,a]));
 entry('nowosci','Kronika','Co nowego w kronice',D.news.flatMap(([a,b,c])=>[a+' '+b,c]));
