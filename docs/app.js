@@ -1280,7 +1280,7 @@ function find(){
 // Po wybraniu wyniku przewijamy do pierwszego fragmentu, w którym są szukane słowa.
 const words=el=>{const w=document.createTreeWalker(el,4);let s='';while(w.nextNode())s+=w.currentNode.data+' ';return s;};
 function showHit(ps){
- const spot=[...main.querySelectorAll('p,li,tr,dd,.prose h2,blockquote,summary')].find(el=>every(ps,'loose',norm(words(el))));
+ const spot=[...main.querySelectorAll('p,li,tr,dt,dd,.prose h2,blockquote,summary')].find(el=>every(ps,'loose',norm(words(el))));
  if(!spot)return;
  const shut=spot.closest('details:not([open])');
  if(shut){if(!shut.matches('.season'))return;shut.open=true;}

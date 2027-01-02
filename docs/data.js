@@ -113,7 +113,7 @@ window.MRKS = {
         "W czerwcu 1984 roku, podczas Dni Morza, reprezentacja Gdańska grała u siebie z Rostockiem. Mężczyźni wygrali 12:6, a kobiety przegrały 3:7. W turnieju indywidualnym Jacek Mielewczyk, Jacek Maksoń i Zbigniew Matuszak zajęli trzy pierwsze miejsca. Małgorzata Kattan była druga wśród kobiet.[1035]",
         "Jesienią 1984 roku mężczyźni rozpoczęli walkę o II ligę od wyjazdowego zwycięstwa 10:5 nad Gwiazdą Bydgoszcz.[11,14,15] W Bydgoszczy Jacek Mielewczyk wygrał cztery single, a Jacek Maksoń i Krzysztof Piński po dwa. Po trzech kolejkach tylko MRKS miał w strefie pomorskiej komplet punktów. Na półmetku, w lutym 1985 roku, był drugi wśród dziesięciu drużyn z dorobkiem 15:3.[1044] W kwietniu 1985 roku skończył ligę międzywojewódzką na drugim miejscu. Wygrała druga drużyna AZS AWF Gdańsk i to ona zapewniła sobie udział w barażach o II ligę.[15,217,253]",
         "Kobiety zaczęły sezon 1984/85 w II lidze od dwóch derbów z AZS AWF. Oba mecze przegrały 1:9, a punkty dla MRKS zdobyła Małgorzata Kattan.[216] Budowlanym Poznań uległy 1:9 i 2:8. W listopadzie przegrały ze Spółdzielcą Koszalin 2:8, a w rewanżu zremisowały 5:5. Po tych sześciu meczach miały jeden punkt i ostatnie miejsce w tabeli.[691,1039] W grudniu w gdańskiej lidze okręgowej męska drużyna MRKS prowadziła w tabeli dwunastu zespołów, a kobieca była trzecia wśród sześciu.[1040] W czerwcu 1985 roku MRKS był na liście sześciu drużyn zgłoszonych do barażu o ligę międzywojewódzką kobiet w Słupsku. Gazeta nie podała, który to zespół. Prawdopodobnie ten, który wygrał wtedy gdańską ligę okręgową, 18:2 w punktach. Wyniku barażu nie znaleźliśmy. Mężczyźni zajęli w lidze okręgowej trzecie miejsce w swojej grupie.[692,1002]",
-        "W maju 1985 roku tenisistki pojechały do Płocka na turniej trzech drużyn II ligi, ale Spółdzielca z Koszalina nie przyjechał. W sobotę po pierwszym secie meczu z WLKS Płock kierownik gdańszczanek przerwał grę. Nie zgadzał się na zmianę kolejności spotkań i powiedział, że zespół zagra dopiero w niedzielę. Sędzia przekonywał go przez pół godziny, a potem przyznał gospodyniom walkower. „Dziennik Bałtycki” przedrukował ostrą depeszę PAP „bez naszego komentarza”.[211] Jesienią 1985 roku przegrały dwa ligowe mecze z AZS AWF, 4:6 i 3:7. Gazeta umieściła je w III lidze. Kattan zdobyła w nich cztery punkty, a Ewa Kobylarz trzy.[221]",
+        "W maju 1985 roku tenisistki pojechały do Płocka na turniej trzech drużyn II ligi, ale Spółdzielca z Koszalina nie przyjechał. W sobotę po pierwszym secie meczu z WLKS Płock kierownik gdańszczanek przerwał grę. Nie zgadzał się na zmianę kolejności spotkań i powiedział, że zespół zagra dopiero w niedzielę. Sędzia przekonywał go przez pół godziny, a potem przyznał gospodyniom walkower. „Dziennik Bałtycki” przedrukował ostrą depeszę PAP „bez naszego komentarza”.[211] Jesienią 1985 roku przegrały w II lidze dwa mecze z AZS AWF, 4:6 i 3:7. Kattan zdobyła w nich cztery punkty, a Ewa Kobylarz trzy.[221] Po pierwszej rundzie były piąte wśród sześciu drużyn.[1061]",
         "W sezonie 1985/86 mężczyźni wygrali wszystkie mecze pierwszej rundy ligi międzywojewódzkiej. Na początku marca 1986 roku prowadzili w tabeli z 18 punktami i bilansem gier 90:30, przed Mlexerem Elbląg. Druga drużyna kobiet była na tym szczeblu piąta.[331] Klub miał też zespoły w lidze okręgowej. Po pierwszej rundzie kobiety były tam trzecie, a mężczyźni drudzy w swojej grupie. Końcowych tabel nie znaleźliśmy.[313,315] Wiosną MRKS próbował odzyskać swojego wychowanka Tadeusza Klimkowskiego. Grał on w Pogoni Lębork, która właśnie spadła z ekstraklasy, i według „Głosu Pomorza” był w niej najlepszy. Klimkowski kończył wtedy studia na gdańskiej AWF i chciał zostać w Lęborku jeszcze przez sezon.[693] Później przez wiele lat trenował młodzież we Francji i napisał książkę „Szansa na sukces”.[889]",
         "W lutym 1987 roku Janusz Woźniak przedstawił klub w „Dzienniku Bałtyckim”. W pięciu sekcjach trenowało 507 osób pod opieką 23 trenerów i instruktorów. Siedmiu z nich miało pełne etaty. Pieniądze dawały Morski Port Handlowy i Gdańska Stocznia Remontowa. Według gazety najstarszy zawodnik sekcji tenisa stołowego miał 17 lat, a najstarsza zawodniczka 16. Kobiety grały w tym czasie w lidze międzywojewódzkiej.[642] Jesienią 1986 roku przegrały w Słupsku z tamtejszym MKS 6:10, a w ósmej kolejce z MKS Lębork 5:10.[694,696]",
         "W sezonie 1986/87 mężczyźni grali już w II lidze. W grudniu przegrali dwa razy z drugą drużyną AZS AWF, 5:10 i 3:10, a potem dwa razy z Sanem Poznań. Po pierwszej rundzie byli czwarci wśród sześciu drużyn.[695,697] W Lęborku po porażce 5:10 wygrali z Pogonią 10:8. Piński wygrał w tych meczach dwie i trzy gry.[698] Po dwóch zwycięstwach 10:7 nad Stellą Gniezno mieli w lutym tyle samo punktów co Pogoń. Prowadziły rezerwy AZS AWF, ale nie miały prawa awansu, więc o baraże walczyły MRKS i Pogoń.[699]",
@@ -4991,6 +4991,10 @@ window.MRKS = {
     [
       "„Dziennik Bałtycki”, 18 XI 1985, nr 247, s. 6, Gdańska Stocznia Remontowa łowcą trofeów w rekreacji.",
       "https://bibliotekacyfrowa.eu/Content/48452/outimg-0001.pdf#page=6"
+    ],
+    [
+      "„Dziennik Bałtycki”, 23 XII 1985, nr 277, s. 6, W drugich ligach tenisa stołowego.",
+      "https://bibliotekacyfrowa.eu/Content/48482/outimg-0001.pdf#page=6"
     ]
   ],
   "extra39": [
@@ -12408,6 +12412,12 @@ window.MRKS = {
   "news": [
     [
       "2 I 2027",
+      "Sezon 1985/86 w II lidze kobiet",
+      "Tabela z grudnia 1985 roku rozstrzygnęła, w której lidze grały tenisistki MRKS. Była to II liga, a nie III, jak napisała gazeta po derbach z AZS AWF.",
+      "sezon/1985"
+    ],
+    [
+      "2 I 2027",
       "Sport w stoczni w 1985 roku",
       "Do rozdziału 5 dopisaliśmy artykuł o stoczniowym ognisku „Wyspa”. Pożyczało ono MRKS stroje dla piłkarzy, a jego zawodnik Eugeniusz Górecki wygrał amatorskie Grand Prix Polski.",
       "kronika/5"
@@ -13066,13 +13076,13 @@ window.MRKS = {
         ],
         [
           "1988",
-          231,
-          "1–132, 205–303"
+          237,
+          "1–138, 205–303"
         ],
         [
           "1989",
-          213,
-          "2–55, 60–74, 76–125, 129–130, 205–208, 210–297"
+          219,
+          "2–56, 58–74, 76–130, 205–208, 210–297"
         ],
         [
           "1990",
@@ -14029,7 +14039,7 @@ window.MRKS = {
     ],
     [
       "1985/86",
-      "|Derby z AZS AWF 4:6 i 3:7. Gazeta pisze o III lidze.[221]",
+      "II liga|5. miejsce wśród sześciu drużyn po pierwszej rundzie. Końcowej tabeli nie znamy.[1061]",
       "liga międzywojewódzka|1. miejsce po pierwszej rundzie, komplet zwycięstw.[315]",
       5
     ],
@@ -16108,6 +16118,10 @@ window.MRKS = {
     "1060": [
       "Ognisko „Wyspa” i stoczniowa spartakiada",
       "Artykuł o sporcie w Gdańskiej Stoczni Remontowej. Opisuje zakładowe zawody, ligi i turnieje Grand Prix oraz halę na Zaspie, którą zarządzał MRKS."
+    ],
+    "1061": [
+      "Tenisistki MRKS w II lidze",
+      "Tabela po pierwszej rundzie sezonu 1985/86. MRKS był piąty wśród sześciu drużyn, a prowadził AZS AWF Gdańsk."
     ]
   },
   "matches": [
@@ -17390,9 +17404,9 @@ window.MRKS = {
       "AZS AWF Gdańsk",
       "",
       "4:6",
-      "liga nieustalona",
-      "221",
-      "gazeta pisze o III lidze",
+      "II liga",
+      "221,1061",
+      "relacja podaje III ligę, tabela z grudnia II ligę",
       5
     ],
     [
@@ -17402,9 +17416,9 @@ window.MRKS = {
       "AZS AWF Gdańsk",
       "",
       "3:7",
-      "liga nieustalona",
-      "221",
-      "gazeta pisze o III lidze",
+      "II liga",
+      "221,1061",
+      "relacja podaje III ligę, tabela z grudnia II ligę",
       5
     ],
     [
@@ -30003,6 +30017,10 @@ window.MRKS = {
     [
       "Mecz i set",
       [
+        [
+          "Singel, debel, mikst",
+          "Gra pojedyncza, podwójna i mieszana. W deblu partnerzy odbijają piłkę na zmianę. W mikście parę tworzą kobieta i mężczyzna. Tak w 1988 roku Magdalena Kucharska i Eugeniusz Górecki zostali mistrzami Polski amatorów.[1036]"
+        ],
         [
           "Dwa i pół punktu",
           "Za wygranego singla zawodnik dostaje w relacjach punkt, a za wygranego debla każdy z partnerów dostaje pół. W marcu 1994 roku tenisistki MRKS pokonały Mlexer Elbląg 10:3. Anna Smykowska zdobyła 3,5 punktu, Daria Dzierzbicka i Anna Wojewnik po 2,5, a Małgorzata Lindner 1,5. Razem daje to dziesięć.[342]"
