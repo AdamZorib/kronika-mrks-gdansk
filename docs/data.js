@@ -152,14 +152,14 @@ window.MRKS = {
         "W listopadzie 1989 roku Dariusz Kich wygrał w hali MRKS strefowy turniej juniorów młodszych, a Piotr Szapski był trzeci wśród juniorów.[1038] W tym samym miesiącu P. Niewczas wygrał tam turniej wojewódzki.[517]",
         "Na początku marca 1990 roku „Dziennik Bałtycki” podał wyniki mistrzostw Wybrzeża seniorów w hali MRKS. Całe podium singla zajęli gospodarze: Krzysztof Piński, Andrzej Truszczyński i Piotr Szapski. Debla wygrali Robert Sak i Dariusz Kich przed Dariuszem Redzimskim i Truszczyńskim. Małgorzata Kich była druga w singlu i w mikście z Redzimskim. Debla wygrała z Iloną Gajkowską, wtedy zawodniczką Agro-Kociewia Starogard.[1041]",
         "W połowie marca 1990 roku D. Kich zwyciężył w strefowym turnieju juniorów.[518] Na początku maja 1990 roku „Dziennik Bałtycki” podał, że Dariusz Kich zdobył w Koszalinie brązowy medal Ogólnopolskiej Spartakiady Młodzieży wśród juniorów młodszych.[384]",
-        "Na środę 6 czerwca 1990 roku klub zaprosił na Zaspę uczennice i uczniów szkół podstawowych z całego Trójmiasta. Wystarczyło przyjść z legitymacją, rakietką i strojem sportowym. Nagrody dla finalistek i finalistów ufundował Andrzej Grubba.[396]",
+        "Na środę 6 czerwca 1990 roku klub zaprosił na Zaspę uczennice i uczniów szkół podstawowych z całego Trójmiasta. Wystarczyło przyjść z legitymacją, rakietką i strojem sportowym. Nagrody dla finalistek i finalistów ufundował Andrzej Grubba.[396] Na początku lipca gazeta podała wyniki turnieju o jego nagrodę w hali MRKS, zapewne tego samego. Zagrało 218 uczennic i uczniów z 17 szkół. Wśród dziewcząt najlepsze były Daria Dzierzbicka i Joanna Dobrolińska, uczennice gdańskich podstawówek. Rok później obie stały na podium mistrzostw Wybrzeża juniorek młodszych jako zawodniczki MRKS.[1159,387]",
         "W listopadzie 1979 roku ognisko TKKF „Wyspa” wygrało w Wejherowie turniej ośmiu drużyn z województwa. Działało przy Gdańskiej Stoczni Remontowej. Najlepszy w turnieju indywidualnym był jego zawodnik Janusz Bilik, najpewniej ten sam, który grał wcześniej w Motławie i MRKS.[1132]",
         "W styczniu 1982 roku „Dziennik Bałtycki” opisał gdańskie ognisko TKKF „Dębinki”. Przychodzili tam grać „czołowi kiedyś wyczynowi tenisiści stołowi”. Gazeta wymieniła Stępnia, Bilika, Niedziałkowskiego i Linstaedta.[1144] Bogdan Niedziałkowski w marcu 1981 roku był najlepszy w turnieju „Dębinek” w starszej grupie wiekowej.[1143] W listopadzie 1982 roku w Gdyni Jacek Gąsiorowski zajął drugie miejsce, a Janusz Bilik trzecie. Obaj reprezentowali „Wyspę”. Zagrało 50 amatorów.[1146]",
         "W listopadzie 1983 roku w Pałacu Kultury i Nauki w Warszawie rozegrano pierwsze mistrzostwa Polski amatorów. Magdalena Kucharska i Tomasz Syczyło z gdyńskiego „Dokera” wygrali miksta. W singlu Kucharska i Eugeniusz Górecki z „Wyspy” zdobyli wicemistrzostwo. Kucharska przegrała finał dopiero na przewagi.[1129]",
         "Pod koniec czerwca 1984 roku szóstą edycję amatorskiej ligi Gdańska wygrała „Wyspa”, ognisko TKKF przy Stoczni Remontowej. Jej zawodnik Eugeniusz Górecki zajął drugie miejsce w klasyfikacji indywidualnej.[1082] W lutym 1985 roku ognisko zaprosiło amatorów na Grand Prix Gdańska. Zapowiedź w „Dzienniku Bałtyckim” wymieniała już dwanaście stołów w hali na Zaspie.[49]",
         "W grudniu 1984 roku Magdalena Kucharska zdobyła w Warszawie mistrzostwo Polski amatorek w singlu. Wśród mężczyzn wygrał Tomasz Syczyło. Gazeta nazwała oboje reprezentantami Gdyni. Jacek Gąsiorowski był szósty w singlu i drugi w deblu, a Eugeniusz Górecki zajął w singlu czternaste miejsce.[1099]",
         "W listopadzie 1985 roku gazeta opisała sport w Gdańskiej Stoczni Remontowej. W turnieju tenisa stołowego na zakładowej spartakiadzie grało kilkanaście drużyn. Eugeniusz Górecki z wydziału siłowni okrętowych wygrał całoroczny cykl Grand Prix Polski amatorów. Wśród kobiet najlepsza była Magdalena Kucharska, przy której gazeta podała Gdynię.[1060,1100] Ognisko „Wyspa” pożyczało też MRKS koszulki i spodenki dla piłkarzy.[1060] W grudniu w ogólnopolskim turnieju „TOP-12” amatorów Borkowski był pierwszy, a Górecki drugi. Wśród kobiet wygrała Kucharska, wtedy zawodniczka gdyńskiego „Dokera”.[1137] W lutym 1986 roku zakończył się cykl Grand Prix Gdańska. Trzy pierwsze miejsca zajęli w nim zawodnicy „Wyspy”: Sławomir Borkowski, Górecki i Jacek Gąsiorowski.[1089]",
-        "Na 13 września 1986 roku „Wyspa” zapowiedziała w hali MRKS turniej czteroosobowych drużyn.[1076] Później gazeta podała, że w turnieju „Wyspy” grało czternaście zespołów i zwyciężyli gospodarze.[1084] W październiku o puchar komendanta wojewódzkiego straży pożarnych grały drużyny z dwudziestu jednostek. Wygrała Portowa Straż Pożarna w Gdyni przed Terenową Zawodową Strażą Pożarną w Sopocie.[1063] Na czwartek 23 października „Wyspa” zapowiedziała turniej o Puchar Października. Zapisy przyjmowano na miejscu.[1062] Strażacy grali na Zaspie także pod koniec lutego 1992 roku. Z zawodników dziewięciu jednostek najlepszy był Waldemar Stefański z Gdańska.[1071]",
+        "Na 2 września 1986 roku „Wyspa” zapowiedziała w hali MRKS rozgrywki II ligi ognisk TKKF, a na 13 września turniej czteroosobowych drużyn.[1076,1160] Później gazeta podała, że w turnieju „Wyspy” grało czternaście zespołów i zwyciężyli gospodarze.[1084] W październiku o puchar komendanta wojewódzkiego straży pożarnych grały drużyny z dwudziestu jednostek. Wygrała Portowa Straż Pożarna w Gdyni przed Terenową Zawodową Strażą Pożarną w Sopocie.[1063] Na czwartek 23 października „Wyspa” zapowiedziała turniej o Puchar Października. Zapisy przyjmowano na miejscu.[1062] Strażacy grali na Zaspie także pod koniec lutego 1992 roku. Z zawodników dziewięciu jednostek najlepszy był Waldemar Stefański z Gdańska.[1071]",
         "Na początku maja 1987 roku gazeta podała wynik turnieju amatorów w Gdańsku. Pierwsze trzy miejsca zajęli zawodnicy „Wyspy”: Eugeniusz Górecki, Jacek Gąsiorowski i Z. Tietianiec. Czwarty był Stępień z gdyńskiego „Dokera”.[1138]",
         "We wrześniu 1987 roku ognisko „Wyspa” zaprosiło do hali MRKS najlepszych amatorów z całego kraju. Wygrał Marek Przybyłowicz z Warszawy. Z gospodarzy najlepszy był Zdzisław Kurowski, który zajął trzecie miejsce. Sławomir Borkowski miał rękę w gipsie i tylko kibicował. Gazeta przypomniała, że hala MRKS powstała dzięki pieniądzom stoczni i mieści dwanaście stołów.[516] Turniej urządzono z okazji 35-lecia stoczni i 10-lecia „Wyspy”.[1090]",
         "Na początku grudnia 1987 roku „Dziennik Bałtycki” podsumował Grand Prix Polski amatorów, w którym grało około 500 osób. Sławomir Borkowski zajął czwarte miejsce, a Eugeniusz Górecki piętnaste. Jacek Gąsiorowski wygrał grupę B i awansował do grupy A. Magdalena Kucharska była trzecia wśród kobiet.[1102]",
@@ -5435,6 +5435,14 @@ window.MRKS = {
     [
       "„Dziennik Bałtycki”, 3 VII 1986, nr 154, s. 2, M. Kucharska wicemistrzynią świata.",
       "https://bibliotekacyfrowa.eu/Content/49683/outimg-0001.pdf#page=2"
+    ],
+    [
+      "„Dziennik Bałtycki”, 2 VII 1990, nr 151, s. 6, Wybrzeżowy przeplataniec, turniej o nagrodę Andrzeja Grubby.",
+      "https://bibliotekacyfrowa.eu/Content/52284/55061.pdf#page=6"
+    ],
+    [
+      "„Dziennik Bałtycki”, 30–31 VIII 1986, nr 202, s. 2, Z życia TKKF.",
+      "https://bibliotekacyfrowa.eu/Content/50968/54800.pdf#page=2"
     ]
   ],
   "extra39": [
@@ -12923,6 +12931,12 @@ window.MRKS = {
   "news": [
     [
       "2 I 2027",
+      "Turniej o nagrodę Andrzeja Grubby",
+      "W 1990 roku do hali MRKS przyszło 218 uczniów z 17 szkół. Wśród najlepszych były Daria Dzierzbicka i Joanna Dobrolińska, które rok później zdobywały medale dla MRKS.",
+      "kronika/5"
+    ],
+    [
+      "2 I 2027",
       "Kucharska wicemistrzynią świata",
       "W 1986 roku Magdalena Kucharska zdobyła w Rzymie srebro mistrzostw świata weteranów. Dwa lata wcześniej w Helsinkach wygrała złoto.",
       "kronika/5"
@@ -17119,6 +17133,14 @@ window.MRKS = {
     "1158": [
       "Magdalena Kucharska druga na świecie",
       "W mistrzostwach świata weteranów w Rzymie grało 1,5 tysiąca osób na 60 stołach. Waldemar Stępień z „Dokera” zajął dziesiąte miejsce."
+    ],
+    "1159": [
+      "218 uczniów w hali MRKS",
+      "Turniej o nagrodę Andrzeja Grubby zgromadził dzieci z 17 szkół Trójmiasta. W klasyfikacji szkół wygrała SP 80 w Gdańsku."
+    ],
+    "1160": [
+      "II liga ognisk TKKF na Zaspie",
+      "„Wyspa” zapowiedziała rozgrywki na wtorek 2 września o godzinie 17."
     ]
   },
   "matches": [
