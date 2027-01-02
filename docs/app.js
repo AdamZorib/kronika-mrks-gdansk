@@ -1188,26 +1188,28 @@ for(const r of archiveIndex)if(r.recent)entry('archiwum/'+r.id,'Prasa • '+r.da
 
 entry('poczatki','Początki','Kiedy powstała sekcja?',[D.originLead,...D.origins.flat(),...D.notes],'data założenia rok powstania');
 D.chapters.forEach((c,i)=>entry('kronika/'+(i+1),'Kronika • '+c.date,c.title,[...c.body,...D.finals.filter(f=>f.chapter===i+1).flatMap(f=>[f.caption,...f.rows.slice(1).map(r=>r.join(' '))])]));
+// Część rozdziału prowadzi prosto do swojego śródtytułu. Jej opis działa jak słowa kluczowe.
+D.chapters.forEach((c,i)=>{const heads=D.heads.filter(h=>h[0]===i+1);heads.forEach((h,k)=>entry(`kronika/${i+1}/${k+1}`,`Kronika • rozdział ${i+1}`,h[2],[h[3],...c.body.slice(h[1]-1,heads[k+1]?heads[k+1][1]-1:undefined)],h[3]));});
 D.photos.forEach((p,i)=>entry('ludzie/'+(i+1),'Ludzie • '+p.stamp,names[i],[p.story,p.caption,p.credit,p.head]));
 views.forEach(v=>entry('zdjecia/'+v.n,'Fotografia • '+v.stamp,v.title,[v.caption,v.alt,v.author]));
 D.papers.forEach((p,i)=>entry('prasa/'+(i+1),'Prasa • '+p.date,p.title,[p.lead,...p.parts.flatMap(([t,b,pics])=>[t,b,...pics.flatMap(([pic,a,n])=>[a,D.pressCap[n],D.transcripts[pic]])]),...(p.foot||[])]));
 D.people.forEach(([n,paths],i)=>{const own=medalsOf(i+1);entry('osoby/'+(i+1),own.length?'Osoba • medale: '+own.length:'Osoba',fullName(n),[...own.map(m=>`${m[0]}, ${m[1]}, ${m[3]}, ${place(m)}`),fullName(n)+' • '+paths.map(p=>(kinds[key(p)]+' '+(p.split('/')[1]||'')).trim()).join(', ')]);});
 entry('skrot','Kronika','Historia w trzy minuty',D.short.map(([a,b,c])=>a+'. '+b+'. '+c),'skrót streszczenie w skrócie najważniejsze');
-entry('medale','Kronika','Medale i tytuły',[D.medalLead,...D.medalNotes]);
+entry('medale','Kronika','Medale i tytuły',[D.medalLead,...D.medalNotes],'mrks zdobył zdobyła zdobyli medal tytuł mistrzostwo mistrz mistrzyni wicemistrz polski kraju złoto srebro brąz sukcesy osiągnięcia najlepszy wynik klubu');
 entry('kalendarium','Kronika','Kalendarium',D.calendar.map(([a,b])=>a+' '+b));
 entry('dzien','Kronika','Kartka z kalendarza',['Mecze, wydarzenia i gazety z wybranego dnia roku'],'tego dnia rocznica urodziny data dzień');
-entry('sezony','Kronika','Sezon po sezonie',D.seasons.flatMap(([s,w,m])=>[w&&`${s}, kobiety: ${w.replace('|',' ')}`,m&&`${s}, mężczyźni: ${m.replace('|',' ')}`].filter(Boolean)));
+entry('sezony','Kronika','Sezon po sezonie',D.seasons.flatMap(([s,w,m])=>[w&&`${s}, kobiety: ${w.replace('|',' ')}`,m&&`${s}, mężczyźni: ${m.replace('|',' ')}`].filter(Boolean)),'mrks grał grała grali klub liga ligi ekstraklasa awans awansował spadek spadł miejsce tabela historia sezony');
 D.seasons.forEach(([s,w,m])=>entry('sezon/'+s.slice(0,4),'Sezon','Sezon '+s,[w&&`Kobiety: ${w.replace('|',' ')}`,m&&`Mężczyźni: ${m.replace('|',' ')}`].filter(Boolean)));
 entry('mecze','Kronika','Mecz po meczu',D.matches.map(r=>`${squadName(r[2])}, ${r[3]} ${r[5]}, ${matchLine(r,true).join(', ')}`),'wyniki spotkań z rywalami');
 [...rivals].map(([s,name])=>[s,name,D.matches.filter(r=>r[3]===name)]).sort((a,b)=>b[2].length-a[2].length).forEach(([s,name,rows])=>entry('mecze/'+s,'Rywal • '+games(rows.length),name,[`${name}: ${balance(rows)}`,...rows.map(r=>`${name} ${r[5]}, ${squadName(r[2])}, ${matchLine(r,true).join(', ')}`).reverse()],'MRKS mecze wyniki bilans'));
 entry('sklady','Kronika','Kto grał w lidze',D.lineups.map(r=>`${r[0]}, ${r[2]}, ${squadName(r[1])}: ${r[5].map(p=>p[0]).join(', ')}`),'składy drużyn i bilanse zawodników');
 entry('rekordy','Kronika','Rekordy',['Najdłuższe serie zwycięstw, najlepszy sezon w singlu, najwięcej wygranych i medali'],'rekord statystyki najlepszy najlepsza najwięcej seria ranking skuteczność');
-entry('opis','Kronika','O kronice',['Skąd są informacje, jak je sprawdzamy, jak cytować i gdzie zgłosić błąd.','Treningi i zapisy prowadzi klub. Tu jest link do strony naboru.'],'trening treningi trenować zapisy zapisać nabór dzieci dorosłych nauka godziny grafik składka cena cennik koszt kosztuje telefon adres klubu kontakt błąd na stronie pomyłka poprawka zgłoś prywatność cookies rodo autor redakcja cytowanie pobierz dane csv');
+entry('opis','Kronika','O kronice',['Skąd są informacje, jak je sprawdzamy, jak cytować i gdzie zgłosić błąd.','Treningi i zapisy prowadzi klub. Tu jest link do strony naboru.'],'trening treningi trenować zapisy zapisać nabór dzieci dorosłych nauka godziny grafik składka cena cennik koszt kosztuje można przyjść pograć zagrać grać telefon adres klubu kontakt błąd na stronie pomyłka poprawka zgłoś prywatność cookies rodo autor redakcja cytowanie pobierz dane csv');
 entry('quiz','Kronika','Co wiesz o MRKS?',['Quiz. Dziesięć pytań o klub, halę i ludzi.'],'quiz zagadki test wiedzy pytania dla dzieci');
 entry('trenerzy','Kronika','Trenerzy i prezesi MRKS',D.staff.flatMap(g=>g[1].map(([a,b,c])=>b.join(', ')+', '+a+'. '+c)),'pierwszy trener prezes wiceprezes szkoleniowiec kierownik zarząd władze klubu');
 entry('slowniczek','Kronika','Słowniczek',[...D.terms.flatMap(g=>g[1].map(([a,b])=>a+'. '+b)),...D.formats.map(f=>f[1]+'. '+f[2])],'słownik hasła skróty pojęcia znaczenie co to zasady punktacja');
 D.terms.forEach(g=>g[1].forEach(([a,b])=>entry('slowniczek','Słowniczek',a,[b])));
-entry('sale','Kronika','Gdzie grała sekcja',[...D.places.map(p=>`${p[3]}, ${p[2]}. ${p[4]}`),...D.halls.map(([a,b,c])=>`${b}, ${a}. ${c}`)],'mapa miejsca adres gdzie');
+entry('sale','Kronika','Gdzie grała sekcja',[...D.places.map(p=>`${p[3]}, ${p[2]}. ${p[4]}`),...D.halls.map(([a,b,c])=>`${b}, ${a}. ${c}`)],'mapa miejsca adres gdzie hala hali sala stoły stół meissnera zaspa dojazd');
 entry('pytania','Kwerenda','Czego jeszcze nie wiemy',D.questions.map(q=>q[0]),'kontakt zgłoś wyślij oddać przekazać podarować udostępnić zdjęcie fotografia album dokument pamiątka dyplom skan wspomnienie adres mail email e-mail telefon');
 D.questions.forEach(([q,a,,mark,seek])=>entry('pytania/'+mark,'Pytanie',q,[seek,a]));
 entry('nowosci','Kronika','Co nowego w kronice',D.news.flatMap(([a,b,c])=>[a+' '+b,c]));
@@ -1221,7 +1223,7 @@ function stem(w){
  const cut=w.replace(endings,'');
  return cut.length>(w.length>4?3:2)?cut:w.replace(/[aeiouy]$/,'');
 }
-const soft=[[/dz$/,'(?:dz|g)'],[/g$/,'(?:g|dz)'],[/[kc]$/,'[kc]'],[/rz$/,'rz?']];
+const soft=[[/ek$/,'e?[kc]'],[/([b-df-hj-np-tvwxz])k$/,'$1e?[kc]'],[/dz$/,'(?:dz|g)'],[/g$/,'(?:g|dz)'],[/[kc]$/,'[kc]'],[/rz$/,'rz?']];
 // „lata 70.” to dowolny rok z tej dekady.
 const decades={dwudziest:'20',trzydziest:'30',czterdziest:'40',piecdziesiat:'50',szescdziesiat:'60',siedemdziesiat:'70',osiemdziesiat:'80',dziewiecdziesiat:'90'};
 function decade(text){
@@ -1249,10 +1251,12 @@ function rank(r,ps){
  const title=norm(r.title);
  // Słowa kluczowe strony, np. „prezes” albo „zapisy”, prowadzą prosto do niej.
  if(r.keys&&!r.path.includes('/')&&r.path!=='pytania'&&every(ps,'loose',r.keys))return .9;
- if(every(ps,'exact',title))return r.path.startsWith('osoby/')?ps.every(p=>title.split(/[\s-]+/).some(w=>w.match(p.exact)?.[1]===w))?0:.5:r.path.startsWith('mecze/')?.5:1;
- if(every(ps,'loose',title))return r.path.startsWith('osoby/')?2:3;
+ const press=r.path.startsWith('archiwum/')?1.3:0,piece=/^kronika\/\d+\/\d/.test(r.path);
+ if(every(ps,'exact',title))return r.path.startsWith('osoby/')?ps.every(p=>title.split(/[\s-]+/).some(w=>w.match(p.exact)?.[1]===w))?0:.5:r.path.startsWith('mecze/')?.5:1+press;
+ if(piece&&every(ps,'loose',r.keys+' '+title))return every(ps,'exact',r.keys+' '+title)?1.2:2.2;
+ if(every(ps,'loose',title))return r.path.startsWith('osoby/')?.95:3+press;
  // Pojedyncze zdanie ze wszystkimi słowami jest lepsze niż słowa rozrzucone po rozdziale.
- return r.norms.some(l=>every(ps,'loose',l))?4:6;
+ return (r.norms.some(l=>every(ps,'loose',l))?4:6)+press-(piece?.2:0);
 }
 function snippet(line,ps){
  const flat=norm(line);
@@ -1294,7 +1298,9 @@ function find(){
  let ps=patterns(q.value);
  const other=guess(q.value),fixed=other!==q.value.trim();
  if(fixed)ps=patterns(other);
- const pick=()=>index.filter(r=>every(ps,'loose',r.text)).map(r=>[rank(r,ps),r]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]);
+ const pick=()=>index.filter(r=>every(ps,'loose',r.text)).map(r=>[rank(r,ps),r]).sort((a,b)=>a[0]-b[0]).map(x=>x[1])
+  // Gdy pasuje część rozdziału, cały rozdział byłby powtórzeniem.
+  .filter((r,i,all)=>!/^kronika\/\d+$/.test(r.path)||!all.some(x=>x.path.startsWith(r.path+'/')));
  let found=pick(),count='Liczba wyników • ';
  if(!found.length&&ps.length>1){
   // Najpierw pomijamy słowa, których nie ma w całej kronice. Potem szukamy wpisów z największą liczbą pozostałych.

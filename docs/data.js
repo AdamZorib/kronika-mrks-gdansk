@@ -152,7 +152,7 @@ window.MRKS = {
         "W marcu 1989 roku drużyna „Wyspy” przegrała w Warszawie 5:9 finał mistrzostw Polski amatorów, choć prowadziła 4:1. Broniła tytułu z poprzedniego roku.[1087] Drugie miejsce zajęła też w 1985 roku po finale przegranym 7:9 oraz w 1986 roku. We wszystkich trzech finałach grali Sławomir Borkowski, Eugeniusz Górecki, Jacek Gąsiorowski i Zbigniew Tietianiec.[1083,1085,1087]",
         "Wiosną 1989 roku amatorzy nadal spotykali się na Zaspie. Na początku kwietnia odbył się tam pierwszy turniej Grand Prix Gdańska.[338] Pod koniec maja „Wyspa” zapraszała na szósty turniej Grand Prix, ostatni przed wakacjami.[213]",
         "Na początku maja 1990 roku w hali MRKS odbyły się drużynowe mistrzostwa Polski amatorów. Z jedenastu drużyn wygrał Gdańsk, złożony z zawodników stoczniowego ogniska TKKF „Wyspa”. Grali w nim między innymi Zbigniew Kucharski, Jacek Maksoń, Sławomir Borkowski i Eugeniusz Górecki. Turniej indywidualny kobiet wygrała M. Kucharska. Na widowni był Leszek Kucharski. Gazeta napisała, że zawzięcie dopingował „brata i mamę”.[385] Rok później we Wrocławiu „Wyspa” znów zdobyła mistrzostwo. Gdańską ekipą kierował wtedy Stanisław Pszczółkowski, przewodniczący stoczniowej „Solidarności”. Tak samo nazywał się prezes MRKS z 1997 roku.[388,325]",
-        "W listopadzie 1990 roku po dziesięciu turniejach Grand Prix Gdańska amatorów prowadził Eugeniusz Górecki, a drugi był Michał Górecki. Gazeta napisała, że ojciec i syn są też najlepsi w deblu. Dziesiąty turniej wygrał Michał.[1065] Na niedzielę 18 listopada ognisko „Wyspa” zapowiedziało w hali MRKS szósty ogólnopolski turniej Grand Prix. Wspierała je Gdańska Stocznia Remontowa.[1066]",
+        "W listopadzie 1990 roku po dziesięciu turniejach Grand Prix Gdańska amatorów prowadził Eugeniusz Górecki, a drugi był Michał Górecki. Gazeta napisała, że ojciec i syn są też najlepsi w deblu. Dziesiąty turniej wygrał Michał.[1065] Na niedzielę 18 listopada ognisko „Wyspa” zapowiedziało w hali MRKS szósty ogólnopolski turniej Grand Prix. Wspierała je Gdańska Stocznia Remontowa.[1066] We wrześniu 1992 roku jeden z turniejów Grand Prix Gdańska wygrał Jacek Maksoń przed Eugeniuszem Góreckim. Drużynowo najlepsza była „Wyspa”.[1092]",
         "Jesienią 1990 roku tenisistki grały w strefie pomorskiej II ligi. W pierwszym turnieju, w Elblągu, przegrały z Mlexerem 2:4.[519] W drugim uległy rezerwom AZS AWF 0:6 i Mlexerowi 1:5. W tabeli gazeta wymieniła je na trzecim miejscu, za obiema tymi drużynami.[520] W październiku Jacek Mielewczyk i Krzysztof Piński pokazali tenis stołowy na otwarciu sportowego roku szkolnego w Szkole Podstawowej nr 92 na Zaspie.[519] W 1998 roku Mielewczyk został dyrektorem gdańskiego zespołu szkół nr 26, w którym działała Gdańska Szkoła Floretu. Prowadził też klub UKS Atena. Zmarł 8 maja 2016 roku.[537]",
         "W styczniu 1991 roku „Głos Pomorza” podał, że po pierwszej rundzie MRKS z 34 punktami zajmował drugie miejsce za Pogonią Lębork. Potwierdził to „Dziennik Bałtycki”. Tenisistki były wtedy trzecie, za Mlexerem i rezerwami AZS AWF.[429,646] W lutym „Dziennik Bałtycki” umieścił gdańszczan na siódmym miejscu. Dwa dni później redakcja przeprosiła za publikację nieaktualnych tabel.[399,400] Pod koniec marca MRKS przegrał w Lęborku mecz lidera z wiceliderem 1:10. Jedyny punkt zdobył w deblu. O I ligę walczyła dalej Pogoń. Końcowej tabeli nie znamy.[707]",
         "Na 18 i 19 grudnia 1990 roku związek i klub zapowiedziały w hali MRKS turniej drużyn ze szkół podstawowych.[1064] Na początku stycznia 1991 roku okręgowy związek urządził tam kolejne zawody szkolne. Przyszło 196 uczennic i uczniów z 41 szkół. Wśród klas szóstych wygrała Daria Dzierzbicka, a wśród siódmych Dariusz Kich.[655] W tym samym miesiącu kierownik klubu Włodzimierz Schmidt powiedział „Dziennikowi Bałtyckiemu”, że MRKS stracił dwóch poważnych sponsorów, port i Gdańską Stocznię Remontową. Stocznia przekazała klubowi obiekty i nadal starała się pomagać. MRKS nie miał długów i szukał nowych sponsorów.[981]",
@@ -165,6 +165,7 @@ window.MRKS = {
         "W styczniu 1992 roku Pogoń Lębork wygrała u siebie z MRKS 10:4. Na półmetku II ligi gdańszczanie byli trzeci.[430,431] Trzecie były też tenisistki. Obie drużyny weszły do czołowej czwórki, która grała dalej o udział w barażach do I ligi.[647] W lutym mężczyźni zremisowali w Toruniu z Elektrykiem 9:9. W pierwszej rundzie przegrali z nim u siebie 3:10, więc „Głos Pomorza” uznał ten wynik za dużą niespodziankę.[711] W marcu wygrali rewanż z Pogonią 10:2. Dariusz Kich zdobył 3,5 punktu, Piotr Szapski 3, Andrzej Truszczyński 2,5, a R. Sak 1. W tej samej relacji „Głos Słupski” odnotował porażkę z Mlexerem Elbląg 7:10.[432] MRKS skończył sezon na trzecim miejscu z 16 punktami, o jeden za Elektrykiem Toruń. Do baraży o I ligę weszły Pogoń i Elektryk.[708]",
         "Andrzej Truszczyński zaczynał w MKS Gdynia. W MRKS trenowali go Aleksander i Jacek Mielewczykowie oraz Ryszard Weisbrodt. „Dziennik Bałtycki” napisał po latach, że do Niemiec wyjechał w 1991 roku. Mecz z Pogonią opisany w marcu 1992 roku pokazuje, że punktował jeszcze wtedy dla Gdańska.[539,432] Na początku maja wygrał grupę otwartą ogólnopolskiego turnieju w Wejherowie. Trzeci był Krzysztof Piński.[1075] W maju 2014 roku w Auckland zdobył srebro mistrzostw świata weteranów. Grał w deblu z Krzysztofem Piotrowskim, a finał przegrali z parą chińską 2:3.[538]",
         "W kwietniu 1992 roku w hali MRKS rozegrano mistrzostwa Wybrzeża juniorów. Wygrali Anna Smykowska i Piotr Szapski, a Anna Wojewnik była druga. Debla juniorów wygrali Kich i Lasota z MRKS.[389] Miesiąc wcześniej Dariusz Kich wystąpił w Jastrzębiu w mistrzostwach Polski seniorów, ale odpadł na początku turnieju.[1072] Kich przeszedł potem do AZS AWF. W listopadzie zdobywał już dla niego punkty w I lidze.[521] W maju 1993 roku znalazł się wśród sportowców, którym Gdańsk przyznał stypendia.[390]",
+        "We wrześniu 1992 roku turnieje klasyfikacyjne w hali MRKS rozpoczęły nowy sezon. Zagrało w nich 196 dziewcząt i chłopców z klubów województwa. Wśród juniorek całe podium zajęły zawodniczki MRKS: Anna Smykowska, Joanna Dobrolińska i Daria Dzierzbicka. Wśród kadetek Zofia Zeuschner wyprzedziła klubową koleżankę Katarzynę Pińską. Karol Skolimowski z MRKS wygrał wśród kadetów i był trzeci wśród juniorów.[1091]",
         "Przed sezonem 1992/93 w obiektach MRKS trenowała sekcja AZS WSP Częstochowa.[536] Jesienią 1992 roku MRKS wygrał rundę wstępną w grupie B II ligi strefy pomorskiej. Z bilansem punktów 7:1 zakwalifikował się do dalszej gry o I ligę B.[433] W styczniu 1993 roku mężczyźni przegrali z Mlexerem Elbląg 6:10. Tenisistki zremisowały w Elblągu z Mlexerem 9:9, a w lutym uległy mu u siebie 5:10.[648,649] Pod koniec lutego mężczyźni przegrali w Leśnicach z Tęczą „Polo” Nowa Wieś Lęborska 5:10. W finałach strefy zajęli piąte miejsce wśród sześciu drużyn. Wygrał Elektryk Toruń.[709,710]",
         "Latem 1993 roku hala na Zaspie miała szesnaście stołów. Przez całe wakacje dzieci i młodzież mogły grać w niej bezpłatnie, codziennie oprócz niedziel od 10 do 14. Wyszło to z inicjatywy klubu i Urzędu Miasta. Zgłoszenia przyjmował Aleksander Mielewczyk.[668] Na 26 czerwca klub zapowiedział turniej dla dzieci „Pierwszy dzień wakacji”.[667] Rok później w turnieju pod tą samą nazwą zagrało 130 osób z dwunastu klubów. Wśród juniorek wygrała Dzierzbicka przed Wojewnik.[673]",
         "W 1992 roku Dariusz Kich zdobył w Topolczanach dwa brązowe medale mistrzostw Europy kadetów, w deblu z Jackiem Baranowskim i w mikście z Wiolettą Matus. Źródło nie podaje, w którym klubie wtedy grał. Z Euromirexem Radom Dariusz Kich zdobywał potem złote medale ekstraklasy. W październiku 1994 roku przyjechał z radomską drużyną do Gdańska na mecz z AZS AWF. Wygrał obie gry w singlu i debla z Marcinem Kusińskim, a goście cały mecz 7:3.[980]",
@@ -5140,6 +5141,14 @@ window.MRKS = {
     [
       "„Dziennik Bałtycki”, 10 IX 1987, nr 210, s. 2, Amatorzy grają o puchary.",
       "https://bibliotekacyfrowa.eu/Content/50035/outimg-0001.pdf#page=2"
+    ],
+    [
+      "„Dziennik Bałtycki”, 21 IX 1992, nr 222, s. 8, turnieje klasyfikacyjne kadetów i juniorów.",
+      "https://bibliotekacyfrowa.eu/Content/54626/57039.pdf#page=8"
+    ],
+    [
+      "„Dziennik Bałtycki”, 24 IX 1992, nr 225, s. 2, Grand Prix Gdańska amatorów w tenisie stołowym.",
+      "https://bibliotekacyfrowa.eu/Content/54629/57045.pdf#page=2"
     ]
   ],
   "extra39": [
@@ -11476,6 +11485,18 @@ window.MRKS = {
       [
         "kronika/5"
       ]
+    ],
+    [
+      "Zeuschner Zofia",
+      [
+        "kronika/5"
+      ]
+    ],
+    [
+      "Pińska Katarzyna",
+      [
+        "kronika/5"
+      ]
     ]
   ],
   "gallery": [
@@ -12578,6 +12599,12 @@ window.MRKS = {
     ]
   ],
   "news": [
+    [
+      "2 I 2027",
+      "Wrzesień 1992 roku na Zaspie",
+      "W turniejach na otwarcie sezonu juniorki MRKS zajęły całe podium. Karol Skolimowski wygrał wśród kadetów.",
+      "kronika/5"
+    ],
     [
       "2 I 2027",
       "Amatorzy w osobnej części rozdziału",
@@ -16440,6 +16467,14 @@ window.MRKS = {
     "1090": [
       "Jubileuszowy turniej „Wyspy”",
       "Na sobotę 12 września zapowiedziano w hali przy Meissnera turniej na 35-lecie stoczni i 10-lecie ogniska."
+    ],
+    "1091": [
+      "Całe podium juniorek dla MRKS",
+      "Wygrała Anna Smykowska. Zofia Zeuschner była najlepsza wśród kadetek, a Karol Skolimowski wśród kadetów."
+    ],
+    "1092": [
+      "Jacek Maksoń wygrywa turniej amatorów",
+      "Drugi był Eugeniusz Górecki. Razem z Michałem Góreckim wygrał debla, a w klasyfikacji drużyn zwyciężyła „Wyspa”."
     ]
   },
   "matches": [
@@ -30806,7 +30841,7 @@ window.MRKS = {
     ],
     [
       5,
-      69,
+      70,
       "Kich i Piński po latach",
       "Medale mistrzostw Europy kadetów, ekstraklasy i mistrzostw Polski weteranów."
     ],
