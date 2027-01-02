@@ -121,7 +121,7 @@ window.MRKS = {
         "W maju 1984 roku w sali klubu odbyły się drużynowe mistrzostwa okręgu z udziałem 42 zespołów. MRKS wygrał wśród juniorek młodszych i juniorów młodszych, a wśród juniorów był drugi.[251,252] W połowie miesiąca 96 osób grało tam o indywidualne mistrzostwo okręgu. Ewa Kobylarz wygrała singla juniorek i miksta z R. Zientarą. W młodszej kategorii debla wygrały Katarzyna Mielewczyk i Izabela Kotarba, a wśród chłopców Grzegorz Rutkowski i Krzysztof Piński. Mielewczyk i Rutkowski byli też najlepsi w mikście.[999]",
         "W lidze okręgowej 1983/84 MRKS był w listopadzie szósty wśród mężczyzn, choć zdobył pięć z sześciu możliwych punktów. Rywale mieli już rozegranych więcej meczów.[1128] W lutym zajmował czwarte miejsce, a w końcowej tabeli z maja 1984 roku znów był szósty, na trzynaście drużyn. Najpewniej grał tam drugi zespół klubu, bo tak nazwano go w lutowej tabeli.[1033,1096]",
         "Na początku czerwca 1984 roku w hali przy Meissnera odbył się strefowy turniej juniorów o finały XI Ogólnopolskiej Spartakiady Młodzieży. Awans dawały dwa pierwsze miejsca. Izabela Kotarba była druga w singlu juniorek młodszych. Wśród juniorów młodszych Krzysztof Piński zajął drugie miejsce w singlu, w deblu z Grzegorzem Rutkowskim i z drużyną MRKS. W singlu wyprzedził go Andrzej Truszczyński, wtedy jeszcze zawodnik MKS Gdynia.[1034]",
-        "W czerwcu 1984 roku Magdalena Kucharska została w Helsinkach mistrzynią świata weteranek. W finale singla w swojej kategorii wiekowej pokonała Francuzkę 2:0, a w deblu ze Szwedką była trzecia.[1035]",
+        "W czerwcu 1984 roku Magdalena Kucharska została w Helsinkach mistrzynią świata weteranek. W finale singla w swojej kategorii wiekowej pokonała Francuzkę 2:0, a w deblu ze Szwedką była trzecia.[1035] Dwa lata później w Rzymie zdobyła wicemistrzostwo świata w kategorii 50–60 lat. Finał przegrała 1:2 z Japonką Matsusaki. Gazeta podała, że reprezentowała gdyńskiego „Dokera”.[1158]",
         "W czerwcu 1984 roku, podczas Dni Morza, reprezentacja Gdańska grała u siebie z Rostockiem. Mężczyźni wygrali 12:6, a kobiety przegrały 3:7. W turnieju indywidualnym Jacek Mielewczyk, Jacek Maksoń i Zbigniew Matuszak zajęli trzy pierwsze miejsca. Małgorzata Kattan była druga wśród kobiet.[1035]",
         "Jesienią 1984 roku mężczyźni rozpoczęli walkę o II ligę od wyjazdowego zwycięstwa 10:5 nad Gwiazdą Bydgoszcz.[11,14,15] W Bydgoszczy Jacek Mielewczyk wygrał cztery single, a Jacek Maksoń i Krzysztof Piński po dwa. Po trzech kolejkach tylko MRKS miał w strefie pomorskiej komplet punktów. Na 23 grudnia zapowiedziano w Oliwie mecz z drugą drużyną AZS AWF. Wyniku nie znaleźliśmy.[1142] Na półmetku, w lutym 1985 roku, był drugi wśród dziesięciu drużyn z dorobkiem 15:3.[1044] W kwietniu 1985 roku skończył ligę międzywojewódzką na drugim miejscu. Wygrała druga drużyna AZS AWF Gdańsk i to ona zapewniła sobie udział w barażach o II ligę.[15,217,253]",
         "Kobiety zaczęły sezon 1984/85 w II lidze od dwóch derbów z AZS AWF. Oba mecze przegrały 1:9, a punkty dla MRKS zdobyła Małgorzata Kattan.[216] Budowlanym Poznań uległy 1:9 i 2:8. W listopadzie przegrały ze Spółdzielcą Koszalin 2:8, a w rewanżu zremisowały 5:5. Po tych sześciu meczach miały jeden punkt i ostatnie miejsce w tabeli.[691,1039] Klub miał też drużyny w gdańskiej lidze okręgowej. W grudniu mężczyźni prowadzili w niej wśród dwunastu zespołów, a kobiety były trzecie wśród sześciu.[1040] W czerwcu 1985 roku MRKS był na liście sześciu drużyn zgłoszonych do barażu o ligę międzywojewódzką kobiet w Słupsku. Gazeta nie podała, który to zespół. Prawdopodobnie ten, który wygrał wtedy gdańską ligę okręgową, 18:2 w punktach. Wyniku barażu nie znaleźliśmy. Drużyna mężczyzn z ligi okręgowej zajęła trzecie miejsce w swojej grupie.[692,1002]",
@@ -5431,6 +5431,10 @@ window.MRKS = {
     [
       "„Dziennik Bałtycki”, 23 II 1972, nr 45, s. 2, Tenis stołowy, wyniki ligi międzywojewódzkiej.",
       "https://bibliotekacyfrowa.eu/Content/33307/35982-0001.pdf#page=2"
+    ],
+    [
+      "„Dziennik Bałtycki”, 3 VII 1986, nr 154, s. 2, M. Kucharska wicemistrzynią świata.",
+      "https://bibliotekacyfrowa.eu/Content/49683/outimg-0001.pdf#page=2"
     ]
   ],
   "extra39": [
@@ -12919,6 +12923,12 @@ window.MRKS = {
   "news": [
     [
       "2 I 2027",
+      "Kucharska wicemistrzynią świata",
+      "W 1986 roku Magdalena Kucharska zdobyła w Rzymie srebro mistrzostw świata weteranów. Dwa lata wcześniej w Helsinkach wygrała złoto.",
+      "kronika/5"
+    ],
+    [
+      "2 I 2027",
       "Bilik w Konradii",
       "W lutym 1972 roku zawodnik o tym nazwisku grał w lidze międzywojewódzkiej dla Konradii. Prawdopodobnie był to Janusz Bilik, wcześniej w Motławie i MRKS.",
       "kronika/4"
@@ -17105,6 +17115,10 @@ window.MRKS = {
     "1157": [
       "Bilik w barwach Konradii",
       "Konradia wygrała z Mlexerem 6:5, a z Neptunem Starogard przegrała 4:7. Bilik zdobył w pierwszym meczu trzy punkty."
+    ],
+    "1158": [
+      "Magdalena Kucharska druga na świecie",
+      "W mistrzostwach świata weteranów w Rzymie grało 1,5 tysiąca osób na 60 stołach. Waldemar Stępień z „Dokera” zajął dziesiąte miejsce."
     ]
   },
   "matches": [
