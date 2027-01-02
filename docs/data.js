@@ -114,7 +114,8 @@ window.MRKS = {
         "Jesienią 1984 roku mężczyźni rozpoczęli walkę o II ligę od wyjazdowego zwycięstwa 10:5 nad Gwiazdą Bydgoszcz.[11,14,15] W Bydgoszczy Jacek Mielewczyk wygrał cztery single, a Jacek Maksoń i Krzysztof Piński po dwa. Po trzech kolejkach tylko MRKS miał w strefie pomorskiej komplet punktów. Na półmetku, w lutym 1985 roku, był drugi wśród dziesięciu drużyn z dorobkiem 15:3.[1044] W kwietniu 1985 roku skończył ligę międzywojewódzką na drugim miejscu. Wygrała druga drużyna AZS AWF Gdańsk i to ona zapewniła sobie udział w barażach o II ligę.[15,217,253]",
         "Kobiety zaczęły sezon 1984/85 w II lidze od dwóch derbów z AZS AWF. Oba mecze przegrały 1:9, a punkty dla MRKS zdobyła Małgorzata Kattan.[216] Budowlanym Poznań uległy 1:9 i 2:8. W listopadzie przegrały ze Spółdzielcą Koszalin 2:8, a w rewanżu zremisowały 5:5. Po tych sześciu meczach miały jeden punkt i ostatnie miejsce w tabeli.[691,1039] W grudniu w gdańskiej lidze okręgowej męska drużyna MRKS prowadziła w tabeli dwunastu zespołów, a kobieca była trzecia wśród sześciu.[1040] W czerwcu 1985 roku MRKS był na liście sześciu drużyn zgłoszonych do barażu o ligę międzywojewódzką kobiet w Słupsku. Gazeta nie podała, który to zespół. Prawdopodobnie ten, który wygrał wtedy gdańską ligę okręgową, 18:2 w punktach. Wyniku barażu nie znaleźliśmy. Mężczyźni zajęli w lidze okręgowej trzecie miejsce w swojej grupie.[692,1002]",
         "We wrześniu 1984 roku Katarzyna Mielewczyk wygrała wojewódzki turniej klasyfikacyjny juniorek młodszych, a Izabela Kotarba była druga. Te same miejsca zajęły potem w turnieju makroregionu „Pomorze”, w którym grało 128 zawodniczek i zawodników.[214,215] W grudniu w turnieju klasyfikacyjnym grało 120 osób. Kotarba wygrała wśród juniorek młodszych i była trzecia wśród juniorek, a w grupie juniorów zwyciężył Piński.[1029] W marcu 1985 roku MRKS miał trzech juniorów w pierwszej czwórce turnieju klasyfikacyjnego. Zwyciężył Andrzej Truszczyński, trzeci był Grzegorz Rutkowski, a czwarty Piński. Juniorki młodsze wygrały drużynowo wojewódzką spartakiadę.[219,220] W drużynowych mistrzostwach okręgu juniorzy MRKS zajęli drugie miejsce, za AZS AWF.[1045]",
-        "We wrześniu 1984 roku Jacek Mielewczyk zajął drugie miejsce w pierwszym w sezonie wojewódzkim turnieju klasyfikacyjnym seniorów. Wśród kobiet druga była Małgorzata Kattan, a trzecia Ewa Kobylarz.[1028] W mistrzostwach województwa seniorów na 1985 rok debla wygrali Jacek Mielewczyk i Maksoń.[218] W styczniu 1985 roku w Gdańsku Mielewczyk był drugi w eliminacjach mistrzostw Polski dla makroregionu pomorskiego. Dwaj najlepsi zdobywali prawo startu w finałach w Gorzowie. Jacek Mielewczyk był też drugi w deblu z Maksoniem i w mikście z M. Kucharską.[1030] W marcu Mielewczyk zwyciężył w strefowym turnieju seniorów w Gdańsku, a Kobylarz była czwarta wśród seniorek.[1001]",
+        "W kwietniu 1985 roku Krzysztof Piński został mistrzem województwa juniorów. Wśród juniorek wygrała Katarzyna Mielewczyk, a wśród juniorek młodszych Izabela Kotarba. Razem zwyciężyły w deblu juniorek młodszych, a Kotarba z Pińskim w mikście juniorów.[1053] Pod koniec miesiąca na Zaspie przez trzy dni grano w eliminacjach makroregionu pomorskiego do Ogólnopolskiej Spartakiady Młodzieży i drużynowych mistrzostw Polski. Kotarba i Mielewczyk wygrały debla, a drużyna MRKS turniej juniorek młodszych. Drugie miejsca zajęli Piński w singlu, Piński z Grzegorzem Rutkowskim w deblu i zespół juniorów.[1054] Na spartakiadzie w maju Mielewczyk i Kotarba były szóste w deblu.[1055]",
+        "We wrześniu 1984 roku Jacek Mielewczyk zajął drugie miejsce w pierwszym w sezonie wojewódzkim turnieju klasyfikacyjnym seniorów. Wśród kobiet druga była Małgorzata Kattan, a trzecia Ewa Kobylarz.[1028] W mistrzostwach województwa seniorów na 1985 rok debla wygrali Jacek Mielewczyk i Maksoń.[218] W styczniu 1985 roku w Gdańsku Mielewczyk był drugi w eliminacjach mistrzostw Polski dla makroregionu pomorskiego. Dwaj najlepsi zdobywali prawo startu w finałach w Gorzowie. Jacek Mielewczyk był też drugi w deblu z Maksoniem i w mikście z M. Kucharską.[1030] W marcu Mielewczyk wygrał trzeci turniej okręgowy, a M. Kucharska była trzecia wśród kobiet.[1056] W tym samym miesiącu zwyciężył też w strefowym turnieju seniorów w Gdańsku, a Kobylarz była czwarta wśród seniorek.[1001]",
         "W lutym 1985 roku stoczniowe ognisko TKKF „Wyspa” zaprosiło amatorów na Grand Prix Gdańska. Zapowiedź w „Dzienniku Bałtyckim” wymieniała już dwanaście stołów w hali na Zaspie.[49] W lipcu w „specjalistycznej hali MRKS”, jak nazwała ją gazeta, spotkały się reprezentacje okręgów Gdańska i Rostocku. Kobiety z Gdańska przegrały 7:11, a mężczyźni wygrali 12:6. W turnieju indywidualnym Magdalena Kucharska-Skuratowicz zajęła trzecie miejsce wśród kobiet. Wśród mężczyzn drugi był Andrzej Truszczyński, piąty Piński, a szósty Rutkowski.[1003,1004]",
         "W maju 1985 roku tenisistki pojechały do Płocka na turniej trzech drużyn II ligi, ale Spółdzielca z Koszalina nie przyjechał. W sobotę po pierwszym secie meczu z WLKS Płock kierownik gdańszczanek przerwał grę. Nie zgadzał się na zmianę kolejności spotkań i powiedział, że zespół zagra dopiero w niedzielę. Sędzia przekonywał go przez pół godziny, a potem przyznał gospodyniom walkower. „Dziennik Bałtycki” przedrukował ostrą depeszę PAP „bez naszego komentarza”.[211]",
         "Jesienią 1985 roku tenisistki przegrały dwa ligowe mecze z AZS AWF, 4:6 i 3:7. Gazeta umieściła je w III lidze. Kattan zdobyła w nich cztery punkty, a Ewa Kobylarz trzy.[221] We wrześniu Jacek Mielewczyk wygrał wojewódzki turniej klasyfikacyjny seniorów, a Kucharska-Skuratowicz była druga wśród seniorek.[1005] W strefowym turnieju juniorów dwa pierwsze miejsca zajęli Rutkowski i Truszczyński.[1006] Pod koniec miesiąca w sali MRKS Katarzyna Mielewczyk, Piński i Piotr Sikora byli drudzy w swoich kategoriach turnieju wojewódzkiego.[1007]",
@@ -4957,6 +4958,22 @@ window.MRKS = {
     [
       "„Dziennik Bałtycki”, 22 V 2006, nr 118, s. 89, Zdobyli nasze puchary.",
       "https://bibliotekacyfrowa.eu/Content/81260/87793.pdf#page=89"
+    ],
+    [
+      "„Dziennik Bałtycki”, 16 IV 1985, nr 87, s. 2, Wojewódzkie mistrzostwa młodych tenisistów stołowych.",
+      "https://bibliotekacyfrowa.eu/Content/48285/outimg-0001.pdf#page=2&view=FitH"
+    ],
+    [
+      "„Dziennik Bałtycki”, 30 IV–1 V 1985, nr 97, s. 2, Spartakiadowe eliminacje tenisistów stołowych.",
+      "https://bibliotekacyfrowa.eu/Content/48295/outimg-0001.pdf#page=2"
+    ],
+    [
+      "„Dziennik Bałtycki”, 9 V 1985, nr 103, s. 2, wyniki Ogólnopolskiej Spartakiady Młodzieży.",
+      "https://bibliotekacyfrowa.eu/Content/48301/outimg-0001.pdf#page=2"
+    ],
+    [
+      "„Dziennik Bałtycki”, 21 III 1985, nr 68, s. 2, Turnieje klasyfikacyjne tenisa stołowego.",
+      "https://bibliotekacyfrowa.eu/Content/48267/outimg-0001.pdf#page=2"
     ]
   ],
   "extra39": [
@@ -12374,6 +12391,12 @@ window.MRKS = {
   "news": [
     [
       "2 I 2027",
+      "Młodzi mistrzowie województwa z 1985 roku",
+      "Krzysztof Piński, Katarzyna Mielewczyk i Izabela Kotarba wygrali w kwietniu mistrzostwa województwa. Dwie ostatnie zajęły potem szóste miejsce na Ogólnopolskiej Spartakiadzie Młodzieży.",
+      "kronika/5"
+    ],
+    [
+      "2 I 2027",
       "Trenerzy i prezesi MRKS",
       "Zebraliśmy nazwiska osób, które prowadziły drużyny i klub, od Jerzego Perki w 1957 roku po dzisiejszych trenerów. Zaznaczyliśmy, których lat brakuje.",
       "trenerzy"
@@ -16030,6 +16053,22 @@ window.MRKS = {
     "1052": [
       "Zdobyli nasze puchary",
       "Koniec sezonu 2005/06 w turniejach amatorów w hali MRKS. W grupie od 40 do 60 lat wygrał Zbigniew Kucharski, a wśród starszych Eugeniusz Górecki. Turnieje prowadzili Weisbrodt, Zygmanowski i Jakub Suszek."
+    ],
+    "1053": [
+      "Piński, Kotarba i Mielewczyk mistrzami województwa",
+      "Mistrzostwa juniorów i juniorów młodszych w Gdańsku. Krzysztof Piński, Katarzyna Mielewczyk i Izabela Kotarba wygrali single. Miksta juniorów młodszych wygrali J. Wikarska i K. Pułaski z MRKS, a L. Orzechowski był drugi w singlu juniorów młodszych."
+    ],
+    "1054": [
+      "Makroregion gra na Zaspie",
+      "Trzydniowe eliminacje do Ogólnopolskiej Spartakiady Młodzieży i drużynowych mistrzostw Polski. Juniorki młodsze MRKS wygrały turniej drużynowy, juniorzy byli drudzy."
+    ],
+    "1055": [
+      "Szóste miejsce debla z MRKS",
+      "Katarzyna Mielewczyk i Izabela Kotarba zajęły szóste miejsce w deblu na Ogólnopolskiej Spartakiadzie Młodzieży. Przy Kotarbie gazeta podała błędny inicjał."
+    ],
+    "1056": [
+      "Jacek Mielewczyk pierwszy w okręgu",
+      "Trzeci okręgowy turniej klasyfikacyjny seniorów. Wygrał Jacek Mielewczyk, a wśród kobiet trzecia była M. Kucharska."
     ]
   },
   "matches": [
@@ -30238,17 +30277,17 @@ window.MRKS = {
     ],
     [
       5,
-      31,
+      32,
       "Turnieje w nowej hali"
     ],
     [
       5,
-      41,
+      42,
       "Smykowska, Kich i druga liga"
     ],
     [
       5,
-      54,
+      55,
       "Kich i Piński po latach"
     ],
     [

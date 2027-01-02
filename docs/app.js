@@ -417,7 +417,7 @@ function records(){
 function staff(){
  return `<section class="wrap content sources"><a class="back" href="#kronika">← Kronika</a>
  ${section('Kto prowadził drużyny i klub','Trenerzy i prezesi','Podajemy lata, w których nazwisko pojawia się w gazetach i dokumentach. Ktoś mógł pełnić funkcję dłużej.')}
- ${D.staff.map(([group,list])=>`<h2 class="gap">${esc(group)}</h2><dl class="glossary">${list.map(([when,who,text])=>`<div><dt><span class="meta">${esc(when)}</span>${who.map(personLink).join('<br>')}</dt><dd>${cite(text)}</dd></div>`).join('')}</dl>`).join('')}
+ ${D.staff.map(([group,list])=>`<h2 class="gap">${tidy(esc(group))}</h2><dl class="glossary">${list.map(([when,who,text])=>`<div><dt><span class="meta">${esc(when)}</span>${who.map(personLink).join('<br>')}</dt><dd>${cite(text)}</dd></div>`).join('')}</dl>`).join('')}
  <h2 class="gap">Kogo brakuje</h2><p class="note">Nie znaleźliśmy prezesa Motławy, prezesów MRKS z lat 1971–1990 i po 2002 roku ani trenerów drużyn z lat siedemdziesiątych i z lat 2006–2019. Nazwiska i daty można znaleźć na dyplomach, legitymacjach i pismach klubowych. <a class="more" href="#pytania">Zobacz, czego jeszcze szukamy&nbsp;${arrow}</a></p>
  ${quote('trenerzy','Trenerzy i prezesi')}
  <a class="related" href="#sale"><span class="meta">Od Ostrowia do Zaspy</span>Gdzie grała sekcja&nbsp;${arrow}</a></section>`;
@@ -426,7 +426,7 @@ function staff(){
 function glossary(){
  return `<section class="wrap content sources"><a class="back" href="#kronika">← Kronika</a>
  ${section('Nazwy, skróty, zasady','Słowniczek','Objaśniamy słowa, które wracają w kronice i w dawnych gazetach.')}
- ${D.terms.map(([group,list])=>`<h2 class="gap">${esc(group)}</h2><dl class="glossary">${list.map(([term,text])=>`<div><dt>${tidy(esc(term))}</dt><dd>${cite(text)}</dd></div>`).join('')}</dl>`).join('')}
+ ${D.terms.map(([group,list])=>`<h2 class="gap">${tidy(esc(group))}</h2><dl class="glossary">${list.map(([term,text])=>`<div><dt>${tidy(esc(term))}</dt><dd>${cite(text)}</dd></div>`).join('')}</dl>`).join('')}
  <h2 class="gap">Ile gier miał mecz ligowy</h2><p class="note">Długość meczu zmieniała się kilka razy, dlatego dawne i dzisiejsze wyniki trudno porównać. Zasady odczytaliśmy z wyników MRKS, a nie z regulaminów. Zdarzały się wyjątki, na przykład 9:8 w sezonie 1975/76. Jesienią 1990 roku kobiety rozgrywały w turniejach mecze po sześć gier.</p>
  <ol class="calendar feats">${D.formats.map(([score,title,text,when])=>`<li><b>${score}</b><div><h3>${esc(title)}</h3><p>${tidy(text)}</p></div><a href="#sezon/${when.slice(0,4)}">Sezon ${when}&nbsp;${arrow}</a></li>`).join('')}</ol>
  ${quote('slowniczek','Słowniczek')}
