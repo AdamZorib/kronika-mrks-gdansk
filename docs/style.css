@@ -135,7 +135,8 @@ sup a:hover{color:white;background:var(--brick)}
 .list b,.list .arr,.sourceList b{color:var(--brick)}
 .list span:not(.arr){color:var(--muted);max-width:24ch;letter-spacing:.025em}
 .list>a:hover{background:#efe8d6}
-.cutlist>a{align-items:baseline;padding:30px 8px}
+.cutlist>a{align-items:baseline;padding:24px 8px}
+.cutlist p{text-wrap:pretty}
 .cutlist p{margin-top:12px;max-width:64ch}
 .note{color:var(--muted);font-size:17px;margin:32px 0;max-width:84ch}
 .album{margin-bottom:60px}

@@ -89,7 +89,7 @@ function tile(pic,alt,date){
 function chapters(){
  return `<section class="wrap content">${section('15 rozdziałów','Kronika',D.intro)}
  <nav class="shortcuts" aria-label="Przekroje kroniki"><a href="#skrot">Historia w trzy minuty</a><a href="#sezony">Sezon po sezonie</a><a href="#mecze">Mecz po meczu</a><a href="#sklady">Kto grał w lidze</a><a href="#rekordy">Rekordy</a><a href="#kalendarium">Kalendarium</a><a href="#sale">Gdzie grała sekcja</a><a href="#poczatki">Kiedy powstała sekcja?</a><a href="#trenerzy">Trenerzy i prezesi</a><a href="#slowniczek">Słowniczek</a><a href="#quiz">Quiz</a></nav>
- <div class="list">${D.chapters.map(({date,title},i)=>`<a href="#kronika/${i+1}"><b>${pad(i+1)}</b><span>${date}</span><h2>${esc(title)}</h2>${arrow}</a>`).join('')}</div>
+ <div class="list cutlist">${D.chapters.map(({date,title,about},i)=>`<a href="#kronika/${i+1}"><b>${pad(i+1)}</b><span>${date}</span><div><h2>${esc(title)}</h2><p>${tidy(about)}</p></div>${arrow}</a>`).join('')}</div>
  ${local?`<div class="cta">${download}</div>`:''}</section>`;
 }
 function brief(){
