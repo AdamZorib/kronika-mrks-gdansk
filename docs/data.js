@@ -112,7 +112,7 @@ window.MRKS = {
         "W czerwcu 1984 roku Magdalena Kucharska została w Helsinkach mistrzynią świata weteranek. W finale singla w swojej kategorii wiekowej pokonała Francuzkę 2:0, a w deblu ze Szwedką była trzecia.[1035]",
         "W czerwcu 1984 roku, podczas Dni Morza, reprezentacja Gdańska grała u siebie z Rostockiem. Mężczyźni wygrali 12:6, a kobiety przegrały 3:7. W turnieju indywidualnym Jacek Mielewczyk, Jacek Maksoń i Zbigniew Matuszak zajęli trzy pierwsze miejsca. Małgorzata Kattan była druga wśród kobiet.[1035]",
         "Jesienią 1984 roku mężczyźni rozpoczęli walkę o II ligę od wyjazdowego zwycięstwa 10:5 nad Gwiazdą Bydgoszcz.[11,14,15] W Bydgoszczy Jacek Mielewczyk wygrał cztery single, a Jacek Maksoń i Krzysztof Piński po dwa. Po trzech kolejkach tylko MRKS miał w strefie pomorskiej komplet punktów. W kwietniu 1985 roku skończył ligę międzywojewódzką na drugim miejscu. Wygrała druga drużyna AZS AWF Gdańsk i to ona zapewniła sobie udział w barażach o II ligę.[15,217,253]",
-        "Kobiety zaczęły sezon 1984/85 w II lidze od dwóch derbów z AZS AWF. Oba mecze przegrały 1:9, a punkty dla MRKS zdobyła Małgorzata Kattan.[216] W listopadzie przegrały ze Spółdzielcą Koszalin 2:8, a w rewanżu zremisowały 5:5.[691] W czerwcu 1985 roku MRKS był na liście sześciu drużyn zgłoszonych do barażu o ligę międzywojewódzką kobiet w Słupsku. Gazeta nie podała, który to zespół. Prawdopodobnie ten, który wygrał wtedy gdańską ligę okręgową, 18:2 w punktach. Wyniku barażu nie znaleźliśmy. Mężczyźni zajęli w lidze okręgowej trzecie miejsce w swojej grupie.[692,1002]",
+        "Kobiety zaczęły sezon 1984/85 w II lidze od dwóch derbów z AZS AWF. Oba mecze przegrały 1:9, a punkty dla MRKS zdobyła Małgorzata Kattan.[216] Budowlanym Poznań uległy 1:9 i 2:8. W listopadzie przegrały ze Spółdzielcą Koszalin 2:8, a w rewanżu zremisowały 5:5. Po tych sześciu meczach miały jeden punkt i ostatnie miejsce w tabeli.[691,1039] W grudniu w gdańskiej lidze okręgowej męska drużyna MRKS prowadziła w tabeli dwunastu zespołów, a kobieca była trzecia wśród sześciu.[1040] W czerwcu 1985 roku MRKS był na liście sześciu drużyn zgłoszonych do barażu o ligę międzywojewódzką kobiet w Słupsku. Gazeta nie podała, który to zespół. Prawdopodobnie ten, który wygrał wtedy gdańską ligę okręgową, 18:2 w punktach. Wyniku barażu nie znaleźliśmy. Mężczyźni zajęli w lidze okręgowej trzecie miejsce w swojej grupie.[692,1002]",
         "We wrześniu 1984 roku Katarzyna Mielewczyk wygrała wojewódzki turniej klasyfikacyjny juniorek młodszych, a Izabela Kotarba była druga. Te same miejsca zajęły potem w turnieju makroregionu „Pomorze”, w którym grało 128 zawodniczek i zawodników.[214,215] W grudniu w turnieju klasyfikacyjnym grało 120 osób. Kotarba wygrała wśród juniorek młodszych i była trzecia wśród juniorek, a w grupie juniorów zwyciężył Piński.[1029] W marcu 1985 roku MRKS miał trzech juniorów w pierwszej czwórce turnieju klasyfikacyjnego. Zwyciężył Andrzej Truszczyński, trzeci był Grzegorz Rutkowski, a czwarty Piński. Juniorki młodsze wygrały drużynowo wojewódzką spartakiadę.[219,220]",
         "We wrześniu 1984 roku Jacek Mielewczyk zajął drugie miejsce w pierwszym w sezonie wojewódzkim turnieju klasyfikacyjnym seniorów. Wśród kobiet druga była Małgorzata Kattan, a trzecia Ewa Kobylarz.[1028] W mistrzostwach województwa seniorów na 1985 rok debla wygrali Jacek Mielewczyk i Maksoń.[218] W styczniu 1985 roku w Gdańsku Mielewczyk był drugi w eliminacjach mistrzostw Polski dla makroregionu pomorskiego. Dwaj najlepsi zdobywali prawo startu w finałach w Gorzowie. Jacek Mielewczyk był też drugi w deblu z Maksoniem i w mikście z M. Kucharską.[1030] W marcu Mielewczyk zwyciężył w strefowym turnieju seniorów w Gdańsku, a Kobylarz była czwarta wśród seniorek.[1001]",
         "W lutym 1985 roku stoczniowe ognisko TKKF „Wyspa” zaprosiło amatorów na Grand Prix Gdańska. Zapowiedź w „Dzienniku Bałtyckim” wymieniała już dwanaście stołów w hali na Zaspie.[49] W lipcu w „specjalistycznej hali MRKS”, jak nazwała ją gazeta, spotkały się reprezentacje okręgów Gdańska i Rostocku. Kobiety z Gdańska przegrały 7:11, a mężczyźni wygrali 12:6. W turnieju indywidualnym Magdalena Kucharska-Skuratowicz zajęła trzecie miejsce wśród kobiet. Wśród mężczyzn drugi był Andrzej Truszczyński, piąty Piński, a szósty Rutkowski.[1003,1004]",
@@ -129,7 +129,9 @@ window.MRKS = {
         "W maju 1988 roku klub gościł mistrzostwa okręgu gdańskiego seniorów. Andrzej Truszczyński zajął w singlu drugie miejsce, a Krzysztof Piński trzecie. Po srebro sięgnęły też dwie pary MRKS: Maksoń z Truszczyńskim w deblu oraz Kich z Pińskim w mikście.[398] W lutym 1989 roku w gdańskich eliminacjach turnieju „Przeglądu Sportowego” młodzież MRKS wygrała pięć z sześciu kategorii. Zwyciężyli między innymi Piotr Szapski, Dariusz Kich, Joanna Dobrolińska i Anna Smykowska.[645]",
         "W grudniu 1988 roku Magdalena Kucharska zdobyła w Oświęcimiu dwa tytuły mistrzyni Polski amatorów, w singlu i w mikście z Eugeniuszem Góreckim. Reprezentowała „Wyspę”. Z tego samego ogniska był Sławomir Borkowski, mistrz z poprzedniego roku, który tym razem zajął czwarte miejsce.[1036]",
         "Wiosną 1989 roku amatorzy nadal spotykali się na Zaspie. Na początku kwietnia odbył się tam pierwszy turniej Grand Prix Gdańska.[338] Pod koniec maja „Wyspa” zapraszała na szósty turniej Grand Prix, ostatni przed wakacjami.[213]",
-        "W listopadzie 1989 roku D. Kich wygrał w hali MRKS strefowy turniej juniorów młodszych, a P. Szapski był trzeci wśród juniorów.[1038] W tym samym miesiącu P. Niewczas wygrał tam turniej wojewódzki.[517] W marcu 1990 roku D. Kich zwyciężył w strefowym turnieju juniorów.[518] Na początku maja 1990 roku „Dziennik Bałtycki” podał, że Dariusz Kich zdobył w Koszalinie brązowy medal Ogólnopolskiej Spartakiady Młodzieży wśród juniorów młodszych.[384]",
+        "W listopadzie 1989 roku D. Kich wygrał w hali MRKS strefowy turniej juniorów młodszych, a P. Szapski był trzeci wśród juniorów.[1038] W tym samym miesiącu P. Niewczas wygrał tam turniej wojewódzki.[517]",
+        "Na początku marca 1990 roku „Dziennik Bałtycki” podał wyniki mistrzostw Wybrzeża seniorów w hali MRKS. Całe podium singla zajęli gospodarze: Krzysztof Piński, Andrzej Truszczyński i Piotr Szapski. Debla wygrali Robert Sak i Dariusz Kich przed Dariuszem Redzimskim i Truszczyńskim. Małgorzata Kich była druga w singlu i w mikście z Redzimskim. Debla wygrała z Iloną Gajkowską, wtedy zawodniczką Agro-Kociewia Starogard.[1041]",
+        "W połowie marca 1990 roku D. Kich zwyciężył w strefowym turnieju juniorów.[518] Na początku maja 1990 roku „Dziennik Bałtycki” podał, że Dariusz Kich zdobył w Koszalinie brązowy medal Ogólnopolskiej Spartakiady Młodzieży wśród juniorów młodszych.[384]",
         "Na początku maja 1990 roku w hali MRKS odbyły się drużynowe mistrzostwa Polski amatorów. Z jedenastu drużyn wygrał Gdańsk, złożony z zawodników stoczniowego ogniska TKKF „Wyspa”. Grali w nim między innymi Zbigniew Kucharski, Jacek Maksoń, Sławomir Borkowski i Eugeniusz Górecki. Na widowni był Leszek Kucharski. Gazeta napisała, że zawzięcie dopingował „brata i mamę”.[385] Rok później we Wrocławiu „Wyspa” znów zdobyła mistrzostwo. Gdańską ekipą kierował wtedy Stanisław Pszczółkowski, przewodniczący stoczniowej „Solidarności”. Tak samo nazywał się prezes MRKS z 1997 roku.[388,325]",
         "Pod koniec marca 1990 roku MRKS przegrał w II lidze ze Stalą Stocznią Szczecin 3:10 i z Wartą Gorzów 7:10. W kwietniu pokonał w Gdańsku Pogoń Lębork 10:5, a z Mlexerem Elbląg wygrał 10:1. Zebrał 12 punktów, tyle samo co rezerwy AZS AWF. Obie gdańskie drużyny, Pogoń i Mlexer trafiły do grupy spadkowej.[705,706] Na 12 maja w Oliwie zapowiedziano dwa kolejne spotkania MRKS. Gdańszczanie pokonali Pogoń Lębork 10:6 i AZS AWF II Gdańsk 10:5. Przed ostatnim turniejem prowadzili w grupie spadkowej z szesnastoma punktami.[386,428]",
         "Na środę 6 czerwca 1990 roku klub zaprosił na Zaspę uczennice i uczniów szkół podstawowych z całego Trójmiasta. Wystarczyło przyjść z legitymacją, rakietką i strojem sportowym. Nagrody dla finalistek i finalistów ufundował Andrzej Grubba.[396]",
@@ -4899,6 +4901,18 @@ window.MRKS = {
     [
       "„Dziennik Bałtycki”, 4–5 XI 1989, nr 252, s. 3, Przy stołach w hali MRKS.",
       "https://bibliotekacyfrowa.eu/Content/51431/outimg-0001.pdf#page=3"
+    ],
+    [
+      "„Dziennik Bałtycki”, 16 XI 1984, nr 271, s. 2, II liga tenisa stołowego kobiet po trzech kolejkach.",
+      "https://bibliotekacyfrowa.eu/Content/47051/outimg-0001.pdf#page=2"
+    ],
+    [
+      "„Dziennik Bałtycki”, 20 XII 1984, nr 300, s. 2, W lidze okręgowej tenisa stołowego.",
+      "https://bibliotekacyfrowa.eu/Content/47160/outimg-0001.pdf#page=2"
+    ],
+    [
+      "„Dziennik Bałtycki”, 3–4 III 1990, nr 53, s. 3, Mistrzowie Wybrzeża.",
+      "https://bibliotekacyfrowa.eu/Content/52169/54960.pdf#page=3"
     ]
   ],
   "extra39": [
@@ -12316,8 +12330,8 @@ window.MRKS = {
   "news": [
     [
       "2 I 2027",
-      "Juniorzy MRKS jesienią 1989 roku",
-      "D. Kich wygrał wtedy strefowy turniej juniorów młodszych w hali na Zaspie, a P. Szapski był trzeci wśród juniorów.[1038]",
+      "Krzysztof Piński mistrzem Wybrzeża w 1990 roku",
+      "W hali na Zaspie zawodnicy MRKS zajęli wtedy całe podium singla. Dopisaliśmy też strefowy turniej juniorów z 1989 roku oraz mecze i tabele z jesieni 1984 roku.[1041,1038,1039,1040]",
       "kronika/5"
     ],
     [
@@ -13913,7 +13927,7 @@ window.MRKS = {
     ],
     [
       "1984/85",
-      "II liga|Dwa razy 1:9 w derbach z AZS AWF, 2:8 i 5:5 ze Spółdzielcą Koszalin. Walkower w Płocku. Miejsca nie znamy.[216,691,211]",
+      "II liga|Dwa razy 1:9 w derbach z AZS AWF, 1:9 i 2:8 z Budowlanymi Poznań, 2:8 i 5:5 ze Spółdzielcą Koszalin. Walkower w Płocku. Miejsca nie znamy.[216,1039,691,211]",
       "liga międzywojewódzka|2. miejsce za drugą drużyną AZS AWF Gdańsk.[253]",
       5
     ],
@@ -15918,6 +15932,18 @@ window.MRKS = {
     "1038": [
       "Strefowy turniej w hali MRKS",
       "Pierwszy strefowy turniej klasyfikacyjny młodzieży przy Meissnera. Juniorów młodszych wygrał D. Kich z MRKS. Wśród juniorów P. Szapski z MRKS był trzeci."
+    ],
+    "1039": [
+      "II liga kobiet po trzech kolejkach",
+      "MRKS przegrał z Budowlanymi Poznań 1:9 i 2:8. Z jednym punktem zamykał tabelę sześciu drużyn. Prowadził AZS AWF Gdańsk."
+    ],
+    "1040": [
+      "Liga okręgowa w grudniu 1984 roku",
+      "Tabele kobiet i mężczyzn. Mężczyźni z MRKS zajmowali pierwsze miejsce wśród dwunastu drużyn, kobiety trzecie wśród sześciu."
+    ],
+    "1041": [
+      "Mistrzostwa Wybrzeża w hali MRKS",
+      "Krzysztof Piński wygrał singla przed Andrzejem Truszczyńskim i Piotrem Szapskim. Debla wygrali Robert Sak i Dariusz Kich, a wśród kobiet Małgorzata Kich z Iloną Gajkowską."
     ]
   },
   "matches": [
@@ -17154,6 +17180,30 @@ window.MRKS = {
       "5:5",
       "II liga",
       "691",
+      "",
+      5
+    ],
+    [
+      "1984/85",
+      "~1984-11-16",
+      "k",
+      "Budowlani Poznań",
+      "",
+      "1:9",
+      "II liga",
+      "1039",
+      "",
+      5
+    ],
+    [
+      "1984/85",
+      "~1984-11-16",
+      "k",
+      "Budowlani Poznań",
+      "",
+      "2:8",
+      "II liga",
+      "1039",
       "",
       5
     ],
@@ -29843,12 +29893,12 @@ window.MRKS = {
     ],
     [
       5,
-      39,
+      41,
       "Smykowska, Kich i druga liga"
     ],
     [
       5,
-      52,
+      54,
       "Kich i Piński po latach"
     ],
     [

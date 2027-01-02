@@ -53,7 +53,7 @@ function home(){
    ${eras.map(([y,t,i])=>`<a href="#kronika/${i}"><strong>${y}</strong><i></i><span>${t}</span></a>`).join('')}
  </div></nav>
  <section class="wrap fresh"><div><div class="shelf"><h2>Co nowego</h2><a href="#nowosci">Wszystkie zmiany ${arrow}</a></div>
- <ul>${D.news.slice(0,3).map(([when,title,,path])=>`<li><a href="#${path}"><span class="meta">${esc(when)}</span><b>${tidy(title)} ${arrow}</b></a></li>`).join('')}</ul></div>
+ <ul>${D.news.slice(0,3).map(([when,title,,path])=>`<li><a href="#${path}"><span class="meta">${esc(when)}</span><b>${tidy(title)}&nbsp;${arrow}</b></a></li>`).join('')}</ul></div>
  ${asked(D.ask)?`<aside><span class="meta">Szukamy odpowiedzi</span><h2>${tidy(asked(D.ask)[0])}</h2>${para(asked(D.ask)[4])}<div class="cta"><a class="btn" href="#pytania/${D.ask}">Zobacz, co już wiemy ${arrow}</a><a class="dl" href="#pytania">Wszystkie pytania</a></div></aside>`:''}</section>
  ${leaf()}
  <section class="wrap picks"><div class="shelf"><h2>Z archiwum</h2><a href="#archiwum">Archiwum prasy ${arrow}</a></div>
@@ -77,10 +77,10 @@ const asked=s=>D.questions.find(q=>q[3]===s);
 // Wybór z lat 1953–1965 i roczniki przeszukane automatycznie.
 const checked=D.issues.length+D.scanned.reduce((s,[,years])=>s+years.reduce((a,r)=>a+r[1],0),0);
 const lastScan=Math.max(...D.scanned.flatMap(([,years])=>years.map(r=>+r[0])));
-const viewCard=v=>`<a href="#zdjecia/${v.n}" class="feature"><div class="tile${v.top?' top':''}"><img loading="lazy" src="${esc(v.src)}" alt="${esc(v.alt)}"></div><span class="meta">${esc(v.stamp)}</span><h3>${esc(v.title)} ${arrow}</h3></a>`;
+const viewCard=v=>`<a href="#zdjecia/${v.n}" class="feature"><div class="tile${v.top?' top':''}"><img loading="lazy" src="${esc(v.src)}" alt="${esc(v.alt)}"></div><span class="meta">${esc(v.stamp)}</span><h3>${esc(v.title)}&nbsp;${arrow}</h3></a>`;
 function feature(path,cat,title,date,pic,alt,free,tag='h3'){
  const v=!shown(pic)&&free&&view(free);
- return `<a href="#${path}" class="feature">${v?`<div class="tile${v.top?' top':''}"><img loading="lazy" src="${esc(v.src)}" alt="${esc(v.alt)}"></div>`:tile(pic,alt,date)}<span class="meta">${v&&key(path)==='ludzie'?'Fotografia / '+v.stamp:cat}</span><${tag}>${title} ${arrow}</${tag}></a>`;
+ return `<a href="#${path}" class="feature">${v?`<div class="tile${v.top?' top':''}"><img loading="lazy" src="${esc(v.src)}" alt="${esc(v.alt)}"></div>`:tile(pic,alt,date)}<span class="meta">${v&&key(path)==='ludzie'?'Fotografia / '+v.stamp:cat}</span><${tag}>${title}&nbsp;${arrow}</${tag}></a>`;
 }
 function tile(pic,alt,date){
  return shown(pic) ? `<div class="tile"><img loading="lazy" src="${esc(file(pic))}" alt="${esc(alt)}"></div>`:
@@ -95,11 +95,11 @@ function chapters(){
 function brief(){
  return `<article class="reader"><div class="crumb"><a href="#kronika">← Kronika</a></div>
  ${section('1953–2026 • skrót','Historia w trzy minuty','Najważniejsze zdarzenia z piętnastu rozdziałów. Pod każdym fragmentem jest odnośnik do pełnej opowieści.')}
- <div class="prose brief">${D.short.map(([when,title,text,path,pic])=>`<h2><span class="meta">${esc(when)}</span>${esc(title)}</h2>${para(text)}${pic&&view(pic)?figure(view(pic)):''}<p><a class="more" href="#${path}">Rozdział ${path.split('/')[1]}. ${esc(D.chapters[path.split('/')[1]-1].title)} ${arrow}</a></p>`).join('')}</div>
+ <div class="prose brief">${D.short.map(([when,title,text,path,pic])=>`<h2><span class="meta">${esc(when)}</span>${esc(title)}</h2>${para(text)}${pic&&view(pic)?figure(view(pic)):''}<p><a class="more" href="#${path}">Rozdział ${path.split('/')[1]}. ${esc(D.chapters[path.split('/')[1]-1].title)}&nbsp;${arrow}</a></p>`).join('')}</div>
  <div class="prose"><h2>Plakat do hali</h2><p>Ten sam skrót z mapą miejsc i kodem QR zmieściliśmy na jednej stronie A3. ${sheetOfPaper('historia','Pobierz plakat do wydruku')}</p></div>
  ${quote('skrot','Historia w trzy minuty')}
- <a class="related" href="#medale"><span class="meta">${D.medals.length} miejsc na podium</span>Medale i tytuły ${arrow}</a>
- <a class="related" href="#sezony"><span class="meta">1960–2026</span>Sezon po sezonie ${arrow}</a></article>`;
+ <a class="related" href="#medale"><span class="meta">${D.medals.length} miejsc na podium</span>Medale i tytuły&nbsp;${arrow}</a>
+ <a class="related" href="#sezony"><span class="meta">1960–2026</span>Sezon po sezonie&nbsp;${arrow}</a></article>`;
 }
 function table(data,cap,refs,kind=''){
  return `<div class="table ${kind}" tabindex="0"><table><caption>${cite(cap+refs)}</caption><thead><tr>${data[0].map(t=>`<th scope="col">${esc(t)}</th>`).join('')}</tr></thead><tbody>${data.slice(1).map(row=>'<tr>'+row.map(t=>`<td>${cite(t)}</td>`).join('')+'</tr>').join('')}</tbody></table></div>`;
@@ -110,7 +110,7 @@ const quote=(path,title,what='tę stronę')=>`<details class="quote"><summary>Za
 const send=(file,what)=>`<div class="send"><button type="button" class="copy" data-send="${esc(address+file+'.html')}">${navigator.share?'Wyślij link do '+what:'Skopiuj link do '+what}</button></div>`;
 function chapter(n){
  const c=num(D.chapters,n),heads=D.heads.filter(h=>h[0]===n);
- const related=D.photos.map((ph,i)=>ph.chapter===n+2?`<a class="related" href="#ludzie/${i+1}"><span class="meta">Ludzie</span>${esc(ph.head)} ${arrow}</a>`:'').join('');
+ const related=D.photos.map((ph,i)=>ph.chapter===n+2?`<a class="related" href="#ludzie/${i+1}"><span class="meta">Ludzie</span>${esc(ph.head)}&nbsp;${arrow}</a>`:'').join('');
  const paths={1:['poczatki','Kiedy powstała sekcja?'],2:['prasa/5','Koszalin, potem Gdańsk'],3:['prasa/6','Weisbrodt w wynikach'],4:['sale','Gdzie grała sekcja'],5:['sale','Gdzie grała sekcja'],6:['sezony','Sezon po sezonie'],8:['sezony','Sezon po sezonie'],9:['medale','Medale i tytuły'],12:['medale','Medale i tytuły'],13:['medale','Medale i tytuły'],14:['sezony','Sezon po sezonie']};
  return `<article class="reader"><div class="crumb">${part('kronika',n,D.chapters.length,'Kronika')}</div>
  ${section(c.date,c.title)}
@@ -121,7 +121,7 @@ function chapter(n){
  ${n===9?table(D.rank,'Miejsce MRKS w klasyfikacji klubów PZTS','','rank'):''}
  ${n===14?table(D.league,'Drużyna kobiet MRKS w ekstraklasie i I lidze • mecze: zwycięstwa, remisy, porażki','','seasons'):''}
  ${cast('kronika/'+n)}${quote('kronika/'+n,c.title,'ten rozdział')}${send('kronika/'+n,'rozdziału')}
- ${paths[n]?`<a class="related" href="#${paths[n][0]}"><span class="meta">Zobacz też</span>${paths[n][1]} ${arrow}</a>`:''}
+ ${paths[n]?`<a class="related" href="#${paths[n][0]}"><span class="meta">Zobacz też</span>${paths[n][1]}&nbsp;${arrow}</a>`:''}
  ${related}${pager('kronika',n,D.chapters,'Rozdziały')}</article>`;
 }
 // W wydaniu publicznym zamiast klubowych fotografii podajemy odnośnik do relacji.
@@ -131,9 +131,9 @@ function origins(){
  ${section('Początki • stan badań','Kiedy powstała sekcja?',D.originLead)}
  <div class="prose">${D.origins.map(([k,v])=>`<h2>${esc(k)}</h2>${para(v)}`).join('')}
  <h2>Czego szukamy w archiwum?</h2>${D.notes.map(para).join('')}</div>
- <a class="related" href="#pytania">Czego jeszcze nie wiemy ${arrow}</a>
- <a class="related" href="#prasa/1">Dwa koła o nazwie Kolejarz ${arrow}</a>
- <a class="related" href="#roczniki">Wykaz przejrzanych numerów ${arrow}</a></article>`;
+ <a class="related" href="#pytania">Czego jeszcze nie wiemy&nbsp;${arrow}</a>
+ <a class="related" href="#prasa/1">Dwa koła o nazwie Kolejarz&nbsp;${arrow}</a>
+ <a class="related" href="#roczniki">Wykaz przejrzanych numerów&nbsp;${arrow}</a></article>`;
 }
 function imageButton(pic,alt,credit){
  if(!shown(pic)) return '';
@@ -154,13 +154,13 @@ function person(n){
  <figcaption>${local?'':'<div class="meta">Na fotografii</div>'}${esc(p.caption)} <span class="by">${esc(p.credit)}</span></figcaption></figure>
  <div class="prose">${para(p.story)}${p.free?figure(view(p.free)):''}</div>
  <div class="refs"><span class="meta">Źródła fotografii</span>${p.refs.map(([l,u])=>link(u,l)).join('')}</div>
- <a class="related" href="#kronika/${p.chapter-2}"><span class="meta">Kronika</span>${D.chapters[p.chapter-3].title} ${arrow}</a>
+ <a class="related" href="#kronika/${p.chapter-2}"><span class="meta">Kronika</span>${D.chapters[p.chapter-3].title}&nbsp;${arrow}</a>
  ${pager('ludzie',n,D.photos,'Portrety')}</article>`;
 }
 function gallery(n){
  const club=[...new Map(D.gallery.filter(v=>!v.license).map(v=>[v.page,v])).values()];
  return `<section class="wrap content">${section('Album • '+views.length+' zdjęć','Miejsca i ludzie','Wyspa Ostrów, budynek z klubem „Akwen”, Zaspa, Leszek Kucharski, Natalia Partyka i Rafał Formela. Przy każdym zdjęciu podajemy źródło i autora, jeśli jest znany.')}
- <div class="views">${views.map(v=>`<article id="f${v.n}" tabindex="-1" class="${v.n===n?'selected':''}"><span class="meta">${esc(v.stamp)}</span><h2>${esc(v.title)}</h2>${figure(v)}<a class="more" href="#kronika/${v.at[0]}">Przeczytaj rozdział ${v.at[0]} ${arrow}</a></article>`).join('')}</div>
+ <div class="views">${views.map(v=>`<article id="f${v.n}" tabindex="-1" class="${v.n===n?'selected':''}"><span class="meta">${esc(v.stamp)}</span><h2>${esc(v.title)}</h2>${figure(v)}<a class="more" href="#kronika/${v.at[0]}">Przeczytaj rozdział ${v.at[0]}&nbsp;${arrow}</a></article>`).join('')}</div>
  <h2 class="gap">Zdjęcia na stronie klubu</h2><p class="note">Więcej fotografii z 2026 roku znajdziesz w relacjach MRKS.</p>
  <div class="refs">${club.map(v=>link(v.page,D.sources.find(s=>s&&s[1]===v.page)[0])).join('')}</div>
  <p class="note">Wszystkie zdjęcia z Wikimedia Commons zmniejszyliśmy. Dwa także przycięliśmy, co zaznaczamy w podpisach.</p>
@@ -178,7 +178,7 @@ function paper(n){
  return `<article class="reader"><div class="crumb">${part('prasa',n,D.papers.length,'Wycinki')}</div>${section(p.date,p.title,p.lead)}
  <div class="prose press">${p.parts.map(([title,text,images])=>`<h2>${esc(title)}</h2>${para(text)}${images.map(([pic,alt,i])=>`<figure>${imageButton(pic,alt,D.pressCap[i])}<figcaption>${tidy(alt)}${link(D.sources[i][1],D.pressCap[i])}</figcaption>${transcript(pic)}</figure>`).join('')}`).join('')}
  ${p.foot?`<h2>${esc(p.foot[0])}</h2>${para(p.foot[1])}`:''}</div>
- <a class="related" href="#roczniki">Sprawdź roczniki 1953–1965 ${arrow}</a>${pager('prasa',n,D.papers,'Wycinki')}</article>`;
+ <a class="related" href="#roczniki">Sprawdź roczniki 1953–1965&nbsp;${arrow}</a>${pager('prasa',n,D.papers,'Wycinki')}</article>`;
 }
 // Gdzie w kronice stoi przypis do danego źródła.
 const usedIn=new Map();
@@ -207,7 +207,7 @@ const shelf=label=>shelves.slice(1).find(([,,re])=>re.test(label))[0];
 function sources(n){
  return `<section class="wrap content sources">${section('Bibliografia • pozycje 1–'+(D.sources.length-1),'Źródła','Artykuły, kroniki, protokoły i inwentarze archiwalne. Numeracja odpowiada przypisom w portalu. Linki do materiałów zewnętrznych otwierają się w nowej karcie.')}
  ${archiveJump()}
- <a class="related" href="#roczniki">Prasa z lat 1953–${lastScan} • wykaz przejrzanych numerów ${arrow}</a>
+ <a class="related" href="#roczniki">Prasa z lat 1953–${lastScan} • wykaz przejrzanych numerów&nbsp;${arrow}</a>
  <div class="filters" role="group" aria-label="Rodzaj źródła">${shelves.map(([k,t])=>`<button type="button" data-shelf="${k}" aria-pressed="${!k}">${t}</button>`).join('')}</div>
  <p class="meta" id="count" role="status">Źródła • ${D.sources.length-1}</p>
  <div class="sourceList">${D.sources.slice(1).map(([label,url],i)=>`<div tabindex="-1" id="s${i+1}" data-kind="${shelf(label)}" class="${i+1===n?'selected':''}"><b>${pad(i+1)}</b><div>${link(url,label)}${i===38?link(D.extra39[1],D.extra39[0]):''}${usedIn.has(i+1)?`<p class="used"><span class="meta">Przypis w</span>${mentions([...usedIn.get(i+1)])}</p>`:''}</div></div>`).join('')}</div>${sheet('zrodla','źródeł')}</section>`;
@@ -317,9 +317,9 @@ function results(chosen){
  <div class="seek" id="seek" hidden><label>Rywal<input type="search" id="rival" autocomplete="off" spellcheck="false" placeholder="np. Elbląg"></label><p class="note">Kolejność od największej liczby meczów.</p></div>
  <div class="medals games">${matchList(all,false,chosen)}</div>
  ${quote('mecze','Mecz po meczu')}${sheet('mecze','meczów')}
- <a class="related" href="#sklady"><span class="meta">Składy i bilanse</span>Kto grał w lidze ${arrow}</a>
- <a class="related" href="#rekordy"><span class="meta">Serie, singel, medale</span>Rekordy ${arrow}</a>
- <a class="related" href="#sezony"><span class="meta">Ligi i miejsca</span>Sezon po sezonie ${arrow}</a></section>`;
+ <a class="related" href="#sklady"><span class="meta">Składy i bilanse</span>Kto grał w lidze&nbsp;${arrow}</a>
+ <a class="related" href="#rekordy"><span class="meta">Serie, singel, medale</span>Rekordy&nbsp;${arrow}</a>
+ <a class="related" href="#sezony"><span class="meta">Ligi i miejsca</span>Sezon po sezonie&nbsp;${arrow}</a></section>`;
 }
 main.addEventListener('click',e=>{
  const b=e.target.closest('[data-squad],[data-by]');if(!b)return;
@@ -364,8 +364,8 @@ function lineups(){
  <h2 class="gap">Sezon po sezonie</h2>
  <div class="games">${[...D.lineups].reverse().map(([season,squad,league,ref,url,list],i)=>`<details class="season"${i?'':' open'}><summary><h2>${season}</h2><span class="meta">${squadName(squad)} • ${league}</span></summary>${scoreTable(['Nazwisko','Wygrane','Przegrane','Skuteczność'],list.map(([n,w,l])=>[personLink(n),w,l,share(w,l)]),squadName(squad)+', '+season)}<p class="note">${proof(ref)} ${link(url,'Ranking ligowy','more')}</p></details>`).join('')}</div>
  ${sheet('sklady','składów')}
- <a class="related" href="#rekordy"><span class="meta">Serie, singel, medale</span>Rekordy ${arrow}</a>
- <a class="related" href="#mecze"><span class="meta">Wyniki i rywale</span>Mecz po meczu ${arrow}</a></section>`;
+ <a class="related" href="#rekordy"><span class="meta">Serie, singel, medale</span>Rekordy&nbsp;${arrow}</a>
+ <a class="related" href="#mecze"><span class="meta">Wyniki i rywale</span>Mecz po meczu&nbsp;${arrow}</a></section>`;
 }
 // Rekordy liczymy z tabel meczów, składów i medali, więc zmieniają się razem z danymi.
 // Seria może przejść przez kilka sezonów, ale tylko takich, w których znamy wszystkie mecze ligowe.
@@ -382,7 +382,7 @@ function streak(q){
  close();return best;
 }
 function records(){
- const feat=(n,title,text,path,go)=>`<li><b>${n}</b><div><h3>${title}</h3><p>${tidy(text)}</p></div><a href="#${path}">${go} ${arrow}</a></li>`;
+ const feat=(n,title,text,path,go)=>`<li><b>${n}</b><div><h3>${title}</h3><p>${tidy(text)}</p></div><a href="#${path}">${go}&nbsp;${arrow}</a></li>`;
  const runs=['m','k'].map(q=>{
   const r=streak(q),from=r[0],to=r[r.length-1],extra=r.filter(x=>/^baraż/.test(x[6])).length;
   return feat(r.length,plural(r.length,'zwycięstwo','zwycięstwa','zwycięstw')+' z rzędu',`${squadName(q)}, od ${matchDay(from[1])} do ${matchDay(to[1])}${extra?`, razem z ${extra===1?'barażem':'barażami'} o wyższą ligę`:''}.`,'sezon/'+from[0].slice(0,4),'Sezon '+from[0]);
@@ -408,13 +408,13 @@ function records(){
  <h2 class="gap">Najwięcej medali</h2>${scoreTable(['Nazwisko','Medale','Złote','Srebrne','Brązowe'],podium.map(([n,m])=>[personLink(n),m.length,...[1,2,3].map(p=>m.filter(r=>r[4]===p).length)]),'Najwięcej medali')}
  <p class="note">Liczymy miejsca na podium z <a class="more" href="#medale">zestawienia medali</a>, także drużynowe i młodzieżowe. Lata sprzed 2018 roku mogą być niepełne.</p>
  ${quote('rekordy','Rekordy')}
- <a class="related" href="#mecze"><span class="meta">Wyniki i rywale</span>Mecz po meczu ${arrow}</a></section>`;
+ <a class="related" href="#mecze"><span class="meta">Wyniki i rywale</span>Mecz po meczu&nbsp;${arrow}</a></section>`;
 }
 const leagueOf=full=>D.lineups.filter(r=>r[5].some(p=>p[0]===full)).map(r=>[r[0],r[2],...r[5].find(p=>p[0]===full).slice(1)]);
 function leagueRecord(full){
  const rows=leagueOf(full);if(!rows.length)return '';
  const w=rows.reduce((s,r)=>s+r[2],0),l=rows.reduce((s,r)=>s+r[3],0);
- return `<h2 class="gap">Bilans w lidze</h2>${scoreTable(['Sezon','Liga','Wygrane','Przegrane'],[...rows,...(rows.length>1?[['Razem','',w,l]]:[])],'Bilans ligowy')}<p class="note">Pojedynki singlowe w barwach MRKS. <a class="more" href="#sklady">Zobacz całą drużynę ${arrow}</a></p>`;
+ return `<h2 class="gap">Bilans w lidze</h2>${scoreTable(['Sezon','Liga','Wygrane','Przegrane'],[...rows,...(rows.length>1?[['Razem','',w,l]]:[])],'Bilans ligowy')}<p class="note">Pojedynki singlowe w barwach MRKS. <a class="more" href="#sklady">Zobacz całą drużynę&nbsp;${arrow}</a></p>`;
 }
 const kinds={mecze:'Mecze',rekordy:'Rekordy',sklady:'Składy',archiwum:'Archiwum prasy',skrot:'Skrót',osoby:'Indeks osób',sezony:'Sezony',sale:'Sale',medale:'Medale',kalendarium:'Kalendarium',pytania:'Pytania',sezon:'Sezon',kronika:'Rozdział',ludzie:'Portret',zdjecia:'Fotografia',prasa:'Wycinki',poczatki:'Początki'};
 const titleOf=path=>{const [k,n]=path.split('/');return k==='kronika'?D.chapters[n-1].title:k==='ludzie'?names[n-1]:k==='zdjecia'?D.gallery[n-1].title:k==='prasa'?D.papers[n-1].title:k==='pytania'&&asked(n)?asked(n)[0]:({skrot:'Historia w trzy minuty',mecze:'Mecz po meczu',sklady:'Kto grał w lidze',rekordy:'Rekordy',sezony:'Sezon po sezonie',sale:'Gdzie grała sekcja',medale:'Medale i tytuły',kalendarium:'Kalendarium',pytania:'Czego jeszcze nie wiemy'})[k]||'Kiedy powstała sekcja?';};
@@ -521,12 +521,12 @@ function human(n){
  ${section(own.length?'Miejsca na podium w barwach MRKS • '+own.length:'Indeks osób',full)}
  ${own.length?`<div class="medals">${medalList(own,n)}</div>`:''}
  ${leagueRecord(full)}
- ${told.some(([,s])=>s.length)?`${own.length?'<h2 class="gap">W kronice</h2>':''}<div class="told">${told.filter(([,s])=>s.length).map(([p,s])=>`<section><div><span class="meta">${esc(whenOf(p)||kinds[key(p)])}</span><a class="more" href="#${p}">${esc(titleOf(p))} ${arrow}</a></div><div>${s.map(para).join('')}</div></section>`).join('')}</div>`:''}
+ ${told.some(([,s])=>s.length)?`${own.length?'<h2 class="gap">W kronice</h2>':''}<div class="told">${told.filter(([,s])=>s.length).map(([p,s])=>`<section><div><span class="meta">${esc(whenOf(p)||kinds[key(p)])}</span><a class="more" href="#${p}">${esc(titleOf(p))}&nbsp;${arrow}</a></div><div>${s.map(para).join('')}</div></section>`).join('')}</div>`:''}
  ${rest.length?`<div class="mentions"><span class="meta">Nazwisko jest też tutaj</span>${mentions(rest)}</div>`:''}
  ${told.some(([,s])=>s.length)?'<p class="note">Te fragmenty wybrał program, który szukał w kronice nazwiska. Pełny opis znajdziesz w rozdziałach.</p>':''}
  ${quote('osoby/'+n,full)}
  <p class="note">Widzisz błąd w nazwisku albo wyniku? ${link('https://www.mrks.pl/kontakt/','Napisz do klubu','more')}. Podaj, skąd znasz poprawną wersję.</p>
- <a class="related" href="#pytania"><span class="meta">Kwerenda</span>Masz zdjęcie albo wspomnienie o tej osobie? ${arrow}</a></section>`;
+ <a class="related" href="#pytania"><span class="meta">Kwerenda</span>Masz zdjęcie albo wspomnienie o tej osobie?&nbsp;${arrow}</a></section>`;
 }
 main.addEventListener('click',async e=>{
  const b=e.target.closest('[data-copy]');if(!b)return;
@@ -547,8 +547,8 @@ function cast(path){
  return list.length?`<details class="quote cast"><summary>Osoby w tym rozdziale • ${list.length}</summary><p class="mentions">${list.map(([n,,i])=>`<a href="#osoby/${i}">${esc(fullName(n))}</a>`).join('')}</p></details>`:'';
 }
 function calendar(){
- return `<section class="wrap content sources"><a class="back" href="#kronika">← Kronika</a>${section('1953–2026','Kalendarium')}<p class="note"><a class="more" href="#dzien">Kartka z kalendarza ${arrow}</a> pokazuje mecze, wydarzenia i gazety z wybranego dnia.</p>
- <ol class="calendar">${D.calendar.map(([when,what,path])=>`<li><b>${when}</b><p>${cite(what)}</p><a href="#${path}" title="${esc(titleOf(path))}">${kinds[path.split('/')[0]]} ${path.split('/')[1]||''} ${arrow}</a></li>`).join('')}</ol></section>`;
+ return `<section class="wrap content sources"><a class="back" href="#kronika">← Kronika</a>${section('1953–2026','Kalendarium')}<p class="note"><a class="more" href="#dzien">Kartka z kalendarza&nbsp;${arrow}</a> pokazuje mecze, wydarzenia i gazety z wybranego dnia.</p>
+ <ol class="calendar">${D.calendar.map(([when,what,path])=>`<li><b>${when}</b><p>${cite(what)}</p><a href="#${path}" title="${esc(titleOf(path))}">${kinds[path.split('/')[0]]} ${path.split('/')[1]||''}&nbsp;${arrow}</a></li>`).join('')}</ol></section>`;
 }
 // Lata bez danych też pokazujemy. Lukę liczymy z kolejnych sezonów.
 const seasonName=y=>y+'/'+(y===1999?'2000':pad((y+1)%100));
@@ -667,9 +667,9 @@ function seasons(chosen){
  <p class="note">Bilans meczów kobiet od sezonu 2013/14 podajemy w <a class="more" href="#kronika/14">rozdziale 14</a>.</p>
  <p class="note">${cite(D.seasonNote)}</p>
  ${quote('sezony','Sezon po sezonie')}${sheet('sezony','sezonów')}
- <a class="related" href="#mecze"><span class="meta">Wyniki i rywale</span>Mecz po meczu ${arrow}</a>
- <a class="related" href="#roczniki"><span class="meta">Prasa</span>Zobacz, których roczników jeszcze nie sprawdziliśmy ${arrow}</a>
- <a class="related" href="#pytania"><span class="meta">Kwerenda</span>Masz tabelę, dyplom albo protokół z brakujących lat? ${arrow}</a></section>`;
+ <a class="related" href="#mecze"><span class="meta">Wyniki i rywale</span>Mecz po meczu&nbsp;${arrow}</a>
+ <a class="related" href="#roczniki"><span class="meta">Prasa</span>Zobacz, których roczników jeszcze nie sprawdziliśmy&nbsp;${arrow}</a>
+ <a class="related" href="#pytania"><span class="meta">Kwerenda</span>Masz tabelę, dyplom albo protokół z brakujących lat?&nbsp;${arrow}</a></section>`;
 }
 // Ile meczów ligowych znamy. Liczbę wszystkich podajemy tylko wtedy, gdy wynika z tabeli albo mamy komplet.
 function known(name,q){
@@ -702,11 +702,11 @@ function season(y){
  <div class="table years"><table><thead><tr><th scope="col">Kobiety</th><th scope="col">Mężczyźni</th></tr></thead><tbody><tr>${team(w,'Kobiety')}${team(m,'Mężczyźni')}</tr></tbody></table></div>
  ${rows.length?`<h2 class="gap">Mecze</h2><p class="note">${games(rows.length)} • ${balance(rows)}. Wpisujemy spotkania potwierdzone w źródłach.</p>${covered(name)}<div class="medals games season"><div>${squadLists(rows)}</div></div>`:''}
  ${squad.length?`<h2 class="gap">Skład</h2>${squad.map(([,q,league,ref,url,list])=>`${scoreTable([squadName(q)+', '+league,'Wygrane','Przegrane','Skuteczność'],list.map(([p,a,b])=>[personLink(p),a,b,share(a,b)]),squadName(q)+', '+league)}<p class="note">Pojedynki singlowe. ${proof(ref)} ${link(url,'Ranking ligowy','more')}</p>`).join('')}`:''}
- ${told.length?`<h2 class="gap">W kronice</h2><div class="told">${told.map(([i,t])=>`<section><div><span class="meta">Rozdział ${i}</span><a class="more" href="#kronika/${i}">${esc(D.chapters[i-1].title)} ${arrow}</a></div><div>${t.map(para).join('')}</div></section>`).join('')}</div>`:''}
- ${press.length?`<aside class="archive-cross"><h2>W prasie</h2>${press.map(r=>`<a href="#archiwum/${r.id}"><span class="meta">${esc(r.date)}</span><span>${tidy(r.lead)} ${arrow}</span></a>`).join('')}</aside>`:''}
+ ${told.length?`<h2 class="gap">W kronice</h2><div class="told">${told.map(([i,t])=>`<section><div><span class="meta">Rozdział ${i}</span><a class="more" href="#kronika/${i}">${esc(D.chapters[i-1].title)}&nbsp;${arrow}</a></div><div>${t.map(para).join('')}</div></section>`).join('')}</div>`:''}
+ ${press.length?`<aside class="archive-cross"><h2>W prasie</h2>${press.map(r=>`<a href="#archiwum/${r.id}"><span class="meta">${esc(r.date)}</span><span>${tidy(r.lead)}&nbsp;${arrow}</span></a>`).join('')}</aside>`:''}
  ${won.length?`<h2 class="gap">Medale z lat ${y} i ${y+1}</h2><p class="note">Przy medalach zapisaliśmy rok zawodów. Część mogła przypaść na sąsiedni sezon.</p><div class="medals">${medalList(won)}</div>`:''}
  ${send('sezon/'+y,'sezonu')}
- <a class="related" href="#kronika/${n}"><span class="meta">Kronika</span>${esc(D.chapters[n-1].title)} ${arrow}</a>
+ <a class="related" href="#kronika/${n}"><span class="meta">Kronika</span>${esc(D.chapters[n-1].title)}&nbsp;${arrow}</a>
  <nav class="pager" aria-label="Poprzedni i następny sezon">${step(D.seasons[at-1],'← Wcześniej')}${step(D.seasons[at+1],'Później →')}</nav></section>`;
 }
 // Kartka z kalendarza. Adres #dzien/1015 to 15 października.
@@ -736,7 +736,7 @@ function leaf(){
  const lines=[...s.events.map(([y,r])=>[y,clean(r[1])]),...s.games.map(([y,r])=>[y,`${side(r)} – ${r[3]} ${r[5]}, ${squadName(r[2]).toLowerCase()}, ${r[6]}`]),...s.press.map(([y,r])=>[y,`${r.journal==='Inne'?'Gazeta':'„'+r.journal+'”'}. ${r.lead}`])].slice(0,3).sort((a,b)=>a[0]-b[0]);
  return `<section class="wrap leaf">${sheetOf(n)}<div><span class="meta">${n===today()?'Tego dnia':'Najbliższa kartka'}</span><h2>${dayText(n)}</h2>
  <ul>${lines.map(([y,t])=>`<li><b>${y}</b><span>${tidy(t)}</span></li>`).join('')}</ul>
- <a class="more" href="#${dayPath(n)}">Zobacz wszystko z ${dayText(n)} ${arrow}</a></div></section>`;
+ <a class="more" href="#${dayPath(n)}">Zobacz wszystko z ${dayText(n)}&nbsp;${arrow}</a></div></section>`;
 }
 function day(n){
  const m=n/100|0,d=n%100;if(m<1||m>12||d<1||d>new Date(2028,m,0).getDate())return '';
@@ -745,9 +745,9 @@ function day(n){
  return `<section class="wrap content sources"><a class="back" href="#kalendarium">← Kalendarium</a>
  ${section('Kartka z kalendarza',dayText(n),some?'':'Pod tą datą nie mamy meczu, wydarzenia ani artykułu. Zajrzyj na sąsiednią kartkę albo wybierz inny dzień.')}
  <form class="seek" aria-label="Wybierz dzień">${pick('d','Dzień',Array.from({length:31},(_,i)=>[i+1,i+1]),d)}${pick('m','Miesiąc',monthName.slice(1).map((t,i)=>[i+1,t]),m)}</form>
- ${s.events.length?`<h2 class="gap">Wydarzenia</h2><ol class="calendar">${s.events.map(([y,r])=>`<li><b>${y}</b><p>${cite(r[1])}</p><a href="#${r[2]}" title="${esc(titleOf(r[2]))}">${kinds[key(r[2])]} ${r[2].split('/')[1]||''} ${arrow}</a></li>`).join('')}</ol>`:''}
+ ${s.events.length?`<h2 class="gap">Wydarzenia</h2><ol class="calendar">${s.events.map(([y,r])=>`<li><b>${y}</b><p>${cite(r[1])}</p><a href="#${r[2]}" title="${esc(titleOf(r[2]))}">${kinds[key(r[2])]} ${r[2].split('/')[1]||''}&nbsp;${arrow}</a></li>`).join('')}</ol>`:''}
  ${s.games.length?`<h2 class="gap">Mecze</h2><div class="medals games">${[...new Set(s.games.map(g=>g[0]))].map(y=>`<section class="year"><h2><a href="#sezon/${s.games.find(g=>g[0]===y)[1][0].slice(0,4)}" title="Sezon ${s.games.find(g=>g[0]===y)[1][0]}">${y}</a></h2><div>${squadLists(s.games.filter(g=>g[0]===y).map(g=>g[1]))}</div></section>`).join('')}</div>`:''}
- ${s.press.length?`<aside class="archive-cross"><h2>W gazetach z tego dnia</h2>${s.press.map(([y,r])=>`<a href="#archiwum/${r.id}"><span class="meta">${y}</span><span>${tidy(r.lead)} ${arrow}</span></a>`).join('')}</aside>`:''}
+ ${s.press.length?`<aside class="archive-cross"><h2>W gazetach z tego dnia</h2>${s.press.map(([y,r])=>`<a href="#archiwum/${r.id}"><span class="meta">${y}</span><span>${tidy(r.lead)}&nbsp;${arrow}</span></a>`).join('')}</aside>`:''}
  <p class="note">Zebraliśmy tu tylko wpisy z pełną datą. Przy części meczów znamy sam miesiąc albo dzień wydania gazety.</p>
  <nav class="pager" aria-label="Poprzednia i następna kartka"><a href="#${dayPath(back)}"><small>← Wcześniej</small>${dayText(back)}</a><a href="#${dayPath(next)}"><small>Później →</small>${dayText(next)}</a></nav></section>`;
 }
@@ -775,8 +775,8 @@ function halls(){
  ${section('Miejsca','Gdzie grała sekcja','Od stoczniowej sali na Ostrowiu przez szkoły do hali na Zaspie. Zebraliśmy to, co o miejscach gry mówią gazety, klub i radiowe wspomnienie.')}
  ${placesMap()}
  <div class="prose">${D.halls.map(([when,name,text,pic])=>`<h2>${esc(name)}</h2><span class="meta">${esc(when)}</span>${text.split('\n').map(para).join('')}${pic?figure(view(pic)):''}`).join('')}</div>
- <a class="related" href="#pytania"><span class="meta">Kwerenda</span>Masz zdjęcie sali albo drużyny z tamtych lat? ${arrow}</a>
- <a class="related" href="#zdjecia"><span class="meta">Fotografie</span>Miejsca i ludzie ${arrow}</a></article>`;
+ <a class="related" href="#pytania"><span class="meta">Kwerenda</span>Masz zdjęcie sali albo drużyny z tamtych lat?&nbsp;${arrow}</a>
+ <a class="related" href="#zdjecia"><span class="meta">Fotografie</span>Miejsca i ludzie&nbsp;${arrow}</a></article>`;
 }
 const personRow=p=>`<li><a class="who" href="#osoby/${p.i}">${esc(p.n)}</a><span class="mentions">${mentions(p.paths)}${p.m?`<a class="won" href="#osoby/${p.i}">Medale • ${p.m}</a>`:''}</span></li>`;
 const block=(head,list)=>`<section class="year"><h2>${head}</h2><ul>${list.map(personRow).join('')}</ul></section>`;
@@ -813,18 +813,18 @@ function question([q,a,path,mark,seek]){
  const next=D.questions[(D.questions.findIndex(x=>x[3]===mark)+1)%D.questions.length];
  return `<article class="reader"><div class="crumb"><a href="#pytania">← Czego jeszcze nie wiemy</a></div>
  ${section('Szukamy odpowiedzi',q,seek)}
- <div class="prose"><h2>Co już wiemy</h2>${para(a)}<p><a class="more" href="#${path}">${path==='medale'?'Zobacz zestawienie medali':path==='poczatki'?'Sprawdź, co już ustalono':path==='sale'?'Zobacz, gdzie grała sekcja':path==='sezony'?'Zobacz sezon po sezonie':'Przeczytaj rozdział '+path.split('/')[1]} ${arrow}</a></p>
+ <div class="prose"><h2>Co już wiemy</h2>${para(a)}<p><a class="more" href="#${path}">${path==='medale'?'Zobacz zestawienie medali':path==='poczatki'?'Sprawdź, co już ustalono':path==='sale'?'Zobacz, gdzie grała sekcja':path==='sezony'?'Zobacz sezon po sezonie':'Przeczytaj rozdział '+path.split('/')[1]}&nbsp;${arrow}</a></p>
  <h2>Jak możesz pomóc</h2><ol>${D.appeal.steps.map(t=>`<li>${tidy(t)}</li>`).join('')}</ol>
  <div class="cta">${link('https://www.mrks.pl/kontakt/','Skontaktuj się z klubem','btn')}</div>
  <h2>Znasz kogoś, kto może pamiętać?</h2><p>Wyślij tej osobie pytanie z linkiem. W komunikatorze zobaczy je jeszcze przed otwarciem strony.</p>
  <div class="share"><p>${esc(q)} ${esc(seek)} ${esc(address+'pytania/'+mark+'.html')}</p><button type="button" class="copy" data-copy>Skopiuj wiadomość</button></div>
  <h2>Powieś pytanie w klubie</h2><p>Na kartce A4 jest treść pytania i kod QR, który otwiera tę stronę. ${sheetOfPaper(mark,'Pobierz kartkę do wydruku')}</p></div>
- <a class="related" href="#pytania/${next[3]}"><span class="meta">Następne pytanie</span>${tidy(next[0])} ${arrow}</a></article>`;
+ <a class="related" href="#pytania/${next[3]}"><span class="meta">Następne pytanie</span>${tidy(next[0])}&nbsp;${arrow}</a></article>`;
 }
 function news(){
  return `<section class="wrap content sources"><a class="back" href="#start">← Strona główna</a>
  ${section('Uzupełnienia i poprawki','Co nowego w kronice','Zapisujemy, co się zmieniło, i podajemy źródła.')}
- <ol class="calendar news">${D.news.map(([when,title,what,path])=>`<li><b>${esc(when)}</b><div><h2>${esc(title)}</h2>${para(what)}</div><a href="#${path}">${key(path)==='sezon'?D.seasons.find(r=>r[0].startsWith(path.slice(6)))[0].replace(/^/,'Sezon '):kinds[key(path)]+' '+(path.split('/')[1]||'')} ${arrow}</a></li>`).join('')}</ol></section>`;
+ <ol class="calendar news">${D.news.map(([when,title,what,path])=>`<li><b>${esc(when)}</b><div><h2>${esc(title)}</h2>${para(what)}</div><a href="#${path}">${key(path)==='sezon'?D.seasons.find(r=>r[0].startsWith(path.slice(6)))[0].replace(/^/,'Sezon '):kinds[key(path)]+' '+(path.split('/')[1]||'')}&nbsp;${arrow}</a></li>`).join('')}</ol></section>`;
 }
 function questions(){
  return `<article class="reader"><div class="crumb"><a href="#kronika">← Kronika</a></div>
@@ -832,7 +832,7 @@ function questions(){
  <div class="prose"><h2>Masz zdjęcie lub dokument?</h2><p>Zgłoś się do klubu. Przy fotografii zapisz nazwiska, przybliżoną datę i autora. Dodaj, czy zgadzasz się na publikację. Oryginał zachowaj. Na początek wystarczy skan albo zdjęcie zrobione telefonem.</p>
  <div class="cta">${link('https://www.mrks.pl/kontakt/','Skontaktuj się z klubem','btn')}</div>
  <p>Możesz też powiesić w klubie ${sheetOfPaper('kronika','kartkę z kodem QR do kroniki')}. Kartkę z jednym pytaniem pobierzesz na jego stronie.</p>
- ${D.questions.map(([q,,,mark,seek])=>`<h2 class="asks"><a href="#pytania/${mark}">${tidy(q)} ${arrow}</a></h2>${para(seek)}`).join('')}</div></article>`;
+ ${D.questions.map(([q,,,mark,seek])=>`<h2 class="asks"><a href="#pytania/${mark}">${tidy(q)}&nbsp;${arrow}</a></h2>${para(seek)}`).join('')}</div></article>`;
 }
 const routes = {
  medale:[medals,human,D.people.length],kalendarium:[calendar],sezony:[seasons,seasons,2100],sezon:[seasons,season,2100],sale:[halls],mecze:[results,results,2100],sklady:[lineups],rekordy:[records],osoby:[persons,human,D.people.length],pytania:[questions],skrot:[brief],apel:[()=>asked('motlawa-1965')?question(asked('motlawa-1965')):questions()],nowosci:[news],dzien:[()=>day(openDay()),day,1231],
@@ -1008,7 +1008,7 @@ D.sources.forEach((s,id)=>{
  archiveIndex.push({id,label,url,journal:journal||'Inne',year,date,order,lead,desc,loc,cuts,words,gameIndex,recent:Boolean(extra)});
 });
 const archiveById=new Map(archiveIndex.map(r=>[r.id,r]));
-const archiveJump=()=>`<a class="related archive-jump" href="#archiwum"><span class="meta">${archiveIndex.length} pozycji</span>Przeszukaj archiwum prasy ${arrow}</a>`;
+const archiveJump=()=>`<a class="related archive-jump" href="#archiwum"><span class="meta">${archiveIndex.length} pozycji</span>Przeszukaj archiwum prasy&nbsp;${arrow}</a>`;
 const archiveOptions=values=>values.map(v=>`<option value="${esc(v)}">${esc(v)}</option>`).join('');
 function pressArchive(){
  const papers=[...new Set(archiveIndex.map(r=>r.journal))].sort((a,b)=>a.localeCompare(b,'pl'));
@@ -1017,10 +1017,10 @@ function pressArchive(){
  <div class="archive-top"><div class="pagehead">
  <span class="meta flag">Gdańsk • Tenis stołowy</span><h1>Archiwum <em>prasy</em></h1>
  <p>Wyniki, nazwiska i historie z gazet oraz biuletynów sportowych. Każdy opis prowadzi do oryginału w bibliotece lub u wydawcy.</p>
- <div class="archive-links"><a href="#prasa">Wycinki z odpisami ${arrow}</a><a href="#roczniki">Sprawdzone roczniki ${arrow}</a></div>
+ <div class="archive-links"><a href="#prasa">Wycinki z odpisami&nbsp;${arrow}</a><a href="#roczniki">Sprawdzone roczniki&nbsp;${arrow}</a></div>
  </div><a class="paper-stack" href="#archiwum/53" aria-label="Głos Słupski • 1967. Zobacz tabelę Motławy z 25 października">
  <img src="${file('points2.png')}" alt=""><img src="${file('taba.png')}" alt=""><span>Głos Słupski • 1967</span></a></div>
- <div class="archive-features">${[[688,'1973','Dwa złota w Lublinie'],[626,'1994','Awans w Mysłowicach'],[423,'2000','Mistrz Polski pokonany']].map(([n,y,h])=>`<a href="#archiwum/${n}"><span>${y}</span>${h} ${arrow}</a>`).join('')}</div>
+ <div class="archive-features">${[[688,'1973','Dwa złota w Lublinie'],[626,'1994','Awans w Mysłowicach'],[423,'2000','Mistrz Polski pokonany']].map(([n,y,h])=>`<a href="#archiwum/${n}"><span>${y}</span>${h}&nbsp;${arrow}</a>`).join('')}</div>
  <form id="archive-form" role="search" aria-label="Archiwum prasy">
  <div class="archive-controls">
  <label>Szukaj w archiwum<input type="search" name="words" placeholder="Nazwisko, klub, rok lub wynik" autocapitalize="off"></label>
@@ -1049,10 +1049,10 @@ function archiveDetail(id){
  <p class="archive-bib">${tidy(r.label)}</p>
  <div class="archive-links">${link(r.url,'Otwórz oryginał','btn')}<a href="#zrodla/${id}">Źródło ${id} ${arrow}</a></div>
  ${f?scoreboard(f,r.gameIndex)+table(f.rows,f.caption,f.refs):''}
- ${r.cuts.map(({pic,alt,num})=>`<figure class="arch-cut">${imageButton(pic,alt,D.pressCap[id])}<figcaption>${tidy(alt)} ${transcript(pic)}<a class="more" href="#prasa/${num}">Opracowanie wycinka ${arrow}</a></figcaption></figure>`).join('')}
+ ${r.cuts.map(({pic,alt,num})=>`<figure class="arch-cut">${imageButton(pic,alt,D.pressCap[id])}<figcaption>${tidy(alt)} ${transcript(pic)}<a class="more" href="#prasa/${num}">Opracowanie wycinka&nbsp;${arrow}</a></figcaption></figure>`).join('')}
  ${paths.length?`<p class="used"><span class="meta">W kronice</span>${mentions(paths)}</p>`:''}
- ${dossier?`<aside class="archive-cross"><h2>${esc(dossier[0])}</h2>${dossier[1].filter(n=>n!==id&&archiveById.has(n)).map(n=>{const ar=archiveById.get(n);return `<a href="#archiwum/${n}"><span class="meta">${esc(ar.date)}</span><span>${tidy(ar.lead)} ${arrow}</span></a>`}).join('')}</aside>`:''}
- <a class="related" href="#archiwum">Wszystkie materiały prasowe ${arrow}</a></article>`;
+ ${dossier?`<aside class="archive-cross"><h2>${esc(dossier[0])}</h2>${dossier[1].filter(n=>n!==id&&archiveById.has(n)).map(n=>{const ar=archiveById.get(n);return `<a href="#archiwum/${n}"><span class="meta">${esc(ar.date)}</span><span>${tidy(ar.lead)}&nbsp;${arrow}</span></a>`}).join('')}</aside>`:''}
+ <a class="related" href="#archiwum">Wszystkie materiały prasowe&nbsp;${arrow}</a></article>`;
 }
 function loadArchive(saved){
  const form=$('#archive-form'), fields=form.elements;
@@ -1074,7 +1074,7 @@ function loadArchive(saved){
   $('#archive-more').innerHTML=left>0?`<button type="button" class="copy" data-more="${limit+step}">Pokaż ${left>step?'kolejne '+step:'pozostałe'}</button><button type="button" class="copy" data-more="${archiveIndex.length}">Pokaż wszystkie (${hits.length})</button>`:'';
   $('#archive-list').innerHTML=hits.slice(0,limit).map(r=>`<article class="archive-row"><div><time>${esc(r.date)}</time><p>${esc(r.journal)} • ${esc(r.loc)}</p></div>
    <div><h2><a href="#archiwum/${r.id}">${tidy(r.lead)}</a></h2>${r.desc?para(r.desc):''}
-   <div class="archive-links"><a href="#archiwum/${r.id}">${r.gameIndex>=0?'Gra po grze':r.cuts.length?'Wycinek i odpis':'Opis i przypisy'} ${arrow}</a>${link(r.url,'Oryginał').replace('<a ',`<a aria-label="Oryginał, ${esc(r.journal)}, ${esc(r.date)}, ${esc(r.lead)}" `)}</div></div></article>`).join('')||'<p class="archive-empty">Brak wyników. Spróbuj podać krótszy fragment nazwiska lub wyczyść filtry.</p>';
+   <div class="archive-links"><a href="#archiwum/${r.id}">${r.gameIndex>=0?'Gra po grze':r.cuts.length?'Wycinek i odpis':'Opis i przypisy'}&nbsp;${arrow}</a>${link(r.url,'Oryginał').replace('<a ',`<a aria-label="Oryginał, ${esc(r.journal)}, ${esc(r.date)}, ${esc(r.lead)}" `)}</div></div></article>`).join('')||'<p class="archive-empty">Brak wyników. Spróbuj podać krótszy fragment nazwiska lub wyczyść filtry.</p>';
  };
  form.addEventListener('submit',e=>e.preventDefault());
  form.addEventListener('input',()=>{limit=step;draw();keep(state());});

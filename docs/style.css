@@ -57,8 +57,8 @@ h1,h2,h3{font-family:var(--title);font-weight:800;letter-spacing:-.025em;line-he
 .btn:hover{background:var(--brick)}
 .dl{font-size:20px;padding:12px 0}
 .dl:hover,.find:hover,.shelf a:hover,.related:hover,.pager a:hover,.back:hover,.crumb a:hover,footer a:hover,.feature:hover :is(h2,h3){color:var(--brick)}
-.arr{font-family:Arial,sans-serif;display:inline-block;font-size:1.26em;font-weight:400;line-height:1;transition:transform .18s ease}
-a:hover .arr{transform:translateX(4px)}
+.arr{font-family:Arial,sans-serif;position:relative;left:0;font-size:1.26em;font-weight:400;line-height:1;transition:left .18s ease}
+a:hover .arr{left:4px}
 .poster{width:55.5%;height:auto;position:absolute;right:0;bottom:-1px;z-index:0}
 .timeline{background:var(--ink);color:var(--paper)}
 .timeline .wrap{display:flex;padding:31px 0 33px;justify-content:space-between}
