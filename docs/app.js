@@ -956,7 +956,7 @@ function pressArchive(){
  <span class="meta flag">Gdańsk • Tenis stołowy</span><h1>Archiwum <em>prasy</em></h1>
  <p>Wyniki, nazwiska i historie z gazet oraz biuletynów sportowych. Każdy opis prowadzi do oryginału w bibliotece lub u wydawcy.</p>
  <div class="archive-links"><a href="#prasa">Wycinki z odpisami ${arrow}</a><a href="#roczniki">Sprawdzone roczniki ${arrow}</a></div>
- </div><a class="paper-stack" href="#archiwum/53" aria-label="Zobacz tabelę Motławy z 25 października 1967 roku">
+ </div><a class="paper-stack" href="#archiwum/53" aria-label="Głos Słupski • 1967. Zobacz tabelę Motławy z 25 października">
  <img src="${file('points2.png')}" alt=""><img src="${file('taba.png')}" alt=""><span>Głos Słupski • 1967</span></a></div>
  <div class="archive-features">${[[688,'1973','Dwa złota w Lublinie'],[626,'1994','Awans w Mysłowicach'],[423,'2000','Mistrz Polski pokonany']].map(([n,y,h])=>`<a href="#archiwum/${n}"><span>${y}</span>${h} ${arrow}</a>`).join('')}</div>
  <form id="archive-form" role="search" aria-label="Archiwum prasy">
