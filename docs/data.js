@@ -125,7 +125,8 @@ window.MRKS = {
         "W kwietniu 1985 roku Krzysztof Piński został mistrzem województwa juniorów. Wśród juniorek wygrała Katarzyna Mielewczyk, a wśród juniorek młodszych Izabela Kotarba. Razem zwyciężyły w deblu juniorek młodszych, a Kotarba z Pińskim w mikście juniorów.[1053] Pod koniec miesiąca na Zaspie przez trzy dni grano w eliminacjach makroregionu pomorskiego do Ogólnopolskiej Spartakiady Młodzieży i drużynowych mistrzostw Polski. Kotarba i Mielewczyk wygrały debla, a drużyna MRKS turniej juniorek młodszych. Drugie miejsca zajęli Piński w singlu, Piński z Grzegorzem Rutkowskim w deblu i zespół juniorów.[1054] Na spartakiadzie w maju Mielewczyk i Kotarba były szóste w deblu.[1055]",
         "We wrześniu 1984 roku Jacek Mielewczyk zajął drugie miejsce w pierwszym w sezonie wojewódzkim turnieju klasyfikacyjnym seniorów. Wśród kobiet druga była Małgorzata Kattan, a trzecia Ewa Kobylarz.[1028] W mistrzostwach województwa seniorów na 1985 rok debla wygrali Jacek Mielewczyk i Maksoń.[218] W styczniu 1985 roku w Gdańsku Mielewczyk był drugi w eliminacjach mistrzostw Polski dla makroregionu pomorskiego. Dwaj najlepsi zdobywali prawo startu w finałach w Gorzowie. Jacek Mielewczyk był też drugi w deblu z Maksoniem i w mikście z M. Kucharską.[1030] W marcu Mielewczyk wygrał trzeci turniej okręgowy, a M. Kucharska była trzecia wśród kobiet.[1056] W tym samym miesiącu zwyciężył też w strefowym turnieju seniorów w Gdańsku, a Kobylarz była czwarta wśród seniorek.[1001]",
         "W lutym 1985 roku stoczniowe ognisko TKKF „Wyspa” zaprosiło amatorów na Grand Prix Gdańska. Zapowiedź w „Dzienniku Bałtyckim” wymieniała już dwanaście stołów w hali na Zaspie.[49] W lipcu w „specjalistycznej hali MRKS”, jak nazwała ją gazeta, spotkały się reprezentacje okręgów Gdańska i Rostocku. Kobiety z Gdańska przegrały 7:11, a mężczyźni wygrali 12:6. W turnieju indywidualnym Magdalena Kucharska-Skuratowicz zajęła trzecie miejsce wśród kobiet. Wśród mężczyzn drugi był Andrzej Truszczyński, piąty Piński, a szósty Rutkowski.[1003,1004]",
-        "We wrześniu 1985 roku Jacek Mielewczyk wygrał wojewódzki turniej klasyfikacyjny seniorów, a Kucharska-Skuratowicz była druga wśród seniorek.[1005] W strefowym turnieju juniorów dwa pierwsze miejsca zajęli Rutkowski i Truszczyński.[1006] Pod koniec miesiąca w sali MRKS Katarzyna Mielewczyk, Piński i Piotr Sikora byli drudzy w swoich kategoriach turnieju wojewódzkiego.[1007]",
+        "We wrześniu 1985 roku Jacek Mielewczyk wygrał wojewódzki turniej klasyfikacyjny seniorów, a Kucharska-Skuratowicz była druga wśród seniorek.[1005] W strefowym turnieju juniorów dwa pierwsze miejsca zajęli Rutkowski i Truszczyński.[1006] Pod koniec miesiąca w sali MRKS Katarzyna Mielewczyk, Piński i Piotr Sikora byli drudzy w swoich kategoriach turnieju wojewódzkiego.[1007] W październiku i listopadzie Ewa Kobylarz dwa razy była druga wśród seniorek, najpierw w województwie, potem w turnieju strefowym na Zaspie. W pierwszym z nich Rutkowski zajął trzecie miejsce, a Piński czwarte.[1058,1059]",
+        "W listopadzie 1985 roku gazeta opisała sport w Gdańskiej Stoczni Remontowej. W turnieju tenisa stołowego na zakładowej spartakiadzie grało kilkanaście drużyn. Eugeniusz Górecki z wydziału siłowni okrętowych wygrał całoroczny cykl Grand Prix Polski amatorów. Ognisko „Wyspa” pożyczało też MRKS koszulki i spodenki dla piłkarzy.[1060]",
         "W styczniu 1986 roku Kobylarz i Truszczyński zajęli trzecie miejsca w wojewódzkim turnieju klasyfikacyjnym, a Piński był czwarty. W strefowym turnieju seniorów Piński zajął drugie miejsce, a Kobylarz czwarte.[330] Miesiąc później w eliminacjach do mistrzostw Polski seniorów Izabela Kubicka i Piński zajęli drugie miejsca. Truszczyński wygrał debla w parze z Piotrem Frąckowiakiem z AZS AWF. W marcowym turnieju młodzieży K. Pułaski był najlepszy wśród juniorów i wśród juniorów młodszych. W strefowym turnieju młodzieży w Gdańsku drugie miejsca zajęli I. Olczak wśród juniorek młodszych i Rutkowski wśród juniorów.[312,314,316,321] W maju juniorzy MRKS zajęli czwarte miejsce w drużynowych mistrzostwach Polski, tuż za AZS AWF Gdańsk.[932] Na początku 1987 roku wojewódzki turniej seniorów wygrał Zbigniew Stefański z AZS AWF, a za nim byli Truszczyński, Rutkowski i Piński.[643]",
         "W maju 1987 roku Katarzyna Mielewczyk i Piotr Sikora z MRKS wygrali turniej o puchar przewodniczącego zakładowego ZSMP w Gdańskiej Stoczni Remontowej.[212] We wrześniu Magdalena Wolska i Artur Kuropatwa byli najlepsi w okręgowym turnieju klasyfikacyjnym juniorów młodszych.[515] W tym samym miesiącu ognisko „Wyspa” zaprosiło do hali MRKS najlepszych amatorów z całego kraju. Wygrał Marek Przybyłowicz z Warszawy.[516] W marcu 1988 roku druga i trzecia drużyna MRKS zajęły dwa pierwsze miejsca w mistrzostwach makroregionu juniorów młodszych. Sikora i Kuropatwa wygrali tam debla. Zespół juniorek młodszych był trzeci, a turniej klasyfikacyjny juniorów wygrał T. Truszczyński z MRKS.[644]",
         "W maju 1988 roku klub gościł mistrzostwa okręgu gdańskiego seniorów. Andrzej Truszczyński zajął w singlu drugie miejsce, a Krzysztof Piński trzecie. Po srebro sięgnęły też dwie pary MRKS: Maksoń z Truszczyńskim w deblu oraz Kich z Pińskim w mikście.[398] W czerwcu w tej samej hali o mistrzostwo okręgu grali juniorzy. M. Kich była druga wśród juniorek młodszych, M. Wolska wśród juniorek, a R. Miklaszewski wśród juniorów młodszych.[1057] W lutym 1989 roku w gdańskich eliminacjach turnieju „Przeglądu Sportowego” młodzież MRKS wygrała pięć z sześciu kategorii. Zwyciężyli między innymi Piotr Szapski, Dariusz Kich, Joanna Dobrolińska i Anna Smykowska.[645]",
@@ -4978,6 +4979,18 @@ window.MRKS = {
     [
       "„Dziennik Bałtycki”, 9 VI 1988, nr 133, s. 2, W hali MRKS.",
       "https://bibliotekacyfrowa.eu/Content/51892/53897.pdf#page=2"
+    ],
+    [
+      "„Dziennik Bałtycki”, 22 X 1985, nr 226, s. 2, wojewódzki turniej klasyfikacyjny seniorów.",
+      "https://bibliotekacyfrowa.eu/Content/48431/outimg-0001.pdf#page=2"
+    ],
+    [
+      "„Dziennik Bałtycki”, 5 XI 1985, nr 236, s. 2, strefowy turniej klasyfikacyjny seniorów na Zaspie.",
+      "https://bibliotekacyfrowa.eu/Content/48441/outimg-0001.pdf#page=2"
+    ],
+    [
+      "„Dziennik Bałtycki”, 18 XI 1985, nr 247, s. 6, Gdańska Stocznia Remontowa łowcą trofeów w rekreacji.",
+      "https://bibliotekacyfrowa.eu/Content/48452/outimg-0001.pdf#page=6"
     ]
   ],
   "extra39": [
@@ -12395,6 +12408,12 @@ window.MRKS = {
   "news": [
     [
       "2 I 2027",
+      "Sport w stoczni w 1985 roku",
+      "Do rozdziału 5 dopisaliśmy artykuł o stoczniowym ognisku „Wyspa”. Pożyczało ono MRKS stroje dla piłkarzy, a jego zawodnik Eugeniusz Górecki wygrał amatorskie Grand Prix Polski.",
+      "kronika/5"
+    ],
+    [
+      "2 I 2027",
       "Młodzi mistrzowie województwa z 1985 roku",
       "Krzysztof Piński, Katarzyna Mielewczyk i Izabela Kotarba wygrali w kwietniu mistrzostwa województwa. Dwie ostatnie zajęły potem szóste miejsce na Ogólnopolskiej Spartakiadzie Młodzieży.",
       "kronika/5"
@@ -16077,6 +16096,18 @@ window.MRKS = {
     "1057": [
       "Mistrzostwa okręgu juniorów na Zaspie",
       "Zawodniczki i zawodnicy MRKS zajęli trzy drugie miejsca. Miklaszewski był też trzeci w starszej grupie, a tuż za podium znaleźli się Wolska, K. Zeuschner i Swacha."
+    ],
+    "1058": [
+      "Kobylarz druga w województwie",
+      "Drugi w sezonie turniej klasyfikacyjny seniorów. Ewa Kobylarz była druga, Grzegorz Rutkowski trzeci, a Krzysztof Piński czwarty."
+    ],
+    "1059": [
+      "Turniej strefowy na Zaspie",
+      "Ewa Kobylarz zajęła drugie miejsce za Jolantą Woźniak z AZS AWF. Wśród mężczyzn trzy pierwsze miejsca zajęli zawodnicy Pogoni Lębork."
+    ],
+    "1060": [
+      "Ognisko „Wyspa” i stoczniowa spartakiada",
+      "Artykuł o sporcie w Gdańskiej Stoczni Remontowej. Opisuje zakładowe zawody, ligi i turnieje Grand Prix oraz halę na Zaspie, którą zarządzał MRKS."
     ]
   },
   "matches": [
@@ -30402,12 +30433,12 @@ window.MRKS = {
     ],
     [
       5,
-      42,
+      43,
       "Smykowska, Kich i druga liga"
     ],
     [
       5,
-      55,
+      56,
       "Kich i Piński po latach"
     ],
     [
