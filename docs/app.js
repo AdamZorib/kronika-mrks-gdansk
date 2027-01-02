@@ -109,13 +109,13 @@ const quote=(path,title,what='tę stronę')=>`<details class="quote"><summary>Za
 // Link prowadzi do osobnego pliku, przy którym komunikator pokaże tytuł i opis.
 const send=(file,what)=>`<div class="send"><button type="button" class="copy" data-send="${esc(address+file+'.html')}">${navigator.share?'Wyślij link do '+what:'Skopiuj link do '+what}</button></div>`;
 function chapter(n){
- const c=num(D.chapters,n),heads=D.heads.filter(h=>h[0]===n);
+ const c=num(D.chapters,n),heads=D.heads.filter(h=>h[0]===n),toList='<a class="up" href="#gora">Spis rozdziału ↑</a>';
  const related=D.photos.map((ph,i)=>ph.chapter===n+2?`<a class="related" href="#ludzie/${i+1}"><span class="meta">Ludzie</span>${esc(ph.head)}&nbsp;${arrow}</a>`:'').join('');
  const paths={1:['poczatki','Kiedy powstała sekcja?'],2:['prasa/5','Koszalin, potem Gdańsk'],3:['prasa/6','Weisbrodt w wynikach'],4:['sale','Gdzie grała sekcja'],5:['sale','Gdzie grała sekcja'],6:['sezony','Sezon po sezonie'],8:['sezony','Sezon po sezonie'],9:['medale','Medale i tytuły'],12:['medale','Medale i tytuły'],13:['medale','Medale i tytuły'],14:['sezony','Sezon po sezonie']};
  return `<article class="reader"><div class="crumb">${part('kronika',n,D.chapters.length,'Kronika')}</div>
  ${section(c.date,c.title)}
  ${heads.length?`<nav class="parts" aria-label="W tym rozdziale"><span class="meta">W tym rozdziale</span><ul>${heads.map((h,i)=>`<li><a href="#kronika/${n}/${i+1}">${tidy(h[2])}</a><span>${tidy(h[3])}</span></li>`).join('')}</ul></nav>`:''}
- <div class="prose initial">${c.body.map((t,i)=>heads.map((h,k)=>h[1]===i+1?`<h2 id="d${k+1}" tabindex="-1">${tidy(h[2])}</h2>`:'').join('')+para(t)+views.filter(v=>v.at[0]===n&&v.at[1]===i+1).map(figure).join('')).join('')}</div>
+ <div class="prose initial">${c.body.map((t,i)=>heads.map((h,k)=>h[1]===i+1?`${k?toList:''}<h2 id="d${k+1}" tabindex="-1">${tidy(h[2])}</h2>`:'').join('')+para(t)+views.filter(v=>v.at[0]===n&&v.at[1]===i+1).map(figure).join('')).join('')}${heads.length?toList:''}</div>
  ${clubLinks(n)}
  ${D.finals.map((f,i)=>f.chapter===n?scoreboard(f,i)+table(f.rows,f.caption,f.refs):'').join('')}
  ${n===9?table(D.rank,'Miejsce MRKS w klasyfikacji klubów PZTS','','rank'):''}
@@ -422,6 +422,7 @@ function about(){
  <p>Dawne gazety przeszukuje program, który rozpoznaje tekst na skanach. Często myli litery i&nbsp;cyfry, więc nazwiska i&nbsp;wyniki porównujemy ze skanem. <a class="more" href="#roczniki">Zobacz, które numery przejrzano&nbsp;${arrow}</a></p>
  <h2>Jak czytać niepewne miejsca</h2><p>Gdy źródła podają różne wyniki, zapisujemy obie wersje. „Prawdopodobnie” oznacza, że coś wynika ze źródeł, ale żadne nie mówi tego wprost. Inicjałów nie rozwijamy, dopóki nie znamy imienia.</p>
  <p>Jeśli brakuje sezonu, meczu lub nazwiska, to znaczy, że nie mamy źródła. <a class="more" href="#pytania">Zobacz, czego szukamy&nbsp;${arrow}</a></p>
+ <h2>Chcesz trenować?</h2><p>Zapisy prowadzi klub. Wiek, godziny i&nbsp;telefon podaje na swojej stronie. <a class="more" href="https://www.mrks.pl/tenis-stolowy/nabor/" target="_blank" rel="noopener noreferrer">Zobacz stronę naboru&nbsp;<span aria-hidden="true">↗</span></a></p>
  <h2>Widzisz błąd?</h2><p>Napisz do klubu. Podaj adres strony, zdanie do poprawy i, jeśli możesz, dokument albo nazwisko osoby, która to pamięta. Tak samo zgłoś informację lub zdjęcie, które dotyczy Ciebie i&nbsp;wymaga zmiany.</p>
  <div class="cta">${link('https://www.mrks.pl/kontakt/','Skontaktuj się z klubem','btn')}</div>
  <h2>Jak cytować</h2><p>Pod rozdziałami i&nbsp;zestawieniami jest przycisk „Zacytuj”, który przygotuje opis z&nbsp;adresem i&nbsp;datą. Przy pojedynczym fakcie podaj też źródło z&nbsp;przypisu.</p>
@@ -458,7 +459,7 @@ function staff(){
  return `<section class="wrap content sources"><a class="back" href="#kronika">← Kronika</a>
  ${section('Kto prowadził drużyny i klub','Trenerzy i prezesi','Podajemy lata, w których nazwisko pojawia się w gazetach i dokumentach. Ktoś mógł pełnić funkcję dłużej.')}
  ${D.staff.map(([group,list])=>`<h2 class="gap">${tidy(esc(group))}</h2><dl class="glossary">${list.map(([when,who,text])=>`<div><dt><span class="meta">${esc(when)}</span>${who.map(personLink).join('<br>')}</dt><dd>${cite(text)}</dd></div>`).join('')}</dl>`).join('')}
- <h2 class="gap">Kogo brakuje</h2><p class="note">Nie znaleźliśmy prezesa Motławy, prezesów MRKS z lat 1971–1990 i po 2002 roku ani trenerów drużyn z lat siedemdziesiątych i z lat 2006–2019. Nazwiska i daty można znaleźć na dyplomach, legitymacjach i pismach klubowych. <a class="more" href="#pytania">Zobacz, czego jeszcze szukamy&nbsp;${arrow}</a></p>
+ <h2 class="gap">Kogo brakuje</h2><p class="note">Nie znaleźliśmy prezesów MRKS z lat 1971–1990 ani trenerów drużyn z lat siedemdziesiątych i z lat 2006–2019. Nazwiska i daty można znaleźć na dyplomach, legitymacjach i pismach klubowych. <a class="more" href="#pytania">Zobacz, czego jeszcze szukamy&nbsp;${arrow}</a></p>
  ${quote('trenerzy','Trenerzy i prezesi')}
  <a class="related" href="#sale"><span class="meta">Od Ostrowia do Zaspy</span>Gdzie grała sekcja&nbsp;${arrow}</a></section>`;
 }
@@ -1060,7 +1061,7 @@ const index=[];
 function entry(path,tag,title,items,also=''){
  const lines=items.map(clean);
  const norms=lines.map(norm);
- index.push({path,tag,title,lines,norms,text:norm(tag+' '+title+' '+also)+' '+norms.join(' ')});
+ index.push({path,tag,title,lines,norms,keys:norm(also),text:norm(tag+' '+title+' '+also)+' '+norms.join(' ')});
 }
 // Wpisy prasowe korzystają z identyfikatorów bibliografii. Nie zmieniamy historycznych numerów przy dodawaniu materiału.
 const archiveCuts=new Map();
@@ -1197,9 +1198,9 @@ entry('mecze','Kronika','Mecz po meczu',D.matches.map(r=>`${squadName(r[2])}, ${
 [...rivals].map(([s,name])=>[s,name,D.matches.filter(r=>r[3]===name)]).sort((a,b)=>b[2].length-a[2].length).forEach(([s,name,rows])=>entry('mecze/'+s,'Rywal • '+games(rows.length),name,[`${name}: ${balance(rows)}`,...rows.map(r=>`${name} ${r[5]}, ${squadName(r[2])}, ${matchLine(r,true).join(', ')}`).reverse()],'MRKS mecze wyniki bilans'));
 entry('sklady','Kronika','Kto grał w lidze',D.lineups.map(r=>`${r[0]}, ${r[2]}, ${squadName(r[1])}: ${r[5].map(p=>p[0]).join(', ')}`),'składy drużyn i bilanse zawodników');
 entry('rekordy','Kronika','Rekordy',['Najdłuższe serie zwycięstw, najlepszy sezon w singlu, najwięcej wygranych i medali'],'rekord statystyki najlepszy najlepsza najwięcej seria ranking skuteczność');
-entry('opis','Kronika','O kronice',['Skąd są informacje, jak je sprawdzamy, jak cytować i gdzie zgłosić błąd.'],'kontakt błąd na stronie pomyłka poprawka zgłoś prywatność cookies rodo autor redakcja cytowanie pobierz dane csv');
+entry('opis','Kronika','O kronice',['Skąd są informacje, jak je sprawdzamy, jak cytować i gdzie zgłosić błąd.','Treningi i zapisy prowadzi klub. Tu jest link do strony naboru.'],'trening treningi trenować zapisy zapisać nabór dzieci dorosłych nauka godziny grafik składka cena cennik koszt kosztuje telefon adres klubu kontakt błąd na stronie pomyłka poprawka zgłoś prywatność cookies rodo autor redakcja cytowanie pobierz dane csv');
 entry('quiz','Kronika','Co wiesz o MRKS?',['Quiz. Dziesięć pytań o klub, halę i ludzi.'],'quiz zagadki test wiedzy pytania dla dzieci');
-entry('trenerzy','Kronika','Trenerzy i prezesi MRKS',D.staff.flatMap(g=>g[1].map(([a,b,c])=>b.join(', ')+', '+a+'. '+c)),'trener prezes wiceprezes szkoleniowiec kierownik zarząd władze klubu');
+entry('trenerzy','Kronika','Trenerzy i prezesi MRKS',D.staff.flatMap(g=>g[1].map(([a,b,c])=>b.join(', ')+', '+a+'. '+c)),'pierwszy trener prezes wiceprezes szkoleniowiec kierownik zarząd władze klubu');
 entry('slowniczek','Kronika','Słowniczek',[...D.terms.flatMap(g=>g[1].map(([a,b])=>a+'. '+b)),...D.formats.map(f=>f[1]+'. '+f[2])],'słownik hasła skróty pojęcia znaczenie co to zasady punktacja');
 D.terms.forEach(g=>g[1].forEach(([a,b])=>entry('slowniczek','Słowniczek',a,[b])));
 entry('sale','Kronika','Gdzie grała sekcja',[...D.places.map(p=>`${p[3]}, ${p[2]}. ${p[4]}`),...D.halls.map(([a,b,c])=>`${b}, ${a}. ${c}`)],'mapa miejsca adres gdzie');
@@ -1242,6 +1243,8 @@ const every=(ps,kind,text)=>ps.every(p=>p[kind].test(text));
 function rank(r,ps){
  if(r.path.startsWith('zrodla/'))return 5;
  const title=norm(r.title);
+ // Słowa kluczowe strony, np. „prezes” albo „zapisy”, prowadzą prosto do niej.
+ if(r.keys&&!r.path.includes('/')&&r.path!=='pytania'&&every(ps,'loose',r.keys))return .9;
  if(every(ps,'exact',title))return r.path.startsWith('osoby/')?ps.every(p=>title.split(/[\s-]+/).some(w=>w.match(p.exact)?.[1]===w))?0:.5:r.path.startsWith('mecze/')?.5:1;
  if(every(ps,'loose',title))return r.path.startsWith('osoby/')?2:3;
  // Pojedyncze zdanie ze wszystkimi słowami jest lepsze niż słowa rozrzucone po rozdziale.
@@ -1287,10 +1290,22 @@ function find(){
  let ps=patterns(q.value);
  const other=guess(q.value),fixed=other!==q.value.trim();
  if(fixed)ps=patterns(other);
- const found=index.filter(r=>every(ps,'loose',r.text)).map(r=>[rank(r,ps),r]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]);
+ const pick=()=>index.filter(r=>every(ps,'loose',r.text)).map(r=>[rank(r,ps),r]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]);
+ let found=pick(),count='Liczba wyników • ';
+ if(!found.length&&ps.length>1){
+  // Najpierw pomijamy słowa, których nie ma w całej kronice. Potem szukamy wpisów z największą liczbą pozostałych.
+  const small=w=>filler.test(norm(w)),known=w=>small(w)||patterns(w).every(p=>index.some(r=>p.loose.test(r.text)));
+  const words=other.split(/\s+/),lost=words.filter(w=>!known(w)),kept=words.filter(known);
+  if(lost.length&&!kept.every(small)){ps=patterns(kept.join(' '));found=pick();count=`Nie ma w kronice: ${lost.map(w=>'„'+w+'”').join(', ')} • Pozostałe słowa • `;}
+  if(!found.length&&!kept.every(small)){
+   const hits=index.map(r=>[ps.filter(p=>p.loose.test(r.text)).length,r]),most=Math.max(...hits.map(h=>h[0]));
+   const rare=ps.map(p=>index.filter(r=>p.loose.test(r.text))).filter(l=>l.length).sort((a,b)=>a.length-b.length)[0]||[];
+   found=(most>1?hits.filter(h=>h[0]===most).map(h=>h[1]):rare).slice(0,20);count='Żaden wpis nie ma wszystkich słów • Najbliższe wyniki • ';
+  }
+ }
  const result=ps.length?found:['poczatki','kronika/11','ludzie/3','zdjecia/1','prasa/5'].map(p=>index.find(r=>r.path===p));
  wanted=ps.length?ps:null;
- $('#status').textContent=ps.length?(fixed&&result.length?'Szukamy: '+other+' • ':'')+'Liczba wyników • '+result.length:'Polecamy na początek';
+ $('#status').textContent=ps.length?(fixed&&result.length?'Szukamy: '+other+' • ':'')+(result.length?count:'Liczba wyników • ')+result.length:'Polecamy na początek';
  matches.innerHTML=result.map(r=>{
   let k=ps.length?r.norms.findIndex(l=>every(ps,'loose',l)):-1;
   if(ps.length&&k<0)k=r.norms.findIndex(l=>ps.some(p=>p.loose.test(l)));

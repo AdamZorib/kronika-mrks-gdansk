@@ -472,7 +472,9 @@ dialog::backdrop{background:#031a24ca}
  .medals li{grid-template-columns:92px 1fr;font-size:17px}
  .medals i{display:block;font-size:15px}
  .medals small{margin-left:0;font-size:15px}
- .people li{grid-template-columns:1fr;gap:7px;padding:10px 0}
+ .people li{grid-template-columns:1fr auto;padding:0}
+ .people .who{padding:10px 0}
+ .people .mentions a:not(.won){display:none}
  .calendar li{grid-template-columns:1fr;gap:5px;font-size:17px}
  .calendar>li>a{padding:6px 0}
  .filters button{font-size:18px;padding:0 13px}
@@ -706,7 +708,10 @@ noscript a{text-decoration:underline}
 .parts a:hover{color:var(--red)}
 .prose h2[id]{scroll-margin-top:110px}
 .prose h2[id]:focus{outline:none}
-@media print{.parts{display:none}}
+.up{display:block;width:max-content;margin:0 0 0 auto;padding:10px 0;font:700 17px/1.2 var(--title);color:var(--muted);text-decoration:none}
+.up:hover{color:var(--brick)}
+.up+h2{margin-top:10px}
+@media print{.parts,.up{display:none}}
 .whole{margin-left:auto;font:700 21px/1.1 var(--title);letter-spacing:.015em;padding:10px 0}
 .whole:hover{color:var(--brick)}
 .still main img{width:100%;height:auto}

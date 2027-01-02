@@ -358,6 +358,7 @@ window.MRKS = {
         "Ryszard Weisbrodt wspominał, że na początku pracy w pomorskim związku wspólnie z Aleksandrem Mielewczykiem chciał przyciągnąć do stołów młodszych graczy. Jednym ze sposobów było organizowanie turniejów dla różnych grup wiekowych. Sam łączył wtedy grę z pracą organizatora.[43] W 1998 roku „Dziennik Bałtycki” przedstawił go jako wieloletniego prezesa okręgowego związku. Od 1985 roku kierował też Radą Okręgowych Związków Sportowych w Gdańsku. W czerwcu 1993 roku wybrano go na kolejną kadencję.[394,667]",
         "29 stycznia 2000 roku dziesięć klubów, a wśród nich MRKS, powołało Pomorski Wojewódzki Związek Tenisa Stołowego. Weisbrodt został jego pierwszym prezesem.[616] Sam podał w ankiecie, że kierował nim do 2021 roku, a prezesem Pomorskiej Federacji Sportu był przez dwadzieścia lat.[911] Na początku stycznia 2011 roku, po rezygnacji Andrzeja Kawy, objął obowiązki prezesa PZTS.[605] We wrześniu 2016 roku wybrano go na kolejną kadencję prezesa pomorskiego związku. W sierpniu 2020 roku PZTS przyznał mu tytuł członka honorowego. W listopadzie 2026 roku Weisbrodt i Karol Skolimowski odebrali medale z okazji 95-lecia związku.[496,495,497]",
         "Sprawozdanie MRKS za sezon 2022/23 wymienia Weisbrodta jako koordynatora sekcji. Treningi prowadzili też Karol Skolimowski, Krystian Kreft, Bronisław Zygmanowski i Agnieszka Kaczmarek. Sprawozdanie za sezon 2019/20 wymienia również Martę Krajewską, która pracowała z grupą w programie „Sportowe Marzenia”.[33,36]",
+        "29 października 2025 roku walne zgromadzenie MRKS wybrało obecny zarząd. Prezesem jest Włodzimierz Schmidt, a wiceprezesami Ryszard Weisbrodt i Jan Strawiński.[1069] Schmidt i Weisbrodt są w rejestrze sądowym na tych stanowiskach od lutego 2003 roku, a Strawiński od października 2011 roku. W jawnym odpisie nazwiska są zasłonięte, ale zgadzają się pierwsze litery i liczba liter.[1070]",
         "W czerwcu 2023 roku na liście wyróżnionych podczas Gdańskiej Gali Sportu Młodzieżowego znaleźli się Rafał Formela, Adrianna Licbarska i Wiktoria Wróbel. Był na niej także trener Karol Skolimowski.[44] W innych latach miasto wyróżniało też Maję Miklaszewską, Maksymiliana Alota, Beatę Traczyk-Kępę i Sylwię Rajkowską oraz trenerów Bronisława Zygmanowskiego i Krystiana Krefta.[918,919,920] W lutym 2025 roku Formela otrzymał od miasta tytuł „Nadziei roku 2024” w tenisie stołowym.[921]",
         "W sobotę 21 listopada 2026 roku w turnieju OMIDA OPEN na Zaspie zagrały 53 osoby. Wygrał Grzegorz Krzewski, a w kategorii powyżej 60 lat Bogdan Kwidziński. Jesienią odbyło się sześć takich turniejów. Ostatni wygrał Mariusz Orliński, a w klasyfikacji cyklu prowadził Krzysztof Konkel.[925] W kwietniu 2023 roku w hali rozegrano mistrzostwa Polski księży.[924] W listopadzie 2022 i w grudniu 2023 roku obchodzono tu Narodowy Dzień Tenisa Stołowego. Za drugim razem przyszło kilkaset dzieci, a turniej do lat 15 wygrał Piotr Nowaczyk z MRKS.[922,923] Od poniedziałku do piątku na treningi przy Meissnera 1 można przyprowadzić dzieci w wieku od sześciu do dwunastu lat.[14,45,46]"
       ],
@@ -5041,6 +5042,14 @@ window.MRKS = {
     [
       "„Dziennik Bałtycki”, 24–25 I 1987, nr 20, s. 2, Po I rundzie.",
       "https://bibliotekacyfrowa.eu/Content/49854/outimg-0001.pdf#page=2"
+    ],
+    [
+      "MRKS Gdańsk, Władze klubu, zarząd wybrany 29 X 2025.",
+      "https://www.mrks.pl/o-klubie/wladze-klubu/"
+    ],
+    [
+      "Krajowy Rejestr Sądowy, nr 0000135587, pełny odpis MRKS Gdańsk, wpisy z lat 2002–2025.",
+      "https://api-krs.ms.gov.pl/api/krs/OdpisPelny/0000135587?rejestr=S&format=json"
     ]
   ],
   "extra39": [
@@ -11356,6 +11365,21 @@ window.MRKS = {
       [
         "kronika/6"
       ]
+    ],
+    [
+      "Schmidt Włodzimierz",
+      [
+        "kronika/5",
+        "kronika/6",
+        "kronika/15"
+      ]
+    ],
+    [
+      "Strawiński Jan",
+      [
+        "kronika/10",
+        "kronika/15"
+      ]
     ]
   ],
   "gallery": [
@@ -12458,6 +12482,12 @@ window.MRKS = {
     ]
   ],
   "news": [
+    [
+      "2 I 2027",
+      "Kto kieruje klubem od 2003 roku",
+      "Uzupełniliśmy listę prezesów i wiceprezesów MRKS o lata 2003–2026. Dopisaliśmy też zarząd Motławy z 1965 roku.",
+      "trenerzy"
+    ],
     [
       "2 I 2027",
       "Góreccy, ojciec i syn",
@@ -30311,6 +30341,13 @@ window.MRKS = {
           "Pierwszy prezes Victorii, poprzedniczki Motławy. Wiceprezesami zostali Antoni Czarnowski i Henryk Dąbrowski.[1]"
         ],
         [
+          "1965",
+          [
+            "Stanisław Arasimowicz"
+          ],
+          "Prezes klubu, gdy w lutym 1965 roku Victoria zmieniła nazwę na Motława. Wiceprezesami zostali Kazimierz Woszewski i S. Ruciński.[1]"
+        ],
+        [
           "1969–1970",
           [
             "Stanisław Chełstowski"
@@ -30339,32 +30376,39 @@ window.MRKS = {
           "Prezes klubu w maju 1997 roku.[325]"
         ],
         [
-          "2000–2002",
+          "2000–2003",
           [
             "Jerzy Zeuschner"
           ],
-          "Prezes klubu w maju 2000 i w maju 2002 roku.[225,827]"
+          "Prezes klubu w maju 2000 i w maju 2002 roku. W lutym 2003 roku sąd wpisał do rejestru nowego prezesa.[225,827,1070]"
         ],
         [
-          "2004–2006",
+          "2003–2026",
+          [
+            "Włodzimierz Schmidt"
+          ],
+          "Prezes klubu po raz drugi. W jawnym odpisie z rejestru nazwiska są zasłonięte, ale od lutego 2003 roku prezesem jest ta sama osoba. Obecny zarząd wybrano 29 października 2025 roku.[1070,1069]"
+        ],
+        [
+          "2003–2026",
           [
             "Ryszard Weisbrodt"
           ],
-          "Wiceprezes klubu, a zarazem prezes okręgowego związku tenisa stołowego.[1051,1052]"
+          "Wiceprezes klubu. W 2004 i 2006 roku był zarazem prezesem okręgowego związku tenisa stołowego. W październiku 2025 roku znów wybrano go do zarządu.[1070,1051,1052,1069]"
         ],
         [
-          "2009",
+          "2007–2011",
           [
             "Edward Ściubidło"
           ],
-          "Wiceprezes klubu w maju 2009 roku.[816]"
+          "Wiceprezes klubu. Rejestr sądowy podaje tę funkcję od lipca 2007 do października 2011 roku, a gazeta w maju 2009 roku.[1070,816]"
         ],
         [
-          "2016",
+          "2011–2026",
           [
             "Jan Strawiński"
           ],
-          "Wiceprezes klubu w marcu 2016 roku.[535]"
+          "Wiceprezes klubu, wcześniej członek zarządu. W październiku 2025 roku wybrano go ponownie.[1070,535,1069]"
         ]
       ]
     ]
