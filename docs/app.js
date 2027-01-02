@@ -114,7 +114,7 @@ function chapter(n){
  const paths={1:['poczatki','Kiedy powstała sekcja?'],2:['prasa/5','Koszalin, potem Gdańsk'],3:['prasa/6','Weisbrodt w wynikach'],4:['sale','Gdzie grała sekcja'],5:['sale','Gdzie grała sekcja'],6:['sezony','Sezon po sezonie'],8:['sezony','Sezon po sezonie'],9:['medale','Medale i tytuły'],12:['medale','Medale i tytuły'],13:['medale','Medale i tytuły'],14:['sezony','Sezon po sezonie']};
  return `<article class="reader"><div class="crumb">${part('kronika',n,D.chapters.length,'Kronika')}</div>
  ${section(c.date,c.title)}
- ${heads.length?`<nav class="parts" aria-label="W tym rozdziale"><span class="meta">W tym rozdziale</span><ul>${heads.map((h,i)=>`<li><a href="#kronika/${n}/${i+1}">${tidy(h[2])}</a></li>`).join('')}</ul></nav>`:''}
+ ${heads.length?`<nav class="parts" aria-label="W tym rozdziale"><span class="meta">W tym rozdziale</span><ul>${heads.map((h,i)=>`<li><a href="#kronika/${n}/${i+1}">${tidy(h[2])}</a><span>${tidy(h[3])}</span></li>`).join('')}</ul></nav>`:''}
  <div class="prose initial">${c.body.map((t,i)=>heads.map((h,k)=>h[1]===i+1?`<h2 id="d${k+1}" tabindex="-1">${tidy(h[2])}</h2>`:'').join('')+para(t)+views.filter(v=>v.at[0]===n&&v.at[1]===i+1).map(figure).join('')).join('')}</div>
  ${clubLinks(n)}
  ${D.finals.map((f,i)=>f.chapter===n?scoreboard(f,i)+table(f.rows,f.caption,f.refs):'').join('')}
@@ -476,7 +476,7 @@ const leagueOf=full=>D.lineups.filter(r=>r[5].some(p=>p[0]===full)).map(r=>[r[0]
 function leagueRecord(full){
  const rows=leagueOf(full);if(!rows.length)return '';
  const w=rows.reduce((s,r)=>s+r[2],0),l=rows.reduce((s,r)=>s+r[3],0);
- return `<h2 class="gap">Bilans w lidze</h2>${scoreTable(['Sezon','Liga','Wygrane','Przegrane'],[...rows,...(rows.length>1?[['Razem','',w,l]]:[])],'Bilans ligowy')}<p class="note">Pojedynki singlowe w barwach MRKS. <a class="more" href="#sklady">Zobacz całą drużynę&nbsp;${arrow}</a></p>`;
+ return `<h2 class="gap">Bilans w lidze</h2>${scoreTable(['Sezon','Liga','Wygrane','Przegrane','Skuteczność'],[...rows,...(rows.length>1?[['Razem','',w,l]]:[])].map(r=>[...r.slice(0,4),share(r[2],r[3])]),'Bilans ligowy')}<p class="note">Pojedynki singlowe w barwach MRKS. <a class="more" href="#sklady">Zobacz całą drużynę&nbsp;${arrow}</a></p>`;
 }
 const kinds={'opis':'O kronice',quiz:'Quiz',trenerzy:'Trenerzy i prezesi',slowniczek:'Słowniczek',mecze:'Mecze',rekordy:'Rekordy',sklady:'Składy',archiwum:'Archiwum prasy',skrot:'Skrót',osoby:'Indeks osób',sezony:'Sezony',sale:'Sale',medale:'Medale',kalendarium:'Kalendarium',pytania:'Pytania',sezon:'Sezon',kronika:'Rozdział',ludzie:'Portret',zdjecia:'Fotografia',prasa:'Wycinki',poczatki:'Początki'};
 const titleOf=path=>{const [k,n]=path.split('/');return k==='kronika'?D.chapters[n-1].title:k==='ludzie'?names[n-1]:k==='zdjecia'?D.gallery[n-1].title:k==='prasa'?D.papers[n-1].title:k==='pytania'&&asked(n)?asked(n)[0]:({skrot:'Historia w trzy minuty',mecze:'Mecz po meczu',sklady:'Kto grał w lidze',rekordy:'Rekordy','opis':'O kronice',quiz:'Co wiesz o MRKS?',trenerzy:'Trenerzy i prezesi',slowniczek:'Słowniczek',sezony:'Sezon po sezonie',sale:'Gdzie grała sekcja',medale:'Medale i tytuły',kalendarium:'Kalendarium',pytania:'Czego jeszcze nie wiemy'})[k]||'Kiedy powstała sekcja?';};
@@ -585,7 +585,7 @@ function human(n){
  ${leagueRecord(full)}
  ${told.some(([,s])=>s.length)?`${own.length?'<h2 class="gap">W kronice</h2>':''}<div class="told">${told.filter(([,s])=>s.length).map(([p,s])=>`<section><div><span class="meta">${esc(whenOf(p)||kinds[key(p)])}</span><a class="more" href="#${p}">${esc(titleOf(p))}&nbsp;${arrow}</a></div><div>${s.map(para).join('')}</div></section>`).join('')}</div>`:''}
  ${rest.length?`<div class="mentions"><span class="meta">Nazwisko jest też tutaj</span>${mentions(rest)}</div>`:''}
- ${told.some(([,s])=>s.length)?'<p class="note">Te fragmenty wybrał program, który szukał w kronice nazwiska. Pełny opis znajdziesz w rozdziałach.</p>':''}
+ ${told.some(([,s])=>s.length)?'<p class="note">Te fragmenty wybrał program, który szukał w kronice nazwiska. Pełny opis znajdziesz w&nbsp;rozdziałach.</p>':''}
  ${quote('osoby/'+n,full)}
  <p class="note">Widzisz błąd w nazwisku albo wyniku? ${link('https://www.mrks.pl/kontakt/','Napisz do klubu','more')}. Podaj, skąd znasz poprawną wersję.</p>
  <a class="related" href="#pytania"><span class="meta">Kwerenda</span>Masz zdjęcie albo wspomnienie o tej osobie?&nbsp;${arrow}</a></section>`;
@@ -752,11 +752,21 @@ function covered(name){
  }).filter(Boolean);
  return text.length?`<p class="note covered">${text.map(cite).join('<br>')}</p>`:'';
 }
+// Źródła, z których w tabeli sezonów i wykazie meczów korzysta tylko jeden sezon.
+const seasonRefs=(()=>{let map;return()=>{
+ if(map)return map;map=new Map();
+ const add=(list,name)=>list.forEach(r=>map.set(r,!map.has(r)||map.get(r)===name?name:''));
+ D.seasons.forEach(([name,w,m])=>add(refsIn(w+m),name));
+ D.matches.forEach(r=>add(r[7].split(','),r[0]));
+ return map;
+};})();
+const refsIn=text=>[...text.matchAll(/\[([\d,]+)\]/g)].flatMap(m=>m[1].split(','));
 // Wszystko o jednym sezonie. Medale mają w danych sam rok, dlatego pokazujemy oba lata.
 function season(y){
  const at=D.seasons.findIndex(s=>+s[0].slice(0,4)===y);if(at<0)return '';
  const [name,w,m,n]=D.seasons[at],rows=D.matches.filter(r=>r[0]===name),squad=D.lineups.filter(r=>r[0]===name),won=D.medals.filter(r=>+r[0]===y||+r[0]===y+1);
- const told=D.chapters.map((c,i)=>[i+1,c.body.filter(t=>t.includes(name))]).filter(([,t])=>t.length);
+ const own=seasonRefs(),near=t=>{const years=t.match(/(?<!\d)(?:19|20)\d\d(?!\d)/g);return !years||years.some(x=>+x===y||+x===y+1);};
+ const told=D.chapters.map((c,i)=>[i+1,c.body.filter(t=>t.includes(name)||near(t)&&refsIn(t).some(r=>own.get(r)===name))]).filter(([,t])=>t.length);
  const press=archiveIndex.filter(r=>r.order>=y*1e4+700&&r.order<(y+1)*1e4+700&&r.order%1e4>=100).sort((a,b)=>a.order-b.order);
  const step=(s,t)=>s?`<a href="#sezon/${s[0].slice(0,4)}"><small>${t}</small>${s[0]}</a>`:`<a href="#sezony"><small>${t}</small>Wszystkie sezony</a>`;
  return `<section class="wrap content sources"><a class="back" href="#sezony">← Sezon po sezonie</a>
@@ -854,6 +864,7 @@ function persons(){
  ${section('Od A do Z','Indeks osób','Zawodnicy, trenerzy, działacze i rywale wymienieni w kronice, przy zdjęciach i w opisach wycinków. Inicjały pozostawiliśmy tam, gdzie gazeta nie podała pełnego imienia.')}
  <div class="filters" role="group" aria-label="Układ indeksu"><button type="button" data-order="" aria-pressed="true">Alfabetycznie</button><button type="button" data-order="m" aria-pressed="false">Według liczby medali</button></div>
  <p class="note" id="order" role="status" hidden>Liczymy miejsca na podium zdobyte w barwach MRKS. Zestawienie sprzed 2018 roku może być niepełne.</p>
+ <div class="seek name"><label>Nazwisko<input type="search" id="name" autocomplete="off" spellcheck="false" placeholder="np. Kucharska"></label><p class="note" id="found" role="status"></p></div>
  <nav class="letters" aria-label="Przejdź do litery">${[...new Set(D.people.map(([n])=>n[0]))].sort((a,b)=>a.localeCompare(b,'pl')).map(l=>`<button type="button" data-letter="${l}">${l}</button>`).join('')}</nav>
  <div class="people">${personList()}</div></section>`;
 }
@@ -861,8 +872,17 @@ main.addEventListener('click',e=>{
  const b=e.target.closest('[data-order]');if(!b)return;
  b.parentElement.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
  $('#order').hidden=!b.dataset.order;
- main.querySelector('.people').innerHTML=personList(b.dataset.order);
+ main.querySelector('.people').innerHTML=personList(b.dataset.order);seekName();
 });
+// Indeks zawęża się w trakcie pisania. Litery alfabetu czyszczą pole, żeby przejście zawsze działało.
+function seekName(){
+ const ps=patterns($('#name').value),rows=[...main.querySelectorAll('.people li')];let left=0;
+ rows.forEach(r=>{r.hidden=!every(ps,'loose',norm(r.querySelector('.who').textContent));left+=!r.hidden;});
+ main.querySelectorAll('.people .year').forEach(s=>{s.hidden=!s.querySelector('li:not([hidden])');});
+ main.querySelector('.letters').hidden=!!ps.length;
+ $('#found').textContent=!ps.length?'':left?left+' '+plural(left,'osoba','osoby','osób'):'Nie ma takiej osoby w indeksie';
+}
+main.addEventListener('input',e=>{if(e.target.id==='name'){seekName();keep({name:e.target.value});}});
 main.addEventListener('click',e=>{
  const b=e.target.closest('[data-letter]');if(!b)return;
  if($('[data-order=""]').getAttribute('aria-pressed')!=='true')$('[data-order=""]').click();
@@ -933,6 +953,7 @@ function route(){
  (was?.on||[]).forEach(([k,v])=>main.querySelector(`.filters [data-${k}="${v}"]`)?.click());
  if(foe&&!was?.on)main.querySelector('[data-by="r"]').click();
  if(k==='mecze'&&(foe||was?.rival)){$('#rival').value=was?.rival??foe;seekRival();}
+ if(k==='osoby'&&!n&&was?.name){$('#name').value=was.name;seekName();}
  const folds=main.querySelectorAll('.games details');if(was?.open)folds.forEach((d,i)=>{d.open=was.open.includes(i);});
  window.scrollTo(0,was?.y||0);if(was)keep();
  if(was?.panel==='search')showSearch(was.query);
@@ -1019,7 +1040,7 @@ main.addEventListener('click',e=>{
 const enlarge=on=>{zoom.classList.toggle('big',on);zoom.querySelector('button').setAttribute('aria-pressed',String(on));};
 zoom.querySelector('button').onclick=()=>enlarge(!zoom.classList.contains('big'));
 // Otwarte okno dostaje własny wpis w historii, żeby „Wstecz” w telefonie zamknęło okno, a nie stronę.
-function panel(name){keep();history.pushState({y:window.scrollY,on:history.state?.on,open:history.state?.open,rival:history.state?.rival,panel:name},'');}
+function panel(name){keep();history.pushState({y:window.scrollY,on:history.state?.on,open:history.state?.open,rival:history.state?.rival,name:history.state?.name,panel:name},'');}
 window.addEventListener('popstate',()=>{backing=false;if(!history.state?.panel)document.querySelectorAll('dialog[open]').forEach(d=>d.close());});
 main.addEventListener('toggle',e=>{if(e.target.matches('.games details'))keep({open:[...main.querySelectorAll('.games details')].flatMap((d,i)=>d.open?[i]:[])});},true);
 main.addEventListener('click',e=>{

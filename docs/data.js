@@ -118,7 +118,7 @@ window.MRKS = {
         "W lutym 1987 roku Janusz Woźniak przedstawił klub w „Dzienniku Bałtyckim”. W pięciu sekcjach trenowało 507 osób pod opieką 23 trenerów i instruktorów. Siedmiu z nich miało pełne etaty. Pieniądze dawały Morski Port Handlowy i Gdańska Stocznia Remontowa. Według gazety najstarszy zawodnik sekcji tenisa stołowego miał 17 lat, a najstarsza zawodniczka 16. Kobiety grały w tym czasie w lidze międzywojewódzkiej.[642] Jesienią 1986 roku przegrały w Słupsku z tamtejszym MKS 6:10, a w ósmej kolejce z MKS Lębork 5:10.[694,696]",
         "W sezonie 1986/87 mężczyźni grali już w II lidze. W grudniu przegrali dwa razy z drugą drużyną AZS AWF, 5:10 i 3:10, a potem dwa razy z Sanem Poznań. Po pierwszej rundzie byli czwarci wśród sześciu drużyn.[695,697] W Lęborku po porażce 5:10 wygrali z Pogonią 10:8. Piński wygrał w tych meczach dwie i trzy gry.[698] Po dwóch zwycięstwach 10:7 nad Stellą Gniezno mieli w lutym tyle samo punktów co Pogoń. Prowadziły rezerwy AZS AWF, ale nie miały prawa awansu, więc o baraże walczyły MRKS i Pogoń.[699]",
         "W dwóch ostatnich kolejkach sezonu 1986/87 MRKS zremisował z akademikami 9:9, wygrał z nimi 10:6, a San pokonał 10:4 i 10:3. Skończył sezon na drugim miejscu z 23 punktami. Pogoń miała o trzy mniej.[322,350,700] Turniej barażowy o I ligę rozegrano w maju w Chrzanowie. MRKS przegrał wszystkie mecze, z Wawelem Wirek 1:10, a z Wartą Gorzów i Bronią Radom po 3:10. Awansował Wawel.[467]",
-        "Sezon 1987/88 drużyna mężczyzn zaczęła w Gnieźnie. Ze Stellą wygrała 10:6, z Pogonią Lębork 10:8, a Warcie Gorzów uległa 2:10.[513] W turnieju w Gdańsku przegrała z rezerwami AZS AWF 8:10 i ze Spójnią Warszawa 5:10. Była wtedy szósta wśród ośmiu drużyn.[514] W listopadzie, w turnieju we Włocławku, zremisowała z MZKS Płońsk 9:9 i przegrała ze Startem Włocławek 4:10.[425,426] Pierwszą rundę skończyła na szóstym miejscu z punktami 4:9. Za wysoką porażkę odejmowano wtedy punkt.[1011] Wiosną 1988 roku w finałowej czwórce jej zabrakło.[703]",
+        "Sezon 1987/88 drużyna mężczyzn zaczęła w Gnieźnie. Ze Stellą wygrała 10:6, z Pogonią Lębork 10:8, a Warcie Gorzów uległa 2:10.[513] W turnieju w Gdańsku przegrała z rezerwami AZS AWF 8:10 i ze Spójnią Warszawa 5:10. Była wtedy szósta wśród ośmiu drużyn.[514] W listopadzie, w turnieju we Włocławku, zremisowała z MZKS Płońsk 9:9 i przegrała ze Startem Włocławek 4:10.[425,426] Pierwszą rundę skończyła na szóstym miejscu z punktami 4:9. Za wysoką porażkę odejmowano wtedy punkt.[1011] Wiosną 1988 roku w finałowej czwórce jej zabrakło.[703] Tenisistek MRKS w tabeli II ligi z grudnia 1987 roku nie było. Gazeta wymieniła w niej osiem innych drużyn.[1011]",
         "Jesienią 1988 roku mężczyźni nadal grali w II lidze. Na 30 października zapowiedziano derby z rezerwami AZS AWF. Wyniku nie znaleźliśmy.[1037] W grudniu drużyna była siódma wśród ośmiu zespołów.[427] Na początku marca 1989 roku „Głos Pomorza” podał wynik meczu MRKS z Pogonią Lębork, 7:10. Do finałowej czwórki weszła Pogoń, a MRKS znów nie.[712,704]",
         "Pod koniec marca 1990 roku MRKS przegrał w II lidze ze Stalą Stocznią Szczecin 3:10 i z Wartą Gorzów 7:10. W kwietniu pokonał w Gdańsku Pogoń Lębork 10:5, a z Mlexerem Elbląg wygrał 10:1. Zebrał 12 punktów, tyle samo co rezerwy AZS AWF. Obie gdańskie drużyny, Pogoń i Mlexer trafiły do grupy spadkowej.[705,706] Na 12 maja w Oliwie zapowiedziano dwa kolejne spotkania MRKS. Gdańszczanie pokonali Pogoń Lębork 10:6 i AZS AWF II Gdańsk 10:5. Przed ostatnim turniejem prowadzili w grupie spadkowej z szesnastoma punktami.[386,428]",
         "We wrześniu 1984 roku Katarzyna Mielewczyk wygrała wojewódzki turniej klasyfikacyjny juniorek młodszych, a Izabela Kotarba była druga. Te same miejsca zajęły potem w turnieju makroregionu „Pomorze”, w którym grało 128 zawodniczek i zawodników.[214,215] W grudniu w turnieju klasyfikacyjnym grało 120 osób. Kotarba wygrała wśród juniorek młodszych i była trzecia wśród juniorek, a w grupie juniorów zwyciężył Piński.[1029] W marcu 1985 roku MRKS miał trzech juniorów w pierwszej czwórce turnieju klasyfikacyjnego. Zwyciężył Andrzej Truszczyński, trzeci był Grzegorz Rutkowski, a czwarty Piński. Juniorki młodsze wygrały drużynowo wojewódzką spartakiadę.[219,220] W drużynowych mistrzostwach okręgu juniorzy MRKS zajęli drugie miejsce, za AZS AWF.[1045]",
@@ -128,6 +128,7 @@ window.MRKS = {
         "We wrześniu 1985 roku Jacek Mielewczyk wygrał wojewódzki turniej klasyfikacyjny seniorów, a Kucharska-Skuratowicz była druga wśród seniorek.[1005] W strefowym turnieju juniorów dwa pierwsze miejsca zajęli Rutkowski i Truszczyński.[1006] Pod koniec miesiąca w sali MRKS Katarzyna Mielewczyk, Piński i Piotr Sikora byli drudzy w swoich kategoriach turnieju wojewódzkiego.[1007] W październiku i listopadzie Ewa Kobylarz dwa razy była druga wśród seniorek, najpierw w województwie, potem w turnieju strefowym na Zaspie. W pierwszym z nich Rutkowski zajął trzecie miejsce, a Piński czwarte.[1058,1059]",
         "W listopadzie 1985 roku gazeta opisała sport w Gdańskiej Stoczni Remontowej. W turnieju tenisa stołowego na zakładowej spartakiadzie grało kilkanaście drużyn. Eugeniusz Górecki z wydziału siłowni okrętowych wygrał całoroczny cykl Grand Prix Polski amatorów. Ognisko „Wyspa” pożyczało też MRKS koszulki i spodenki dla piłkarzy.[1060]",
         "W styczniu 1986 roku Kobylarz i Truszczyński zajęli trzecie miejsca w wojewódzkim turnieju klasyfikacyjnym, a Piński był czwarty. W strefowym turnieju seniorów Piński zajął drugie miejsce, a Kobylarz czwarte.[330] Miesiąc później w eliminacjach do mistrzostw Polski seniorów Izabela Kubicka i Piński zajęli drugie miejsca. Truszczyński wygrał debla w parze z Piotrem Frąckowiakiem z AZS AWF. W marcowym turnieju młodzieży K. Pułaski był najlepszy wśród juniorów i wśród juniorów młodszych. W strefowym turnieju młodzieży w Gdańsku drugie miejsca zajęli I. Olczak wśród juniorek młodszych i Rutkowski wśród juniorów.[312,314,316,321] W maju juniorzy MRKS zajęli czwarte miejsce w drużynowych mistrzostwach Polski, tuż za AZS AWF Gdańsk.[932] Na początku 1987 roku wojewódzki turniej seniorów wygrał Zbigniew Stefański z AZS AWF, a za nim byli Truszczyński, Rutkowski i Piński.[643]",
+        "W październiku 1986 roku z hali na Zaspie korzystali też amatorzy. O puchar komendanta wojewódzkiego straży pożarnych grały drużyny z dwudziestu jednostek. Wygrała Portowa Straż Pożarna w Gdyni przed Terenową Zawodową Strażą Pożarną w Sopocie.[1063] Na czwartek 23 października ognisko „Wyspa” zapowiedziało tam turniej o Puchar Października. Zapisy przyjmowano na miejscu.[1062]",
         "W maju 1987 roku Katarzyna Mielewczyk i Piotr Sikora z MRKS wygrali turniej o puchar przewodniczącego zakładowego ZSMP w Gdańskiej Stoczni Remontowej.[212] We wrześniu Magdalena Wolska i Artur Kuropatwa byli najlepsi w okręgowym turnieju klasyfikacyjnym juniorów młodszych.[515] W tym samym miesiącu ognisko „Wyspa” zaprosiło do hali MRKS najlepszych amatorów z całego kraju. Wygrał Marek Przybyłowicz z Warszawy.[516] W marcu 1988 roku druga i trzecia drużyna MRKS zajęły dwa pierwsze miejsca w mistrzostwach makroregionu juniorów młodszych. Sikora i Kuropatwa wygrali tam debla. Zespół juniorek młodszych był trzeci, a turniej klasyfikacyjny juniorów wygrał T. Truszczyński z MRKS.[644]",
         "W maju 1988 roku klub gościł mistrzostwa okręgu gdańskiego seniorów. Andrzej Truszczyński zajął w singlu drugie miejsce, a Krzysztof Piński trzecie. Po srebro sięgnęły też dwie pary MRKS: Maksoń z Truszczyńskim w deblu oraz Kich z Pińskim w mikście.[398] W czerwcu w tej samej hali o mistrzostwo okręgu grali juniorzy. M. Kich była druga wśród juniorek młodszych, M. Wolska wśród juniorek, a R. Miklaszewski wśród juniorów młodszych.[1057] W lutym 1989 roku w gdańskich eliminacjach turnieju „Przeglądu Sportowego” młodzież MRKS wygrała pięć z sześciu kategorii. Zwyciężyli między innymi Piotr Szapski, Dariusz Kich, Joanna Dobrolińska i Anna Smykowska.[645]",
         "W grudniu 1988 roku Magdalena Kucharska zdobyła w Oświęcimiu dwa tytuły mistrzyni Polski amatorów, w singlu i w mikście z Eugeniuszem Góreckim. Reprezentowała „Wyspę”. Z tego samego ogniska był Sławomir Borkowski, mistrz z poprzedniego roku, który tym razem zajął czwarte miejsce.[1036]",
@@ -137,9 +138,10 @@ window.MRKS = {
         "W połowie marca 1990 roku D. Kich zwyciężył w strefowym turnieju juniorów.[518] Na początku maja 1990 roku „Dziennik Bałtycki” podał, że Dariusz Kich zdobył w Koszalinie brązowy medal Ogólnopolskiej Spartakiady Młodzieży wśród juniorów młodszych.[384]",
         "Na początku maja 1990 roku w hali MRKS odbyły się drużynowe mistrzostwa Polski amatorów. Z jedenastu drużyn wygrał Gdańsk, złożony z zawodników stoczniowego ogniska TKKF „Wyspa”. Grali w nim między innymi Zbigniew Kucharski, Jacek Maksoń, Sławomir Borkowski i Eugeniusz Górecki. Turniej indywidualny kobiet wygrała M. Kucharska. Na widowni był Leszek Kucharski. Gazeta napisała, że zawzięcie dopingował „brata i mamę”.[385] Rok później we Wrocławiu „Wyspa” znów zdobyła mistrzostwo. Gdańską ekipą kierował wtedy Stanisław Pszczółkowski, przewodniczący stoczniowej „Solidarności”. Tak samo nazywał się prezes MRKS z 1997 roku.[388,325]",
         "Na środę 6 czerwca 1990 roku klub zaprosił na Zaspę uczennice i uczniów szkół podstawowych z całego Trójmiasta. Wystarczyło przyjść z legitymacją, rakietką i strojem sportowym. Nagrody dla finalistek i finalistów ufundował Andrzej Grubba.[396]",
+        "W listopadzie 1990 roku po dziesięciu turniejach Grand Prix Gdańska amatorów prowadził Eugeniusz Górecki, a drugi był Michał Górecki. Gazeta napisała, że ojciec i syn są też najlepsi w deblu. Dziesiąty turniej wygrał Michał.[1065] Na niedzielę 18 listopada ognisko „Wyspa” zapowiedziało w hali MRKS szósty ogólnopolski turniej Grand Prix. Wspierała je Gdańska Stocznia Remontowa.[1066]",
         "Jesienią 1990 roku tenisistki grały w strefie pomorskiej II ligi. W pierwszym turnieju, w Elblągu, przegrały z Mlexerem 2:4.[519] W drugim uległy rezerwom AZS AWF 0:6 i Mlexerowi 1:5. W tabeli gazeta wymieniła je na trzecim miejscu, za obiema tymi drużynami.[520] W październiku Jacek Mielewczyk i Krzysztof Piński pokazali tenis stołowy na otwarciu sportowego roku szkolnego w Szkole Podstawowej nr 92 na Zaspie.[519] W 1998 roku Mielewczyk został dyrektorem gdańskiego zespołu szkół nr 26, w którym działała Gdańska Szkoła Floretu. Prowadził też klub UKS Atena. Zmarł 8 maja 2016 roku.[537]",
         "W styczniu 1991 roku „Głos Pomorza” podał, że po pierwszej rundzie MRKS z 34 punktami zajmował drugie miejsce za Pogonią Lębork. Potwierdził to „Dziennik Bałtycki”. Tenisistki były wtedy trzecie, za Mlexerem i rezerwami AZS AWF.[429,646] W lutym „Dziennik Bałtycki” umieścił gdańszczan na siódmym miejscu. Dwa dni później redakcja przeprosiła za publikację nieaktualnych tabel.[399,400] Pod koniec marca MRKS przegrał w Lęborku mecz lidera z wiceliderem 1:10. Jedyny punkt zdobył w deblu. O I ligę walczyła dalej Pogoń. Końcowej tabeli nie znamy.[707]",
-        "Na początku stycznia 1991 roku okręgowy związek urządził w hali MRKS turniej szkół podstawowych. Przyszło 196 uczennic i uczniów z 41 szkół. Wśród klas szóstych wygrała Daria Dzierzbicka, a wśród siódmych Dariusz Kich.[655] W tym samym miesiącu kierownik klubu Włodzimierz Schmidt powiedział „Dziennikowi Bałtyckiemu”, że MRKS stracił dwóch poważnych sponsorów, port i Gdańską Stocznię Remontową. Stocznia przekazała klubowi obiekty i nadal starała się pomagać. MRKS nie miał długów i szukał nowych sponsorów.[981]",
+        "Na 18 i 19 grudnia 1990 roku związek i klub zapowiedziały w hali MRKS turniej drużyn ze szkół podstawowych.[1064] Na początku stycznia 1991 roku okręgowy związek urządził tam kolejne zawody szkolne. Przyszło 196 uczennic i uczniów z 41 szkół. Wśród klas szóstych wygrała Daria Dzierzbicka, a wśród siódmych Dariusz Kich.[655] W tym samym miesiącu kierownik klubu Włodzimierz Schmidt powiedział „Dziennikowi Bałtyckiemu”, że MRKS stracił dwóch poważnych sponsorów, port i Gdańską Stocznię Remontową. Stocznia przekazała klubowi obiekty i nadal starała się pomagać. MRKS nie miał długów i szukał nowych sponsorów.[981]",
         "W lutym 1991 roku Truszczyński zajął drugie miejsce w wojewódzkich eliminacjach do mistrzostw Polski seniorów, a D. Kich trzecie. Potem Truszczyński wygrał turniej strefowy. W decydującym meczu pokonał 2:1 Krzysztofa Pińskiego, grającego już w Pogoni Lębork. Ostatniego seta wygrał 21:19. Wśród kobiet trzecia była Małgorzata Kich.[400,401] Strefowy turniej juniorów wygrali w tym czasie A. Królczyk i D. Kich z MRKS.[401]",
         "W marcu 1991 roku Joanna Dobrolińska z MRKS wygrała strefowy turniej klasyfikacyjny juniorek młodszych. W rankingu po trzech turniejach prowadziła jej klubowa koleżanka Anna Smykowska, a wśród chłopców Dariusz Kich.[332] Na krajowych listach za sezon 1990/91 byli też z MRKS juniorzy Dariusz Redzimski, Radosław Miklaszewski, Robert Sak i Dariusz Zastróżny oraz juniorki Anna Błażek, Agnieszka Królczyk i Ilona Gajkowska.[961]",
         "W kwietniu 1991 roku MRKS wystawił w mistrzostwach Wybrzeża po trzy drużyny juniorów i juniorek młodszych. W obu kategoriach zajęły one całe podium. Singla juniorek wygrała Anna Błażek. Wśród juniorek młodszych trzy pierwsze miejsca zajęły Daria Dzierzbicka, Dobrolińska i Anna Wojewnik.[387] Pary MRKS wygrały trzy deble: Miklaszewski z Redzimskim, Dzierzbicka z Wojewnik i Kich ze Smykowskim. W singlu juniorów drugi był Sak, a trzeci Redzimski.[387]",
@@ -4995,6 +4997,26 @@ window.MRKS = {
     [
       "„Dziennik Bałtycki”, 23 XII 1985, nr 277, s. 6, W drugich ligach tenisa stołowego.",
       "https://bibliotekacyfrowa.eu/Content/48482/outimg-0001.pdf#page=6"
+    ],
+    [
+      "„Dziennik Bałtycki”, 22 X 1986, nr 247, s. 2, zapowiedź turnieju o Puchar Października.",
+      "https://bibliotekacyfrowa.eu/Content/49775/outimg-0001.pdf#page=2"
+    ],
+    [
+      "„Dziennik Bałtycki”, 29 X 1986, nr 253, s. 2, Strażacy przy stołach pingpongowych.",
+      "https://bibliotekacyfrowa.eu/Content/49781/outimg-0001.pdf#page=2"
+    ],
+    [
+      "„Dziennik Bałtycki”, 12 XII 1990, nr 289, s. 2, Turniej tenisowy dla szkół podstawowych.",
+      "https://bibliotekacyfrowa.eu/Content/52451/55253.pdf#page=2"
+    ],
+    [
+      "„Dziennik Bałtycki”, 6 XI 1990, nr 258, s. 2, Góreccy na czele.",
+      "https://bibliotekacyfrowa.eu/Content/52418/55218.pdf#page=2"
+    ],
+    [
+      "„Dziennik Bałtycki”, 17–18 XI 1990, nr 268, s. 2, Grand Prix Polski tenisistów stołowych.",
+      "https://bibliotekacyfrowa.eu/Content/52430/55228.pdf#page=2"
     ]
   ],
   "extra39": [
@@ -10973,6 +10995,7 @@ window.MRKS = {
     [
       "Górecki Michał",
       [
+        "kronika/5",
         "kronika/6"
       ]
     ],
@@ -12410,6 +12433,18 @@ window.MRKS = {
     ]
   ],
   "news": [
+    [
+      "2 I 2027",
+      "Góreccy, ojciec i syn",
+      "Jesienią 1990 roku obaj prowadzili w gdańskim Grand Prix amatorów. W rozdziale 5 opisaliśmy też ogólnopolski turniej, na który ognisko „Wyspa” zaprosiło do hali MRKS.",
+      "kronika/5"
+    ],
+    [
+      "2 I 2027",
+      "Strażacy na Zaspie w 1986 roku",
+      "W rozdziale 5 opisaliśmy turniej strażaków w hali MRKS z jesieni 1986 roku. Wystąpiły w nim drużyny z dwudziestu jednostek.",
+      "kronika/5"
+    ],
     [
       "2 I 2027",
       "Sezon 1985/86 w II lidze kobiet",
@@ -14051,7 +14086,7 @@ window.MRKS = {
     ],
     [
       "1987/88",
-      "",
+      "|W tabeli II ligi z grudnia 1987 roku MRKS nie ma. Ligi nie znamy.[1011]",
       "II liga|6. miejsce wśród ośmiu drużyn po pierwszej rundzie, punkty 4:9. Wiosną poza finałową czwórką.[1011,703]",
       5
     ],
@@ -16122,6 +16157,26 @@ window.MRKS = {
     "1061": [
       "Tenisistki MRKS w II lidze",
       "Tabela po pierwszej rundzie sezonu 1985/86. MRKS był piąty wśród sześciu drużyn, a prowadził AZS AWF Gdańsk."
+    ],
+    "1063": [
+      "Strażacy w hali MRKS",
+      "Jesienią 1986 roku o puchar komendanta wojewódzkiego grały na Zaspie drużyny z dwudziestu jednostek straży pożarnej."
+    ],
+    "1062": [
+      "Puchar Października",
+      "Ognisko TKKF „Wyspa” zaprosiło na czwartkowy turniej w hali MRKS. Zapisy przyjmowano na miejscu."
+    ],
+    "1064": [
+      "Drużyny szkolne w hali MRKS",
+      "Na 18 i 19 grudnia 1990 roku zapowiedziano turniej czteroosobowych drużyn ze szkół podstawowych. Sponsorem była firma Expac."
+    ],
+    "1065": [
+      "Ojciec i syn Góreccy",
+      "Po dziesięciu turniejach gdańskiego Grand Prix amatorów prowadził Eugeniusz Górecki przed Michałem. Razem byli najlepsi także w deblu."
+    ],
+    "1066": [
+      "Grand Prix Polski na Zaspie",
+      "Ognisko „Wyspa” zaprosiło amatorów z całego kraju na turniej w hali MRKS 18 listopada 1990 roku."
     ]
   },
   "matches": [
@@ -28858,7 +28913,7 @@ window.MRKS = {
       14
     ]
   ],
-  "matchNote": "Pierwsza liczba w wyniku to punkty MRKS, a do 1969 roku punkty Motławy. Komplet meczów ligowych pierwszej drużyny kobiet mamy z sezonów 1995/96, 2000/01 i 2001/02, od 2005/06 do 2007/08 oraz od 2013/14. U mężczyzn kompletne są sezony od 2002/03 do 2005/06, 2007/08, 2008/09, 2013/14, 2015/16, 2018/19, 2019/20, 2024/25 i 2025/26. Z pozostałych lat wpisaliśmy spotkania opisane w prasie, sprawozdaniach i komunikatach, więc bilans pokazuje tylko to, co udało się odnaleźć. Sezon 2026/27 kończy się tu na meczach z 13 grudnia.",
+  "matchNote": "Pierwsza liczba w wyniku to punkty MRKS, a do 1969 roku punkty Motławy. Komplet meczów ligowych pierwszej drużyny kobiet mamy z sezonów 1994/95, 1995/96, 2000/01 i 2001/02, od 2005/06 do 2007/08 oraz od 2013/14. U mężczyzn kompletne są sezony od 2002/03 do 2005/06, 2007/08, 2008/09, 2013/14, 2015/16, 2018/19, 2019/20, 2024/25 i 2025/26. Z pozostałych lat wpisaliśmy spotkania opisane w prasie, sprawozdaniach i komunikatach, więc bilans pokazuje tylko to, co udało się odnaleźć. Sezon 2026/27 kończy się tu na meczach z 13 grudnia.",
   "lineups": [
     [
       "2008/09",
@@ -30397,127 +30452,152 @@ window.MRKS = {
     [
       4,
       7,
-      "Druga liga na Ostrowiu"
+      "Druga liga na Ostrowiu",
+      "Lata 1970–1973, mecze w sali stoczni remontowej i trzynastoletnia mistrzyni okręgu."
     ],
     [
       4,
       10,
-      "Dwa złota w Lublinie"
+      "Dwa złota w Lublinie",
+      "W 1973 roku juniorki i juniorzy zdobywają drużynowe mistrzostwo Polski."
     ],
     [
       4,
       13,
-      "Mecze z NRD i z AZS"
+      "Mecze z NRD i z AZS",
+      "Rok 1974, czworo zawodników MRKS w reprezentacji i trzecie miejsce w grupie II ligi."
     ],
     [
       4,
       19,
-      "Medale z 1975 roku"
+      "Medale z 1975 roku",
+      "Drużyna kobiet jest druga w kraju, a Teresa Zamiela dwa razy zostaje mistrzynią juniorek."
     ],
     [
       4,
       22,
-      "O wejście do I ligi"
+      "O wejście do I ligi",
+      "W maju 1976 roku MRKS przegrywa oba mecze we Włocławku. Awansują rywale."
     ],
     [
       4,
       26,
-      "Osobne ligi kobiet i mężczyzn"
+      "Osobne ligi kobiet i mężczyzn",
+      "Lata 1976–1978, mężczyźni dalej w II lidze, tytuł młodziczek dla Małgorzaty Kolbusz."
     ],
     [
       4,
       36,
-      "Nowy skład, 1979–1981"
+      "Nowy skład, 1979–1981",
+      "Tenisistki debiutują w II lidze. Dwa lata później klub ma 600 tysięcy złotych długu."
     ],
     [
       5,
       2,
-      "Rok w I lidze kobiet"
+      "Rok w I lidze kobiet",
+      "Awans w 1982 roku, siódme miejsce i powrót do II ligi."
     ],
     [
       5,
       11,
-      "Przeprowadzka na Zaspę"
+      "Przeprowadzka na Zaspę",
+      "Z sali szkolnej we Wrzeszczu do hali przy Meissnera w 1984 roku."
     ],
     [
       5,
       17,
-      "Liga 1984–1990"
+      "Liga 1984–1990",
+      "Mężczyźni wracają do II ligi i w 1987 roku grają w barażach o I ligę."
     ],
     [
       5,
       27,
-      "Turnieje młodzieży i seniorów"
+      "Turnieje młodzieży i seniorów",
+      "Młodzież, seniorzy i amatorzy z ogniska „Wyspa” w nowej hali."
     ],
     [
       5,
-      43,
-      "Smykowska, Kich i druga liga"
+      45,
+      "Smykowska, Kich i druga liga",
+      "Lata 1990–1993, złoto Dariusza Kicha na spartakiadzie i utrata dwóch sponsorów."
     ],
     [
       5,
-      56,
-      "Kich i Piński po latach"
+      58,
+      "Kich i Piński po latach",
+      "Medale mistrzostw Europy kadetów, ekstraklasy i mistrzostw Polski weteranów."
     ],
     [
       6,
       6,
-      "Cztery szesnastolatki"
+      "Cztery szesnastolatki",
+      "W 1994 roku młoda drużyna przegrywa baraże w maju, a we wrześniu awansuje do I ligi."
     ],
     [
       6,
       10,
-      "Dwa sezony w I lidze"
+      "Dwa sezony w I lidze",
+      "W 1995 roku utrzymanie w ostatniej kolejce, rok później spadek."
     ],
     [
       6,
       23,
-      "Mężczyźni wchodzą do I ligi"
+      "Mężczyźni wchodzą do I ligi",
+      "Awans w 1997 roku, a rok później baraż przesunięty z powodu matur."
     ],
     [
       6,
       38,
-      "Turnieje dla amatorów"
+      "Turnieje dla amatorów",
+      "Cykl, który w 1993 roku wymyślił Aleksander Mielewczyk. Na niektóre turnieje przychodziło ponad 90 osób."
     ],
     [
       6,
       46,
-      "Wiosna 2000 roku"
+      "Wiosna 2000 roku",
+      "Mężczyźni w finale Pucharu Polski, tenisistki znów w I lidze."
     ],
     [
       6,
       50,
-      "Smykowska po latach"
+      "Smykowska po latach",
+      "W 2005 roku mistrzostwo Polski seniorek w deblu."
     ],
     [
       8,
       7,
-      "Powrót do ekstraklasy"
+      "Powrót do ekstraklasy",
+      "Awans w 2003 roku i szóste miejsce w sezonie 2004/05."
     ],
     [
       8,
       10,
-      "Ekstraklasa kobiet"
+      "Ekstraklasa kobiet",
+      "W 2004 roku o awansie rozstrzyga gra Natalii Partyki."
     ],
     [
       8,
       14,
-      "Spadek i nowy początek"
+      "Spadek i nowy początek",
+      "W 2006 roku klub wycofuje mężczyzn z ekstraklasy. Trzy lata później obie drużyny wracają do I ligi."
     ],
     [
       8,
       18,
-      "Co robili później"
+      "Co robili później",
+      "Filip Szymański, Piotr Kołaciński, Alan Woś i Paweł Michna."
     ],
     [
       7,
       6,
-      "Siostry w jednej drużynie"
+      "Siostry w jednej drużynie",
+      "Lata 2000–2003, Sandra i Natalia Partyki walczą z drużyną o ekstraklasę."
     ],
     [
       7,
       9,
-      "Medale Natalii Partyki"
+      "Medale Natalii Partyki",
+      "Od igrzysk w Sydney w 2000 roku do dwunastu medali paralimpijskich."
     ]
   ]
 };
