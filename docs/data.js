@@ -109,7 +109,7 @@ window.MRKS = {
         "Pod koniec listopada 1982 roku MRKS przegrał z AZS Gliwice 1:9 i 2:8, a w grudniu dwa razy uległ u siebie 2:8 Motorowi Lublin. Po dwunastu meczach miał trzy punkty, wszystkie ze spotkań z Pogonią. W styczniu przegrał jeszcze w Jastrzębiu dwa razy po 1:9 z miejscowym GKS.[500] Rybnickie „Nowiny” podały wyniki 1:9 i 2:8, ale ich własna tabela pasuje do dwóch porażek po 1:9.[871] W tabeli wyprzedzał tylko drużynę z Siedlec i trafił do grupy walczącej o utrzymanie.[12,240,241,242,244]",
         "O miejscach w tej grupie miały rozstrzygnąć cztery turnieje. Pierwszy odbył się w lutym 1983 roku w Siedlcach. MRKS przegrał z Siarką Tarnobrzeg 2:8 i z AZS Gliwice, ale wyniku drugiego meczu gazeta nie podała.[610] Z tabel wynika, że pokonał wtedy Pogoń Siedlce.[247,500] W marcu, w turnieju w Gdańsku, przegrał 1:9 z AZS Gliwice i 3:7 z Siarką Tarnobrzeg, a Pogoń pokonał 8:2. Gazeta uznała wtedy spadek MRKS i Pogoni za przesądzony. Pod koniec miesiąca w Gliwicach padły dokładnie te same wyniki. W kwietniu, w ostatnim turnieju w Tarnobrzegu, gdańszczanki jeszcze raz wygrały z drużyną z Siedlec, tym razem 7:3. Skończyły sezon na siódmym miejscu.[247,248,471,472]",
         "Jesienią 1983 roku tenisistki wróciły do II ligi. W listopadzie „Głos Pomorza” opisał dwa mecze w Gdańsku ze Spółdzielcą Koszalin. Po remisie 5:5 MRKS wygrał 8:2.[403] W lutym 1984 roku gdańszczanki były trzecie wśród sześciu drużyn, za Startem Włocławek i Wartą Gorzów.[685] W marcu przywiozły z Koszalina remis 5:5 i zwycięstwo 7:3.[686] Skończyły sezon na trzecim miejscu, z 21 punktami. Do I ligi awansował Start.[687]",
-        "W regionie te same zawodniczki należały do czołówki. W styczniu 1982 roku Marlena i Małgorzata Kolbusz zajęły dwa pierwsze miejsca w wojewódzkim turnieju klasyfikacyjnym seniorek. Trzecia była Małgorzata Kucharska, wtedy jeszcze bez klubu. Jacek Maksoń zajął drugie miejsce wśród seniorów. Juniorki młodsze wygrała Karolina Kubiak, a Ewa Kobylarz była trzecia.[994] W turnieju juniorów trzecie miejsce zajął T. Gajewski, najpewniej Tomasz.[993]",
+        "W regionie te same zawodniczki należały do czołówki. W styczniu 1982 roku Marlena i Małgorzata Kolbusz zajęły dwa pierwsze miejsca w wojewódzkim turnieju klasyfikacyjnym seniorek. Trzecia była Małgorzata Kucharska, wtedy jeszcze bez klubu. Jacek Maksoń zajął drugie miejsce wśród seniorów. Juniorki młodsze wygrała Karolina Kubiak, a Ewa Kobylarz była trzecia.[994] W turnieju juniorów trzecie miejsce zajął T. Gajewski, najpewniej Tomasz.[993] Na początku lipca gazeta podała, że Kobylarz wygrała singla w wojewódzkich igrzyskach młodzieży szkolnej w Kartuzach. Startowała ze Szkoły Podstawowej nr 92.[1145]",
         "W styczniu 1983 roku wojewódzki turniej klasyfikacyjny wygrała Kucharska przed Marleną Kolbusz i Kattan. Wśród mężczyzn wygrał Jacek Maksoń, a drugi był Sylwin Paszyński, także z MRKS. Trzy tygodnie później Marlena Kolbusz była najlepsza w turnieju strefowym. W mistrzostwach województwa w Starogardzie Gdańskim Kucharska zdobyła złoto w mikście ze Zbigniewem Kucharskim z AZS AWF, srebro w deblu z Kattan i brąz w singlu. Kattan była w singlu druga. Maksoń zajął trzecie miejsca w singlu, w deblu z Tomaszem Gajewskim i w mikście z Kattan.[243,245,246] W marcu Karolina Kubiak wygrała okręgowy turniej juniorek.[303] Krzysztof Piński był drugi w strefowym turnieju juniorów młodszych. Czwarte miejsce zajął tam Andrzej Truszczyński, wtedy z MKS Gdynia.[1077]",
         "W lutym 1983 roku w Gdyni odbyły się pierwsze szkolne igrzyska makroregionu pomorskiego. Wystartowało 106 dziewcząt i chłopców z pięciu województw. Katarzyna Mielewczyk ze szkoły nr 69 w Gdańsku zajęła trzecie miejsce w średniej grupie wiekowej. To zapewne późniejsza zawodniczka MRKS.[1130]",
         "W styczniu 1983 roku, po pierwszej rundzie gdańskiej ligi okręgowej sezonu 1982/83, druga drużyna mężczyzn MRKS była trzecia wśród ośmiu zespołów. Z Orlętami Reda wygrała 18:0, a z rezerwami AZS AWF przegrała 4:14.[1078] Na koniec sezonu MRKS zajął w tej lidze czwarte miejsce wśród dziewięciu zespołów. Numeru drużyny gazeta już nie podała. Miała 16 punktów i bilans gier 164:106.[1079]",
@@ -153,6 +153,7 @@ window.MRKS = {
         "W połowie marca 1990 roku D. Kich zwyciężył w strefowym turnieju juniorów.[518] Na początku maja 1990 roku „Dziennik Bałtycki” podał, że Dariusz Kich zdobył w Koszalinie brązowy medal Ogólnopolskiej Spartakiady Młodzieży wśród juniorów młodszych.[384]",
         "Na środę 6 czerwca 1990 roku klub zaprosił na Zaspę uczennice i uczniów szkół podstawowych z całego Trójmiasta. Wystarczyło przyjść z legitymacją, rakietką i strojem sportowym. Nagrody dla finalistek i finalistów ufundował Andrzej Grubba.[396]",
         "W listopadzie 1979 roku ognisko TKKF „Wyspa” wygrało w Wejherowie turniej ośmiu drużyn z województwa. Działało przy Gdańskiej Stoczni Remontowej. Najlepszy w turnieju indywidualnym był jego zawodnik Janusz Bilik, najpewniej ten sam, który grał wcześniej w Motławie i MRKS.[1132]",
+        "W styczniu 1982 roku „Dziennik Bałtycki” opisał gdańskie ognisko TKKF „Dębinki”. Przychodzili tam grać „czołowi kiedyś wyczynowi tenisiści stołowi”. Gazeta wymieniła Stępnia, Bilika, Niedziałkowskiego i Linstaedta.[1144] Bogdan Niedziałkowski w marcu 1981 roku był najlepszy w turnieju „Dębinek” w starszej grupie wiekowej.[1143] W listopadzie 1982 roku w Gdyni Jacek Gąsiorowski zajął drugie miejsce, a Janusz Bilik trzecie. Obaj reprezentowali „Wyspę”. Zagrało 50 amatorów.[1146]",
         "W listopadzie 1983 roku w Pałacu Kultury i Nauki w Warszawie rozegrano pierwsze mistrzostwa Polski amatorów. Magdalena Kucharska i Tomasz Syczyło z gdyńskiego „Dokera” wygrali miksta. W singlu Kucharska i Eugeniusz Górecki z „Wyspy” zdobyli wicemistrzostwo. Kucharska przegrała finał dopiero na przewagi.[1129]",
         "Pod koniec czerwca 1984 roku szóstą edycję amatorskiej ligi Gdańska wygrała „Wyspa”, ognisko TKKF przy Stoczni Remontowej. Jej zawodnik Eugeniusz Górecki zajął drugie miejsce w klasyfikacji indywidualnej.[1082] W lutym 1985 roku ognisko zaprosiło amatorów na Grand Prix Gdańska. Zapowiedź w „Dzienniku Bałtyckim” wymieniała już dwanaście stołów w hali na Zaspie.[49]",
         "W grudniu 1984 roku Magdalena Kucharska zdobyła w Warszawie mistrzostwo Polski amatorek w singlu. Wśród mężczyzn wygrał Tomasz Syczyło. Gazeta nazwała oboje reprezentantami Gdyni. Jacek Gąsiorowski był szósty w singlu i drugi w deblu, a Eugeniusz Górecki zajął w singlu czternaste miejsce.[1099]",
@@ -5368,6 +5369,22 @@ window.MRKS = {
     [
       "„Dziennik Bałtycki”, 22–23 XII 1984, nr 302, s. 2, zapowiedź meczu AZS AWF II z MRKS.",
       "https://bibliotekacyfrowa.eu/Content/47162/outimg-0001.pdf#page=2"
+    ],
+    [
+      "„Dziennik Bałtycki”, 19 III 1981, nr 56, s. 2, turnieje ogniska TKKF „Dębinki”.",
+      "https://bibliotekacyfrowa.eu/Content/44061/outimg-0001.pdf#page=2"
+    ],
+    [
+      "„Dziennik Bałtycki”, 25 I 1982, nr 17, s. 6, Dzień na Dębinkach.",
+      "https://bibliotekacyfrowa.eu/Content/44533/outimg-0001.pdf#page=6"
+    ],
+    [
+      "„Dziennik Bałtycki”, 1 VII 1982, nr 128, s. 2, Igrzyskowe finały.",
+      "https://bibliotekacyfrowa.eu/Content/45049/outimg-0001.pdf#page=2"
+    ],
+    [
+      "„Dziennik Bałtycki”, 23 XI 1982, nr 229, s. 2, Tenis stołowy, turniej w Gdyni.",
+      "https://bibliotekacyfrowa.eu/Content/45396/outimg-0001.pdf#page=2"
     ]
   ],
   "extra39": [
@@ -10217,6 +10234,7 @@ window.MRKS = {
     [
       "Gąsiorowski Jacek",
       [
+        "kronika/5",
         "kronika/6"
       ]
     ],
@@ -11257,7 +11275,8 @@ window.MRKS = {
     [
       "Niedziałkowski Bogdan",
       [
-        "kronika/4"
+        "kronika/4",
+        "kronika/5"
       ]
     ],
     [
@@ -12852,6 +12871,12 @@ window.MRKS = {
     ]
   ],
   "news": [
+    [
+      "2 I 2027",
+      "Gdzie grali dawni zawodnicy",
+      "Na początku lat osiemdziesiątych Janusz Bilik i Bogdan Niedziałkowski przychodzili do gdańskiego ogniska „Dębinki”. Dopisaliśmy też wygraną Ewy Kobylarz w igrzyskach szkolnych.",
+      "kronika/5"
+    ],
     [
       "2 I 2027",
       "Więcej o amatorach z „Wyspy”",
@@ -16956,6 +16981,22 @@ window.MRKS = {
     "1142": [
       "Zapowiedź derbów o II ligę",
       "Mecz AZS AWF II z MRKS miał się zacząć w niedzielę w sali nr 8 uczelni w Oliwie."
+    ],
+    "1143": [
+      "Niedziałkowski najlepszy w „Dębinkach”",
+      "Ognisko rozegrało dwa z dziesięciu zaplanowanych turniejów tenisa stołowego."
+    ],
+    "1144": [
+      "Dawni zawodnicy w ognisku „Dębinki”",
+      "Obok młodzieży z Wrzeszcza grali tam Stępień, Bilik, Niedziałkowski i Linstaedt."
+    ],
+    "1145": [
+      "Ewa Kobylarz wygrywa igrzyska szkolne",
+      "W finale wojewódzkim w Kartuzach startowała ze Szkoły Podstawowej nr 92. Druga była I. Korycka."
+    ],
+    "1146": [
+      "Gąsiorowski i Bilik na podium w Gdyni",
+      "Wygrał Józef Motowidło z „Dokera”. Turniej był otwarty dla osób niezrzeszonych w PZTS."
     ]
   },
   "matches": [
@@ -31340,13 +31381,13 @@ window.MRKS = {
     ],
     [
       5,
-      70,
+      71,
       "Smykowska, Kich i druga liga",
       "Lata 1990–1993, złoto Dariusza Kicha na spartakiadzie i utrata dwóch sponsorów."
     ],
     [
       5,
-      85,
+      86,
       "Kich i Piński po latach",
       "Medale mistrzostw Europy kadetów, ekstraklasy i mistrzostw Polski weteranów."
     ],
