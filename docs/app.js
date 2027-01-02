@@ -1004,7 +1004,8 @@ main.addEventListener('keydown',e=>{
 });
 menu.addEventListener('click',()=>menu.setAttribute('aria-expanded',String(nav.classList.toggle('open'))));
 // Własne przywracanie pozycji, bo treść powstaje dopiero po zmianie adresu.
-history.scrollRestoration='manual';
+// Firefox odrzuca zbyt częste zapisy do historii. Bez try zatrzymałby się wtedy cały portal.
+try{history.scrollRestoration='manual';}catch{}
 // Przy bardzo szybkim przewijaniu Safari i Firefox odmawiają zapisu. Wtedy zostaje poprzednia pozycja.
 let leaving=false;
 // history.back() działa z opóźnieniem. Do tego czasu odkładamy kolejne okno i przejście.
@@ -1029,7 +1030,7 @@ window.addEventListener('click',e=>{
  if(a.hash==='#gora'||a.hash==='#tresc'){
   e.preventDefault();const el=a.hash==='#gora'?$('.brand'):main;
   el.focus({preventScroll:true});window.scrollTo(0,a.hash==='#gora'?0:main.offsetTop);
- }else if(a.getAttribute('href')===location.hash){history.replaceState(null,'');route();}else{keep($('#search').contains(a)?{panel:'search',query:q.value}:{at:[...main.querySelectorAll('a')].indexOf(a)});leaving=true;}
+ }else if(a.getAttribute('href')===location.hash){try{history.replaceState(null,'');}catch{}route();}else{keep($('#search').contains(a)?{panel:'search',query:q.value}:{at:[...main.querySelectorAll('a')].indexOf(a)});leaving=true;}
 });
 const viewer=$('#viewer'), zoom=$('.zoom'), img=zoom.querySelector('img');
 main.addEventListener('click',e=>{
@@ -1044,7 +1045,7 @@ main.addEventListener('click',e=>{
 const enlarge=on=>{zoom.classList.toggle('big',on);zoom.querySelector('button').setAttribute('aria-pressed',String(on));};
 zoom.querySelector('button').onclick=()=>enlarge(!zoom.classList.contains('big'));
 // Otwarte okno dostaje własny wpis w historii, żeby „Wstecz” w telefonie zamknęło okno, a nie stronę.
-function panel(name){keep();history.pushState({y:window.scrollY,on:history.state?.on,open:history.state?.open,rival:history.state?.rival,name:history.state?.name,panel:name},'');}
+function panel(name){keep();try{history.pushState({y:window.scrollY,on:history.state?.on,open:history.state?.open,rival:history.state?.rival,name:history.state?.name,panel:name},'');}catch{}}
 window.addEventListener('popstate',()=>{backing=false;if(!history.state?.panel)document.querySelectorAll('dialog[open]').forEach(d=>d.close());});
 main.addEventListener('toggle',e=>{if(e.target.matches('.games details'))keep({open:[...main.querySelectorAll('.games details')].flatMap((d,i)=>d.open?[i]:[])});},true);
 main.addEventListener('click',e=>{

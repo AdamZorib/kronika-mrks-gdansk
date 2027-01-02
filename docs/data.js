@@ -107,7 +107,8 @@ window.MRKS = {
         "O miejscach w tej grupie miały rozstrzygnąć cztery turnieje. Pierwszy odbył się w lutym 1983 roku w Siedlcach. MRKS przegrał z Siarką Tarnobrzeg 2:8 i z AZS Gliwice, ale wyniku drugiego meczu gazeta nie podała.[610] Z tabel wynika, że pokonał wtedy Pogoń Siedlce.[247,500] W marcu, w turnieju w Gdańsku, przegrał 1:9 z AZS Gliwice i 3:7 z Siarką Tarnobrzeg, a Pogoń pokonał 8:2. Gazeta uznała wtedy spadek MRKS i Pogoni za przesądzony. Pod koniec miesiąca w Gliwicach padły dokładnie te same wyniki. W kwietniu, w ostatnim turnieju w Tarnobrzegu, gdańszczanki jeszcze raz wygrały z drużyną z Siedlec, tym razem 7:3. Skończyły sezon na siódmym miejscu.[247,248,471,472]",
         "Jesienią 1983 roku tenisistki wróciły do II ligi. W listopadzie „Głos Pomorza” opisał dwa mecze w Gdańsku ze Spółdzielcą Koszalin. Po remisie 5:5 MRKS wygrał 8:2.[403] W lutym 1984 roku gdańszczanki były trzecie wśród sześciu drużyn, za Startem Włocławek i Wartą Gorzów.[685] W marcu przywiozły z Koszalina remis 5:5 i zwycięstwo 7:3.[686] Skończyły sezon na trzecim miejscu, z 21 punktami. Do I ligi awansował Start.[687]",
         "W regionie te same zawodniczki należały do czołówki. W styczniu 1982 roku Marlena i Małgorzata Kolbusz zajęły dwa pierwsze miejsca w wojewódzkim turnieju klasyfikacyjnym seniorek. Trzecia była Małgorzata Kucharska, wtedy jeszcze bez klubu. Jacek Maksoń zajął drugie miejsce wśród seniorów. Juniorki młodsze wygrała Karolina Kubiak, a Ewa Kobylarz była trzecia.[994] W turnieju juniorów trzecie miejsce zajął T. Gajewski, najpewniej Tomasz.[993]",
-        "W styczniu 1983 roku wojewódzki turniej klasyfikacyjny wygrała Kucharska przed Marleną Kolbusz i Kattan. Wśród mężczyzn wygrał Jacek Maksoń, a drugi był Sylwin Paszyński, także z MRKS. Trzy tygodnie później Marlena Kolbusz była najlepsza w turnieju strefowym. W mistrzostwach województwa w Starogardzie Gdańskim Kucharska zdobyła złoto w mikście ze Zbigniewem Kucharskim z AZS AWF, srebro w deblu z Kattan i brąz w singlu. Kattan była w singlu druga.[243,245,246]",
+        "W styczniu 1983 roku wojewódzki turniej klasyfikacyjny wygrała Kucharska przed Marleną Kolbusz i Kattan. Wśród mężczyzn wygrał Jacek Maksoń, a drugi był Sylwin Paszyński, także z MRKS. Trzy tygodnie później Marlena Kolbusz była najlepsza w turnieju strefowym. W mistrzostwach województwa w Starogardzie Gdańskim Kucharska zdobyła złoto w mikście ze Zbigniewem Kucharskim z AZS AWF, srebro w deblu z Kattan i brąz w singlu. Kattan była w singlu druga.[243,245,246] W marcu Karolina Kubiak wygrała okręgowy turniej juniorek.[303] Krzysztof Piński był drugi w strefowym turnieju juniorów młodszych. Czwarte miejsce zajął tam Andrzej Truszczyński, wtedy z MKS Gdynia.[1077]",
+        "W styczniu 1983 roku, po pierwszej rundzie gdańskiej ligi okręgowej, druga drużyna mężczyzn MRKS była trzecia wśród ośmiu zespołów. Z Orlętami Reda wygrała 18:0, a z rezerwami AZS AWF przegrała 4:14.[1078] Na koniec sezonu męska drużyna MRKS zajęła w tej lidze czwarte miejsce wśród dziewięciu zespołów. Miała 16 punktów i bilans gier 164:106.[1079]",
         "W styczniu 1984 roku, znów w Starogardzie, Ewa Kobylarz wygrała miksta z Janem Łowieckim z AZS AWF. Karolina Kubiak była w singlu druga, a Kattan trzecia. Razem zajęły trzecie miejsce w deblu.[249] W kwietniu 1984 roku wojewódzki turniej juniorek wygrała Izabella Korycka, wcześniej zawodniczka AZS AWF. Wśród juniorek młodszych Izabela Kotarba była druga, a Katarzyna Mielewczyk trzecia.[246,250] W maju Kotarba i Zbigniew Matuszak wygrali swoje grupy na turnieju w Wejherowie. MRKS zajął tam drugie miejsce wśród 24 zespołów.[1000]",
         "Jedną z sal tamtego czasu zapamiętał dziennikarz Radia Gdańsk. Na mecze Jacka Mielewczyka, syna trenera Aleksandra i podstawowego zawodnika trzecioligowej drużyny, chodził do sali ZSBO przy ówczesnej ulicy Karola Marksa.[13,24] Był to Zespół Szkół Budownictwa Okrętowego we Wrzeszczu.[304] W 1981 roku „Wieczór Wybrzeża” nazwał tę salę „salą sportową MRKS”, a w listopadzie 1982 roku zapowiedziano tam ligowe mecze z AZS Gliwice.[305,302]",
         "W 1981 i 1982 roku gazety pisały o pawilonie dla pingpongistów, który klub chciał postawić przy Załogowej.[624,11] Ostatecznie sekcja trafiła na Zaspę. W 1984 roku dzięki pomocy Gdańskiej Stoczni Remontowej przystosowano tam do gry halę przy Meissnera. Najwcześniejszy ślad zawodów w tym miejscu, jaki znaleźliśmy, pochodzi z 7 kwietnia. „Dziennik Bałtycki” zapowiadał wtedy w „hali MRKS na Zaspie” wojewódzki turniej klasyfikacyjny.[251,252]",
@@ -135,7 +136,9 @@ window.MRKS = {
         "W styczniu 1986 roku Kobylarz i Truszczyński zajęli trzecie miejsca w wojewódzkim turnieju klasyfikacyjnym, a Piński był czwarty. W strefowym turnieju seniorów Piński zajął drugie miejsce, a Kobylarz czwarte.[330] Miesiąc później w eliminacjach do mistrzostw Polski seniorów Izabela Kubicka i Piński zajęli drugie miejsca. Truszczyński wygrał debla w parze z Piotrem Frąckowiakiem z AZS AWF. W marcowym turnieju młodzieży K. Pułaski był najlepszy wśród juniorów i wśród juniorów młodszych. W strefowym turnieju młodzieży w Gdańsku drugie miejsca zajęli I. Olczak wśród juniorek młodszych i Rutkowski wśród juniorów.[312,314,316,321] W maju juniorzy MRKS zajęli czwarte miejsce w drużynowych mistrzostwach Polski, tuż za AZS AWF Gdańsk.[932]",
         "Jesienią 1986 roku z hali na Zaspie korzystali też amatorzy. Na 13 września ognisko TKKF „Wyspa” zapowiedziało tam turniej czteroosobowych drużyn.[1076] W październiku o puchar komendanta wojewódzkiego straży pożarnych grały drużyny z dwudziestu jednostek. Wygrała Portowa Straż Pożarna w Gdyni przed Terenową Zawodową Strażą Pożarną w Sopocie.[1063] Na czwartek 23 października „Wyspa” zapowiedziała turniej o Puchar Października. Zapisy przyjmowano na miejscu.[1062] Strażacy grali na Zaspie także pod koniec lutego 1992 roku. Z zawodników dziewięciu jednostek najlepszy był Waldemar Stefański z Gdańska.[1071]",
         "Na początku stycznia 1987 roku w hali MRKS rozegrano trzecie w sezonie wojewódzkie turnieje klasyfikacyjne. Wśród seniorów wygrał Zbigniew Stefański z AZS AWF, a za nim byli Andrzej Truszczyński, Grzegorz Rutkowski i Krzysztof Piński.[643] M. Wolska zwyciężyła wśród juniorek młodszych, a R. Miklaszewski był drugi wśród juniorów młodszych. W turnieju juniorów Rutkowski zajął trzecie miejsce, a T. Truszczyński czwarte.[1067]",
-        "W maju 1987 roku Katarzyna Mielewczyk i Piotr Sikora z MRKS wygrali turniej o puchar przewodniczącego zakładowego ZSMP w Gdańskiej Stoczni Remontowej.[212] We wrześniu Magdalena Wolska i Artur Kuropatwa byli najlepsi w okręgowym turnieju klasyfikacyjnym juniorów młodszych.[515] W tym samym miesiącu ognisko „Wyspa” zaprosiło do hali MRKS najlepszych amatorów z całego kraju. Wygrał Marek Przybyłowicz z Warszawy.[516] W marcu 1988 roku druga i trzecia drużyna MRKS zajęły dwa pierwsze miejsca w mistrzostwach makroregionu juniorów młodszych. Sikora i Kuropatwa wygrali tam debla. Zespół juniorek młodszych był trzeci, a turniej klasyfikacyjny juniorów wygrał T. Truszczyński z MRKS.[644]",
+        "W maju 1987 roku Katarzyna Mielewczyk i Piotr Sikora z MRKS wygrali turniej o puchar przewodniczącego zakładowego ZSMP w Gdańskiej Stoczni Remontowej.[212]",
+        "W czerwcu 1987 roku w indywidualnych mistrzostwach Wybrzeża Witold Miklaszewski z MRKS był trzeci wśród juniorów. Wśród juniorów młodszych wygrał Piotr Sikora przed Radosławem Miklaszewskim, a debla Sikora z Arturem Kuropatwą. Magdalena Wolska zajęła trzecie miejsce wśród juniorek młodszych.[1080]",
+        "We wrześniu 1987 roku Magdalena Wolska i Artur Kuropatwa byli najlepsi w okręgowym turnieju klasyfikacyjnym juniorów młodszych.[515] W tym samym miesiącu ognisko „Wyspa” zaprosiło do hali MRKS najlepszych amatorów z całego kraju. Wygrał Marek Przybyłowicz z Warszawy.[516] W marcu 1988 roku druga i trzecia drużyna MRKS zajęły dwa pierwsze miejsca w mistrzostwach makroregionu juniorów młodszych. Sikora i Kuropatwa wygrali tam debla. Zespół juniorek młodszych był trzeci, a turniej klasyfikacyjny juniorów wygrał T. Truszczyński z MRKS.[644]",
         "W maju 1988 roku klub gościł mistrzostwa okręgu gdańskiego seniorów. Andrzej Truszczyński zajął w singlu drugie miejsce, a Krzysztof Piński trzecie. Po srebro sięgnęły też dwie pary MRKS: Maksoń z Truszczyńskim w deblu oraz Kich z Pińskim w mikście.[398] W czerwcu w tej samej hali o mistrzostwo okręgu grali juniorzy. M. Kich była druga wśród juniorek młodszych, M. Wolska wśród juniorek, a R. Miklaszewski wśród juniorów młodszych.[1057] W lutym 1989 roku w gdańskich eliminacjach turnieju „Przeglądu Sportowego” młodzież MRKS wygrała pięć z sześciu kategorii. Zwyciężyli między innymi Piotr Szapski, Dariusz Kich, Joanna Dobrolińska i Anna Smykowska.[645]",
         "W grudniu 1988 roku Magdalena Kucharska zdobyła w Oświęcimiu dwa tytuły mistrzyni Polski amatorów, w singlu i w mikście z Eugeniuszem Góreckim. Reprezentowała „Wyspę”. Z tego samego ogniska był Sławomir Borkowski, mistrz z poprzedniego roku, który tym razem zajął czwarte miejsce.[1036]",
         "Wiosną 1989 roku amatorzy nadal spotykali się na Zaspie. Na początku kwietnia odbył się tam pierwszy turniej Grand Prix Gdańska.[338] Pod koniec maja „Wyspa” zapraszała na szósty turniej Grand Prix, ostatni przed wakacjami.[213]",
@@ -153,7 +156,7 @@ window.MRKS = {
         "W kwietniu 1991 roku MRKS wystawił w mistrzostwach Wybrzeża po trzy drużyny juniorów i juniorek młodszych. W obu kategoriach zajęły one całe podium. Singla juniorek wygrała Anna Błażek. Wśród juniorek młodszych trzy pierwsze miejsca zajęły Daria Dzierzbicka, Dobrolińska i Anna Wojewnik.[387] Pary MRKS wygrały trzy deble: Miklaszewski z Redzimskim, Dzierzbicka z Wojewnik i Kich ze Smykowskim. W singlu juniorów drugi był Sak, a trzeci Redzimski.[387]",
         "W maju 1991 roku w hali MRKS rozegrano młodzieżowe mistrzostwa strefy pomorskiej. Wśród juniorek zwyciężyła Błażek, wśród juniorów Radosław Miklaszewski, oboje z MRKS. Deble w młodszych kategoriach wygrali Smykowska z Dobrolińską oraz Dariusz Kich z Tadeuszem Smykowskim. Zawody były też eliminacją do finałów ogólnopolskiej spartakiady młodzieży.[333]",
         "W drugiej połowie maja 1991 roku Dariusz Kich zdobył złoty medal Ogólnopolskiej Spartakiady Młodzieży. W deblu wywalczył srebro z klubowym kolegą Smykowskim. Gazeta nazwała go Krzysztofem, ale listy PZTS wymieniają w MRKS tylko Tadeusza Smykowskiego.[397,934] Sezon 1989/90 w kategorii juniorów młodszych Szapski skończył na trzecim miejscu w kraju, a Kich na piątym.[933] W sezonach 1990/91 i 1991/92 Kich był pierwszy na krajowej liście kadetów.[934,935]",
-        "Na początku listopada 1991 roku obie drużyny MRKS były w II lidze bez porażki. Po pięciu kolejkach mężczyźni mieli komplet dziesięciu punktów, tyle samo co prowadzący Elektryk Toruń, i 50 wygranych gier przy 21 przegranych. Kobiety z ośmioma punktami i bilansem 40:14 zajmowały drugie miejsce za Mlexerem Elbląg. Miały rozegrany jeden mecz mniej.[1074]",
+        "Na początku listopada 1991 roku obie drużyny MRKS były w II lidze bez porażki. Po pięciu kolejkach mężczyźni mieli komplet dziesięciu punktów, tyle samo co prowadzący Elektryk Toruń, i 50 wygranych gier przy 21 przegranych. Kobiety z ośmioma punktami i bilansem 40:14 zajmowały drugie miejsce za Mlexerem Elbląg. Miały rozegrany jeden mecz mniej.[1074] W połowie grudnia, po szóstej kolejce, obie drużyny były na trzecich miejscach. Kobiety przegrały do tego czasu jeden mecz, a mężczyźni jeden zremisowali.[1081]",
         "W styczniu 1992 roku Pogoń Lębork wygrała u siebie z MRKS 10:4. Na półmetku II ligi gdańszczanie byli trzeci.[430,431] Trzecie były też tenisistki. Obie drużyny weszły do czołowej czwórki, która grała dalej o udział w barażach do I ligi.[647] W lutym mężczyźni zremisowali w Toruniu z Elektrykiem 9:9. W pierwszej rundzie przegrali z nim u siebie 3:10, więc „Głos Pomorza” uznał ten wynik za dużą niespodziankę.[711] W marcu wygrali rewanż z Pogonią 10:2. Dariusz Kich zdobył 3,5 punktu, Piotr Szapski 3, Andrzej Truszczyński 2,5, a R. Sak 1. W tej samej relacji „Głos Słupski” odnotował porażkę z Mlexerem Elbląg 7:10.[432] MRKS skończył sezon na trzecim miejscu z 16 punktami, o jeden za Elektrykiem Toruń. Do baraży o I ligę weszły Pogoń i Elektryk.[708]",
         "Andrzej Truszczyński zaczynał w MKS Gdynia. W MRKS trenowali go Aleksander i Jacek Mielewczykowie oraz Ryszard Weisbrodt. „Dziennik Bałtycki” napisał po latach, że do Niemiec wyjechał w 1991 roku. Mecz z Pogonią opisany w marcu 1992 roku pokazuje, że punktował jeszcze wtedy dla Gdańska.[539,432] Na początku maja wygrał grupę otwartą ogólnopolskiego turnieju w Wejherowie. Trzeci był Krzysztof Piński.[1075] W maju 2014 roku w Auckland zdobył srebro mistrzostw świata weteranów. Grał w deblu z Krzysztofem Piotrowskim, a finał przegrali z parą chińską 2:3.[538]",
         "W kwietniu 1992 roku w hali MRKS rozegrano mistrzostwa Wybrzeża juniorów. Wygrali Anna Smykowska i Piotr Szapski, a Anna Wojewnik była druga. Debla juniorów wygrali Kich i Lasota z MRKS.[389] Miesiąc wcześniej Dariusz Kich wystąpił w Jastrzębiu w mistrzostwach Polski seniorów, ale odpadł na początku turnieju.[1072] Kich przeszedł potem do AZS AWF. W listopadzie zdobywał już dla niego punkty w I lidze.[521] W maju 1993 roku znalazł się wśród sportowców, którym Gdańsk przyznał stypendia.[390]",
@@ -5076,6 +5079,26 @@ window.MRKS = {
     [
       "„Dziennik Bałtycki”, 13–14 IX 1986, nr 214, s. 2, turniej drużyn w hali MRKS.",
       "https://bibliotekacyfrowa.eu/Content/49742/outimg-0001.pdf#page=2"
+    ],
+    [
+      "„Dziennik Bałtycki”, 25–27 III 1983, nr 60, s. 2, strefowy turniej klasyfikacyjny młodzieży.",
+      "https://bibliotekacyfrowa.eu/Content/47961/outimg-0001.pdf#page=2"
+    ],
+    [
+      "„Dziennik Bałtycki”, 11 I 1983, nr 7, s. 2, Tenisiści stołowi zakończyli I rundę ligi okręgowej.",
+      "https://bibliotekacyfrowa.eu/Content/47881/outimg-0001.pdf#page=2"
+    ],
+    [
+      "„Dziennik Bałtycki”, 9 V 1983, nr 90, s. 6, końcowa tabela ligi okręgowej.",
+      "https://bibliotekacyfrowa.eu/Content/48010/outimg-0001.pdf#page=6"
+    ],
+    [
+      "„Dziennik Bałtycki”, 15 VI 1987, nr 137, s. 6, Mistrzostwa młodych pingpongistów.",
+      "https://bibliotekacyfrowa.eu/Content/49970/outimg-0001.pdf#page=6"
+    ],
+    [
+      "„Dziennik Bałtycki”, 14–15 XII 1991, nr 291, s. 2, tabele II ligi po sześciu kolejkach.",
+      "https://bibliotekacyfrowa.eu/Content/54572/55907.pdf#page=2"
     ]
   ],
   "extra39": [
@@ -11406,6 +11429,12 @@ window.MRKS = {
         "kronika/10",
         "kronika/15"
       ]
+    ],
+    [
+      "Miklaszewski Witold",
+      [
+        "kronika/5"
+      ]
     ]
   ],
   "gallery": [
@@ -11514,7 +11543,7 @@ window.MRKS = {
       "page": "https://commons.wikimedia.org/wiki/File:Gda%C5%84sk_Zaspa_-_panorama.JPG",
       "at": [
         5,
-        12
+        13
       ],
       "edit": "przycięte"
     },
@@ -12508,6 +12537,12 @@ window.MRKS = {
     ]
   ],
   "news": [
+    [
+      "2 I 2027",
+      "Druga drużyna i młodzież w latach osiemdziesiątych",
+      "Dopisaliśmy końcowe miejsce w lidze okręgowej 1982/83, mistrzostwa Wybrzeża z 1987 roku i wyniki Krzysztofa Pińskiego z 1983 roku.",
+      "kronika/5"
+    ],
     [
       "2 I 2027",
       "Pierwszy maja 1984 roku w nowej hali",
@@ -16296,6 +16331,26 @@ window.MRKS = {
     "1076": [
       "Drużynowy turniej amatorów na Zaspie",
       "Ognisko TKKF „Wyspa” zapowiedziało w hali MRKS turniej tenisa stołowego dla czteroosobowych drużyn."
+    ],
+    "1077": [
+      "Piński drugi w strefie",
+      "Krzysztof Piński z MRKS zajął drugie miejsce wśród juniorów młodszych, a Andrzej Truszczyński z MKS Gdynia czwarte."
+    ],
+    "1078": [
+      "Druga drużyna na półmetku ligi okręgowej",
+      "MRKS II był trzeci wśród ośmiu zespołów. Wygrał z Orlętami Reda 18:0, a z drugą drużyną AZS AWF przegrał 4:14."
+    ],
+    "1079": [
+      "Koniec ligi okręgowej 1982/83",
+      "Mężczyźni MRKS zajęli czwarte miejsce wśród dziewięciu drużyn, z 16 punktami."
+    ],
+    "1080": [
+      "Mistrzostwa Wybrzeża juniorów 1987",
+      "Piotr Sikora wygrał singla juniorów młodszych i debla z Arturem Kuropatwą. Radosław Miklaszewski był drugi."
+    ],
+    "1081": [
+      "Obie drużyny na trzecich miejscach",
+      "Po sześciu kolejkach II ligi mężczyźni mieli 11 punktów, a kobiety osiem."
     ]
   },
   "matches": [
@@ -30632,31 +30687,31 @@ window.MRKS = {
     ],
     [
       5,
-      11,
+      12,
       "Przeprowadzka na Zaspę",
       "Z sali szkolnej we Wrzeszczu do hali przy Meissnera w 1984 roku."
     ],
     [
       5,
-      18,
+      19,
       "Liga 1984–1990",
       "Mężczyźni wracają do II ligi i w 1987 roku grają w barażach o I ligę."
     ],
     [
       5,
-      28,
+      29,
       "Turnieje młodzieży i seniorów",
       "Młodzież, seniorzy i amatorzy z ogniska „Wyspa” w nowej hali."
     ],
     [
       5,
-      47,
+      50,
       "Smykowska, Kich i druga liga",
       "Lata 1990–1993, złoto Dariusza Kicha na spartakiadzie i utrata dwóch sponsorów."
     ],
     [
       5,
-      61,
+      64,
       "Kich i Piński po latach",
       "Medale mistrzostw Europy kadetów, ekstraklasy i mistrzostw Polski weteranów."
     ],
