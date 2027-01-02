@@ -521,7 +521,7 @@ summary:hover{color:var(--brick)}
 @media(pointer:coarse),(max-width:740px){footer a,.back,.dl{padding-block:6px}}
 @media(max-width:740px){.seasons td:nth-child(n+4){white-space:nowrap}}
 @media(max-width:420px){.seasons :is(td,th){padding-inline:3px;font-size:14px}}
-@media(min-width:1280px){footer a{font-size:17px;white-space:nowrap}footer .wrap{gap:14px;flex-wrap:nowrap}}
+@media(min-width:1280px){footer a{font-size:17px;white-space:nowrap}footer .wrap{gap:14px}}
 @media(max-width:420px){.score{font-size:17px;column-gap:8px;grid-template-columns:1fr auto 1fr}.score b{font-size:50px}}
 .years th[scope=row]{background:none;color:var(--ink);font:700 22px/1.15 var(--title);vertical-align:top;width:128px;white-space:nowrap}
 .years th a{text-decoration:underline;text-decoration-color:#9aa79f;text-underline-offset:4px}
@@ -696,7 +696,7 @@ mark{background:#f6dfae;color:inherit;padding:0 1px}
 .archive-cross svg{width:.9em;height:.9em}
 @media(max-width:600px){.archive-cross a{grid-template-columns:1fr;gap:.22rem}}
 
-@media(max-width:740px){html{scroll-padding-top:84px}#nav.open{max-height:calc(100vh - 69px);max-height:calc(100dvh - 69px);overflow-y:auto;overscroll-behavior:contain}}
+@media(max-width:740px){main *{scroll-margin-top:84px!important}#nav.open{max-height:calc(100vh - 69px);max-height:calc(100dvh - 69px);overflow-y:auto;overscroll-behavior:contain}}
 noscript{display:block;width:min(calc(100% - var(--gutter)*2),760px);margin:48px auto}
 noscript p{margin-top:16px}
 noscript a{text-decoration:underline}
@@ -751,3 +751,9 @@ noscript a{text-decoration:underline}
 @media(min-width:741px){.sitemap svg{font-size:25px}.sitemap .pin text{font-size:31px}}
 @media(max-width:740px){.sitemap ol{grid-template-columns:minmax(0,1fr)}.sitemap{margin-bottom:38px}}
 @media print{.sitemap svg{max-width:120mm}.sitemap li{break-inside:avoid}}
+
+.call :focus-visible{outline-color:var(--ink)}
+h1{overflow-wrap:break-word}
+@media(max-width:740px){.head{flex-wrap:nowrap}.brand{flex-shrink:1;min-width:0;white-space:normal}.find,.menu{flex-shrink:0}}
+@media print{.cta:has([href*="/kontakt"]){display:flex}.cta [href*="/kontakt"]::after{content:"www.mrks.pl/kontakt"}}
+@media(max-width:740px){#nav.open .sub.own{padding-left:0}}
