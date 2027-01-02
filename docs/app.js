@@ -96,6 +96,7 @@ function brief(){
  return `<article class="reader"><div class="crumb"><a href="#kronika">← Kronika</a></div>
  ${section('1953–2026 • skrót','Historia w trzy minuty','Najważniejsze zdarzenia z piętnastu rozdziałów. Pod każdym fragmentem jest odnośnik do pełnej opowieści.')}
  <div class="prose brief">${D.short.map(([when,title,text,path,pic])=>`<h2><span class="meta">${esc(when)}</span>${esc(title)}</h2>${para(text)}${pic&&view(pic)?figure(view(pic)):''}<p><a class="more" href="#${path}">Rozdział ${path.split('/')[1]}. ${esc(D.chapters[path.split('/')[1]-1].title)} ${arrow}</a></p>`).join('')}</div>
+ <div class="prose"><h2>Plakat do hali</h2><p>Ten sam skrót z mapą miejsc i kodem QR zmieściliśmy na jednej stronie A3. ${sheetOfPaper('historia','Pobierz plakat do wydruku')}</p></div>
  ${quote('skrot','Historia w trzy minuty')}
  <a class="related" href="#medale"><span class="meta">${D.medals.length} miejsc na podium</span>Medale i tytuły ${arrow}</a>
  <a class="related" href="#sezony"><span class="meta">1960–2026</span>Sezon po sezonie ${arrow}</a></article>`;
