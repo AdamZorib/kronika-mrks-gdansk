@@ -15,6 +15,7 @@ img{display:block;max-width:100%}
 main:focus{outline:none}
 #tresc{min-height:100vh}
 .late{padding:60px 0;visibility:hidden;animation:late 0s 4s forwards}
+.deep main>:is(.hero,.timeline){display:none}
 .late a{text-decoration:underline}
 @keyframes late{to{visibility:visible}}
 .lost{padding:14px 0;border-bottom:1px solid var(--line);color:var(--brick)}
@@ -708,6 +709,8 @@ noscript a{text-decoration:underline}
 .parts a:hover{color:var(--red)}
 .prose h2[id]{scroll-margin-top:110px}
 .prose h2[id]:focus{outline:none}
+.full{border:0;max-width:70ch;padding:0;margin:-14px 0 22px}
+.full p{font-size:17px;line-height:1.5;margin:6px 0 0}
 .up{display:block;width:max-content;margin:0 0 0 auto;padding:10px 0;font:700 17px/1.2 var(--title);color:var(--muted);text-decoration:none}
 .up:hover{color:var(--brick)}
 .up+h2{margin-top:10px}

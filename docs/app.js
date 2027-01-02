@@ -310,8 +310,10 @@ function matchList(rows,byRival,chosen){
 }
 function results(chosen){
  const all=D.matches;
+ const intro=D.matchNote.split(/(?<=\.) (?=[A-ZŁŚŻ])/);
  return `<section class="wrap content sources"><a class="back" href="#kronika">← Kronika</a>
- ${section(D.matches[0][0]+' – '+D.seasons[D.seasons.length-1][0],'Mecz po meczu',D.matchNote)}
+ ${section(D.matches[0][0]+' – '+D.seasons[D.seasons.length-1][0],'Mecz po meczu',intro[0]+' '+intro[intro.length-1])}
+ <details class="full"><summary>Z których sezonów mamy wszystkie mecze</summary><p>${tidy(intro.slice(1,-1).join(' '))}</p></details>
  <div class="filters" role="group" aria-label="Drużyna">${gameTeams.map(([k,t])=>`<button type="button" data-squad="${k}" aria-pressed="${!k}">${t}</button>`).join('')}</div>
  <div class="filters" role="group" aria-label="Układ listy">${[['','Według sezonów'],['r','Według rywali']].map(([k,t])=>`<button type="button" data-by="${k}" aria-pressed="${!k}">${t}</button>`).join('')}</div>
  <p class="meta" id="count" role="status">Mecze • ${all.length} • ${balance(all)}</p>
@@ -933,6 +935,7 @@ const parse=hash=>{const [,k,id,rest]=hash.replace(/%2F/gi,'/').match(/^#?([a-z]
 let started=false;
 function route(){
  closeNav();
+ document.documentElement.classList.remove('deep'); // index.html ma wpisany początek strony głównej, ukryty przy innych adresach
  document.querySelectorAll('dialog[open]').forEach(x=>x.close());
  const [key,id,rest]=parse(location.hash);
  if((key==='tresc'||key==='gora') && main.querySelector('h1'))return;
