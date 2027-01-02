@@ -116,7 +116,7 @@ window.MRKS = {
         "W maju 1984 roku w sali klubu odbyły się drużynowe mistrzostwa okręgu z udziałem 42 zespołów. MRKS wygrał wśród juniorek młodszych i juniorów młodszych, a wśród juniorów był drugi.[251,252] W połowie miesiąca 96 osób grało tam o indywidualne mistrzostwo okręgu. Ewa Kobylarz wygrała singla juniorek i miksta z R. Zientarą. W młodszej kategorii debla wygrały Katarzyna Mielewczyk i Izabela Kotarba, a wśród chłopców Grzegorz Rutkowski i Krzysztof Piński. Mielewczyk i Rutkowski byli też najlepsi w mikście.[999] W tym samym tygodniu ukazała się końcowa tabela gdańskiej ligi okręgowej 1983/84. Wśród mężczyzn MRKS był szósty na trzynaście drużyn. Gazeta nie zaznaczyła, czy to pierwszy, czy drugi zespół klubu.[1033]",
         "Na początku czerwca 1984 roku w hali przy Meissnera odbył się strefowy turniej juniorów o finały XI Ogólnopolskiej Spartakiady Młodzieży. Awans dawały dwa pierwsze miejsca. Izabela Kotarba była druga w singlu juniorek młodszych. Wśród juniorów młodszych Krzysztof Piński zajął drugie miejsce w singlu, w deblu z Grzegorzem Rutkowskim i z drużyną MRKS. W singlu wyprzedził go Andrzej Truszczyński, wtedy jeszcze zawodnik MKS Gdynia.[1034]",
         "W czerwcu 1984 roku Magdalena Kucharska została w Helsinkach mistrzynią świata weteranek. W finale singla w swojej kategorii wiekowej pokonała Francuzkę 2:0, a w deblu ze Szwedką była trzecia.[1035]",
-        "W czerwcu 1984 roku, podczas Dni Morza, reprezentacja Gdańska grała u siebie z Rostockiem. Mężczyźni wygrali 12:6, a kobiety przegrały 3:7. W turnieju indywidualnym Jacek Mielewczyk, Jacek Maksoń i Zbigniew Matuszak zajęli trzy pierwsze miejsca. Małgorzata Kattan była druga wśród kobiet.[1035] Pod koniec miesiąca szóstą edycję amatorskiej ligi Gdańska wygrała „Wyspa”, ognisko TKKF przy Stoczni Remontowej. Jej zawodnik Eugeniusz Górecki zajął drugie miejsce w klasyfikacji indywidualnej.[1082]",
+        "W czerwcu 1984 roku, podczas Dni Morza, reprezentacja Gdańska grała u siebie z Rostockiem. Mężczyźni wygrali 12:6, a kobiety przegrały 3:7. W turnieju indywidualnym Jacek Mielewczyk, Jacek Maksoń i Zbigniew Matuszak zajęli trzy pierwsze miejsca. Małgorzata Kattan była druga wśród kobiet.[1035]",
         "Jesienią 1984 roku mężczyźni rozpoczęli walkę o II ligę od wyjazdowego zwycięstwa 10:5 nad Gwiazdą Bydgoszcz.[11,14,15] W Bydgoszczy Jacek Mielewczyk wygrał cztery single, a Jacek Maksoń i Krzysztof Piński po dwa. Po trzech kolejkach tylko MRKS miał w strefie pomorskiej komplet punktów. Na półmetku, w lutym 1985 roku, był drugi wśród dziesięciu drużyn z dorobkiem 15:3.[1044] W kwietniu 1985 roku skończył ligę międzywojewódzką na drugim miejscu. Wygrała druga drużyna AZS AWF Gdańsk i to ona zapewniła sobie udział w barażach o II ligę.[15,217,253]",
         "Kobiety zaczęły sezon 1984/85 w II lidze od dwóch derbów z AZS AWF. Oba mecze przegrały 1:9, a punkty dla MRKS zdobyła Małgorzata Kattan.[216] Budowlanym Poznań uległy 1:9 i 2:8. W listopadzie przegrały ze Spółdzielcą Koszalin 2:8, a w rewanżu zremisowały 5:5. Po tych sześciu meczach miały jeden punkt i ostatnie miejsce w tabeli.[691,1039] W grudniu w gdańskiej lidze okręgowej męska drużyna MRKS prowadziła w tabeli dwunastu zespołów, a kobieca była trzecia wśród sześciu.[1040] W czerwcu 1985 roku MRKS był na liście sześciu drużyn zgłoszonych do barażu o ligę międzywojewódzką kobiet w Słupsku. Gazeta nie podała, który to zespół. Prawdopodobnie ten, który wygrał wtedy gdańską ligę okręgową, 18:2 w punktach. Wyniku barażu nie znaleźliśmy. Mężczyźni zajęli w lidze okręgowej trzecie miejsce w swojej grupie.[692,1002]",
         "W maju 1985 roku tenisistki pojechały do Płocka na turniej trzech drużyn II ligi, ale Spółdzielca z Koszalina nie przyjechał. W sobotę po pierwszym secie meczu z WLKS Płock kierownik gdańszczanek przerwał grę. Nie zgadzał się na zmianę kolejności spotkań i powiedział, że zespół zagra dopiero w niedzielę. Sędzia przekonywał go przez pół godziny, a potem przyznał gospodyniom walkower. „Dziennik Bałtycki” przedrukował ostrą depeszę PAP „bez naszego komentarza”.[211] Jesienią 1985 roku przegrały w II lidze dwa mecze z AZS AWF, 4:6 i 3:7. Kattan zdobyła w nich cztery punkty, a Ewa Kobylarz trzy.[221] Po pierwszej rundzie były piąte wśród sześciu drużyn.[1061]",
@@ -130,26 +130,28 @@ window.MRKS = {
         "We wrześniu 1984 roku Katarzyna Mielewczyk wygrała wojewódzki turniej klasyfikacyjny juniorek młodszych, a Izabela Kotarba była druga. Te same miejsca zajęły potem w turnieju makroregionu „Pomorze”, w którym grało 128 zawodniczek i zawodników.[214,215] W grudniu w turnieju klasyfikacyjnym grało 120 osób. Kotarba wygrała wśród juniorek młodszych i była trzecia wśród juniorek, a w grupie juniorów zwyciężył Piński.[1029] W marcu 1985 roku MRKS miał trzech juniorów w pierwszej czwórce turnieju klasyfikacyjnego. Zwyciężył Andrzej Truszczyński, trzeci był Grzegorz Rutkowski, a czwarty Piński. Juniorki młodsze wygrały drużynowo wojewódzką spartakiadę.[219,220] W drużynowych mistrzostwach okręgu juniorzy MRKS zajęli drugie miejsce, za AZS AWF.[1045]",
         "W kwietniu 1985 roku Krzysztof Piński został mistrzem województwa juniorów. Wśród juniorek wygrała Katarzyna Mielewczyk, a wśród juniorek młodszych Izabela Kotarba. Razem zwyciężyły w deblu juniorek młodszych, a Kotarba z Pińskim w mikście juniorów.[1053] Pod koniec miesiąca na Zaspie przez trzy dni grano w eliminacjach makroregionu pomorskiego do Ogólnopolskiej Spartakiady Młodzieży i drużynowych mistrzostw Polski. Kotarba i Mielewczyk wygrały debla, a drużyna MRKS turniej juniorek młodszych. Drugie miejsca zajęli Piński w singlu, Piński z Grzegorzem Rutkowskim w deblu i zespół juniorów.[1054] Na spartakiadzie w maju Mielewczyk i Kotarba były szóste w deblu.[1055]",
         "We wrześniu 1984 roku Jacek Mielewczyk zajął drugie miejsce w pierwszym w sezonie wojewódzkim turnieju klasyfikacyjnym seniorów. Wśród kobiet druga była Małgorzata Kattan, a trzecia Ewa Kobylarz.[1028] W mistrzostwach województwa seniorów na 1985 rok debla wygrali Jacek Mielewczyk i Maksoń.[218] W styczniu 1985 roku w Gdańsku Mielewczyk był drugi w eliminacjach mistrzostw Polski dla makroregionu pomorskiego. Dwaj najlepsi zdobywali prawo startu w finałach w Gorzowie. Jacek Mielewczyk był też drugi w deblu z Maksoniem i w mikście z M. Kucharską.[1030] W marcu Mielewczyk wygrał trzeci turniej okręgowy, a M. Kucharska była trzecia wśród kobiet.[1056] W tym samym miesiącu zwyciężył też w strefowym turnieju seniorów w Gdańsku, a Kobylarz była czwarta wśród seniorek.[1001]",
-        "W lutym 1985 roku stoczniowe ognisko TKKF „Wyspa” zaprosiło amatorów na Grand Prix Gdańska. Zapowiedź w „Dzienniku Bałtyckim” wymieniała już dwanaście stołów w hali na Zaspie.[49] W lipcu w „specjalistycznej hali MRKS”, jak nazwała ją gazeta, spotkały się reprezentacje okręgów Gdańska i Rostocku. Kobiety z Gdańska przegrały 7:11, a mężczyźni wygrali 12:6. W turnieju indywidualnym Magdalena Kucharska-Skuratowicz zajęła trzecie miejsce wśród kobiet. Wśród mężczyzn drugi był Andrzej Truszczyński, piąty Piński, a szósty Rutkowski.[1003,1004]",
-        "We wrześniu 1985 roku Jacek Mielewczyk wygrał wojewódzki turniej klasyfikacyjny seniorów, a Kucharska-Skuratowicz była druga wśród seniorek.[1005] W strefowym turnieju juniorów dwa pierwsze miejsca zajęli Rutkowski i Truszczyński.[1006] Pod koniec miesiąca w sali MRKS Katarzyna Mielewczyk, Piński i Piotr Sikora byli drudzy w swoich kategoriach turnieju wojewódzkiego.[1007] W październiku i listopadzie Ewa Kobylarz dwa razy była druga wśród seniorek, najpierw w województwie, potem w turnieju strefowym na Zaspie. W pierwszym z nich Rutkowski zajął trzecie miejsce, a Piński czwarte.[1058,1059]",
-        "W listopadzie 1985 roku gazeta opisała sport w Gdańskiej Stoczni Remontowej. W turnieju tenisa stołowego na zakładowej spartakiadzie grało kilkanaście drużyn. Eugeniusz Górecki z wydziału siłowni okrętowych wygrał całoroczny cykl Grand Prix Polski amatorów. Ognisko „Wyspa” pożyczało też MRKS koszulki i spodenki dla piłkarzy.[1060]",
+        "W lipcu 1985 roku w „specjalistycznej hali MRKS”, jak nazwała ją gazeta, spotkały się reprezentacje okręgów Gdańska i Rostocku. Kobiety z Gdańska przegrały 7:11, a mężczyźni wygrali 12:6. W turnieju indywidualnym Magdalena Kucharska-Skuratowicz zajęła trzecie miejsce wśród kobiet. Wśród mężczyzn drugi był Andrzej Truszczyński, piąty Piński, a szósty Rutkowski.[1003,1004]",
+        "We wrześniu 1985 roku Jacek Mielewczyk wygrał wojewódzki turniej klasyfikacyjny seniorów, a Kucharska-Skuratowicz była druga wśród seniorek.[1005] W pierwszym w sezonie turnieju juniorów Katarzyna Mielewczyk zajęła drugie miejsce, Izabela Kotarba trzecie, a Piński czwarte.[1088] W strefowym turnieju juniorów dwa pierwsze miejsca zajęli Rutkowski i Truszczyński.[1006] Pod koniec miesiąca w sali MRKS Katarzyna Mielewczyk, Piński i Piotr Sikora byli drudzy w swoich kategoriach turnieju wojewódzkiego.[1007] W październiku i listopadzie Ewa Kobylarz dwa razy była druga wśród seniorek, najpierw w województwie, potem w turnieju strefowym na Zaspie. W pierwszym z nich Rutkowski zajął trzecie miejsce, a Piński czwarte.[1058,1059]",
         "W styczniu 1986 roku Kobylarz i Truszczyński zajęli trzecie miejsca w wojewódzkim turnieju klasyfikacyjnym, a Piński był czwarty. W strefowym turnieju seniorów Piński zajął drugie miejsce, a Kobylarz czwarte.[330] Miesiąc później w eliminacjach do mistrzostw Polski seniorów Izabela Kubicka i Piński zajęli drugie miejsca. Truszczyński wygrał debla w parze z Piotrem Frąckowiakiem z AZS AWF. W marcowym turnieju młodzieży K. Pułaski był najlepszy wśród juniorów i wśród juniorów młodszych. W strefowym turnieju młodzieży w Gdańsku drugie miejsca zajęli I. Olczak wśród juniorek młodszych i Rutkowski wśród juniorów.[312,314,316,321] W maju juniorzy MRKS zajęli czwarte miejsce w drużynowych mistrzostwach Polski, tuż za AZS AWF Gdańsk.[932]",
-        "Jesienią 1986 roku z hali na Zaspie korzystali też amatorzy. Na 13 września ognisko TKKF „Wyspa” zapowiedziało tam turniej czteroosobowych drużyn.[1076] Później gazeta podała, że w turnieju „Wyspy” grało czternaście zespołów i zwyciężyli gospodarze.[1084] W październiku o puchar komendanta wojewódzkiego straży pożarnych grały drużyny z dwudziestu jednostek. Wygrała Portowa Straż Pożarna w Gdyni przed Terenową Zawodową Strażą Pożarną w Sopocie.[1063] Na czwartek 23 października „Wyspa” zapowiedziała turniej o Puchar Października. Zapisy przyjmowano na miejscu.[1062] Strażacy grali na Zaspie także pod koniec lutego 1992 roku. Z zawodników dziewięciu jednostek najlepszy był Waldemar Stefański z Gdańska.[1071]",
         "Na początku stycznia 1987 roku w hali MRKS rozegrano trzecie w sezonie wojewódzkie turnieje klasyfikacyjne. Wśród seniorów wygrał Zbigniew Stefański z AZS AWF, a za nim byli Andrzej Truszczyński, Grzegorz Rutkowski i Krzysztof Piński.[643] M. Wolska zwyciężyła wśród juniorek młodszych, a R. Miklaszewski był drugi wśród juniorów młodszych. W turnieju juniorów Rutkowski zajął trzecie miejsce, a T. Truszczyński czwarte.[1067]",
         "W maju 1987 roku Katarzyna Mielewczyk i Piotr Sikora z MRKS wygrali turniej o puchar przewodniczącego zakładowego ZSMP w Gdańskiej Stoczni Remontowej.[212]",
         "W czerwcu 1987 roku w indywidualnych mistrzostwach Wybrzeża Witold Miklaszewski z MRKS był trzeci wśród juniorów. Wśród juniorów młodszych wygrał Piotr Sikora przed Radosławem Miklaszewskim, a debla Sikora z Arturem Kuropatwą. Magdalena Wolska zajęła trzecie miejsce wśród juniorek młodszych.[1080]",
-        "We wrześniu 1987 roku Magdalena Wolska i Artur Kuropatwa byli najlepsi w okręgowym turnieju klasyfikacyjnym juniorów młodszych.[515] W tym samym miesiącu ognisko „Wyspa” zaprosiło do hali MRKS najlepszych amatorów z całego kraju. Wygrał Marek Przybyłowicz z Warszawy.[516]",
-        "Pod koniec stycznia 1988 roku Sławomir Borkowski, dawny junior MRKS, wygrał w Warszawie mistrzostwa Polski amatorów. W finale pokonał 2:1 Jacka Gąsiorowskiego, kolegę z „Wyspy”. Miał 29 lat i pracował w stoczni jako elektromonter. W klubie grał przez kilka lat. „Mimo iż jest to forma zabawy, bardzo się cieszę z sukcesów w mistrzostwach Polski” – powiedział gazecie. Magdalena Kucharska zdobyła brązowy medal.[1086]",
+        "We wrześniu 1987 roku Magdalena Wolska i Artur Kuropatwa byli najlepsi w okręgowym turnieju klasyfikacyjnym juniorów młodszych.[515]",
         "W marcu 1988 roku druga i trzecia drużyna MRKS zajęły dwa pierwsze miejsca w mistrzostwach makroregionu juniorów młodszych. Sikora i Kuropatwa wygrali tam debla. Zespół juniorek młodszych był trzeci, a turniej klasyfikacyjny juniorów wygrał T. Truszczyński z MRKS.[644]",
         "W maju 1988 roku klub gościł mistrzostwa okręgu gdańskiego seniorów. Andrzej Truszczyński zajął w singlu drugie miejsce, a Krzysztof Piński trzecie. Po srebro sięgnęły też dwie pary MRKS: Maksoń z Truszczyńskim w deblu oraz Kich z Pińskim w mikście.[398] W czerwcu w tej samej hali o mistrzostwo okręgu grali juniorzy. M. Kich była druga wśród juniorek młodszych, M. Wolska wśród juniorek, a R. Miklaszewski wśród juniorów młodszych.[1057] W lutym 1989 roku w gdańskich eliminacjach turnieju „Przeglądu Sportowego” młodzież MRKS wygrała pięć z sześciu kategorii. Zwyciężyli między innymi Piotr Szapski, Dariusz Kich, Joanna Dobrolińska i Anna Smykowska.[645]",
-        "W grudniu 1988 roku Magdalena Kucharska zdobyła w Oświęcimiu dwa tytuły mistrzyni Polski amatorów, w singlu i w mikście z Eugeniuszem Góreckim. Reprezentowała „Wyspę”. Z tego samego ogniska był Sławomir Borkowski, mistrz ze stycznia. Tym razem zajął czwarte miejsce.[1036]",
-        "W marcu 1989 roku drużyna „Wyspy” przegrała w Warszawie 5:9 finał mistrzostw Polski amatorów, choć prowadziła 4:1. Broniła tytułu z poprzedniego roku.[1087] Drugie miejsce zajęła też w 1985 roku po finale przegranym 7:9 oraz w 1986 roku. We wszystkich trzech finałach grali Sławomir Borkowski, Eugeniusz Górecki, Jacek Gąsiorowski i Zbigniew Tietianiec.[1083,1085,1087]",
-        "Wiosną 1989 roku amatorzy nadal spotykali się na Zaspie. Na początku kwietnia odbył się tam pierwszy turniej Grand Prix Gdańska.[338] Pod koniec maja „Wyspa” zapraszała na szósty turniej Grand Prix, ostatni przed wakacjami.[213]",
         "W listopadzie 1989 roku D. Kich wygrał w hali MRKS strefowy turniej juniorów młodszych, a P. Szapski był trzeci wśród juniorów.[1038] W tym samym miesiącu P. Niewczas wygrał tam turniej wojewódzki.[517]",
         "Na początku marca 1990 roku „Dziennik Bałtycki” podał wyniki mistrzostw Wybrzeża seniorów w hali MRKS. Całe podium singla zajęli gospodarze: Krzysztof Piński, Andrzej Truszczyński i Piotr Szapski. Debla wygrali Robert Sak i Dariusz Kich przed Dariuszem Redzimskim i Truszczyńskim. Małgorzata Kich była druga w singlu i w mikście z Redzimskim. Debla wygrała z Iloną Gajkowską, wtedy zawodniczką Agro-Kociewia Starogard.[1041]",
         "W połowie marca 1990 roku D. Kich zwyciężył w strefowym turnieju juniorów.[518] Na początku maja 1990 roku „Dziennik Bałtycki” podał, że Dariusz Kich zdobył w Koszalinie brązowy medal Ogólnopolskiej Spartakiady Młodzieży wśród juniorów młodszych.[384]",
-        "Na początku maja 1990 roku w hali MRKS odbyły się drużynowe mistrzostwa Polski amatorów. Z jedenastu drużyn wygrał Gdańsk, złożony z zawodników stoczniowego ogniska TKKF „Wyspa”. Grali w nim między innymi Zbigniew Kucharski, Jacek Maksoń, Sławomir Borkowski i Eugeniusz Górecki. Turniej indywidualny kobiet wygrała M. Kucharska. Na widowni był Leszek Kucharski. Gazeta napisała, że zawzięcie dopingował „brata i mamę”.[385] Rok później we Wrocławiu „Wyspa” znów zdobyła mistrzostwo. Gdańską ekipą kierował wtedy Stanisław Pszczółkowski, przewodniczący stoczniowej „Solidarności”. Tak samo nazywał się prezes MRKS z 1997 roku.[388,325]",
         "Na środę 6 czerwca 1990 roku klub zaprosił na Zaspę uczennice i uczniów szkół podstawowych z całego Trójmiasta. Wystarczyło przyjść z legitymacją, rakietką i strojem sportowym. Nagrody dla finalistek i finalistów ufundował Andrzej Grubba.[396]",
+        "Pod koniec czerwca 1984 roku szóstą edycję amatorskiej ligi Gdańska wygrała „Wyspa”, ognisko TKKF przy Stoczni Remontowej. Jej zawodnik Eugeniusz Górecki zajął drugie miejsce w klasyfikacji indywidualnej.[1082] W lutym 1985 roku ognisko zaprosiło amatorów na Grand Prix Gdańska. Zapowiedź w „Dzienniku Bałtyckim” wymieniała już dwanaście stołów w hali na Zaspie.[49]",
+        "W listopadzie 1985 roku gazeta opisała sport w Gdańskiej Stoczni Remontowej. W turnieju tenisa stołowego na zakładowej spartakiadzie grało kilkanaście drużyn. Eugeniusz Górecki z wydziału siłowni okrętowych wygrał całoroczny cykl Grand Prix Polski amatorów. Ognisko „Wyspa” pożyczało też MRKS koszulki i spodenki dla piłkarzy.[1060] W lutym 1986 roku zakończył się cykl Grand Prix Gdańska. Trzy pierwsze miejsca zajęli w nim zawodnicy „Wyspy”: Sławomir Borkowski, Górecki i Jacek Gąsiorowski.[1089]",
+        "Na 13 września 1986 roku „Wyspa” zapowiedziała w hali MRKS turniej czteroosobowych drużyn.[1076] Później gazeta podała, że w turnieju „Wyspy” grało czternaście zespołów i zwyciężyli gospodarze.[1084] W październiku o puchar komendanta wojewódzkiego straży pożarnych grały drużyny z dwudziestu jednostek. Wygrała Portowa Straż Pożarna w Gdyni przed Terenową Zawodową Strażą Pożarną w Sopocie.[1063] Na czwartek 23 października „Wyspa” zapowiedziała turniej o Puchar Października. Zapisy przyjmowano na miejscu.[1062] Strażacy grali na Zaspie także pod koniec lutego 1992 roku. Z zawodników dziewięciu jednostek najlepszy był Waldemar Stefański z Gdańska.[1071]",
+        "We wrześniu 1987 roku ognisko „Wyspa” zaprosiło do hali MRKS najlepszych amatorów z całego kraju. Wygrał Marek Przybyłowicz z Warszawy.[516] Turniej urządzono z okazji 35-lecia stoczni i 10-lecia „Wyspy”.[1090]",
+        "Pod koniec stycznia 1988 roku Sławomir Borkowski, dawny junior MRKS, wygrał w Warszawie mistrzostwa Polski amatorów. W finale pokonał 2:1 Jacka Gąsiorowskiego, kolegę z „Wyspy”. Miał 29 lat i pracował w stoczni jako elektromonter. W klubie grał przez kilka lat. „Mimo iż jest to forma zabawy, bardzo się cieszę z sukcesów w mistrzostwach Polski” – powiedział gazecie. Magdalena Kucharska zdobyła brązowy medal.[1086]",
+        "W grudniu 1988 roku Magdalena Kucharska zdobyła w Oświęcimiu dwa tytuły mistrzyni Polski amatorów, w singlu i w mikście z Eugeniuszem Góreckim. Reprezentowała „Wyspę”. Z tego samego ogniska był Sławomir Borkowski, mistrz ze stycznia. Tym razem zajął czwarte miejsce.[1036]",
+        "W marcu 1989 roku drużyna „Wyspy” przegrała w Warszawie 5:9 finał mistrzostw Polski amatorów, choć prowadziła 4:1. Broniła tytułu z poprzedniego roku.[1087] Drugie miejsce zajęła też w 1985 roku po finale przegranym 7:9 oraz w 1986 roku. We wszystkich trzech finałach grali Sławomir Borkowski, Eugeniusz Górecki, Jacek Gąsiorowski i Zbigniew Tietianiec.[1083,1085,1087]",
+        "Wiosną 1989 roku amatorzy nadal spotykali się na Zaspie. Na początku kwietnia odbył się tam pierwszy turniej Grand Prix Gdańska.[338] Pod koniec maja „Wyspa” zapraszała na szósty turniej Grand Prix, ostatni przed wakacjami.[213]",
+        "Na początku maja 1990 roku w hali MRKS odbyły się drużynowe mistrzostwa Polski amatorów. Z jedenastu drużyn wygrał Gdańsk, złożony z zawodników stoczniowego ogniska TKKF „Wyspa”. Grali w nim między innymi Zbigniew Kucharski, Jacek Maksoń, Sławomir Borkowski i Eugeniusz Górecki. Turniej indywidualny kobiet wygrała M. Kucharska. Na widowni był Leszek Kucharski. Gazeta napisała, że zawzięcie dopingował „brata i mamę”.[385] Rok później we Wrocławiu „Wyspa” znów zdobyła mistrzostwo. Gdańską ekipą kierował wtedy Stanisław Pszczółkowski, przewodniczący stoczniowej „Solidarności”. Tak samo nazywał się prezes MRKS z 1997 roku.[388,325]",
         "W listopadzie 1990 roku po dziesięciu turniejach Grand Prix Gdańska amatorów prowadził Eugeniusz Górecki, a drugi był Michał Górecki. Gazeta napisała, że ojciec i syn są też najlepsi w deblu. Dziesiąty turniej wygrał Michał.[1065] Na niedzielę 18 listopada ognisko „Wyspa” zapowiedziało w hali MRKS szósty ogólnopolski turniej Grand Prix. Wspierała je Gdańska Stocznia Remontowa.[1066]",
         "Jesienią 1990 roku tenisistki grały w strefie pomorskiej II ligi. W pierwszym turnieju, w Elblągu, przegrały z Mlexerem 2:4.[519] W drugim uległy rezerwom AZS AWF 0:6 i Mlexerowi 1:5. W tabeli gazeta wymieniła je na trzecim miejscu, za obiema tymi drużynami.[520] W październiku Jacek Mielewczyk i Krzysztof Piński pokazali tenis stołowy na otwarciu sportowego roku szkolnego w Szkole Podstawowej nr 92 na Zaspie.[519] W 1998 roku Mielewczyk został dyrektorem gdańskiego zespołu szkół nr 26, w którym działała Gdańska Szkoła Floretu. Prowadził też klub UKS Atena. Zmarł 8 maja 2016 roku.[537]",
         "W styczniu 1991 roku „Głos Pomorza” podał, że po pierwszej rundzie MRKS z 34 punktami zajmował drugie miejsce za Pogonią Lębork. Potwierdził to „Dziennik Bałtycki”. Tenisistki były wtedy trzecie, za Mlexerem i rezerwami AZS AWF.[429,646] W lutym „Dziennik Bałtycki” umieścił gdańszczan na siódmym miejscu. Dwa dni później redakcja przeprosiła za publikację nieaktualnych tabel.[399,400] Pod koniec marca MRKS przegrał w Lęborku mecz lidera z wiceliderem 1:10. Jedyny punkt zdobył w deblu. O I ligę walczyła dalej Pogoń. Końcowej tabeli nie znamy.[707]",
@@ -5126,6 +5128,18 @@ window.MRKS = {
     [
       "„Dziennik Bałtycki”, 17 III 1989, nr 65, s. 2, „Wyspa” wicemistrzem.",
       "https://bibliotekacyfrowa.eu/Content/51222/outimg-0001.pdf#page=2"
+    ],
+    [
+      "„Dziennik Bałtycki”, 6 IX 1985, nr 187, s. 2, pierwszy wojewódzki turniej klasyfikacyjny juniorów.",
+      "https://bibliotekacyfrowa.eu/Content/48392/187_1985_Dziennik_Baltycki.djvu"
+    ],
+    [
+      "„Dziennik Bałtycki”, 19 II 1986, nr 42, s. 2, końcowa klasyfikacja Grand Prix TKKF Gdańsk.",
+      "https://bibliotekacyfrowa.eu/Content/49568/outimg-0001.pdf#page=2"
+    ],
+    [
+      "„Dziennik Bałtycki”, 10 IX 1987, nr 210, s. 2, Amatorzy grają o puchary.",
+      "https://bibliotekacyfrowa.eu/Content/50035/outimg-0001.pdf#page=2"
     ]
   ],
   "extra39": [
@@ -12566,6 +12580,12 @@ window.MRKS = {
   "news": [
     [
       "2 I 2027",
+      "Amatorzy w osobnej części rozdziału",
+      "W rozdziale 5 zebraliśmy turnieje amatorów, strażaków i stoczniowego ogniska „Wyspa”. Są tam nowe wyniki z lat 1986 i 1987.",
+      "kronika/5"
+    ],
+    [
+      "2 I 2027",
       "Stoczniowi amatorzy w finałach mistrzostw Polski",
       "Sławomir Borkowski, dawny junior MRKS i elektromonter, był w 1988 roku mistrzem kraju. Drużyna „Wyspy” grała w finałach w 1985, 1986 i 1989 roku.",
       "kronika/5"
@@ -16408,6 +16428,18 @@ window.MRKS = {
     "1087": [
       "„Wyspa” po raz kolejny w finale",
       "Zespół stoczniowego ogniska prowadził z Warszawą 4:1, ale przegrał 5:9. Rok wcześniej zdobył mistrzostwo Polski amatorów."
+    ],
+    "1088": [
+      "Dwie juniorki MRKS na podium",
+      "Za E. Fedak z Technika Sobowidz były Katarzyna Mielewczyk i Izabela Kotarba. Piński zajął czwarte miejsce wśród juniorów."
+    ],
+    "1089": [
+      "Trzech stoczniowców na czele Grand Prix",
+      "Cykl turniejów wygrał Sławomir Borkowski przed Eugeniuszem Góreckim i Jackiem Gąsiorowskim. Drużynowo pierwsza i druga była „Wyspa”."
+    ],
+    "1090": [
+      "Jubileuszowy turniej „Wyspy”",
+      "Na sobotę 12 września zapowiedziano w hali przy Meissnera turniej na 35-lecie stoczni i 10-lecie ogniska."
     ]
   },
   "matches": [
@@ -30758,17 +30790,23 @@ window.MRKS = {
       5,
       29,
       "Turnieje młodzieży i seniorów",
-      "Młodzież, seniorzy i amatorzy z ogniska „Wyspa” w nowej hali."
+      "Wyniki z turniejów okręgu i strefy w latach 1984–1990."
     ],
     [
       5,
-      53,
+      45,
+      "Amatorzy w hali na Zaspie",
+      "Stoczniowe ognisko „Wyspa”, turnieje strażaków i mistrzostwa Polski amatorów."
+    ],
+    [
+      5,
+      55,
       "Smykowska, Kich i druga liga",
       "Lata 1990–1993, złoto Dariusza Kicha na spartakiadzie i utrata dwóch sponsorów."
     ],
     [
       5,
-      67,
+      69,
       "Kich i Piński po latach",
       "Medale mistrzostw Europy kadetów, ekstraklasy i mistrzostw Polski weteranów."
     ],
