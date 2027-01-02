@@ -418,6 +418,11 @@ dialog::backdrop{background:#031a24ca}
 .calendar{border-top:2px solid var(--ink)}
 .calendar li{display:grid;grid-template-columns:130px 1fr auto;gap:18px;padding:18px 0;border-bottom:1px solid var(--line);align-items:baseline}
 .calendar b{font:700 25px/1.1 var(--title);color:var(--brick)}
+.feats{margin:18px 0 0}
+.feats b{font-size:clamp(54px,6vw,84px);line-height:.9;font-weight:800}
+.feats li{align-items:center}
+.feats h3{font-size:clamp(25px,2.4vw,32px);margin:0 0 6px}
+.feats p{margin:0}
 .calendar>li>a{font:700 19px/1.1 var(--title);white-space:nowrap}
 .calendar>li>a:hover{color:var(--brick)}
 .more{font:700 21px/1.2 var(--title)}
