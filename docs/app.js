@@ -1020,18 +1020,19 @@ const afterBack=f=>window.addEventListener('popstate',f,{once:true});
 const keep=more=>{if(!leaving)try{history.replaceState({...history.state,y:window.scrollY,...more},'');}catch{}};
 const keepPlace=()=>keep();
 window.addEventListener('scrollend',keepPlace);
-// Pasek w długim rozdziale: nazwa czytanej części i powrót do spisu. To skrót dla myszy i dotyku, klawiatura ma odnośniki .up.
+// Pasek w długim rozdziale, medalach i indeksie osób: nazwa czytanej części, rok albo litera i powrót na górę. To skrót dla myszy i dotyku, klawiatura ma odnośniki .up.
 const where=document.createElement('a');where.className='where';where.href='#gora';where.tabIndex=-1;where.setAttribute('aria-hidden','true');
 function showPart(){
- const titles=[...main.querySelectorAll('.parts~.prose h2[id]')];
- const top=getComputedStyle($('header')).position==='sticky'?$('header').offsetHeight:0;
+ const top=getComputedStyle($('header')).position==='sticky'?$('header').offsetHeight:0; // telefon
+ const titles=[...main.querySelectorAll('.parts~.prose h2[id]'+(top?',.filters~.medals h2,.letters:not([hidden])~.people .year:not([hidden]) h2':''))];
  const next=titles.findIndex(h=>h.getBoundingClientRect().bottom>top),now=titles[(next<0?titles.length:next)-1];
  const free=now&&(next<0||titles[next].getBoundingClientRect().top>top+76)&&now.parentElement.getBoundingClientRect().bottom>top+120;
  where.hidden=!free;
  if(!free)return;
  if(where.parentElement!==main)main.append(where);
- where.style.top=top+'px';
- if(where.dataset.part!==now.textContent){where.dataset.part=now.textContent;where.innerHTML=`<span>${esc(now.textContent)}</span><b>Spis ↑</b>`;}
+ const box=now.closest('.prose,.medals,.people').getBoundingClientRect(),wide=document.documentElement.clientWidth;
+ where.style.cssText=`top:${top}px;padding-left:${box.left}px;padding-right:${wide-box.right}px`;
+ where.innerHTML=`<span>${esc(now.textContent)}</span><b>${now.closest('.medals')?'Filtry':now.closest('.people')?'Alfabet':'Spis'} ↑</b>`;
 }
 let drawing=0;
 window.addEventListener('scroll',()=>{drawing||=requestAnimationFrame(()=>{drawing=0;showPart();});},{passive:true});
@@ -1048,7 +1049,7 @@ window.addEventListener('click',e=>{
  const hit=matches.contains(a)&&!/^#(osoby|ludzie|zdjecia|zrodla|archiwum|mecze\/\d*[a-z])/.test(a.hash)?wanted:null;
  if(hit)addEventListener('hashchange',()=>showHit(hit),{once:true});
  closeNav();if(!$('#search').contains(a))$('#search').close();
- const list=a.hash==='#gora'&&main.contains(a)&&main.querySelector('.parts a,#archive-form input');
+ const list=a.hash==='#gora'&&main.contains(a)&&main.querySelector('.parts a,#archive-form input,.letters button,.filters [data-level]');
  if(list){e.preventDefault();list.focus({preventScroll:true});list.scrollIntoView({block:'center'});}
  else if(a.hash==='#gora'||a.hash==='#tresc'){
   e.preventDefault();const el=a.hash==='#gora'?$('.brand'):main;
