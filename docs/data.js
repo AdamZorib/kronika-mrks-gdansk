@@ -53,6 +53,7 @@ window.MRKS = {
         "Na początku grudnia 1966 roku Magdalena Kucharska i Bogdan Niedziałkowski zagrali w Gdyni w reprezentacji Polski w meczu z Francją. Oboje byli wtedy zawodnikami Startu. Kobiety i mężczyźni wygrali po 3:2. Kucharska pokonała Christiane Delaubert 2:0 i według gazety przesądziła o zwycięstwie kobiet.[1114,1115,1116] W październiku 1968 roku nadal grała w Starcie.[1025] W czerwcu 1969 roku ona i Niedziałkowski zdobyli punkty w meczu I ligi z Hutnikiem Nowa Huta, który Start przegrał 4:6.[1148]",
         "Syn Magdaleny, Leszek Kucharski, przyszedł do MRKS w 1969 roku ze Startu Gdynia, a w 1973 roku odszedł do AZS Uniwersytetu Gdańskiego.[48] Został później olimpijczykiem, a w 1987 roku w parze z Andrzejem Grubbą zdobył brąz mistrzostw świata.[47,48,26] W maju 1982 roku Magdalena Kucharska, już jako trenerka, odebrała w gdańskim Ratuszu Głównomiejskim Złoty Krzyż Zasługi. W imieniu wyróżnionych działaczy, trenerów i sportowców dziękował Weisbrodt.[236] We wrześniu 1985 roku „Dziennik Bałtycki” zapisał ją jako zawodniczkę MRKS. Zajęła wtedy drugie miejsce w wojewódzkim turnieju seniorek.[1005] W marcu 1986 roku wygrała wojewódzki finał turnieju amatorów.[321]",
         "W sezonie 1970/71 MRKS grał w II lidze i przyjmował rywali w sali Gdańskiej Stoczni Remontowej na Ostrowiu. W styczniu pokonał tam Energetyka Łódź 8:3. W lutym gazeta zapowiadała w tym samym miejscu mecz z Elektrykiem Toruń, ale jego wyniku nie znaleźliśmy. Na początku maja drużyna wygrała 10:1 z AZS Białystok.[258,259,260,261] W sierpniu „Głos Nowej Huty” wymienił MRKS wśród ośmiu zespołów, które miały zagrać w barażach o ekstraklasę.[614] We wrześniowym turnieju w Stalowej Woli grało jednak tylko sześć drużyn, bez MRKS. Dlaczego gdańszczan zabrakło, nie wiemy.[663] W następnym sezonie nadal byli w II lidze.[269,664]",
+        "W lutym 1972 roku zawodnik o nazwisku Bilik grał w lidze międzywojewódzkiej dla innego gdańskiego klubu, Konradii. W wygranym 6:5 meczu z Mlexerem Elbląg zdobył trzy punkty. Prawdopodobnie był to Janusz Bilik, wcześniej zawodnik Motławy i MRKS. Imienia gazeta nie podała.[1157]",
         "W marcu 1972 roku MRKS wygrał obie konkurencje na mistrzostwach okręgu seniorów w Lęborku. Mistrzynią została trzynastoletnia Teresa Zamiela, a drugie miejsce zajęła jej klubowa koleżanka, czternastoletnia Grażyna Mioduszewska. Wśród mężczyzn zwyciężył Bogdan Niedziałkowski.[267] W 1966 roku grał w Starcie Gdynia, a „Dziennik Bałtycki” nazwał go później byłym reprezentantem Polski.[1024,1027] Pod koniec kwietnia 1972 roku drużyna MRKS przegrała w sali stoczni remontowej mecz II ligi z Polonią Warszawa 4:7. Dwa punkty zdobył Niedziałkowski, po jednym Zamiela i Weisbrodt. Kobiety i mężczyźni grali więc w jednym zespole.[268,269] W tym samym roku Zamiela grała z Małgorzatą Urbańską w reprezentacji Polski na mistrzostwach Europy kadetek w Vejle. Lista PZTS podaje brązowy medal drużyny, a Urbańska wspominała czwarte miejsce.[887,888]",
         "Jesienią 1972 roku MRKS wygrał cztery mecze II ligi. Na początku października pokonał Hutnika Warszawa 9:2 i 10:1, a w listopadzie dwa razy po 8:3 AZS Białystok. Zimą i wiosną gazeta zapowiadała w Gdańsku mecze z Tęczą i Eltą z Łodzi oraz z Neptunem Starogard Gdański. Ich wyników nie znaleźliśmy. W czerwcu 1973 roku MRKS wygrał oba spotkania z Elektrykiem Poznań, 7:4 i 8:3.[277,283,274,278,279,281] Końcowej tabeli nie mamy. W maju „Nowiny Rzeszowskie” i „Nowiny Gliwickie” zaliczyły MRKS do mistrzów grup, którzy powalczą o I ligę. W czerwcowym turnieju zagrał jednak Start Włocławek, a awans wywalczyły Stal Stalowa Wola i AZS Gliwice.[665,666,701,882] W marcu 1973 roku Ryszard Weisbrodt znalazł się wśród dziesięciorga trenerów i wychowawców wyróżnionych w województwie przez Związek Młodzieży Socjalistycznej. Klubów gazeta nie wymieniła.[275]",
         "Pod koniec czerwca 1973 roku juniorki i juniorzy MRKS zdobyli w Lublinie drużynowe mistrzostwo Polski. Turniej zaczął się w czwartek 28 czerwca rano, w sali gimnastycznej Szkoły Podstawowej nr 18 przy alei Długosza.[713] Startowało 35 drużyn. W meczu o pierwsze miejsce juniorki wygrały 3:1 z Siarką Tarnobrzeg, w której grały siostry Ewa i Bożena Olek. Juniorzy pokonali w swoim finale Karpaty Krosno 5:2. Wyniki podały „Nowiny Rzeszowskie”. Wymieniły zawodników obu pokonanych drużyn, ale nie gdańszczan.[688] Miesiąc wcześniej, na mistrzostwach Polski w Gliwicach, Tadeusz Klimkowski zajął drugie miejsce w singlu młodzików. Finał przegrał 11:21 i 19:21 ze Stefanem Dryszlem z miejscowego AZS. Debla Dryszel wygrał w parze z Leszkiem Kucharskim, którego gazeta zapisała już jako zawodnika AZS Gdańsk.[702]",
@@ -5426,6 +5427,10 @@ window.MRKS = {
     [
       "„Dziennik Bałtycki”, 17 I 1992, nr 14, s. 2, Tenis stołowy wciąż popularny u amatorów.",
       "https://bibliotekacyfrowa.eu/Content/54082/56121.pdf#page=2"
+    ],
+    [
+      "„Dziennik Bałtycki”, 23 II 1972, nr 45, s. 2, Tenis stołowy, wyniki ligi międzywojewódzkiej.",
+      "https://bibliotekacyfrowa.eu/Content/33307/35982-0001.pdf#page=2"
     ]
   ],
   "extra39": [
@@ -12914,6 +12919,12 @@ window.MRKS = {
   "news": [
     [
       "2 I 2027",
+      "Bilik w Konradii",
+      "W lutym 1972 roku zawodnik o tym nazwisku grał w lidze międzywojewódzkiej dla Konradii. Prawdopodobnie był to Janusz Bilik, wcześniej w Motławie i MRKS.",
+      "kronika/4"
+    ],
+    [
+      "2 I 2027",
       "Sala na Ostrowiu w 1968 roku",
       "Gazeta podała jej adres już w kwietniu 1968 roku, przy turnieju spartakiady zakładów pracy.",
       "sale"
@@ -17090,6 +17101,10 @@ window.MRKS = {
     "1156": [
       "Michał Górecki wygrywa Grand Prix Gdańska",
       "Cykl z 1991 roku miał szesnaście turniejów. Organizowało go ognisko TKKF „Bałtyk”."
+    ],
+    "1157": [
+      "Bilik w barwach Konradii",
+      "Konradia wygrała z Mlexerem 6:5, a z Neptunem Starogard przegrała 4:7. Bilik zdobył w pierwszym meczu trzy punkty."
     ]
   },
   "matches": [
@@ -31408,37 +31423,37 @@ window.MRKS = {
     ],
     [
       4,
-      11,
+      12,
       "Dwa złota w Lublinie",
       "W 1973 roku juniorki i juniorzy zdobywają drużynowe mistrzostwo Polski."
     ],
     [
       4,
-      14,
+      15,
       "Mecze z NRD i z AZS",
       "Rok 1974, czworo zawodników MRKS w reprezentacji i trzecie miejsce w grupie II ligi."
     ],
     [
       4,
-      20,
+      21,
       "Medale z 1975 roku",
       "Drużyna kobiet jest druga w kraju, a Teresa Zamiela dwa razy zostaje mistrzynią juniorek."
     ],
     [
       4,
-      23,
+      24,
       "O wejście do I ligi",
       "W maju 1976 roku MRKS przegrywa oba mecze we Włocławku. Awansują rywale."
     ],
     [
       4,
-      26,
+      27,
       "Osobne ligi kobiet i mężczyzn",
       "Lata 1976–1978, mężczyźni dalej w II lidze, tytuł młodziczek dla Małgorzaty Kolbusz."
     ],
     [
       4,
-      37,
+      38,
       "Nowy skład, 1979–1981",
       "Tenisistki debiutują w II lidze. Dwa lata później klub ma 600 tysięcy złotych długu."
     ],
