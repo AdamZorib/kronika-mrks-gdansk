@@ -908,10 +908,14 @@ function question([q,a,path,mark,seek]){
  <h2>Powieś pytanie w klubie</h2><p>Na kartce A4 jest treść pytania i kod QR, który otwiera tę stronę. ${sheetOfPaper(mark,'Pobierz kartkę do wydruku')}</p></div>
  <a class="related" href="#pytania/${next[3]}"><span class="meta">Następne pytanie</span>${tidy(next[0])}&nbsp;${arrow}</a></article>`;
 }
+// Wpisy z jednego dnia stoją pod wspólną datą. Tytuł prowadzi do strony, której dotyczy.
+const fresh=12;
+const logged=list=>[...new Set(list.map(x=>x[0]))].map(day=>`<h2 class="logDay">${esc(day)}</h2><ul class="log">${list.filter(x=>x[0]===day).map(([,title,what,path])=>`<li><h3><a href="#${path}">${tidy(title)}&nbsp;${arrow}</a></h3>${para(what)}</li>`).join('')}</ul>`).join('');
 function news(){
  return `<section class="wrap content sources"><a class="back" href="#start">← Strona główna</a>
  ${section('Uzupełnienia i poprawki','Co nowego w kronice','Zapisujemy, co się zmieniło, i podajemy źródła.')}
- <ol class="calendar news">${D.news.map(([when,title,what,path])=>`<li><b>${esc(when)}</b><div><h2>${esc(title)}</h2>${para(what)}</div><a href="#${path}">${key(path)==='sezon'?D.seasons.find(r=>r[0].startsWith(path.slice(6)))[0].replace(/^/,'Sezon '):kinds[key(path)]+' '+(path.split('/')[1]||'')}&nbsp;${arrow}</a></li>`).join('')}</ol></section>`;
+ ${logged(D.news.slice(0,fresh))}
+ <details class="older"><summary>Starsze wpisy (${D.news.length-fresh})</summary>${logged(D.news.slice(fresh))}</details></section>`;
 }
 function questions(){
  return `<article class="reader"><div class="crumb"><a href="#kronika">← Kronika</a></div>
@@ -1016,6 +1020,21 @@ const afterBack=f=>window.addEventListener('popstate',f,{once:true});
 const keep=more=>{if(!leaving)try{history.replaceState({...history.state,y:window.scrollY,...more},'');}catch{}};
 const keepPlace=()=>keep();
 window.addEventListener('scrollend',keepPlace);
+// Pasek w długim rozdziale: nazwa czytanej części i powrót do spisu. To skrót dla myszy i dotyku, klawiatura ma odnośniki .up.
+const where=document.createElement('a');where.className='where';where.href='#gora';where.tabIndex=-1;where.setAttribute('aria-hidden','true');
+function showPart(){
+ const titles=[...main.querySelectorAll('.parts~.prose h2[id]')];
+ const top=getComputedStyle($('header')).position==='sticky'?$('header').offsetHeight:0;
+ const next=titles.findIndex(h=>h.getBoundingClientRect().bottom>top),now=titles[(next<0?titles.length:next)-1];
+ const free=now&&(next<0||titles[next].getBoundingClientRect().top>top+76)&&now.parentElement.getBoundingClientRect().bottom>top+120;
+ where.hidden=!free;
+ if(!free)return;
+ if(where.parentElement!==main)main.append(where);
+ where.style.top=top+'px';
+ if(where.dataset.part!==now.textContent){where.dataset.part=now.textContent;where.innerHTML=`<span>${esc(now.textContent)}</span><b>Spis ↑</b>`;}
+}
+let drawing=0;
+window.addEventListener('scroll',()=>{drawing||=requestAnimationFrame(()=>{drawing=0;showPart();});},{passive:true});
 window.addEventListener('hashchange',route);
 window.addEventListener('click',e=>{
  const a=e.target.closest('a');

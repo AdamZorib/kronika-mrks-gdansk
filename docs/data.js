@@ -81,7 +81,7 @@ window.MRKS = {
         "W lipcu 1977 roku na V Ogólnopolskiej Spartakiadzie Młodzieży w Łodzi Tadeusz Klimkowski i Andrzej Jakubowicz zajęli trzecie miejsce w deblu juniorów. Klubu Klimkowskiego gazeta nie podała.[619] W związkowej punktacji klubów seniorskich za sezon 1976/77 MRKS zajął siedemnaste miejsce w kraju.[927]",
         "Tadeusz Klimkowski po latach wspominał dwa starty w mistrzostwach Europy juniorów, w austriackim Mödling w 1976 roku i we francuskim Vichy rok później. Najtrudniej było mu wytrzymać napięcie w ćwierćfinałach, kiedy do medalu brakowało jednego zwycięstwa.[8] We wrześniu 1977 roku „Dziennik Bałtycki” napisał, że Klimkowski i Jacek Mielewczyk wzmocnili AZS WSWF Gdańsk, późniejszy AZS AWF. Obaj należeli do kadry narodowej juniorów.[528] W sezonie 1978/79 akademicy, których trenował Giersz, zostali drużynowymi mistrzami Polski.[339]",
         "W czerwcu 1978 roku Małgorzata Kolbusz została w Chodakowie mistrzynią Polski młodziczek w singlu, a w mikście z Romanem Ziębą z Krakowa była trzecia.[928] W tym samym miesiącu w Strzelinie jedna z sióstr Kolbusz, zapisana jako „Kolbusz M.”, zdobyła z D. Baszczak z Gliwic srebro mistrzostw Polski juniorek młodszych w deblu.[929]",
-        "O meczach drużyn z sezonów 1977/78 i 1978/79 wiemy bardzo mało. We wrześniu 1978 roku na Wybrzeże przyjechał Trud Krasnodar z ZSRR. Jego mecz z MRKS zapowiedziano na 19 września w sali gdyńskiego Startu. Wyniku nie znaleźliśmy.[620]",
+        "O meczach drużyn z sezonów 1977/78 i 1978/79 wiemy bardzo mało. We wrześniu 1978 roku na Wybrzeże przyjechał Trud Krasnodar z ZSRR. Dwunastoosobową drużynę zaprosiła gdyńska Arka. Mecz Trudu z MRKS zapowiedziano na wtorek 19 września. „Dziennik Bałtycki” podał, że odbędzie się w sali Startu w Gdyni, a „Wieczór Wybrzeża”, że w Gdańsku. Wyniku nie znaleźliśmy.[620,1161]",
         "Wiosną 1979 roku w Starogardzie Gdańskim Małgorzata Kolbusz i Marlena Kolbusz zajęły drugie i trzecie miejsce w singlu seniorek w mistrzostwach okręgu. Razem zdobyły srebro w deblu. W kwietniu Marlena wygrała w Zielonej Górze ogólnopolski turniej młodziczek i skończyła sezon na pierwszym miejscu krajowej listy.[930,931] W maju ze Strzelina nadeszła wiadomość o drużynowym mistrzostwie Polski juniorek młodszych dla MRKS. Wywalczyły go Marlena Kolbusz i Małgorzata Kattan.[9,10] W mistrzostwach województwa juniorów ta sama para wygrała debla. Małgorzata Kolbusz zwyciężyła w singlu i razem z Jackiem Maksoniem w mikście.[527] Aleksander Mielewczyk kierował tej wiosny polską ekipą na mistrzostwach świata w Phenianie.[531]",
         "W maju 1979 roku Marlena Kolbusz wygrała też szkolne igrzyska Gdańska jako uczennica szkoły podstawowej nr 69. Wśród chłopców zwyciężył Tomasz Gajewski ze szkoły nr 54, który rok później grał już w MRKS.[1121,318] Szkoła nr 69 miała mocną drużynę już w 1977 roku. W zawodach szkół z całego województwa wygrała wtedy turnieje dziewcząt i chłopców. M. Kolbusz była pierwsza w singlu, a z P. Gierskim także w mikście.[1120]",
         "W lipcu 1979 roku Marlena Kolbusz wygrała w Toruniu singla juniorek młodszych na VI Ogólnopolskiej Spartakiadzie Młodzieży. Był to jedyny medal województwa gdańskiego w tenisie stołowym. Małgorzata Kolbusz zajęła ósme miejsce w singlu juniorek, a w deblu z Jolantą Sołodkowicz czwarte.[621] W klasyfikacji klubów pingpongiści MRKS byli na tej spartakiadzie szóści w kraju.[622]",
@@ -181,7 +181,7 @@ window.MRKS = {
         "W marcu 1991 roku Joanna Dobrolińska z MRKS wygrała strefowy turniej klasyfikacyjny juniorek młodszych. W rankingu po trzech turniejach prowadziła jej klubowa koleżanka Anna Smykowska, a wśród chłopców Dariusz Kich.[332] Na krajowych listach za sezon 1990/91 byli też z MRKS juniorzy Dariusz Redzimski, Radosław Miklaszewski, Robert Sak i Dariusz Zastróżny oraz juniorki Anna Błażek, Agnieszka Królczyk i Ilona Gajkowska.[961]",
         "W kwietniu 1991 roku MRKS wystawił w mistrzostwach Wybrzeża po trzy drużyny juniorów i juniorek młodszych. W obu kategoriach zajęły one całe podium. Singla juniorek wygrała Anna Błażek. Wśród juniorek młodszych trzy pierwsze miejsca zajęły Daria Dzierzbicka, Dobrolińska i Anna Wojewnik.[387] Pary MRKS wygrały trzy deble: Miklaszewski z Redzimskim, Dzierzbicka z Wojewnik i Kich ze Smykowskim. W singlu juniorów drugi był Sak, a trzeci Redzimski.[387]",
         "W maju 1991 roku w hali MRKS rozegrano młodzieżowe mistrzostwa strefy pomorskiej. Wśród juniorek zwyciężyła Błażek, wśród juniorów Radosław Miklaszewski, oboje z MRKS. Deble w młodszych kategoriach wygrali Smykowska z Dobrolińską oraz Dariusz Kich z Tadeuszem Smykowskim. Zawody były też eliminacją do finałów ogólnopolskiej spartakiady młodzieży.[333]",
-        "W drugiej połowie maja 1991 roku Dariusz Kich zdobył złoty medal Ogólnopolskiej Spartakiady Młodzieży. W deblu wywalczył srebro z klubowym kolegą Smykowskim. Gazeta nazwała go Krzysztofem, ale listy PZTS wymieniają w MRKS tylko Tadeusza Smykowskiego.[397,934] Sezon 1989/90 w kategorii juniorów młodszych Szapski skończył na trzecim miejscu w kraju, a Kich na piątym.[933] W sezonach 1990/91 i 1991/92 Kich był pierwszy na krajowej liście kadetów.[934,935]",
+        "W drugiej połowie maja 1991 roku Dariusz Kich zdobył złoty medal Ogólnopolskiej Spartakiady Młodzieży. W deblu wywalczył srebro z klubowym kolegą Smykowskim. Gazeta nazwała go Krzysztofem, ale listy PZTS wymieniają w MRKS tylko Tadeusza Smykowskiego.[397,934] Sezon 1989/90 w kategorii juniorów młodszych Szapski skończył na trzecim miejscu w kraju, a Kich na piątym.[933] W sezonach 1990/91 i 1991/92 Kich był pierwszy na krajowej liście kadetów.[934,935] W lipcu 1991 roku gazeta wymieniła go w reprezentacji Polski kadetów na mistrzostwa Europy w Granadzie.[1162]",
         "Na początku listopada 1991 roku obie drużyny MRKS były w II lidze sezonu 1991/92 bez porażki. Po pięciu kolejkach mężczyźni mieli komplet dziesięciu punktów, tyle samo co prowadzący Elektryk Toruń, i 50 wygranych gier przy 21 przegranych. Kobiety z ośmioma punktami i bilansem 40:14 zajmowały drugie miejsce za Mlexerem Elbląg. Miały rozegrany jeden mecz mniej.[1074] W połowie grudnia, po szóstej kolejce, obie drużyny były na trzecich miejscach. Kobiety przegrały do tego czasu jeden mecz, a mężczyźni jeden zremisowali.[1081]",
         "W styczniu 1992 roku Pogoń Lębork wygrała u siebie z MRKS 10:4. Na półmetku II ligi gdańszczanie byli trzeci.[430,431] Trzecie były też tenisistki. Obie drużyny weszły do czołowej czwórki, która grała dalej o udział w barażach do I ligi.[647] W lutym mężczyźni zremisowali w Toruniu z Elektrykiem 9:9. W pierwszej rundzie przegrali z nim u siebie 3:10, więc „Głos Pomorza” uznał ten wynik za dużą niespodziankę.[711] W marcu wygrali rewanż z Pogonią 10:2. Dariusz Kich zdobył 3,5 punktu, Piotr Szapski 3, Andrzej Truszczyński 2,5, a R. Sak 1. W tej samej relacji „Głos Słupski” odnotował porażkę MRKS z Mlexerem Elbląg 7:10.[432] MRKS skończył sezon na trzecim miejscu z 16 punktami, o jeden za Elektrykiem Toruń. Do baraży o I ligę weszły Pogoń i Elektryk.[708]",
         "Andrzej Truszczyński zaczynał w MKS Gdynia. W MRKS trenowali go Aleksander i Jacek Mielewczykowie oraz Ryszard Weisbrodt. „Dziennik Bałtycki” napisał po latach, że do Niemiec wyjechał w 1991 roku. Mecz z Pogonią opisany w marcu 1992 roku pokazuje, że punktował jeszcze wtedy dla Gdańska.[539,432] Na początku maja wygrał grupę otwartą ogólnopolskiego turnieju w Wejherowie. Trzeci był Krzysztof Piński.[1075] W maju 2014 roku w Auckland zdobył srebro mistrzostw świata weteranów. Grał w deblu z Krzysztofem Piotrowskim, a finał przegrali z parą chińską 2:3.[538]",
@@ -5443,6 +5443,14 @@ window.MRKS = {
     [
       "„Dziennik Bałtycki”, 30–31 VIII 1986, nr 202, s. 2, Z życia TKKF.",
       "https://bibliotekacyfrowa.eu/Content/50968/54800.pdf#page=2"
+    ],
+    [
+      "„Wieczór Wybrzeża”, 14 IX 1978, nr 208, s. 5, Tenisiści z Krasnodaru gośćmi Arki.",
+      "https://bibliotekacyfrowa.eu/Content/56684/62406.pdf#page=5"
+    ],
+    [
+      "„Dziennik Bałtycki”, 11 VII 1991, nr 160, s. 7, o wakacjach kadry tenisa stołowego.",
+      "https://bibliotekacyfrowa.eu/Content/54418/55775.pdf#page=7"
     ]
   ],
   "extra39": [
@@ -12931,6 +12939,12 @@ window.MRKS = {
   "news": [
     [
       "2 I 2027",
+      "Kich w reprezentacji kadetów",
+      "Latem 1991 roku Dariusz Kich z MRKS znalazł się w kadrze na mistrzostwa Europy w Granadzie.",
+      "kronika/5"
+    ],
+    [
+      "2 I 2027",
       "Turniej o nagrodę Andrzeja Grubby",
       "W 1990 roku do hali MRKS przyszło 218 uczniów z 17 szkół. Wśród najlepszych były Daria Dzierzbicka i Joanna Dobrolińska, które rok później zdobywały medale dla MRKS.",
       "kronika/5"
@@ -17141,6 +17155,14 @@ window.MRKS = {
     "1160": [
       "II liga ognisk TKKF na Zaspie",
       "„Wyspa” zapowiedziała rozgrywki na wtorek 2 września o godzinie 17."
+    ],
+    "1161": [
+      "Radziecka drużyna na Wybrzeżu",
+      "Trud Krasnodar miał zagrać z Arką, wystąpić w mistrzostwach Gdyni, a na koniec zmierzyć się z MRKS."
+    ],
+    "1162": [
+      "Kich z MRKS jedzie do Granady",
+      "Zawodnik MRKS znalazł się w reprezentacji kadetów. Trenerem kadry był Adam Giersz."
     ]
   },
   "matches": [
