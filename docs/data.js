@@ -128,7 +128,7 @@ window.MRKS = {
         "We wrześniu 1985 roku Jacek Mielewczyk wygrał wojewódzki turniej klasyfikacyjny seniorów, a Kucharska-Skuratowicz była druga wśród seniorek.[1005] W strefowym turnieju juniorów dwa pierwsze miejsca zajęli Rutkowski i Truszczyński.[1006] Pod koniec miesiąca w sali MRKS Katarzyna Mielewczyk, Piński i Piotr Sikora byli drudzy w swoich kategoriach turnieju wojewódzkiego.[1007]",
         "W styczniu 1986 roku Kobylarz i Truszczyński zajęli trzecie miejsca w wojewódzkim turnieju klasyfikacyjnym, a Piński był czwarty. W strefowym turnieju seniorów Piński zajął drugie miejsce, a Kobylarz czwarte.[330] Miesiąc później w eliminacjach do mistrzostw Polski seniorów Izabela Kubicka i Piński zajęli drugie miejsca. Truszczyński wygrał debla w parze z Piotrem Frąckowiakiem z AZS AWF. W marcowym turnieju młodzieży K. Pułaski był najlepszy wśród juniorów i wśród juniorów młodszych. W strefowym turnieju młodzieży w Gdańsku drugie miejsca zajęli I. Olczak wśród juniorek młodszych i Rutkowski wśród juniorów.[312,314,316,321] W maju juniorzy MRKS zajęli czwarte miejsce w drużynowych mistrzostwach Polski, tuż za AZS AWF Gdańsk.[932] Na początku 1987 roku wojewódzki turniej seniorów wygrał Zbigniew Stefański z AZS AWF, a za nim byli Truszczyński, Rutkowski i Piński.[643]",
         "W maju 1987 roku Katarzyna Mielewczyk i Piotr Sikora z MRKS wygrali turniej o puchar przewodniczącego zakładowego ZSMP w Gdańskiej Stoczni Remontowej.[212] We wrześniu Magdalena Wolska i Artur Kuropatwa byli najlepsi w okręgowym turnieju klasyfikacyjnym juniorów młodszych.[515] W tym samym miesiącu ognisko „Wyspa” zaprosiło do hali MRKS najlepszych amatorów z całego kraju. Wygrał Marek Przybyłowicz z Warszawy.[516] W marcu 1988 roku druga i trzecia drużyna MRKS zajęły dwa pierwsze miejsca w mistrzostwach makroregionu juniorów młodszych. Sikora i Kuropatwa wygrali tam debla. Zespół juniorek młodszych był trzeci, a turniej klasyfikacyjny juniorów wygrał T. Truszczyński z MRKS.[644]",
-        "W maju 1988 roku klub gościł mistrzostwa okręgu gdańskiego seniorów. Andrzej Truszczyński zajął w singlu drugie miejsce, a Krzysztof Piński trzecie. Po srebro sięgnęły też dwie pary MRKS: Maksoń z Truszczyńskim w deblu oraz Kich z Pińskim w mikście.[398] W lutym 1989 roku w gdańskich eliminacjach turnieju „Przeglądu Sportowego” młodzież MRKS wygrała pięć z sześciu kategorii. Zwyciężyli między innymi Piotr Szapski, Dariusz Kich, Joanna Dobrolińska i Anna Smykowska.[645]",
+        "W maju 1988 roku klub gościł mistrzostwa okręgu gdańskiego seniorów. Andrzej Truszczyński zajął w singlu drugie miejsce, a Krzysztof Piński trzecie. Po srebro sięgnęły też dwie pary MRKS: Maksoń z Truszczyńskim w deblu oraz Kich z Pińskim w mikście.[398] W czerwcu w tej samej hali o mistrzostwo okręgu grali juniorzy. M. Kich była druga wśród juniorek młodszych, M. Wolska wśród juniorek, a R. Miklaszewski wśród juniorów młodszych.[1057] W lutym 1989 roku w gdańskich eliminacjach turnieju „Przeglądu Sportowego” młodzież MRKS wygrała pięć z sześciu kategorii. Zwyciężyli między innymi Piotr Szapski, Dariusz Kich, Joanna Dobrolińska i Anna Smykowska.[645]",
         "W grudniu 1988 roku Magdalena Kucharska zdobyła w Oświęcimiu dwa tytuły mistrzyni Polski amatorów, w singlu i w mikście z Eugeniuszem Góreckim. Reprezentowała „Wyspę”. Z tego samego ogniska był Sławomir Borkowski, mistrz z poprzedniego roku, który tym razem zajął czwarte miejsce.[1036]",
         "Wiosną 1989 roku amatorzy nadal spotykali się na Zaspie. Na początku kwietnia odbył się tam pierwszy turniej Grand Prix Gdańska.[338] Pod koniec maja „Wyspa” zapraszała na szósty turniej Grand Prix, ostatni przed wakacjami.[213]",
         "W listopadzie 1989 roku D. Kich wygrał w hali MRKS strefowy turniej juniorów młodszych, a P. Szapski był trzeci wśród juniorów.[1038] W tym samym miesiącu P. Niewczas wygrał tam turniej wojewódzki.[517]",
@@ -4974,6 +4974,10 @@ window.MRKS = {
     [
       "„Dziennik Bałtycki”, 21 III 1985, nr 68, s. 2, Turnieje klasyfikacyjne tenisa stołowego.",
       "https://bibliotekacyfrowa.eu/Content/48267/outimg-0001.pdf#page=2"
+    ],
+    [
+      "„Dziennik Bałtycki”, 9 VI 1988, nr 133, s. 2, W hali MRKS.",
+      "https://bibliotekacyfrowa.eu/Content/51892/53897.pdf#page=2"
     ]
   ],
   "extra39": [
@@ -16069,6 +16073,10 @@ window.MRKS = {
     "1056": [
       "Jacek Mielewczyk pierwszy w okręgu",
       "Trzeci okręgowy turniej klasyfikacyjny seniorów. Wygrał Jacek Mielewczyk, a wśród kobiet trzecia była M. Kucharska."
+    ],
+    "1057": [
+      "Mistrzostwa okręgu juniorów na Zaspie",
+      "Zawodniczki i zawodnicy MRKS zajęli trzy drugie miejsca. Miklaszewski był też trzeci w starszej grupie, a tuż za podium znaleźli się Wolska, K. Zeuschner i Swacha."
     ]
   },
   "matches": [

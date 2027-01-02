@@ -1176,10 +1176,11 @@ entry('mecze','Kronika','Mecz po meczu',D.matches.map(r=>`${squadName(r[2])}, ${
 [...rivals].map(([s,name])=>[s,name,D.matches.filter(r=>r[3]===name)]).sort((a,b)=>b[2].length-a[2].length).forEach(([s,name,rows])=>entry('mecze/'+s,'Rywal • '+games(rows.length),name,[`${name}: ${balance(rows)}`,...rows.map(r=>`${name} ${r[5]}, ${squadName(r[2])}, ${matchLine(r,true).join(', ')}`).reverse()],'MRKS mecze wyniki bilans'));
 entry('sklady','Kronika','Kto grał w lidze',D.lineups.map(r=>`${r[0]}, ${r[2]}, ${squadName(r[1])}: ${r[5].map(p=>p[0]).join(', ')}`),'składy drużyn i bilanse zawodników');
 entry('rekordy','Kronika','Rekordy',['Najdłuższe serie zwycięstw, najlepszy sezon w singlu, najwięcej wygranych i medali'],'rekord statystyki najlepszy najlepsza najwięcej seria ranking skuteczność');
-entry('opis','Kronika','O kronice',['Skąd są informacje, jak je sprawdzamy, jak cytować i gdzie zgłosić błąd.'],'kontakt błąd poprawka zgłoś prywatność cookies rodo autor redakcja cytowanie pobierz dane csv');
+entry('opis','Kronika','O kronice',['Skąd są informacje, jak je sprawdzamy, jak cytować i gdzie zgłosić błąd.'],'kontakt błąd na stronie pomyłka poprawka zgłoś prywatność cookies rodo autor redakcja cytowanie pobierz dane csv');
 entry('quiz','Kronika','Co wiesz o MRKS?',['Quiz. Dziesięć pytań o klub, halę i ludzi.'],'quiz zagadki test wiedzy pytania dla dzieci');
-entry('trenerzy','Kronika','Trenerzy i prezesi',D.staff.flatMap(g=>g[1].map(([a,b,c])=>b.join(', ')+', '+a+'. '+c)),'trener prezes wiceprezes szkoleniowiec kierownik zarząd władze klubu');
+entry('trenerzy','Kronika','Trenerzy i prezesi MRKS',D.staff.flatMap(g=>g[1].map(([a,b,c])=>b.join(', ')+', '+a+'. '+c)),'trener prezes wiceprezes szkoleniowiec kierownik zarząd władze klubu');
 entry('slowniczek','Kronika','Słowniczek',[...D.terms.flatMap(g=>g[1].map(([a,b])=>a+'. '+b)),...D.formats.map(f=>f[1]+'. '+f[2])],'słownik hasła skróty pojęcia znaczenie co to zasady punktacja');
+D.terms.forEach(g=>g[1].forEach(([a,b])=>entry('slowniczek','Słowniczek',a,[b])));
 entry('sale','Kronika','Gdzie grała sekcja',[...D.places.map(p=>`${p[3]}, ${p[2]}. ${p[4]}`),...D.halls.map(([a,b,c])=>`${b}, ${a}. ${c}`)],'mapa miejsca adres gdzie');
 entry('pytania','Kwerenda','Czego jeszcze nie wiemy',D.questions.map(q=>q[0]),'kontakt zgłoś wyślij oddać przekazać podarować udostępnić zdjęcie fotografia album dokument pamiątka dyplom skan wspomnienie adres mail email e-mail telefon');
 D.questions.forEach(([q,a,,mark,seek])=>entry('pytania/'+mark,'Pytanie',q,[seek,a]));
@@ -1205,9 +1206,11 @@ function decade(text){
 const wordStart=s=>new RegExp('(?:^|[^a-z0-9])('+s+')');
 const plainWord=w=>w.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
 const tidyQuery=s=>s.replace(/\b(\d0)[- ]?(?:te|tych)\b/g,'$1').replace(/\b(19|20)(\d\d)-\1(\d\d)\b/g,'$1$2-$3').replace(/(^|\s)([5-9]\d)-(\d\d)(?=\s|$)/g,'$119$2-$3');
+// Słowa pytające i przyimki pomijamy, jeśli zostaje coś do szukania. „I” i „a” zostają, bo są nazwami lig i klas.
+const filler=/^(?:kto|kogo|co|czym|czy|jak|jaki|jaka|jakie|gdzie|kiedy|ile|skad|ktory|ktora|ktore|byl|byla|bylo|byli|byly|jest|sa|to|znaczy|w|we|na|o|z|ze|do|dla|od|sie|roku)$/;
 function patterns(text){
  const [rest,span]=decade(tidyQuery(norm(text.trim())));
- return [...(span?[{exact:span,loose:span}]:[]),...rest.split(/\s+/).map(w=>w.replace(/^[^a-z0-9]+|[^a-z0-9]+$/g,'')).filter(Boolean).map(w=>{
+ return [...(span?[{exact:span,loose:span}]:[]),...rest.split(/\s+/).map(w=>w.replace(/^[^a-z0-9]+|[^a-z0-9]+$/g,'')).filter(Boolean).filter((w,i,all)=>!filler.test(w)||all.every(x=>filler.test(x))).map(w=>{
   // Liczby rzymskie tylko w całości. Inaczej II znalazłoby także III.
   if(/^[ivx]+$/.test(w)){const p=wordStart(w+'(?![a-z0-9])');return {exact:p,loose:p};}
   const s=plainWord(stem(w)),rule=soft.find(([r])=>r.test(s));
@@ -1277,7 +1280,7 @@ function find(){
 // Po wybraniu wyniku przewijamy do pierwszego fragmentu, w którym są szukane słowa.
 const words=el=>{const w=document.createTreeWalker(el,4);let s='';while(w.nextNode())s+=w.currentNode.data+' ';return s;};
 function showHit(ps){
- const spot=[...main.querySelectorAll('p,li,tr,.prose h2,blockquote,summary')].find(el=>every(ps,'loose',norm(words(el))));
+ const spot=[...main.querySelectorAll('p,li,tr,dd,.prose h2,blockquote,summary')].find(el=>every(ps,'loose',norm(words(el))));
  if(!spot)return;
  const shut=spot.closest('details:not([open])');
  if(shut){if(!shut.matches('.season'))return;shut.open=true;}
