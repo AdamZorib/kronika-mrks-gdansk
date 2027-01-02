@@ -34,7 +34,8 @@ window.MRKS = {
         "W sezonie 1968/69 Motława znów wygrała sześć pierwszych spotkań. 6 października 1968 roku pokonała w Miastku Spółdzielcę 10:1.[505] W tym samym miesiącu „Głos Słupski” wydrukował tabelę ligi międzywojewódzkiej po szóstej kolejce. Na czele widniała Motława Gdańsk z bilansem gier 56:10.[5] Miesiąc później „Dziennik Bałtycki” podpowiadał młodym czytelnikom, w których klubach mogą trenować. Przy tenisie stołowym wymienił tylko Start Gdynia i Motławę.[263]",
         "Jednym z rywali był Start Elbląg. Tym razem gdańszczanie wygrali 11:0. W ich barwach występował wychowanek elbląskiego tenisa Adam Giersz, który jeszcze kilka sezonów wcześniej należał do juniorów Startu. Do Gdańska przyjechał na studia.[339] W 1969 roku został indywidualnym mistrzem Elbląga jako zawodnik Motławy.[3,445] Dla MRKS grał do 1971 roku. Był już wtedy magistrem i asystentem na uczelni. Potem prowadził jeszcze drużynę AZS Uniwersytetu Gdańskiego.[339] Po latach był ministrem sportu.[3]",
         "Po pierwszej rundzie Motława prowadziła. W marcu 1969 roku miała bilans 14:1 i cztery punkty przewagi nad Czarnymi Szczecin, którzy rozegrali o trzy mecze mniej. Trzy drużyny wycofały się z rozgrywek, zostało dziewięć.[506] O pierwszym miejscu rozstrzygnęły dwa mecze z Czarnymi. Motława wygrała je 6:5 i 9:2, zdobyła mistrzostwo ligi i weszła do II ligi.[637,1,3] W maju 1969 roku „Dziennik Bałtycki” wyróżnił ten awans w relacji z walnego zebrania okręgowego związku. W rozgrywkach drużynowych na Wybrzeżu grało wtedy 161 zespołów i około 1200 osób. Aleksander Mielewczyk, późniejszy trener MRKS, został w nowym zarządzie przewodniczącym wydziału szkolenia.[264]",
-        "4 lipca 1969 roku członkowie Motławy i Portowca spotkali się w Morskim Domu Kultury w Nowym Porcie. Powołali Morski Robotniczy Klub Sportowy „Gdańsk”. Pierwszym prezesem został Stanisław Chełstowski, a sprawy sportowe powierzono Feliksowi Zawadzkiemu. Oba kluby miały sekcje piłki nożnej i żeglarstwa. Drugoligową sekcję tenisa stołowego wniosła do MRKS Motława.[1] Następnego dnia „Dziennik Bałtycki” napisał o wspólnym zebraniu, wniosku o fuzji i wyborze nowych władz.[659] W Nowym Porcie grywano rekreacyjnie. Na sierpień 1967 roku ognisko TKKF „Portowiec” zapowiedziało turniej tenisa stołowego dla dzieci i młodzieży, a zapisy przyjmował sekretariat klubu przy Oliwskiej 33.[447]"
+        "4 lipca 1969 roku członkowie Motławy i Portowca spotkali się w Morskim Domu Kultury w Nowym Porcie. Powołali Morski Robotniczy Klub Sportowy „Gdańsk”. Pierwszym prezesem został Stanisław Chełstowski, a sprawy sportowe powierzono Feliksowi Zawadzkiemu. Oba kluby miały sekcje piłki nożnej i żeglarstwa. Drugoligową sekcję tenisa stołowego wniosła do MRKS Motława.[1] Następnego dnia „Dziennik Bałtycki” napisał o wspólnym zebraniu, wniosku o fuzji i wyborze nowych władz.[659] W Nowym Porcie grywano rekreacyjnie. Na sierpień 1967 roku ognisko TKKF „Portowiec” zapowiedziało turniej tenisa stołowego dla dzieci i młodzieży, a zapisy przyjmował sekretariat klubu przy Oliwskiej 33.[447]",
+        "Na początku sierpnia 1969 roku MRKS zaprosił na turniej piłkarski drużyny podwórkowe z Nowego Portu, Brzeźna, Letniewa i Zielonego Trójkąta. Zapisywał je sekretariat przy ulicy Na Ostrowiu 1, czyli nadal na stoczniowej wyspie. Piłkarze klubu trenowali w Nowym Porcie przy Oliwskiej i w Oliwie przy Kościerskiej.[1031] W połowie miesiąca kajakarz Grzegorz Śledziewski zdobył w Moskwie brązowy medal mistrzostw Europy juniorów na 500 metrów. Gazeta podpisała go „MRKS Gdańsk (d. Motława)”.[1032]"
       ]
     },
     {
@@ -45,7 +46,7 @@ window.MRKS = {
         "W Malborku w 1969 roku grało 131 zawodniczek i zawodników. Grażyna Mioduszewska wystąpiła w trzech grupach. Wśród dziewcząt wygrała przed klubową koleżanką Teresą Zamielą, a wśród juniorek i seniorek zajęła trzecie miejsca. Janusz Bilik był drugi w turnieju seniorów. Wśród młodzików Jacek Mielewczyk, Leszek Kucharski i Tadeusz Klimkowski zajęli miejsca od drugiego do czwartego. Gazeta przekręciła wszystkie trzy nazwiska. Wydrukowała „Milewczyk”, „Kuchowski” i „Klimowski”.[47] W styczniu 1970 roku Kucharska jako jedyna reprezentowała tenis stołowy wśród kandydatów w plebiscycie „Dziennika Bałtyckiego” na najlepszych sportowców Wybrzeża.[257] W kwietniu Leszek zajął czwarte miejsce wśród młodzików w ogólnopolskich zawodach w Szczecinie.[638]",
         "Magdalena Kucharska była trzykrotną indywidualną mistrzynią Polski z lat pięćdziesiątych. Zestawienie mistrzów podaje lata 1955, 1958 i 1959.[958] Pod koniec 1955 roku, jeszcze jako Skuratowicz, grała w kole Kolejarza przy gdańskim Przedsiębiorstwie Robót Drogowych.[308] W marcu 1957 roku reprezentowała Gedanię, która w drużynowych mistrzostwach Polski zajęła trzecie miejsce. Nie przegrała wtedy żadnej gry.[939] Jesienią 1958 roku wygrała ogólnopolski turniej w Lublinie, a w styczniu 1959 roku zdobyła dla Gedanii dwa tytuły mistrzyni Polski, w singlu i w mikście z Waldemarem Roslanem. Gazeta pisała już o niej Skuratowicz-Kucharska.[940,941,958] Kilkanaście dni później zwyciężyła w mistrzostwach Wybrzeża. Najlepszy wśród mężczyzn był Niedziałkowski, najpewniej ten sam, który w latach siedemdziesiątych grał w MRKS.[942]",
         "W grudniu 1959 roku Magdalena Skuratowicz-Kucharska nadal była w Gedanii. Liczyła, że jej klub będzie trzeci w drużynowych mistrzostwach Polski, za AZS Kraków i Zgrzebnymi Łódź.[1018] W maju 1960 roku pojechała do Warszawy z męską drużyną Gedanii, która walczyła o awans do II ligi. Gazeta zaznaczyła, że gra w niej „już od wielu lat”.[1019] W październiku PZTS wytypował ją na mistrzostwa świata w Chinach. Nie wiemy, czy pojechała.[1020] W listopadzie gazeta podała, że Gedania rozwiązała sekcję, a wszystkie zawodniczki przeszły do gdańskiego AZS. Kucharska wygrała też w Warszawie turniej o puchar „Przeglądu Sportowego”. W finale pokonała Ratzko z Krakowa 3:1.[1021] W styczniu 1961 roku Kucharska została w Toruniu wicemistrzynią Polski w deblu z Kwiatkowską i w mikście z Latuszkiewiczem.[1022]",
-        "W lutym 1963 roku Kucharska i Niedziałkowski grali w pierwszoligowym Starcie Gdynia. Zdobyli po punkcie w wygranym 6:1 meczu z Drukarzem Warszawa.[964] W styczniu 1965 roku M. Kucharska ze Startu Gdynia, najpewniej właśnie ona, wygrała mistrzostwa okręgu.[943] W marcu Kucharska i Niedziałkowski zdobyli punkty w meczu ligowym ze Startem Włocławek. Gdynianie zwyciężyli 6:5.[1023] W czerwcu Kucharska zdobyła z drużyną okręgu wicemistrzostwo Polski.[658] Jesienią Skuratowicz-Kucharska wywalczyła prawo startu w międzynarodowych mistrzostwach Polski w Krakowie.[944] W październiku 1968 roku nadal grała w Starcie.[1025]",
+        "W lutym 1963 roku Kucharska i Niedziałkowski grali w pierwszoligowym Starcie Gdynia. Zdobyli po punkcie w wygranym 6:1 meczu z Drukarzem Warszawa.[964] W styczniu 1965 roku M. Kucharska ze Startu Gdynia, najpewniej właśnie ona, wygrała mistrzostwa okręgu.[943] W marcu Kucharska i Niedziałkowski zdobyli punkty w meczu ligowym ze Startem Włocławek. Gdynianie zwyciężyli 6:5.[1023] W czerwcu Kucharska zdobyła w Łodzi z drużyną okręgu wicemistrzostwo Polski. Gdańszczanki przegrały tylko z pierwszą reprezentacją Łodzi, 1:5, a Kucharska wywalczyła dla nich siedem punktów.[658] Jesienią Skuratowicz-Kucharska wywalczyła prawo startu w międzynarodowych mistrzostwach Polski w Krakowie.[944] W październiku 1968 roku nadal grała w Starcie.[1025]",
         "Syn Magdaleny, Leszek Kucharski, został później olimpijczykiem, a w 1987 roku w parze z Andrzejem Grubbą zdobył brąz mistrzostw świata.[47,48,26] W maju 1982 roku Magdalena Kucharska, już jako trenerka, odebrała w gdańskim Ratuszu Głównomiejskim Złoty Krzyż Zasługi. W imieniu wyróżnionych działaczy, trenerów i sportowców dziękował Weisbrodt.[236] We wrześniu 1985 roku „Dziennik Bałtycki” zapisał ją jako zawodniczkę MRKS. Zajęła wtedy drugie miejsce w wojewódzkim turnieju seniorek.[1005] Rok później wygrała wojewódzki finał turnieju amatorów.[321]",
         "W sezonie 1970/71 MRKS grał w II lidze i przyjmował rywali w sali Gdańskiej Stoczni Remontowej na Ostrowiu. W styczniu pokonał tam Energetyka Łódź 8:3. W lutym gazeta zapowiadała w tym samym miejscu mecz z Elektrykiem Toruń, ale jego wyniku nie znaleźliśmy. Na początku maja drużyna wygrała 10:1 z AZS Białystok.[258,259,260,261] W sierpniu „Głos Nowej Huty” wymienił MRKS wśród ośmiu zespołów, które miały zagrać w barażach o ekstraklasę.[614] We wrześniowym turnieju w Stalowej Woli grało jednak tylko sześć drużyn, bez MRKS. Dlaczego gdańszczan zabrakło, nie wiemy.[663] W następnym sezonie nadal byli w II lidze.[269,664]",
         "W marcu 1972 roku MRKS wygrał obie konkurencje na mistrzostwach okręgu seniorów w Lęborku. Mistrzynią została trzynastoletnia Teresa Zamiela, a drugie miejsce zajęła jej klubowa koleżanka, czternastoletnia Grażyna Mioduszewska. Wśród mężczyzn zwyciężył Bogdan Niedziałkowski.[267] W 1966 roku był jeszcze zawodnikiem Startu Gdynia, a „Dziennik Bałtycki” nazwał go później byłym reprezentantem Polski.[1024,1027] Pod koniec kwietnia 1972 roku drużyna MRKS przegrała w sali stoczni remontowej mecz II ligi z Polonią Warszawa 4:7. Dwa punkty zdobył Niedziałkowski, po jednym Zamiela i Weisbrodt. Kobiety i mężczyźni grali więc w jednym zespole.[268,269] W tym samym roku Zamiela grała z Małgorzatą Urbańską w reprezentacji Polski na mistrzostwach Europy kadetek w Vejle. Lista PZTS podaje brązowy medal drużyny, a Urbańska wspominała czwarte miejsce.[887,888]",
@@ -105,7 +106,10 @@ window.MRKS = {
         "Rok później, znów w Starogardzie, Ewa Kobylarz wygrała miksta z Janem Łowieckim z AZS AWF. Karolina Kubiak była w singlu druga, a Kattan trzecia. Razem zajęły trzecie miejsce w deblu.[249] W kwietniu 1984 roku wojewódzki turniej juniorek wygrała Izabella Korycka, wcześniej zawodniczka AZS AWF. Wśród juniorek młodszych Izabela Kotarba była druga, a Katarzyna Mielewczyk trzecia.[246,250] W maju Kotarba i Zbigniew Matuszak wygrali swoje grupy na turnieju w Wejherowie. MRKS zajął tam drugie miejsce wśród 24 zespołów.[1000]",
         "Jedną z sal tamtego czasu zapamiętał dziennikarz Radia Gdańsk. Na mecze Jacka Mielewczyka, syna trenera Aleksandra i podstawowego zawodnika trzecioligowej drużyny, chodził do sali ZSBO przy ówczesnej ulicy Karola Marksa.[13,24] Był to Zespół Szkół Budownictwa Okrętowego we Wrzeszczu.[304] W 1981 roku „Wieczór Wybrzeża” nazwał tę salę „salą sportową MRKS”, a w listopadzie 1982 roku zapowiedziano tam ligowe mecze z AZS Gliwice.[305,302]",
         "W prasie pojawiał się pomysł wybudowania pawilonu przy Załogowej. Ostatecznie sekcja trafiła na Zaspę. W 1984 roku dzięki pomocy Gdańskiej Stoczni Remontowej przystosowano do gry halę przy Meissnera. Najwcześniejszy ślad zawodów w tym miejscu, jaki znaleźliśmy, pochodzi z 7 kwietnia. „Dziennik Bałtycki” zapowiadał wtedy w „hali MRKS na Zaspie” wojewódzki turniej klasyfikacyjny.[251,252]",
-        "W maju 1984 roku w sali klubu odbyły się drużynowe mistrzostwa okręgu z udziałem 42 zespołów. MRKS wygrał wśród juniorek młodszych i juniorów młodszych, a wśród juniorów był drugi.[251,252] W połowie miesiąca 96 osób grało tam o indywidualne mistrzostwo okręgu. Ewa Kobylarz wygrała singla juniorek i miksta z R. Zientarą. W młodszej kategorii debla wygrały Katarzyna Mielewczyk i Izabela Kotarba, a wśród chłopców Grzegorz Rutkowski i Krzysztof Piński. Mielewczyk i Rutkowski byli też najlepsi w mikście.[999]",
+        "W maju 1984 roku w sali klubu odbyły się drużynowe mistrzostwa okręgu z udziałem 42 zespołów. MRKS wygrał wśród juniorek młodszych i juniorów młodszych, a wśród juniorów był drugi.[251,252] W połowie miesiąca 96 osób grało tam o indywidualne mistrzostwo okręgu. Ewa Kobylarz wygrała singla juniorek i miksta z R. Zientarą. W młodszej kategorii debla wygrały Katarzyna Mielewczyk i Izabela Kotarba, a wśród chłopców Grzegorz Rutkowski i Krzysztof Piński. Mielewczyk i Rutkowski byli też najlepsi w mikście.[999] W tym samym tygodniu ukazała się końcowa tabela gdańskiej ligi okręgowej. Wśród mężczyzn MRKS był szósty na trzynaście drużyn. Gazeta nie zaznaczyła, czy to pierwszy, czy drugi zespół klubu.[1033]",
+        "Na początku czerwca 1984 roku w hali przy Meissnera odbył się strefowy turniej juniorów o finały XI Ogólnopolskiej Spartakiady Młodzieży. Awans dawały dwa pierwsze miejsca. Izabela Kotarba była druga w singlu juniorek młodszych. Wśród juniorów młodszych Krzysztof Piński zajął drugie miejsce w singlu, w deblu z Grzegorzem Rutkowskim i z drużyną MRKS. W singlu wyprzedził go Andrzej Truszczyński, wtedy jeszcze zawodnik MKS Gdynia.[1034]",
+        "W czerwcu 1984 roku Magdalena Kucharska została w Helsinkach mistrzynią świata weteranek. W finale singla w swojej kategorii wiekowej pokonała Francuzkę 2:0, a w deblu ze Szwedką była trzecia.[1035]",
+        "W czerwcu 1984 roku, podczas Dni Morza, reprezentacja Gdańska grała u siebie z Rostockiem. Mężczyźni wygrali 12:6, a kobiety przegrały 3:7. W turnieju indywidualnym Jacek Mielewczyk, Jacek Maksoń i Zbigniew Matuszak zajęli trzy pierwsze miejsca. Małgorzata Kattan była druga wśród kobiet.[1035]",
         "Jesienią 1984 roku mężczyźni rozpoczęli walkę o II ligę od wyjazdowego zwycięstwa 10:5 nad Gwiazdą Bydgoszcz.[11,14,15] W Bydgoszczy Jacek Mielewczyk wygrał cztery single, a Jacek Maksoń i Krzysztof Piński po dwa. Po trzech kolejkach tylko MRKS miał w strefie pomorskiej komplet punktów. W kwietniu 1985 roku skończył ligę międzywojewódzką na drugim miejscu. Wygrała druga drużyna AZS AWF Gdańsk i to ona zapewniła sobie udział w barażach o II ligę.[15,217,253]",
         "Kobiety zaczęły sezon 1984/85 w II lidze od dwóch derbów z AZS AWF. Oba mecze przegrały 1:9, a punkty dla MRKS zdobyła Małgorzata Kattan.[216] W listopadzie przegrały ze Spółdzielcą Koszalin 2:8, a w rewanżu zremisowały 5:5.[691] W czerwcu 1985 roku MRKS był na liście sześciu drużyn zgłoszonych do barażu o ligę międzywojewódzką kobiet w Słupsku. Gazeta nie podała, który to zespół. Prawdopodobnie ten, który wygrał wtedy gdańską ligę okręgową, 18:2 w punktach. Wyniku barażu nie znaleźliśmy. Mężczyźni zajęli w lidze okręgowej trzecie miejsce w swojej grupie.[692,1002]",
         "We wrześniu 1984 roku Katarzyna Mielewczyk wygrała wojewódzki turniej klasyfikacyjny juniorek młodszych, a Izabela Kotarba była druga. Te same miejsca zajęły potem w turnieju makroregionu „Pomorze”, w którym grało 128 zawodniczek i zawodników.[214,215] W grudniu w turnieju klasyfikacyjnym grało 120 osób. Kotarba wygrała wśród juniorek młodszych i była trzecia wśród juniorek, a w grupie juniorów zwyciężył Piński.[1029] W marcu 1985 roku MRKS miał trzech juniorów w pierwszej czwórce turnieju klasyfikacyjnego. Zwyciężył Andrzej Truszczyński, trzeci był Grzegorz Rutkowski, a czwarty Piński. Juniorki młodsze wygrały drużynowo wojewódzką spartakiadę.[219,220]",
@@ -4859,6 +4863,26 @@ window.MRKS = {
     [
       "„Dziennik Bałtycki”, 9 I 1985, nr 7, s. 2, Ruch przy stołach tenisowych.",
       "https://bibliotekacyfrowa.eu/Content/46664/outimg-0001.pdf#page=2"
+    ],
+    [
+      "„Dziennik Bałtycki”, 6 VIII 1969, nr 185, s. 2, MRKS „Gdańsk” zaprasza na turniej piłkarski drużyn podwórkowych.",
+      "https://bibliotekacyfrowa.eu/Content/29938/32332-0001.pdf#page=2"
+    ],
+    [
+      "„Dziennik Bałtycki”, 16 VIII 1969, nr 194, s. 2, brązowy medal Grzegorza Śledziewskiego w mistrzostwach Europy juniorów w kajakarstwie.",
+      "https://bibliotekacyfrowa.eu/Content/29947/32341-0001.pdf#page=2"
+    ],
+    [
+      "„Dziennik Bałtycki”, 19–20 V 1984, nr 118, s. 2, końcowe tabele gdańskiej ligi okręgowej w tenisie stołowym.",
+      "https://bibliotekacyfrowa.eu/Content/46724/outimg-0001.pdf#page=2"
+    ],
+    [
+      "„Dziennik Bałtycki”, 8 VI 1984, nr 135, s. 2, Osiągnęli finał XI OSM.",
+      "https://bibliotekacyfrowa.eu/Content/46740/outimg-0001.pdf#page=2"
+    ],
+    [
+      "„Dziennik Bałtycki”, 19 VI 1984, nr 144, s. 2, Magdalena Kucharska na mistrzostwach świata weteranów, mecz Gdańsk – Rostock.",
+      "https://bibliotekacyfrowa.eu/Content/46748/outimg-0001.pdf#page=2"
     ]
   ],
   "extra39": [
@@ -8944,7 +8968,8 @@ window.MRKS = {
     "Juniorki MRKS stały na podium drużynowych mistrzostw Polski w czerwcu 1974 roku w Kielcach. Były pierwsze albo drugie, przed Wandą Nowa Huta. Trzy gazety wymieniają je przed Startem Włocławek, ale żadna nie podaje miejsc wprost. Dlatego tego medalu nie ma jeszcze w tabeli.[611,660,661]",
     "Brązu Renaty Krawczyk w mikście z Ogólnopolskiej Olimpiady Młodzieży w 1999 roku nie ma już w tabeli. Według komunikatu PZTS zajęła drugie miejsce i grała w AZS AWF Gdańsk.[395,894]",
     "Lista medalistów mistrzostw Europy kadetów i juniorów nie podaje klubów. Anna Smykowska w 1993 i 1996 roku, Natalia Partyka w 2003 roku i Klaudia Kusińska wiosną 2006 roku grały w MRKS. Brązu kadetek z Vejle z 1972 roku nie wpisaliśmy, bo Małgorzata Urbańska wspominała czwarte miejsce.[887,888]",
-    "Srebro w deblu juniorek młodszych z 1978 roku komunikat PZTS przypisuje zawodniczce „Kolbusz M.” z MRKS. W klubie grały wtedy Małgorzata i Marlena Kolbusz, a źródło nie rozstrzyga, o którą chodzi.[929]"
+    "Srebro w deblu juniorek młodszych z 1978 roku komunikat PZTS przypisuje zawodniczce „Kolbusz M.” z MRKS. W klubie grały wtedy Małgorzata i Marlena Kolbusz, a źródło nie rozstrzyga, o którą chodzi.[929]",
+    "W czerwcu 1984 roku Magdalena Kucharska zdobyła w Helsinkach mistrzostwo świata weteranek w singlu i brąz w deblu. „Dziennik Bałtycki” napisał, że jest z Gdańska, ale nie podał klubu. Dlatego tych medali nie ma w tabeli.[1035]"
   ],
   "calendar": [
     [
@@ -12275,6 +12300,12 @@ window.MRKS = {
   "news": [
     [
       "2 I 2027",
+      "Magdalena Kucharska mistrzynią świata weteranek",
+      "Tytuł zdobyła w czerwcu 1984 roku w Helsinkach. Dopisaliśmy też strefowy turniej o finały spartakiady w hali przy Meissnera i pierwsze tygodnie MRKS w 1969 roku.[1035,1034,1031]",
+      "kronika/5"
+    ],
+    [
+      "2 I 2027",
       "Jacek Mielewczyk w eliminacjach mistrzostw Polski",
       "W styczniu 1985 roku zajął w nich trzy drugie miejsca. Dopisaliśmy też turnieje z września i grudnia 1984 roku oraz finał z grudnia 1975 roku, w którym wygrał Janusz Bilik.[1030,1028,1029,1026]",
       "kronika/5"
@@ -12762,8 +12793,8 @@ window.MRKS = {
         ],
         [
           "1961",
-          226,
-          "1–78, 80–102, 104–127, 129–130, 205–271, 275–306"
+          303,
+          "1–78, 80–102, 104–127, 129–174, 176–271, 275–310"
         ],
         [
           "1962",
@@ -12782,8 +12813,8 @@ window.MRKS = {
         ],
         [
           "1965",
-          177,
-          "1–43, 54–101, 103–130, 205–210, 212, 214–216, 218–219, 221–222, 224, 227–228, 230, 232–234, 238–240, 244–246, 250–252, 254, 257–258, 262–264, 268–270, 274–276, 280–282, 286–288, 292–294, 298–300, 304–306, 309"
+          251,
+          "1–43, 54–101, 103–210, 212, 214–216, 218–219, 221–222, 224, 227–228, 230, 232–234, 238–240, 244–246, 250–252, 254, 257–258, 262–264, 268–270, 274–276, 280–282, 286–288, 292–294, 298–300, 304–306, 309"
         ],
         [
           "1966",
@@ -12797,18 +12828,18 @@ window.MRKS = {
         ],
         [
           "1968",
-          211,
-          "1–6, 8–67, 69–86, 88–130, 225–308"
+          305,
+          "1–6, 8–67, 69–86, 88–216, 218–309"
         ],
         [
           "1969",
-          259,
-          "1–82, 84–155, 158, 205–308"
+          308,
+          "1–82, 84–309"
         ],
         [
           "1970",
-          231,
-          "1–125, 205–310"
+          310,
+          "1–310"
         ],
         [
           "1971",
@@ -12877,8 +12908,8 @@ window.MRKS = {
         ],
         [
           "1984",
-          227,
-          "1–64, 66–117, 194, 196–305"
+          298,
+          "1–64, 66–137, 139–146, 148–157, 159–162, 164–168, 170–171, 173–177, 179–194, 196–307"
         ],
         [
           "1985",
@@ -15827,6 +15858,26 @@ window.MRKS = {
     "1030": [
       "Eliminacje mistrzostw Polski",
       "Jacek Mielewczyk był drugi w singlu, w deblu z Maksoniem i w mikście z M. Kucharską. W gdańskich eliminacjach startowali zawodnicy z Pomorza."
+    ],
+    "1031": [
+      "Miesiąc po powstaniu MRKS",
+      "Nowy klub zaprosił na turniej drużyny podwórkowe z Nowego Portu, Brzeźna, Letniewa i Zielonego Trójkąta. Sekretariat działał na Ostrowie."
+    ],
+    "1032": [
+      "Kajakarz MRKS z brązem",
+      "Grzegorz Śledziewski, wcześniej w Motławie, był trzeci w mistrzostwach Europy juniorów w Moskwie."
+    ],
+    "1033": [
+      "Tabela ligi okręgowej",
+      "Zweryfikowane tabele z sezonu 1983/84. MRKS zajął szóste miejsce wśród mężczyzn."
+    ],
+    "1034": [
+      "Awans do finałów spartakiady",
+      "Strefowy turniej w hali MRKS. Kotarba i Piński zajęli drugie miejsca w singlu w swoich kategoriach."
+    ],
+    "1035": [
+      "Kucharska mistrzynią świata weteranek",
+      "Złoto w singlu i brąz w deblu w Helsinkach. W meczu z Rostockiem wygrali mężczyźni z Gdańska, a przegrały kobiety."
     ]
   },
   "matches": [
@@ -29690,22 +29741,22 @@ window.MRKS = {
     ],
     [
       5,
-      16,
+      19,
       "Sezony 1984–1988"
     ],
     [
       5,
-      27,
+      30,
       "Turnieje w nowej hali"
     ],
     [
       5,
-      34,
+      37,
       "Smykowska, Kich i druga liga"
     ],
     [
       5,
-      47,
+      50,
       "Kich i Piński po latach"
     ],
     [
