@@ -30224,6 +30224,118 @@ window.MRKS = {
       ]
     ]
   ],
+  "quiz": [
+    [
+      "Kto w 1967 roku zdobył w Koszalinie połowę punktów dla Motławy?",
+      [
+        "Ryszard Weisbrodt",
+        "Janusz Bilik",
+        "Inżynier z Wietnamu"
+      ],
+      2,
+      "Odbywał praktykę w Stoczni Gdańskiej, a gazeta zapisała jego nazwisko jako Wan-Te. Motława wygrała 6:5.[4,47]",
+      "kronika/2"
+    ],
+    [
+      "Z którego klubu tenis stołowy trafił do MRKS w 1969 roku?",
+      [
+        "Z Motławy",
+        "Z Portowca",
+        "Z Gedanii"
+      ],
+      0,
+      "MRKS powstał z Motławy i Portowca. Drugoligową sekcję tenisa stołowego miała Motława.[1]",
+      "kronika/3"
+    ],
+    [
+      "Ile kilometrów trzeba było przejechać w 1980 roku, żeby odwiedzić wszystkie obiekty MRKS?",
+      [
+        "14",
+        "54",
+        "104"
+      ],
+      1,
+      "Policzył to „Dziennik Bałtycki”. Klub miał wtedy pięć sekcji i około 500 zawodniczek i zawodników.[623]",
+      "kronika/4"
+    ],
+    [
+      "Od kiedy sekcja ma halę przy Meissnera 1 na Zaspie?",
+      [
+        "Od 1974 roku",
+        "Od 1984 roku",
+        "Od 1994 roku"
+      ],
+      1,
+      "Halę pomogła przystosować do gry Gdańska Stocznia Remontowa. Wcześniej sekcja grała w salach szkolnych i na Ostrowiu.[14]",
+      "sale"
+    ],
+    [
+      "Gdzie Magdalena Kucharska została w 1984 roku mistrzynią świata weteranek?",
+      [
+        "W Helsinkach",
+        "W Zagrzebiu",
+        "W Tajpej"
+      ],
+      0,
+      "W finale singla pokonała Francuzkę 2:0. W deblu, w parze ze Szwedką, była trzecia.[1035]",
+      "kronika/5"
+    ],
+    [
+      "Ile punktów trzeba było zdobyć w 1997 roku, żeby wygrać seta?",
+      [
+        "11",
+        "15",
+        "21"
+      ],
+      2,
+      "Sety do 11 punktów wprowadzono 1 września 2001 roku.[1042]",
+      "slowniczek"
+    ],
+    [
+      "Ile lat miała Natalia Partyka, gdy pierwszy raz zagrała na igrzyskach paralimpijskich?",
+      [
+        "11",
+        "15",
+        "19"
+      ],
+      0,
+      "Zagrała w Sydney w 2000 roku. Cztery lata później w Atenach zdobyła złoto w singlu.[21]",
+      "kronika/7"
+    ],
+    [
+      "Ile lat mieli najstarsi zawodnicy MRKS w pierwszym meczu męskiej drużyny w ekstraklasie?",
+      [
+        "21",
+        "28",
+        "35"
+      ],
+      0,
+      "Karol Skolimowski i Piotr Kołaciński. We wrześniu 2001 roku MRKS grał z wicemistrzem Polski, Odrą Księginice.[23,202,203]",
+      "kronika/8"
+    ],
+    [
+      "Jakim wynikiem skończył się finał Pucharu Polski kobiet w 2019 roku?",
+      [
+        "4:0 dla MRKS",
+        "4:2 dla MRKS",
+        "4:3 dla MRKS"
+      ],
+      2,
+      "Przy stanie 3:3 decydującą grę wygrała 3:0 Maja Miklaszewska.[31]",
+      "kronika/11"
+    ],
+    [
+      "Z kim pierwsza drużyna kobiet MRKS grała 19 września 2026 roku w I lidze?",
+      [
+        "Z drugą drużyną MRKS",
+        "Z GKTS Gdańsk",
+        "Z AZS AWFiS Gdańsk"
+      ],
+      0,
+      "Nazwa MRKS widnieje w tym protokole dwa razy. Pierwsza drużyna wygrała 8:2.[42]",
+      "kronika/14"
+    ]
+  ],
   "heads": [
     [
       4,

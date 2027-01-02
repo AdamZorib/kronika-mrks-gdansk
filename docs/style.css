@@ -435,6 +435,20 @@ dialog::backdrop{background:#031a24ca}
 .sitemap li p{font-size:17px;line-height:1.42;margin:0}
 .sitemap figcaption{margin-top:14px}
 .sitemap figcaption a{text-decoration:underline}
+.quiz{list-style:none;margin:36px 0 0;padding:0;counter-reset:q}
+.quiz li{counter-increment:q;padding:30px 0;border-top:1px solid var(--line)}
+.quiz li:first-child{border-top:2px solid var(--ink)}
+.quiz h2{margin:0;max-width:26ch;font:800 32px/1.08 var(--title);text-wrap:balance}
+.quiz h2::before{content:counter(q);display:block;margin-bottom:8px;color:var(--brick);font:500 14px/1.2 var(--mono)}
+.answers{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 0}
+.answers button{min-height:48px;padding:8px 18px;border:1px solid var(--ink);background:none;color:var(--ink);font:700 20px/1.15 var(--title);text-align:left;cursor:pointer}
+.answers button:hover:not([aria-disabled]){background:var(--ink);color:var(--paper)}
+.answers [aria-disabled]{cursor:default;border-color:var(--line)}
+.answers .ok{background:var(--sea);border-color:var(--sea);color:#fff}
+.answers .miss{border:2px solid var(--brick);color:var(--brick)}
+.verdict:not(:empty){max-width:68ch;margin:20px 0 0}
+.verdict p{margin:0 0 8px}
+.quiz-end{display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between;padding:26px 0;border-top:2px solid var(--ink)}
 .glossary{margin:18px 0 0;border-top:2px solid var(--ink)}
 .glossary>div{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:28px;padding:18px 0;border-bottom:1px solid var(--line);align-items:baseline}
 .glossary dt{font:700 25px/1.12 var(--title);text-wrap:balance}
