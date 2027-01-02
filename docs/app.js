@@ -413,6 +413,22 @@ function records(){
  ${quote('rekordy','Rekordy')}
  <a class="related" href="#mecze"><span class="meta">Wyniki i rywale</span>Mecz po meczu&nbsp;${arrow}</a></section>`;
 }
+// Skąd są informacje, jak je sprawdzamy, jak cytować i gdzie zgłosić błąd.
+function about(){
+ const csv=[['medale','medale'],['sezony','sezony'],['mecze','mecze'],['sklady','składy'],['zrodla','źródła'],['prasa','prasa']];
+ return `<article class="reader"><div class="crumb"><a href="#start">← Strona główna</a></div>
+ ${section('Źródła, cytowanie, kontakt','O kronice','Kronika opisuje tenis stołowy w MRKS Gdańsk i w klubach, z których powstał. Układamy ją z gazet, protokołów ligowych i sprawozdań klubu.')}
+ <div class="prose"><h2>Skąd są informacje</h2><p>Mały numer przy zdaniu prowadzi do opisu źródła. Większość opisów ma link do skanu, protokołu albo strony, na której można sprawdzić dany fakt. <a class="more" href="#zrodla">Zobacz spis źródeł&nbsp;${arrow}</a></p>
+ <p>Dawne gazety przeszukuje program, który rozpoznaje tekst na skanach. Często myli litery i&nbsp;cyfry, więc nazwiska i&nbsp;wyniki porównujemy ze skanem. <a class="more" href="#roczniki">Zobacz, które numery przejrzano&nbsp;${arrow}</a></p>
+ <h2>Jak czytać niepewne miejsca</h2><p>Gdy źródła podają różne wyniki, zapisujemy obie wersje. „Prawdopodobnie” oznacza, że coś wynika ze źródeł, ale żadne nie mówi tego wprost. Inicjałów nie rozwijamy, dopóki nie znamy imienia.</p>
+ <p>Jeśli brakuje sezonu, meczu lub nazwiska, to znaczy, że nie mamy źródła. <a class="more" href="#pytania">Zobacz, czego szukamy&nbsp;${arrow}</a></p>
+ <h2>Widzisz błąd?</h2><p>Napisz do klubu. Podaj adres strony, zdanie do poprawy i, jeśli możesz, dokument albo nazwisko osoby, która to pamięta. Tak samo zgłoś informację lub zdjęcie, które dotyczy Ciebie i&nbsp;wymaga zmiany.</p>
+ <div class="cta">${link('https://www.mrks.pl/kontakt/','Skontaktuj się z klubem','btn')}</div>
+ <h2>Jak cytować</h2><p>Pod rozdziałami i&nbsp;zestawieniami jest przycisk „Zacytuj”, który przygotuje opis z&nbsp;adresem i&nbsp;datą. Przy pojedynczym fakcie podaj też źródło z&nbsp;przypisu.</p>
+ <p>Zestawienia można pobrać jako pliki CSV i&nbsp;otworzyć w&nbsp;arkuszu: ${csv.map(([f,n])=>`<a href="dane/${f}.csv" download class="more">${n}</a>`).join(', ')}.</p>
+ <h2>Prywatność</h2><p>Strona nie używa plików cookie i&nbsp;nie śledzi czytelników. Działa na serwerach GitHub Pages, które zapisują adresy IP ze względów bezpieczeństwa.</p></div>
+ <a class="related" href="#nowosci"><span class="meta">Uzupełnienia i poprawki</span>Co nowego w kronice&nbsp;${arrow}</a></article>`;
+}
 // Quiz z faktów opisanych w rozdziałach. Odpowiedzi pamięta do zamknięcia karty.
 let picked=[];
 const answers=i=>D.quiz[i][1].map((a,k)=>{const on=picked[i]!==undefined,ok=k===D.quiz[i][2];return `<button type="button" data-answer="${i}-${k}"${on?' aria-disabled="true"':''} aria-pressed="${picked[i]===k}"${on&&ok?' class="ok"':on&&picked[i]===k?' class="miss"':''}>${esc(a)}</button>`;}).join('');
@@ -462,8 +478,8 @@ function leagueRecord(full){
  const w=rows.reduce((s,r)=>s+r[2],0),l=rows.reduce((s,r)=>s+r[3],0);
  return `<h2 class="gap">Bilans w lidze</h2>${scoreTable(['Sezon','Liga','Wygrane','Przegrane'],[...rows,...(rows.length>1?[['Razem','',w,l]]:[])],'Bilans ligowy')}<p class="note">Pojedynki singlowe w barwach MRKS. <a class="more" href="#sklady">Zobacz całą drużynę&nbsp;${arrow}</a></p>`;
 }
-const kinds={quiz:'Quiz',trenerzy:'Trenerzy i prezesi',slowniczek:'Słowniczek',mecze:'Mecze',rekordy:'Rekordy',sklady:'Składy',archiwum:'Archiwum prasy',skrot:'Skrót',osoby:'Indeks osób',sezony:'Sezony',sale:'Sale',medale:'Medale',kalendarium:'Kalendarium',pytania:'Pytania',sezon:'Sezon',kronika:'Rozdział',ludzie:'Portret',zdjecia:'Fotografia',prasa:'Wycinki',poczatki:'Początki'};
-const titleOf=path=>{const [k,n]=path.split('/');return k==='kronika'?D.chapters[n-1].title:k==='ludzie'?names[n-1]:k==='zdjecia'?D.gallery[n-1].title:k==='prasa'?D.papers[n-1].title:k==='pytania'&&asked(n)?asked(n)[0]:({skrot:'Historia w trzy minuty',mecze:'Mecz po meczu',sklady:'Kto grał w lidze',rekordy:'Rekordy',quiz:'Co wiesz o MRKS?',trenerzy:'Trenerzy i prezesi',slowniczek:'Słowniczek',sezony:'Sezon po sezonie',sale:'Gdzie grała sekcja',medale:'Medale i tytuły',kalendarium:'Kalendarium',pytania:'Czego jeszcze nie wiemy'})[k]||'Kiedy powstała sekcja?';};
+const kinds={'opis':'O kronice',quiz:'Quiz',trenerzy:'Trenerzy i prezesi',slowniczek:'Słowniczek',mecze:'Mecze',rekordy:'Rekordy',sklady:'Składy',archiwum:'Archiwum prasy',skrot:'Skrót',osoby:'Indeks osób',sezony:'Sezony',sale:'Sale',medale:'Medale',kalendarium:'Kalendarium',pytania:'Pytania',sezon:'Sezon',kronika:'Rozdział',ludzie:'Portret',zdjecia:'Fotografia',prasa:'Wycinki',poczatki:'Początki'};
+const titleOf=path=>{const [k,n]=path.split('/');return k==='kronika'?D.chapters[n-1].title:k==='ludzie'?names[n-1]:k==='zdjecia'?D.gallery[n-1].title:k==='prasa'?D.papers[n-1].title:k==='pytania'&&asked(n)?asked(n)[0]:({skrot:'Historia w trzy minuty',mecze:'Mecz po meczu',sklady:'Kto grał w lidze',rekordy:'Rekordy','opis':'O kronice',quiz:'Co wiesz o MRKS?',trenerzy:'Trenerzy i prezesi',slowniczek:'Słowniczek',sezony:'Sezon po sezonie',sale:'Gdzie grała sekcja',medale:'Medale i tytuły',kalendarium:'Kalendarium',pytania:'Czego jeszcze nie wiemy'})[k]||'Kiedy powstała sekcja?';};
 const mentions=paths=>paths.map(p=>{const [k,n]=p.split('/');return `<a href="#${p}" title="${esc(titleOf(p))}">${k==='pytania'&&n?'Pytanie':kinds[k]+(n?' '+n:'')}</a>`;}).join('');
 // Zdania o osobie. Nazwiska odmieniamy, a rodzeństwo rozróżniamy po imieniu w akapicie.
 const L='a-ząćęłńóśźżA-ZĄĆĘŁŃÓŚŹŻ';
@@ -881,7 +897,7 @@ function questions(){
  ${D.questions.map(([q,,,mark,seek])=>`<h2 class="asks"><a href="#pytania/${mark}">${tidy(q)}&nbsp;${arrow}</a></h2>${para(seek)}`).join('')}</div></article>`;
 }
 const routes = {
- medale:[medals,human,D.people.length],kalendarium:[calendar],sezony:[seasons,seasons,2100],sezon:[seasons,season,2100],sale:[halls],mecze:[results,results,2100],sklady:[lineups],rekordy:[records],slowniczek:[glossary],trenerzy:[staff],quiz:[quiz],osoby:[persons,human,D.people.length],pytania:[questions],skrot:[brief],apel:[()=>asked('motlawa-1965')?question(asked('motlawa-1965')):questions()],nowosci:[news],dzien:[()=>day(openDay()),day,1231],
+ medale:[medals,human,D.people.length],kalendarium:[calendar],sezony:[seasons,seasons,2100],sezon:[seasons,season,2100],sale:[halls],mecze:[results,results,2100],sklady:[lineups],rekordy:[records],slowniczek:[glossary],trenerzy:[staff],quiz:[quiz],'opis':[about],osoby:[persons,human,D.people.length],pytania:[questions],skrot:[brief],apel:[()=>asked('motlawa-1965')?question(asked('motlawa-1965')):questions()],nowosci:[news],dzien:[()=>day(openDay()),day,1231],
  start:[home],kronika:[chapters,chapter,D.chapters.length],ludzie:[people,person,D.photos.length],
  zdjecia:[gallery,gallery,views.length],prasa:[press,paper,D.papers.length],zrodla:[sources,sources,D.sources.length-1],
  archiwum:[pressArchive,archiveDetail,D.sources.length-1],roczniki:[issues],poczatki:[origins]
@@ -1160,6 +1176,7 @@ entry('mecze','Kronika','Mecz po meczu',D.matches.map(r=>`${squadName(r[2])}, ${
 [...rivals].map(([s,name])=>[s,name,D.matches.filter(r=>r[3]===name)]).sort((a,b)=>b[2].length-a[2].length).forEach(([s,name,rows])=>entry('mecze/'+s,'Rywal • '+games(rows.length),name,[`${name}: ${balance(rows)}`,...rows.map(r=>`${name} ${r[5]}, ${squadName(r[2])}, ${matchLine(r,true).join(', ')}`).reverse()],'MRKS mecze wyniki bilans'));
 entry('sklady','Kronika','Kto grał w lidze',D.lineups.map(r=>`${r[0]}, ${r[2]}, ${squadName(r[1])}: ${r[5].map(p=>p[0]).join(', ')}`),'składy drużyn i bilanse zawodników');
 entry('rekordy','Kronika','Rekordy',['Najdłuższe serie zwycięstw, najlepszy sezon w singlu, najwięcej wygranych i medali'],'rekord statystyki najlepszy najlepsza najwięcej seria ranking skuteczność');
+entry('opis','Kronika','O kronice',['Skąd są informacje, jak je sprawdzamy, jak cytować i gdzie zgłosić błąd.'],'kontakt błąd poprawka zgłoś prywatność cookies rodo autor redakcja cytowanie pobierz dane csv');
 entry('quiz','Kronika','Co wiesz o MRKS?',['Quiz. Dziesięć pytań o klub, halę i ludzi.'],'quiz zagadki test wiedzy pytania dla dzieci');
 entry('trenerzy','Kronika','Trenerzy i prezesi',D.staff.flatMap(g=>g[1].map(([a,b,c])=>b.join(', ')+', '+a+'. '+c)),'trener prezes wiceprezes szkoleniowiec kierownik zarząd władze klubu');
 entry('slowniczek','Kronika','Słowniczek',[...D.terms.flatMap(g=>g[1].map(([a,b])=>a+'. '+b)),...D.formats.map(f=>f[1]+'. '+f[2])],'słownik hasła skróty pojęcia znaczenie co to zasady punktacja');
