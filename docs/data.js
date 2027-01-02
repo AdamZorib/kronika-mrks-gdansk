@@ -34,7 +34,7 @@ window.MRKS = {
       "title": "Do MRKS z awansem",
       "body": [
         "W sezonie 1968/69 Motława znów wygrała sześć pierwszych spotkań. 6 października 1968 roku pokonała w Miastku Spółdzielcę 10:1.[505] W tym samym miesiącu „Głos Słupski” wydrukował tabelę ligi międzywojewódzkiej po szóstej kolejce. Na czele widniała Motława Gdańsk z bilansem gier 56:10.[5] Miesiąc później „Dziennik Bałtycki” podpowiadał młodym czytelnikom, w których klubach mogą trenować. Przy tenisie stołowym wymienił tylko Start Gdynia i Motławę.[263]",
-        "Jednym z rywali był Start Elbląg. Tym razem gdańszczanie wygrali 11:0. W barwach Motławy występował wychowanek elbląskiego tenisa Adam Giersz, który jeszcze kilka sezonów wcześniej należał do juniorów Startu. Do Gdańska przyjechał na studia.[339] W marcu 1969 roku gazeta podała, że wygrał w Katowicach turniej uczelni ekonomicznych. Reprezentował sopocką WSE.[1117] W 1969 roku został indywidualnym mistrzem Elbląga jako zawodnik Motławy.[3,445] Dla MRKS grał do 1971 roku. Był już wtedy magistrem i asystentem na uczelni. Potem prowadził jeszcze drużynę AZS Uniwersytetu Gdańskiego.[339] Po latach był ministrem sportu.[3]",
+        "Jednym z rywali był Start Elbląg. Tym razem gdańszczanie wygrali 11:0. W barwach Motławy występował wychowanek elbląskiego tenisa Adam Giersz, który jeszcze kilka sezonów wcześniej należał do juniorów Startu. Do Gdańska przyjechał na studia.[339] Zawodnik o nazwisku Giersz grał w grudniu 1967 roku w reprezentacji juniorów okręgu gdańskiego, która pokonała Olsztyn 5:1. Imienia gazeta nie podała.[1147] W marcu 1969 roku gazeta podała, że wygrał w Katowicach turniej uczelni ekonomicznych. Reprezentował sopocką WSE.[1117] W 1969 roku został indywidualnym mistrzem Elbląga jako zawodnik Motławy.[3,445] Dla MRKS grał do 1971 roku. Był już wtedy magistrem i asystentem na uczelni. Potem prowadził jeszcze drużynę AZS Uniwersytetu Gdańskiego.[339] Po latach był ministrem sportu.[3]",
         "Po pierwszej rundzie Motława prowadziła. W marcu 1969 roku miała bilans 14:1 i cztery punkty przewagi nad Czarnymi Szczecin, którzy rozegrali o trzy mecze mniej. Trzy drużyny wycofały się z rozgrywek, zostało dziewięć.[506] O pierwszym miejscu rozstrzygnęły dwa mecze z Czarnymi. Motława wygrała je 6:5 i 9:2, zdobyła mistrzostwo ligi i weszła do II ligi.[637,1,3] W maju 1969 roku „Dziennik Bałtycki” wyróżnił ten awans w relacji z walnego zebrania okręgowego związku. W rozgrywkach drużynowych na Wybrzeżu grało wtedy 161 zespołów i około 1200 osób. Aleksander Mielewczyk, późniejszy trener MRKS, został w nowym zarządzie przewodniczącym wydziału szkolenia.[264]",
         "4 lipca 1969 roku członkowie Motławy i Portowca spotkali się w Morskim Domu Kultury w Nowym Porcie. Powołali Morski Robotniczy Klub Sportowy „Gdańsk”. Pierwszym prezesem został Stanisław Chełstowski, a sprawy sportowe powierzono Feliksowi Zawadzkiemu. Oba kluby miały sekcje piłki nożnej i żeglarstwa. Drugoligową sekcję tenisa stołowego wniosła do MRKS Motława.[1] Następnego dnia „Dziennik Bałtycki” napisał o wspólnym zebraniu, wniosku o fuzji i wyborze nowych władz.[659] W Nowym Porcie grywano rekreacyjnie. Na sierpień 1967 roku ognisko TKKF „Portowiec” zapowiedziało turniej tenisa stołowego dla dzieci i młodzieży, a zapisy przyjmował sekretariat klubu przy Oliwskiej 33.[447]",
         "Na początku sierpnia 1969 roku MRKS zaprosił na turniej piłkarski drużyny podwórkowe z Nowego Portu, Brzeźna, Letniewa i Zielonego Trójkąta. Zapisywał je sekretariat przy ulicy Na Ostrowiu 1, czyli nadal na stoczniowej wyspie. Piłkarze klubu trenowali w Nowym Porcie przy Oliwskiej i w Oliwie przy Kościerskiej.[1031] W połowie miesiąca kajakarz Grzegorz Śledziewski zdobył w Moskwie brązowy medal mistrzostw Europy juniorów na 500 metrów. Gazeta podpisała go „MRKS Gdańsk (d. Motława)”.[1032]"
@@ -50,7 +50,7 @@ window.MRKS = {
         "Magdalena Kucharska była trzykrotną indywidualną mistrzynią Polski z lat pięćdziesiątych. Zestawienie mistrzów podaje lata 1955, 1958 i 1959.[958] Pod koniec 1955 roku, jeszcze jako Skuratowicz, grała w kole Kolejarza przy gdańskim Przedsiębiorstwie Robót Drogowych.[308] W marcu 1957 roku reprezentowała Gedanię, która w drużynowych mistrzostwach Polski zajęła trzecie miejsce. Nie przegrała wtedy żadnej gry.[939] Jesienią 1958 roku wygrała ogólnopolski turniej w Lublinie, a w styczniu 1959 roku zdobyła dla Gedanii dwa tytuły mistrzyni Polski, w singlu i w mikście z Waldemarem Roslanem. Gazeta pisała już o niej Skuratowicz-Kucharska.[940,941,958] Kilkanaście dni później zwyciężyła w mistrzostwach Wybrzeża. Najlepszy wśród mężczyzn był Niedziałkowski, najpewniej ten sam, który w latach siedemdziesiątych grał w MRKS.[942]",
         "W grudniu 1959 roku Magdalena Skuratowicz-Kucharska nadal była w Gedanii. Liczyła, że jej klub będzie trzeci w drużynowych mistrzostwach Polski, za AZS Kraków i Zgrzebnymi Łódź.[1018] W maju 1960 roku pojechała do Warszawy z męską drużyną Gedanii, która walczyła o awans do II ligi. Gazeta zaznaczyła, że gra w niej „już od wielu lat”.[1019] W październiku PZTS wytypował ją na mistrzostwa świata w Chinach. Nie wiemy, czy pojechała.[1020] W listopadzie gazeta podała, że Gedania rozwiązała sekcję, a wszystkie zawodniczki przeszły do gdańskiego AZS. Kucharska wygrała też w Warszawie turniej o puchar „Przeglądu Sportowego”. W finale pokonała Ratzko z Krakowa 3:1.[1021] W styczniu 1961 roku Kucharska została w Toruniu wicemistrzynią Polski w deblu z Kwiatkowską i w mikście z Latuszkiewiczem.[1022]",
         "W lutym 1963 roku Kucharska i Niedziałkowski grali w pierwszoligowym Starcie Gdynia. Zdobyli po punkcie w wygranym 6:1 meczu z Drukarzem Warszawa.[964] W styczniu 1965 roku M. Kucharska ze Startu Gdynia, najpewniej właśnie ona, wygrała mistrzostwa okręgu.[943] W marcu Kucharska i Niedziałkowski zdobyli punkty w meczu ligowym ze Startem Włocławek. Gdynianie zwyciężyli 6:5.[1023] W czerwcu Kucharska zdobyła w Łodzi z drużyną okręgu wicemistrzostwo Polski. Gdańszczanki przegrały tylko z pierwszą reprezentacją Łodzi, 1:5, a Kucharska wywalczyła dla nich siedem punktów.[658] Jesienią Skuratowicz-Kucharska wywalczyła prawo startu w międzynarodowych mistrzostwach Polski w Krakowie.[944]",
-        "Na początku grudnia 1966 roku Magdalena Kucharska i Bogdan Niedziałkowski zagrali w Gdyni w reprezentacji Polski w meczu z Francją. Oboje byli wtedy zawodnikami Startu. Kobiety i mężczyźni wygrali po 3:2. Kucharska pokonała Christiane Delaubert 2:0 i według gazety przesądziła o zwycięstwie kobiet.[1114,1115,1116] W październiku 1968 roku nadal grała w Starcie.[1025]",
+        "Na początku grudnia 1966 roku Magdalena Kucharska i Bogdan Niedziałkowski zagrali w Gdyni w reprezentacji Polski w meczu z Francją. Oboje byli wtedy zawodnikami Startu. Kobiety i mężczyźni wygrali po 3:2. Kucharska pokonała Christiane Delaubert 2:0 i według gazety przesądziła o zwycięstwie kobiet.[1114,1115,1116] W październiku 1968 roku nadal grała w Starcie.[1025] W czerwcu 1969 roku ona i Niedziałkowski zdobyli punkty w meczu I ligi z Hutnikiem Nowa Huta, który Start przegrał 4:6.[1148]",
         "Syn Magdaleny, Leszek Kucharski, przyszedł do MRKS w 1969 roku ze Startu Gdynia, a w 1973 roku odszedł do AZS Uniwersytetu Gdańskiego.[48] Został później olimpijczykiem, a w 1987 roku w parze z Andrzejem Grubbą zdobył brąz mistrzostw świata.[47,48,26] W maju 1982 roku Magdalena Kucharska, już jako trenerka, odebrała w gdańskim Ratuszu Głównomiejskim Złoty Krzyż Zasługi. W imieniu wyróżnionych działaczy, trenerów i sportowców dziękował Weisbrodt.[236] We wrześniu 1985 roku „Dziennik Bałtycki” zapisał ją jako zawodniczkę MRKS. Zajęła wtedy drugie miejsce w wojewódzkim turnieju seniorek.[1005] W marcu 1986 roku wygrała wojewódzki finał turnieju amatorów.[321]",
         "W sezonie 1970/71 MRKS grał w II lidze i przyjmował rywali w sali Gdańskiej Stoczni Remontowej na Ostrowiu. W styczniu pokonał tam Energetyka Łódź 8:3. W lutym gazeta zapowiadała w tym samym miejscu mecz z Elektrykiem Toruń, ale jego wyniku nie znaleźliśmy. Na początku maja drużyna wygrała 10:1 z AZS Białystok.[258,259,260,261] W sierpniu „Głos Nowej Huty” wymienił MRKS wśród ośmiu zespołów, które miały zagrać w barażach o ekstraklasę.[614] We wrześniowym turnieju w Stalowej Woli grało jednak tylko sześć drużyn, bez MRKS. Dlaczego gdańszczan zabrakło, nie wiemy.[663] W następnym sezonie nadal byli w II lidze.[269,664]",
         "W marcu 1972 roku MRKS wygrał obie konkurencje na mistrzostwach okręgu seniorów w Lęborku. Mistrzynią została trzynastoletnia Teresa Zamiela, a drugie miejsce zajęła jej klubowa koleżanka, czternastoletnia Grażyna Mioduszewska. Wśród mężczyzn zwyciężył Bogdan Niedziałkowski.[267] W 1966 roku grał w Starcie Gdynia, a „Dziennik Bałtycki” nazwał go później byłym reprezentantem Polski.[1024,1027] Pod koniec kwietnia 1972 roku drużyna MRKS przegrała w sali stoczni remontowej mecz II ligi z Polonią Warszawa 4:7. Dwa punkty zdobył Niedziałkowski, po jednym Zamiela i Weisbrodt. Kobiety i mężczyźni grali więc w jednym zespole.[268,269] W tym samym roku Zamiela grała z Małgorzatą Urbańską w reprezentacji Polski na mistrzostwach Europy kadetek w Vejle. Lista PZTS podaje brązowy medal drużyny, a Urbańska wspominała czwarte miejsce.[887,888]",
@@ -130,7 +130,7 @@ window.MRKS = {
         "W sezonie 1986/87 mężczyźni grali już w II lidze. W weekend 20 i 21 grudnia przegrali dwa razy z drugą drużyną AZS AWF, 5:10 i 3:10, a potem dwa razy z Sanem Poznań. Po pierwszej rundzie byli czwarci wśród sześciu drużyn, z ośmioma punktami i bilansem gier 76:79.[695,1101,697,1068] W Lęborku po porażce 5:10 wygrali z Pogonią 10:8. W pierwszym z tych meczów Piński wygrał dwie gry, a w drugim trzy.[698] Po dwóch zwycięstwach 10:7 nad Stellą Gniezno mieli w lutym tyle samo punktów co Pogoń. Prowadziły rezerwy AZS AWF, ale nie miały prawa awansu, więc o baraże walczyły MRKS i Pogoń.[699]",
         "W dwóch ostatnich kolejkach sezonu 1986/87 MRKS zremisował z akademikami 9:9, wygrał z nimi 10:6, a San pokonał 10:4 i 10:3. Skończył sezon na drugim miejscu z 23 punktami. Pogoń miała o trzy mniej.[322,350,700] Turniej barażowy o I ligę rozegrano w maju w Chrzanowie. MRKS przegrał wszystkie mecze, z Wawelem Wirek 1:10, a z Wartą Gorzów i Bronią Radom po 3:10. Awansował Wawel.[467]",
         "Sezon 1987/88 drużyna mężczyzn zaczęła w Gnieźnie. Ze Stellą wygrała 10:6, z Pogonią Lębork 10:8, a Warcie Gorzów uległa 2:10.[513] W turnieju w Gdańsku przegrała z rezerwami AZS AWF 8:10 i ze Spójnią Warszawa 5:10. Była wtedy szósta wśród ośmiu drużyn.[514] W listopadzie, w turnieju we Włocławku, zremisowała z MZKS Płońsk 9:9 i przegrała ze Startem Włocławek 4:10.[425,426] Pierwszą rundę skończyła na szóstym miejscu z punktami 4:9. Za wysoką porażkę odejmowano wtedy punkt.[1011] Wiosną 1988 roku w finałowej czwórce jej zabrakło.[703] Tenisistek MRKS w tabeli II ligi z grudnia 1987 roku nie było. Gazeta wymieniła w niej osiem innych drużyn.[1011] Kobiety grały szczebel niżej, w rozgrywkach strefy pomorskiej. Weszły do finałowej czwórki i zajęły czwarte miejsce wśród dziesięciu zespołów. Wygrał Technik Sobowidz.[1126]",
-        "Jesienią 1988 roku mężczyźni nadal grali w II lidze. Na 30 października zapowiedziano derby z rezerwami AZS AWF. Wyniku nie znaleźliśmy.[1037] W grudniu drużyna była siódma wśród ośmiu zespołów.[427] Na początku marca 1989 roku „Głos Pomorza” podał wynik meczu MRKS z Pogonią Lębork, 7:10. Do finałowej czwórki weszła Pogoń, a MRKS znów nie.[712,704]",
+        "Jesienią 1988 roku mężczyźni nadal grali w II lidze. Na 30 października zapowiedziano derby z rezerwami AZS AWF. Wyniku nie znaleźliśmy.[1037] W grudniu drużyna była siódma wśród ośmiu zespołów.[427] Na 21 i 22 stycznia zapowiedziano w Oliwie mecz ze Startem Włocławek.[1149] Na początku marca 1989 roku „Głos Pomorza” podał wynik meczu MRKS z Pogonią Lębork, 7:10. Do finałowej czwórki weszła Pogoń, a MRKS znów nie.[712,704]",
         "Trzecia drużyna MRKS wygrała w sezonie 1988/89 gdańską ligę okręgową mężczyzn. W końcowej tabeli z czerwca 1989 roku wyprzedziła Ognisko Kartuzy, MKS Sopot i pięć innych zespołów.[1094]",
         "W czerwcu 1989 roku „Dziennik Bałtycki” napisał, że rada pracownicza Gdańskiej Stoczni Remontowej postanowiła przestać dotować klub. Obiekty utrzymywane przez stocznię miały zostać wydzierżawione lub sprzedane. MRKS miał wtedy około 600 członków. Prowadził szkółki dla najmłodszych, a korzystał ze stadionu, torów łuczniczych, hali do tenisa stołowego i przystani kajakowej na Ołowiance. Autor artykułu „SOS! dla obiektów i klubu MRKS” pytał, czy po sprzedaży nie powstaną tam składnice i magazyny.[1093]",
         "W sierpniu 1989 roku Janusz Woźniak napisał w „Dzienniku Bałtyckim”, że decyzje stoczni oznaczają „powolną sportową agonię MRKS”. Głównymi sponsorami klubu były wtedy port i stocznia.[1103] W grudniu w obronie klubu stanął wiceprezydent Gdańska Bogdan Kasprzycki. Dowiedział się od MRKS, że stocznia chce przeznaczyć halę przy Meissnera 1 i przystań na Ołowiance na działalność pozasportową. W piśmie do dyrektora przypomniał, że halę oddano stoczni w zarząd z myślą o klubie. Zapowiedział, że miasto odbierze jej ten zarząd, jeśli zmieni sposób korzystania z obiektów. Zgodził się też na ich nieodpłatne przekazanie MRKS.[1104]",
@@ -165,6 +165,7 @@ window.MRKS = {
         "Pod koniec stycznia 1988 roku Sławomir Borkowski, dawny junior MRKS, wygrał w Warszawie mistrzostwa Polski amatorów. W finale pokonał 2:1 Jacka Gąsiorowskiego, kolegę z „Wyspy”. Debla wygrali dwaj inni zawodnicy ogniska, Eugeniusz Górecki i T. Syczyło. Borkowski miał 29 lat i pracował w stoczni jako elektromonter. W klubie grał przez kilka lat. „Mimo iż jest to forma zabawy, bardzo się cieszę z sukcesów w mistrzostwach Polski” – powiedział gazecie. Magdalena Kucharska zdobyła brązowy medal.[1086]",
         "W lutym 1988 roku Magdalena Kucharska zajęła trzecie miejsce w warszawskim turnieju Grand Prix amatorów.[1139] W kolejnym turnieju w Warszawie, opisanym na początku maja, drugi był E. Górecki.[1140] Na sobotę 3 grudnia „Wyspa” zaprosiła do hali MRKS krajową czołówkę. Nagrodą miał być puchar dyrektora Gdańskiej Stoczni Remontowej.[1141]",
         "W grudniu 1988 roku Magdalena Kucharska zdobyła w Oświęcimiu dwa tytuły mistrzyni Polski amatorów, w singlu i w mikście z Eugeniuszem Góreckim. Reprezentowała „Wyspę”. Z tego samego ogniska był Sławomir Borkowski, mistrz ze stycznia. Tym razem zajął czwarte miejsce.[1036]",
+        "W styczniu 1989 roku Eugeniusz Górecki zajął trzecie miejsce w warszawskim turnieju Grand Prix amatorów, a Jacek Gąsiorowski czwarte. Gąsiorowski był też najlepszy wśród oldbojów.[1150] W Kartuzach wśród czterdziestu seniorów zwyciężyli w swoich grupach Sławomir Borkowski i Górecki.[1151]",
         "W marcu 1989 roku drużyna „Wyspy” przegrała w Warszawie 5:9 finał mistrzostw Polski amatorów, choć prowadziła 4:1. Broniła tytułu z poprzedniego roku.[1087] Drugie miejsce zajęła też w 1985 roku po finale przegranym 7:9 oraz w 1986 roku. We wszystkich trzech finałach grali Sławomir Borkowski, Eugeniusz Górecki, Jacek Gąsiorowski i Zbigniew Tietianiec.[1083,1085,1087]",
         "Wiosną 1989 roku amatorzy nadal spotykali się na Zaspie. Na początku kwietnia odbył się tam pierwszy turniej Grand Prix Gdańska.[338] Pod koniec maja „Wyspa” zapraszała na szósty turniej Grand Prix, ostatni przed wakacjami.[213]",
         "W połowie grudnia 1989 roku zawodnicy „Wyspy” przywieźli z mistrzostw Polski amatorów w Jastrzębiu pięć medali. Złote zdobyli Magdalena Kucharska w singlu i Eugeniusz Górecki wśród oldbojów. Tomasz Syczyło był drugi w deblu z Wojciechem Bubieniem z Warszawy. Brązowe medale zdobyli Sławomir Borkowski w singlu i Krzysztof Zgłobicki w deblu z Markiem Andrzejczakiem z Gdyni.[1105]",
@@ -235,7 +236,7 @@ window.MRKS = {
         "Jesienią 1998 roku oba zespoły kobiet grały w II lidze. Pierwszy pokonał Noteć II Inowrocław 8:5 i w Ustce wygrał z miejscowym STS 8:4. W kolejnej rundzie walczył o awans, a rezerwy o miejsca 7–10.[418,419,420,421] W niedzielę 7 marca 1999 roku w Ustce padł remis 7:7. Trzy punkty zdobyła Marta Bastrzyk, dwa Sandra Partyka, po jednym Katarzyna Piastowska i Marta Augustyn.[422]",
         "W kwietniu 1999 roku Skolimowski i Adrian Rybak zdobyli srebro w deblu młodzieżowych mistrzostw Polski w Częstochowie. W singlu Rybak zajął szóste miejsce, a Skolimowski dziewiąte. Na Zaspie Marta Smętek wygrała w tym czasie strefowy turniej kadetek.[380] Miesiąc później Marta Bastrzyk zajęła w Biłgoraju drugie miejsce w singlu Ogólnopolskiej Olimpiady Młodzieży. W deblu z Magdaleną Cichocką z Mrągowa była trzecia.[395,894] Pod koniec maja Smętek została w Ciechanowie podwójną mistrzynią Polski młodziczek. Wygrała singla, a debla razem z Małgorzatą Sadowską z Chełmna.[895]",
         "W hali grali też amatorzy. Cykl turniejów open zaproponował „Dziennikowi Bałtyckiemu” w 1993 roku Aleksander Mielewczyk. Gazeta objęła go patronatem, bo zagrać mógł każdy.[348] W pierwszym turnieju, na początku września, grało 41 osób. Wygrał Zbigniew Kucharski.[652] W październiku o mistrzostwo walczyli na Zaspie trójmiejscy dziennikarze. Wygrał Włodzimierz Machnikowski z Polskiego Radia Gdańsk. Prezesem MRKS był wtedy Włodzimierz Schmidt.[654,674] Szósty turniej amatorów, w listopadzie, wygrał czternastoletni Karol Skolimowski.[677]",
-        "W sezonie 1993/94 odbyło się szesnaście turniejów, a sklasyfikowano 249 osób.[348] W marcu do czołówki po raz pierwszy weszła kobieta. Anna Smykowska, wtedy juniorka MRKS, zajęła czwarte miejsce. Wygrał Karol Skolimowski przed Tomaszem Jaroszem.[342] W całym cyklu zwyciężył Michał Górecki przed Skolimowskim.[346] Za seniora imprezy uchodził sześćdziesięciosiedmioletni Henryk Kopowski, który wykładał matematykę na Uniwersytecie Gdańskim. W tenisa stołowego zaczął grać po pięćdziesiątce.[348]",
+        "W sezonie 1993/94 odbyło się szesnaście turniejów, a sklasyfikowano 249 osób.[348] W marcu do czołówki po raz pierwszy weszła kobieta. Anna Smykowska, wtedy juniorka MRKS, zajęła czwarte miejsce. Wygrał Karol Skolimowski przed Tomaszem Jaroszem.[342] W całym cyklu zwyciężył Michał Górecki przed Skolimowskim.[346] Za seniora imprezy uchodził sześćdziesięciosiedmioletni Henryk Kopowski, który wykładał matematykę na Uniwersytecie Gdańskim. W tenisa stołowego zaczął grać po pięćdziesiątce.[348] W 1991 roku ta sama gazeta zapisała jego nazwisko jako Koprowski. Marzył wtedy o starcie w mistrzostwach świata amatorów i nie chciał grać w osobnej grupie dla starszych.[1152]",
         "W sezonie 1994/95 wpisowe wynosiło 4 zł, a z turnieju odpadało się dopiero po czwartej porażce. Razem z Mielewczykiem zawody prowadzili Maria i Bronisław Zygmanowscy, Małgorzata i Aleksander Kichowie oraz Iwona Jarosz.[229] Na pierwszy turniej, we wrześniu 1994 roku, przyszły 73 osoby. Do początku grudnia rozegrano siedem turniejów, a pięć z nich wygrał Skolimowski.[973,974,975,977,978] Na ostatni turniej 1994 roku przyszły 64 osoby.[676] W lutym 1995 roku Mielewczyk dostał nagrodę wojewody za szkolenie i upowszechnianie sportu.[653] Rok później graczy podzielono na dwie grupy wiekowe. Wśród młodszych wygrał Kacper Kubisiak, a wśród starszych Zygmunt Dzięgielewski.[381]",
         "W trzecim turnieju sezonu 1996/97 zagrało 90 osób, a w czwartym, w listopadzie, 104. Grano wtedy do dziewiątej wieczorem.[412,864] Na każdy z szesnastu turniejów przychodziło około 70 osób.[222] Pod koniec marca 1997 roku z powodu remontu hali nie znano jeszcze dokładnych terminów dalszych turniejów. Najbliższy planowano na 5 kwietnia.[341]",
         "Aleksander Mielewczyk, który te zawody wymyślił, nie doczekał zakończenia cyklu w maju 1997 roku. Zmarł nagle 5 lutego tego roku, w wieku 63 lat. Pogrzeb wyznaczono na 8 lutego na cmentarzu Srebrzysko.[834,835] „Dziennik Bałtycki” przypomniał, że Mielewczyk od początku był związany z jednym klubem, najpierw Motławą, potem MRKS, i że na gdańskiej AWF szkolił trenerów i instruktorów.[834] Okręgowy związek żegnał wieloletniego wiceprezesa, a Polski Związek Tenisa Stołowego współtwórcę gdańskiej szkoły tenisa stołowego. Osobny nekrolog podpisali Andrzej Grubba, Tadeusz Klimkowski oraz Elżbieta i Adam Gierszowie.[836,837,838] Prowadzenie turniejów przejęli Zygmanowski i Aleksander Kich, a prezes MRKS Stanisław Pszczółkowski obiecał, że klub nadal będzie użyczał hali.[325]",
@@ -5385,6 +5386,30 @@ window.MRKS = {
     [
       "„Dziennik Bałtycki”, 23 XI 1982, nr 229, s. 2, Tenis stołowy, turniej w Gdyni.",
       "https://bibliotekacyfrowa.eu/Content/45396/outimg-0001.pdf#page=2"
+    ],
+    [
+      "„Dziennik Bałtycki”, 28 XII 1967, nr 305, s. 2, Międzyokręgowe spotkania gdańskich pingpongistów.",
+      "https://bibliotekacyfrowa.eu/Content/27186/28707-0001.pdf#page=2"
+    ],
+    [
+      "„Dziennik Bałtycki”, 8–9 VI 1969, nr 135, s. 2, Pingpongiści Startu przegrali z Hutnikiem.",
+      "https://bibliotekacyfrowa.eu/Content/29888/32085-0001.pdf#page=2"
+    ],
+    [
+      "„Dziennik Bałtycki”, 21–22 I 1989, nr 18, s. 6, zapowiedź meczów II ligi mężczyzn.",
+      "https://bibliotekacyfrowa.eu/Content/51176/outimg-0001.pdf#page=6"
+    ],
+    [
+      "„Dziennik Bałtycki”, 24 I 1989, nr 20, s. 2, Grand Prix amatorów.",
+      "https://bibliotekacyfrowa.eu/Content/51178/outimg-0001.pdf#page=2"
+    ],
+    [
+      "„Dziennik Bałtycki”, 25 I 1989, nr 21, s. 2, pierwszy turniej Grand Prix Kartuz.",
+      "https://bibliotekacyfrowa.eu/Content/51179/outimg-0001.pdf#page=2"
+    ],
+    [
+      "„Dziennik Bałtycki”, 4 II 1991, nr 29, s. 8, Marzenia „dziadka”.",
+      "https://bibliotekacyfrowa.eu/Content/52577/55641.pdf#page=8"
     ]
   ],
   "extra39": [
@@ -12873,6 +12898,12 @@ window.MRKS = {
   "news": [
     [
       "2 I 2027",
+      "Kiedy Kucharska i Niedziałkowski grali w Starcie",
+      "Oboje punktowali w I lidze dla gdyńskiego Startu jeszcze w czerwcu 1969 roku.",
+      "kronika/4"
+    ],
+    [
+      "2 I 2027",
       "Gdzie grali dawni zawodnicy",
       "Na początku lat osiemdziesiątych Janusz Bilik i Bogdan Niedziałkowski przychodzili do gdańskiego ogniska „Dębinki”. Dopisaliśmy też wygraną Ewy Kobylarz w igrzyskach szkolnych.",
       "kronika/5"
@@ -16997,6 +17028,30 @@ window.MRKS = {
     "1146": [
       "Gąsiorowski i Bilik na podium w Gdyni",
       "Wygrał Józef Motowidło z „Dokera”. Turniej był otwarty dla osób niezrzeszonych w PZTS."
+    ],
+    "1149": [
+      "MRKS – Start Włocławek w Oliwie",
+      "Mecze II ligi zapowiedziano na sobotę i niedzielę w hali nr 2 gdańskiej AWF. Grały tam też rezerwy AZS."
+    ],
+    "1150": [
+      "Górecki trzeci, Gąsiorowski czwarty",
+      "Pierwszy w 1989 roku turniej Grand Prix w Warszawie wygrał W. Strzemiński. M. Andrzejczak z „Dokera” był drugi."
+    ],
+    "1151": [
+      "„Wyspa” wygrywa w Kartuzach",
+      "Borkowski był najlepszy wśród młodszych seniorów, a Górecki wśród starszych. Grał też 72-letni Alfons Domarecki z Bydgoszczy."
+    ],
+    "1147": [
+      "Juniorzy Gdańska wygrywają z Olsztynem",
+      "Młodzicy przegrali 4:5, juniorzy wygrali 5:1. Według gazety były to pierwsze takie mecze w historii okręgu."
+    ],
+    "1148": [
+      "Kucharska i Niedziałkowski jeszcze w Starcie",
+      "Start Gdynia przegrał u siebie z Hutnikiem Nowa Huta 4:6 w meczu I ligi."
+    ],
+    "1152": [
+      "„Dziadek” chce na mistrzostwa świata",
+      "Emerytowany wykładowca matematyki od lat grał w turniejach amatorów. Wyjazd miał opłacić syn."
     ]
   },
   "matches": [
@@ -31381,13 +31436,13 @@ window.MRKS = {
     ],
     [
       5,
-      71,
+      72,
       "Smykowska, Kich i druga liga",
       "Lata 1990–1993, złoto Dariusza Kicha na spartakiadzie i utrata dwóch sponsorów."
     ],
     [
       5,
-      86,
+      87,
       "Kich i Piński po latach",
       "Medale mistrzostw Europy kadetów, ekstraklasy i mistrzostw Polski weteranów."
     ],
