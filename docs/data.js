@@ -126,6 +126,8 @@ window.MRKS = {
         "W dwóch ostatnich kolejkach sezonu 1986/87 MRKS zremisował z akademikami 9:9, wygrał z nimi 10:6, a San pokonał 10:4 i 10:3. Skończył sezon na drugim miejscu z 23 punktami. Pogoń miała o trzy mniej.[322,350,700] Turniej barażowy o I ligę rozegrano w maju w Chrzanowie. MRKS przegrał wszystkie mecze, z Wawelem Wirek 1:10, a z Wartą Gorzów i Bronią Radom po 3:10. Awansował Wawel.[467]",
         "Sezon 1987/88 drużyna mężczyzn zaczęła w Gnieźnie. Ze Stellą wygrała 10:6, z Pogonią Lębork 10:8, a Warcie Gorzów uległa 2:10.[513] W turnieju w Gdańsku przegrała z rezerwami AZS AWF 8:10 i ze Spójnią Warszawa 5:10. Była wtedy szósta wśród ośmiu drużyn.[514] W listopadzie, w turnieju we Włocławku, zremisowała z MZKS Płońsk 9:9 i przegrała ze Startem Włocławek 4:10.[425,426] Pierwszą rundę skończyła na szóstym miejscu z punktami 4:9. Za wysoką porażkę odejmowano wtedy punkt.[1011] Wiosną 1988 roku w finałowej czwórce jej zabrakło.[703] Tenisistek MRKS w tabeli II ligi z grudnia 1987 roku nie było. Gazeta wymieniła w niej osiem innych drużyn.[1011]",
         "Jesienią 1988 roku mężczyźni nadal grali w II lidze. Na 30 października zapowiedziano derby z rezerwami AZS AWF. Wyniku nie znaleźliśmy.[1037] W grudniu drużyna była siódma wśród ośmiu zespołów.[427] Na początku marca 1989 roku „Głos Pomorza” podał wynik meczu MRKS z Pogonią Lębork, 7:10. Do finałowej czwórki weszła Pogoń, a MRKS znów nie.[712,704]",
+        "Trzecia drużyna MRKS wygrała w sezonie 1988/89 gdańską ligę okręgową mężczyzn. W końcowej tabeli z czerwca 1989 roku wyprzedziła Ognisko Kartuzy, MKS Sopot i pięć innych zespołów.[1094]",
+        "W czerwcu 1989 roku „Dziennik Bałtycki” napisał, że rada pracownicza Gdańskiej Stoczni Remontowej postanowiła przestać dotować klub. Obiekty utrzymywane przez stocznię miały zostać wydzierżawione lub sprzedane. MRKS miał wtedy około 600 członków. Prowadził szkółki dla najmłodszych, a korzystał ze stadionu, torów łuczniczych, hali do tenisa stołowego i przystani kajakowej na Ołowiance. Autor artykułu „SOS! dla obiektów i klubu MRKS” pytał, czy po sprzedaży nie powstaną tam składnice i magazyny.[1093]",
         "Pod koniec marca 1990 roku MRKS przegrał w II lidze ze Stalą Stocznią Szczecin 3:10 i z Wartą Gorzów 7:10. W kwietniu pokonał w Gdańsku Pogoń Lębork 10:5, a z Mlexerem Elbląg wygrał 10:1. Zebrał 12 punktów, tyle samo co rezerwy AZS AWF. Obie gdańskie drużyny, Pogoń i Mlexer trafiły do grupy spadkowej.[705,706] Na 12 maja w Oliwie zapowiedziano dwa kolejne spotkania MRKS. Gdańszczanie pokonali Pogoń Lębork 10:6 i AZS AWF II Gdańsk 10:5. Przed ostatnim turniejem prowadzili w grupie spadkowej z szesnastoma punktami.[386,428]",
         "We wrześniu 1984 roku Katarzyna Mielewczyk wygrała wojewódzki turniej klasyfikacyjny juniorek młodszych, a Izabela Kotarba była druga. Te same miejsca zajęły potem w turnieju makroregionu „Pomorze”, w którym grało 128 zawodniczek i zawodników.[214,215] W grudniu w turnieju klasyfikacyjnym grało 120 osób. Kotarba wygrała wśród juniorek młodszych i była trzecia wśród juniorek, a w grupie juniorów zwyciężył Piński.[1029] W marcu 1985 roku MRKS miał trzech juniorów w pierwszej czwórce turnieju klasyfikacyjnego. Zwyciężył Andrzej Truszczyński, trzeci był Grzegorz Rutkowski, a czwarty Piński. Juniorki młodsze wygrały drużynowo wojewódzką spartakiadę.[219,220] W drużynowych mistrzostwach okręgu juniorzy MRKS zajęli drugie miejsce, za AZS AWF.[1045]",
         "W kwietniu 1985 roku Krzysztof Piński został mistrzem województwa juniorów. Wśród juniorek wygrała Katarzyna Mielewczyk, a wśród juniorek młodszych Izabela Kotarba. Razem zwyciężyły w deblu juniorek młodszych, a Kotarba z Pińskim w mikście juniorów.[1053] Pod koniec miesiąca na Zaspie przez trzy dni grano w eliminacjach makroregionu pomorskiego do Ogólnopolskiej Spartakiady Młodzieży i drużynowych mistrzostw Polski. Kotarba i Mielewczyk wygrały debla, a drużyna MRKS turniej juniorek młodszych. Drugie miejsca zajęli Piński w singlu, Piński z Grzegorzem Rutkowskim w deblu i zespół juniorów.[1054] Na spartakiadzie w maju Mielewczyk i Kotarba były szóste w deblu.[1055]",
@@ -5149,6 +5151,14 @@ window.MRKS = {
     [
       "„Dziennik Bałtycki”, 24 IX 1992, nr 225, s. 2, Grand Prix Gdańska amatorów w tenisie stołowym.",
       "https://bibliotekacyfrowa.eu/Content/54629/57045.pdf#page=2"
+    ],
+    [
+      "„Dziennik Bałtycki”, 12 VI 1989, nr 135, s. 6, SOS! dla obiektów i klubu MRKS.",
+      "https://bibliotekacyfrowa.eu/Content/51294/outimg-0001.pdf#page=6"
+    ],
+    [
+      "„Dziennik Bałtycki”, 24–25 VI 1989, nr 146, s. 2, Przy stołach pingpongowych.",
+      "https://bibliotekacyfrowa.eu/Content/51305/outimg-0001.pdf#page=2"
     ]
   ],
   "extra39": [
@@ -12601,6 +12611,12 @@ window.MRKS = {
   "news": [
     [
       "2 I 2027",
+      "Klub bez dotacji stoczni",
+      "W czerwcu 1989 roku rada pracownicza stoczni postanowiła nie dotować już MRKS. Trzecia drużyna wygrała wtedy ligę okręgową.",
+      "kronika/5"
+    ],
+    [
+      "2 I 2027",
       "Wrzesień 1992 roku na Zaspie",
       "W turniejach na otwarcie sezonu juniorki MRKS zajęły całe podium. Karol Skolimowski wygrał wśród kadetów.",
       "kronika/5"
@@ -16475,6 +16491,14 @@ window.MRKS = {
     "1092": [
       "Jacek Maksoń wygrywa turniej amatorów",
       "Drugi był Eugeniusz Górecki. Razem z Michałem Góreckim wygrał debla, a w klasyfikacji drużyn zwyciężyła „Wyspa”."
+    ],
+    "1093": [
+      "SOS dla klubu i hali",
+      "Rada pracownicza stoczni chce przestać dotować MRKS. Gazeta broni stadionu, hali i przystani klubu, który ma około 600 członków."
+    ],
+    "1094": [
+      "Trzecia drużyna MRKS wygrywa ligę okręgową",
+      "Końcowa tabela ośmiu zespołów. Przy MRKS III wydrukowano punkty 32:4, choć pozostałe drużyny rozegrały po 14 meczów, więc ten bilans jest niepewny."
     ]
   },
   "matches": [
@@ -30819,29 +30843,29 @@ window.MRKS = {
       5,
       19,
       "Liga 1984–1990",
-      "Mężczyźni wracają do II ligi i w 1987 roku grają w barażach o I ligę."
+      "Powrót mężczyzn do II ligi, baraże o I ligę w 1987 roku i zapowiedź końca dotacji stoczni."
     ],
     [
       5,
-      29,
+      31,
       "Turnieje młodzieży i seniorów",
       "Wyniki z turniejów okręgu i strefy w latach 1984–1990."
     ],
     [
       5,
-      45,
+      47,
       "Amatorzy w hali na Zaspie",
       "Stoczniowe ognisko „Wyspa”, turnieje strażaków i mistrzostwa Polski amatorów."
     ],
     [
       5,
-      55,
+      57,
       "Smykowska, Kich i druga liga",
       "Lata 1990–1993, złoto Dariusza Kicha na spartakiadzie i utrata dwóch sponsorów."
     ],
     [
       5,
-      70,
+      72,
       "Kich i Piński po latach",
       "Medale mistrzostw Europy kadetów, ekstraklasy i mistrzostw Polski weteranów."
     ],
