@@ -10,7 +10,7 @@ window.MRKS = {
         "W niedzielę 21 lutego 1965 roku na godz. 10 zwołano walne zebranie Victorii w klubie „Akwen” przy Wałach Piastowskich 24. Członkowie wybrali nową nazwę. Od 1 maja wszyscy zawodnicy Victorii reprezentowali już Motławę. Siedziba pozostała na Ostrowiu. Na czele klubu stanął Stanisław Arasimowicz.[1,2,73]",
         "Najwcześniejszy ślad tenisa stołowego w klubie z Ostrowia pochodzi z 25 lutego 1961 roku. „Dziennik Bałtycki” wydrukował wtedy końcową tabelę klasy A. Victoria Gdańsk zajęła ósme miejsce wśród dziesięciu drużyn. W dziewięciu meczach zdobyła cztery punkty i wygrała 12 z 54 gier. Pierwsze były rezerwy Konradii, drugą była Wisła Tczew. Nazwisk zawodników gazeta nie podała.[1008] Rozgrywki trwały już w grudniu 1960 roku. Mecz kończył się, gdy drużyna wygrała sześć gier, albo remisem 5:5.[1013] Z bilansu wynika więc, że Victoria dwa razy wygrała 6:0 i siedem razy przegrała 0:6. Nie wiemy, ile z tych wyników to walkowery.[1008,1013]",
         "Gazeta nie dopisała, że chodzi o klub stoczniowy, ale tak samo nazywała jego piłkarzy.[72] Pisała też o szachistach, kajakarzach i łucznikach Victorii.[1015,1016,1009,1010] Innego klubu o tej nazwie w mieście nie znaleźliśmy.",
-        "Nie wiemy, kiedy ta drużyna zaczęła grać ani jak długo istniała. W tabeli klasy wojewódzkiej z grudnia 1953 roku jest sześć drużyn, ale koła z Ostrowia wśród nich nie ma.[306] Między 1957 a 1961 rokiem liczba sekcji w województwie spadła ze 129 do 15.[690] Pod koniec 1961 roku w III lidze okręgu grało dwanaście drużyn. Tyle samo było ich w klasie okręgowej w styczniu 1964 roku. Victorii nie ma w żadnej z tych tabel.[714,656] W sezonie 1965/66 Motława miała drużynę juniorów. Dokładnej daty powołania sekcji nie znamy.[1,3,62]"
+        "Nie wiemy, kiedy ta drużyna zaczęła grać ani jak długo istniała. W tabeli klasy wojewódzkiej z grudnia 1953 roku jest sześć drużyn, ale koła z Ostrowia wśród nich nie ma.[306] Między 1957 a 1961 rokiem liczba sekcji w województwie spadła ze 129 do 15.[690] W następnym sezonie, 1961/62, Victorii nie było już ani w III lidze okręgu, ani w dwóch grupach klasy A.[1017] Nie ma jej też w tabeli klasy okręgowej ze stycznia 1964 roku.[656] Przeszukaliśmy dostępne numery „Dziennika Bałtyckiego” z lat 1957–1965 i innych wzmianek o tej drużynie nie znaleźliśmy. W sezonie 1965/66 Motława miała drużynę juniorów. Dokładnej daty powołania sekcji nie znamy.[1,3,62]"
       ]
     },
     {
@@ -4800,6 +4800,10 @@ window.MRKS = {
     [
       "„Dziennik Bałtycki”, 28 II 1961, nr 50, s. 4, Kajakarze Wybrzeża przygotowują się do sezonu.",
       "https://bibliotekacyfrowa.eu/Content/20998/PDF/22759-0001.pdf#page=4"
+    ],
+    [
+      "„Dziennik Bałtycki”, 21 IX 1962, nr 225, s. 3, Tabele wybrzeżowych pingpongistów.",
+      "https://bibliotekacyfrowa.eu/Content/23121/PDF/24598-0001.pdf#page=3"
     ]
   ],
   "extra39": [
@@ -4825,11 +4829,15 @@ window.MRKS = {
     ],
     [
       "Listopad 1961",
-      "Konradia Gdańsk wygrała z Wisłą Tczew 5:1 i po sześciu meczach zajmowała w III lidze drugie miejsce za Polonią. W pełnej tabeli dwunastu drużyn nie ma Victorii.[885] Pod koniec miesiąca zdobyła puchar Malborka. Grali w niej Mikołajczyk, Śmigiel i Zwoliński.[886] O tych trzech zawodnikach nic więcej nie wiemy. W Konradii grał też Ryszard Weisbrodt, zanim trafił do Motławy.[56,4]"
+      "Konradia Gdańsk wygrała z Wisłą Tczew 5:1 i po sześciu meczach zajmowała w III lidze drugie miejsce za Polonią. W pełnej tabeli dwunastu drużyn nie ma Victorii.[885] Pod koniec miesiąca zdobyła puchar Malborka. Grali w niej Mikołajczyk, Śmigiel i Zwoliński.[886] W Konradii grał też Ryszard Weisbrodt, zanim trafił do Motławy.[56,4]"
     ],
     [
       "10–11 grudnia 1961",
       "„Dziennik Bałtycki” wydrukował tabelę III ligi okręgu po pierwszej rundzie. Prowadziła Polonia Gdańsk przed rezerwami Startu Gdynia i Conradią Gdańsk. Wśród dwunastu drużyn nie ma Victorii.[714]"
+    ],
+    [
+      "21 września 1962",
+      "„Dziennik Bałtycki” wydrukował końcowe tabele okręgu za sezon 1961/62. W III lidze grało dwanaście drużyn, w dwóch grupach klasy A razem także dwanaście. Victorii wśród nich nie ma. Tabel niższych klas gazeta nie podała.[1017]"
     ],
     [
       "16 stycznia 1964",
@@ -9413,10 +9421,10 @@ window.MRKS = {
   "questions": [
     [
       "Kiedy powstała sekcja?",
-      "Nie odnaleźliśmy uchwały o jej powołaniu ani wzmianki o pierwszym treningu. Najwcześniejszy ślad to końcowa tabela klasy A z lutego 1961 roku. Victoria, poprzedniczka Motławy, zajęła w niej ósme miejsce wśród dziesięciu drużyn.[1008] Jesienią 1961 roku i zimą 1964 roku w tabelach okręgu już jej nie było.[714,656] Następny ślad to wynik juniorów Motławy z sezonu 1965/66.[3] Nie wiemy, czy sekcja działała przez cały ten czas.",
+      "Nie odnaleźliśmy uchwały o jej powołaniu ani wzmianki o pierwszym treningu. Najwcześniejszy ślad to końcowa tabela klasy A z lutego 1961 roku. Victoria, poprzedniczka Motławy, zajęła w niej ósme miejsce wśród dziesięciu drużyn.[1008] W następnym sezonie nie było jej już ani w III lidze okręgu, ani w klasie A.[1017] Nie ma jej też w tabeli klasy okręgowej ze stycznia 1964 roku.[656] Następny ślad to wynik juniorów Motławy z sezonu 1965/66.[3] Nie wiemy, czy sekcja działała przez cały ten czas.",
       "poczatki",
       "poczatek-sekcji",
-      "Szukamy nazwisk tenisistów stołowych Victorii, uchwały o powołaniu sekcji, legitymacji zawodniczej albo zdjęcia z pierwszych lat."
+      "Szukamy nazwisk tenisistów stołowych Victorii, uchwały o powołaniu sekcji, legitymacji zawodniczej albo zdjęcia z pierwszych lat. Nazwiska mógł podać „Głos Wybrzeża” z zimy 1960/61. Jego skany otworzysz na miejscu w Bibliotece Uniwersytetu Gdańskiego."
     ],
     [
       "Kto grał dla Motławy w sezonie 1965/66?",
@@ -12667,13 +12675,13 @@ window.MRKS = {
       [
         [
           "1957",
-          79,
-          "1, 5–7, 11–13, 17–19, 23, 25, 29–31, 35–37, 41–43, 55, 59–60, 65–67, 71–73, 77–79, 83–85, 89–91, 95–97, 234–235, 239–241, 245–247, 251–253, 257–259, 262–264, 268, 274–276, 280–282, 286–288, 292–294, 298–300, 304–305, 307–308"
+          220,
+          "1–23, 25–46, 55–60, 62–121, 123–130, 205–212, 214–268, 272–308, 310"
         ],
         [
           "1958",
-          88,
-          "1–6, 10–12, 16–18, 22–24, 28–30, 34–36, 40–42, 46–48, 52–54, 58–60, 64–66, 70–72, 76–78, 82–84, 88–90, 94–96, 234, 238–240, 244–246, 250–252, 256–258, 261–263, 267, 273–275, 279–281, 285–287, 291–293, 297–299, 303–305, 308–309"
+          229,
+          "1–97, 99–130, 205–240, 242–267, 271–305, 308–310"
         ],
         [
           "1959",
@@ -12692,23 +12700,23 @@ window.MRKS = {
         ],
         [
           "1962",
-          84,
-          "1–2, 6–8, 12–14, 18–20, 24–26, 30–32, 36–38, 42–44, 48–50, 54–56, 60–62, 66–68, 72–74, 78–80, 84–86, 90–92, 96–97, 235–236, 240–242, 246–248, 252–254, 258–260, 263–265, 269, 275–277, 281–283, 287–289, 293–295, 299–301, 305, 309"
+          232,
+          "1–130, 205–269, 273–309"
         ],
         [
           "1963",
-          67,
-          "1, 5–7, 11–13, 17–19, 23–25, 29–31, 35–37, 41–43, 47–49, 53–55, 59–61, 65, 234–235, 239–241, 245–247, 251–253, 257–259, 262–264, 274–276, 280–282, 286–288, 292–294, 298–300, 304–305, 308"
+          230,
+          "1–130, 205–267, 271–306, 308"
         ],
         [
           "1964",
-          84,
-          "4–6, 10–12, 16–18, 22–24, 28–30, 34–36, 40–42, 46–48, 52–54, 58–60, 64–66, 70–72, 76–78, 82–84, 88–90, 94–96, 238–240, 244–246, 250–252, 256–258, 262–263, 269, 273–275, 279–281, 285–287, 291–293, 297–299, 303–305, 307–309"
+          229,
+          "1–118, 120–130, 205–232, 234–258, 260–265, 269–309"
         ],
         [
           "1965",
-          100,
-          "2–4, 8–10, 14–16, 20–22, 26–28, 32–34, 38–40, 56–58, 62–64, 68–70, 74–76, 80–82, 86–88, 92–94, 98, 206–210, 212, 214–216, 218–219, 221–222, 224, 227–228, 230, 232–234, 238–240, 244–246, 250–252, 254, 257–258, 262–264, 268–270, 274–276, 280–282, 286–288, 292–294, 298–300, 304–306, 309"
+          177,
+          "1–43, 54–101, 103–130, 205–210, 212, 214–216, 218–219, 221–222, 224, 227–228, 230, 232–234, 238–240, 244–246, 250–252, 254, 257–258, 262–264, 268–270, 274–276, 280–282, 286–288, 292–294, 298–300, 304–306, 309"
         ],
         [
           "1966",
@@ -15696,6 +15704,10 @@ window.MRKS = {
     "1016": [
       "Kajakarze Victorii przed sezonem",
       "Gazeta chwaliła działaczy Victorii. Mieli gorsze warunki niż Polonia, a wysyłali zawodników na prawie wszystkie zawody."
+    ],
+    "1017": [
+      "Tabele okręgu za sezon 1961/62",
+      "Końcowe tabele III ligi i dwóch grup klasy A w okręgu gdańskim. III ligę wygrała Polonia Gdańsk. Victorii nie ma w żadnej tabeli."
     ]
   },
   "matches": [

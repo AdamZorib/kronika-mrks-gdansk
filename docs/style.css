@@ -210,9 +210,10 @@ dialog::backdrop{background:#031a24ca}
  :root{--gutter:5vw}
  .head{gap:36px}
  .hero p{max-width:39vw}
+ .hero .cta{max-width:42vw}
  .hero .btn{min-height:50px;padding:0 18px;font-size:19px;gap:16px}
  .dl{font-size:18px}
- .timeline span{font-size:12px}
+ .timeline span{font-size:12px;max-width:11ch;margin-inline:auto}
  footer .wrap{flex-wrap:wrap}
  footer span{display:none}
  .list>a{grid-template-columns:5% 23% 1fr 28px}
@@ -223,7 +224,6 @@ dialog::backdrop{background:#031a24ca}
  .find{padding-left:22px}
  .find span,kbd{display:none}
  .timeline .wrap{width:100%;padding:24px 0}
- .timeline span{max-width:11ch;margin-inline:auto}
  .hero .meta{font-size:11px}
  .hero .cta{gap:16px}
  .hero p{font-size:17px;max-width:42vw}
@@ -248,7 +248,7 @@ dialog::backdrop{background:#031a24ca}
  .heroText{padding:36px 0 0;width:calc(100% - var(--gutter)*2);margin:auto}
  .hero h1{font-size:18.9vw;line-height:.88;margin:19px 0 21px -.022em}
  .hero p{font-size:clamp(17px,4.55vw,21px);line-height:1.4;max-width:36ch}
- .hero .cta{margin-top:21px;gap:22px}
+ .hero .cta{margin-top:21px;gap:22px;max-width:none}
  .hero .btn{min-height:48px;padding-inline:16px}
  .hero .dl{font-size:18px;gap:6px}
  .hero .dl svg{width:19px;height:19px}

@@ -35,7 +35,7 @@ function pager(key,n,coll,label) {
 }
 const part = (key,n,count,name) => `<a class="back" href="#${key}">← ${name}</a><span class="meta">${pad(n)} / ${pad(count)}</span>`;
 const eras = [
- ['1953','Koło na Ostrowiu',1],['1965','Motława',2],['1969','Powstaje MRKS',3],
+ ['1953','Koło na Ostrowiu',1],['1961','Klasa A',1],['1965','Motława',2],['1969','Powstaje MRKS',3],
  ['1984','Hala na Zaspie',5],['2001','Ekstraklasa',8],['2019','Puchar Polski',11],['2026','Derby MRKS',14]
 ];
 const download = `<a class="dl" href="zbiory/Kronika.pdf" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v13m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>Pobierz kronikę w PDF</a>`;
@@ -44,7 +44,7 @@ function home(){
    <div class="heroText">
     <div class="meta flag">Kronika <b>/</b> 1953–2026</div>
     <h1>Od Motławy<br><em>do MRKS</em></h1>
-    <p>W sezonie 1965/66 juniorzy Motławy przegrali ze Startem Elbląg 1:5. W 2019 roku tenisistki MRKS zdobyły Puchar Polski. W kronice znajdziesz wyniki, nazwiska i źródła z lat 1953–2026.</p>
+    <p>${tidy('W 1961 roku Victoria, poprzedniczka Motławy, zajęła ósme miejsce w klasie A. W 2019 roku tenisistki MRKS zdobyły Puchar Polski. W kronice znajdziesz wyniki, nazwiska i źródła z lat 1953–2026.')}</p>
     <div class="cta"><a class="btn" href="#kronika/1">Czytaj kronikę ${arrow}</a>${local?download:'<a class="dl" href="#skrot">Historia w trzy minuty</a>'}</div>
    </div>
    <img class="poster" src="assets/plakat.svg" alt="Rakietka nad stołem na tle żurawi gdańskiej stoczni" width="810" height="620" fetchpriority="high">
