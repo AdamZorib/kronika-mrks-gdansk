@@ -219,7 +219,7 @@ window.MRKS = {
         "W marcu 1997 roku „Dziennik Bałtycki” podał skład dwunastoosobowej kadry województwa na mistrzostwa Polski niepełnosprawnych we Władysławowie. Była w nim siedmioletnia Natalia. Jak wtedy zagrała, nie wiemy.[343] Rok później w Radomiu zajęła w tych mistrzostwach szóste miejsce w singlu kobiet. Przy jej nazwisku gazeta wymieniała dwa kluby, MRKS i Zryw Wejherowo.[324] We wrześniu 1998 roku „Dziennik Bałtycki” napisał o złocie, które zdobyła w Białymstoku w drużynowych mistrzostwach Polski niepełnosprawnych. Grała w zespole Startu Gdańsk, ale gazeta zaznaczyła, że trenuje w MRKS.[860] W październiku 2019 roku minister sportu i turystyki wyróżnił Zygmanowskiego na gali „Pierwszy Trener” za pracę z Partyką.[498]",
         "W listopadzie 1998 roku w hali MRKS zapowiedziano pierwszy ogólnopolski memoriał Mielewczyka dla kadetów i juniorów. Przy tej okazji miała zostać odsłonięta tablica pamiątkowa trenera.[861] W czwartej edycji w 2001 roku najlepszym juniorem został siedemnastoletni Alan Woś z MRKS. Wśród juniorek startowała Sandra Partyka.[19,24]",
         "Sezon 2000/01 tenisistki MRKS zaczęły w I lidze od czterech porażek. Piąty mecz wygrały walkowerem, bo Jedynka Łódź nie dojechała do Gdańska. Pierwsze zwycięstwo przy stole odniosły w listopadzie w Chorzowie, 6:4 z AKS.[780,784] Potem pokonały jeszcze Broń Radom 8:2, a wiosną AKS i Jedynkę, oba zespoły po 7:3. Zajęły piąte miejsce w grupie północnej. Trenerem był Aleksander Kich.[553,557,558,781,788] W lutym 2001 roku Katarzyna Piastowska została mistrzynią Wybrzeża seniorek. Agnieszka Chrząszcz i Marzena Świniarska wygrały debla, a Chrząszcz i Skolimowski miksta.[792]",
-        "W sezonie 2001/02 Sandra i Natalia grały w jednej drużynie. Trener Kacper Kubisiak miał tylko cztery zawodniczki. Obok Sandry i dwunastoletniej Natalii były to Agnieszka Chrząszcz i Marzena Świniarska. W listopadzie w Inowrocławiu przegrywały 0:2, a potem wygrały sześć gier z rzędu i cały mecz 6:4.[181,183] W styczniu w jeden weekend wygrały po 7:3 z wrocławską Akademią Ekonomiczną i w Radomiu z Bronią.[876]",
+        "W sezonie 2001/02 Sandra i Natalia grały w jednej drużynie. Trener Kacper Kubisiak miał tylko cztery zawodniczki. Pierwszy raz poprowadził drużynę we wrześniu, w wygranym 7:3 meczu z Jedynką Łódź.[1050] Obok Sandry i dwunastoletniej Natalii były to Agnieszka Chrząszcz i Marzena Świniarska. W listopadzie w Inowrocławiu przegrywały 0:2, a potem wygrały sześć gier z rzędu i cały mecz 6:4.[181,183] W styczniu w jeden weekend wygrały po 7:3 z wrocławską Akademią Ekonomiczną i w Radomiu z Bronią.[876]",
         "W marcu 2002 roku gdańszczanki zajęły pierwsze miejsce w grupie północnej i zagrały o ekstraklasę z AZS Kielce. Pierwszy mecz przegrały 0:10, więc rewanż w Gdańsku był już formalnością. Przegrały go 1:9.[187,189,567] W sezonie 2002/03 zajęły czwarte miejsce wśród ośmiu drużyn. Szansę na kolejny baraż straciły w marcu, po porażce 1:9 u siebie z LUKS Stawiguda.[772,773]",
         "Natalia miała jedenaście lat, gdy w 2000 roku zagrała w Sydney na igrzyskach paralimpijskich.[21] Rok wcześniej w Pieszczanach zdobyła z drużyną złoto mistrzostw Europy niepełnosprawnych. W 2002 roku w Tajpej została mistrzynią świata w singlu i w drużynie, a rok później w Zagrzebiu powtórzyła oba zwycięstwa w mistrzostwach Europy.[899,900]",
         "Wśród pełnosprawnych rówieśniczek wiosną 2001 roku wygrała mistrzostwa Polski młodziczek w singlu. W deblu z Katarzyną Grzybowską była druga, a w turnieju drużynowym trzecia.[967] W październiku wygrała w Wałczu ogólnopolski turniej klasyfikacyjny bez straty seta.[901] W maju 2003 roku przywiozła z Włoszczowy cztery medale Ogólnopolskiej Olimpiady Młodzieży. Z Natalią Bąk z Nadarzyna wygrała debla. Trzecie miejsca zajęła w singlu, w mikście z Patrykiem Chojnowskim i w drużynie z Justyną Kaciniel.[969] W tym samym roku w Nowym Sadzie zdobyła z Martą Gołotą srebro mistrzostw Europy kadetek w deblu.[887]",
@@ -4929,6 +4929,34 @@ window.MRKS = {
     [
       "„Dziennik Bałtycki”, 13 III 1985, nr 60, s. 2, drużynowe mistrzostwa okręgu juniorek i juniorów w tenisie stołowym.",
       "https://bibliotekacyfrowa.eu/Content/48259/outimg-0001.pdf#page=2"
+    ],
+    [
+      "„Dziennik Bałtycki”, 26 VI 1970, nr 150, s. 2, otwarcie obozu żeglarskiego z udziałem prezesa MRKS.",
+      "https://bibliotekacyfrowa.eu/Content/31914/32564-0001.pdf#page=2"
+    ],
+    [
+      "„Dziennik Bałtycki”, 18 IX 1996, nr 219, s. 18, Salach ma żal, ale winnych brak.",
+      "https://bibliotekacyfrowa.eu/Content/62661/PDF/58029.pdf#page=18"
+    ],
+    [
+      "„Dziennik Bałtycki”, 12 XII 1997, nr 289, s. 17, Pierwsze zwycięstwo MRKS?",
+      "https://bibliotekacyfrowa.eu/Content/64440/58649.pdf#page=17"
+    ],
+    [
+      "„Dziennik Bałtycki”, 21 XI 2000, nr 271, s. 27, Tenis stołowy.",
+      "https://bibliotekacyfrowa.eu/Content/67114/68561.pdf#page=27"
+    ],
+    [
+      "„Dziennik Bałtycki”, 11 IX 2001, nr 212, s. 24, W skrócie: I liga tenisa stołowego.",
+      "https://bibliotekacyfrowa.eu/Content/71146/68843.pdf#page=24"
+    ],
+    [
+      "„Dziennik Bałtycki”, 10 V 2004, nr 108, s. 47, Dwójka z pucharami.",
+      "https://bibliotekacyfrowa.eu/Content/76141/81938.pdf#page=47"
+    ],
+    [
+      "„Dziennik Bałtycki”, 22 V 2006, nr 118, s. 89, Zdobyli nasze puchary.",
+      "https://bibliotekacyfrowa.eu/Content/81260/87793.pdf#page=89"
     ]
   ],
   "extra39": [
@@ -12346,6 +12374,12 @@ window.MRKS = {
   "news": [
     [
       "2 I 2027",
+      "Trenerzy i prezesi MRKS",
+      "Zebraliśmy nazwiska osób, które prowadziły drużyny i klub, od Jerzego Perki w 1957 roku po dzisiejszych trenerów. Zaznaczyliśmy, których lat brakuje.",
+      "trenerzy"
+    ],
+    [
+      "2 I 2027",
       "Krzysztof Piński mistrzem Wybrzeża w 1990 roku",
       "W hali na Zaspie zawodnicy MRKS zajęli wtedy całe podium singla. Dopisaliśmy też strefowy turniej juniorów z 1989 roku oraz mecze i tabele z jesieni 1984 roku.[1041,1038,1039,1040]",
       "kronika/5"
@@ -15968,6 +16002,34 @@ window.MRKS = {
     "1045": [
       "Drużynowe mistrzostwa okręgu",
       "MRKS był drugi za AZS AWF. Gazeta dwa razy napisała „wśród juniorek”, ale drugi raz chodziło o juniorów."
+    ],
+    "1046": [
+      "Prezes MRKS u żeglarzy",
+      "Stanisław Chełstowski, prezes MRKS, był wśród gości otwarcia obozu. Rok wcześniej wybrano go na pierwszego prezesa klubu."
+    ],
+    "1047": [
+      "Łucznik MRKS bez olimpiady",
+      "Robert Salach, łucznik MRKS, nie pojechał na igrzyska do Atlanty. W jego sprawie pismo do posła napisał prezes klubu. Gazeta zapisała jego nazwisko jako Szmidt."
+    ],
+    "1048": [
+      "MRKS czekał na pierwszą wygraną",
+      "Mężczyźni MRKS byli w grudniu 1997 roku ostatni w I lidze. Trener Bronisław Zygmanowski liczył na przełamanie w najbliższą sobotę."
+    ],
+    "1049": [
+      "Kobiety MRKS przed meczem z AKS Chorzów",
+      "Obie drużyny nie miały jeszcze punktu w I lidze. Gdańszczanki prowadził Aleksander Kich."
+    ],
+    "1050": [
+      "Jedynka Łódź – MRKS 3:7",
+      "Kobiety MRKS DGT zaczęły sezon 2001/02 od wygranej na wyjeździe. Kacper Kubisiak poprowadził drużynę po raz pierwszy. Marzena Świniarska zdobyła 2,5 punktu, a Agnieszka Chrząszcz 2."
+    ],
+    "1051": [
+      "Zbigniew Kucharski i Witold Miklaszewski z pucharami",
+      "Koniec jedenastej edycji turniejów amatorów w hali MRKS. W starszej grupie wygrał Zbigniew Kucharski, w młodszej Witold Miklaszewski. Nagrody wręczał między innymi Ryszard Weisbrodt, prezes okręgowego związku i wiceprezes MRKS."
+    ],
+    "1052": [
+      "Zdobyli nasze puchary",
+      "Koniec sezonu 2005/06 w turniejach amatorów w hali MRKS. W grupie od 40 do 60 lat wygrał Zbigniew Kucharski, a wśród starszych Eugeniusz Górecki. Turnieje prowadzili Weisbrodt, Zygmanowski i Jakub Suszek."
     ]
   },
   "matches": [
@@ -29981,6 +30043,146 @@ window.MRKS = {
       "Do trzech wygranych",
       "Ekstraklasa kobiet, we wszystkich trzech sezonach MRKS.",
       "2004/05"
+    ]
+  ],
+  "staff": [
+    [
+      "Trenerzy tenisa stołowego",
+      [
+        [
+          "1982",
+          [
+            "Ryszard Weisbrodt",
+            "Aleksander Mielewczyk"
+          ],
+          "Trenowali tenisistki, które w czerwcu 1982 roku awansowały do I ligi.[11,239]"
+        ],
+        [
+          "Lata osiemdziesiąte",
+          [
+            "Jacek Mielewczyk"
+          ],
+          "Razem z ojcem Aleksandrem i Weisbrodtem trenował Andrzeja Truszczyńskiego.[539]"
+        ],
+        [
+          "1993–1994",
+          [
+            "Ryszard Weisbrodt",
+            "Aleksander Kich"
+          ],
+          "W maju 1993 roku prowadzili młodzież, która wróciła z medalami mistrzostw Polski kadetów. Rok później Weisbrodt był trenerem czterech szesnastolatek walczących o I ligę.[391,345]"
+        ],
+        [
+          "1994–2005",
+          [
+            "Bronisław Zygmanowski"
+          ],
+          "We wrześniu 1994 roku prowadził kobiety w barażach, potem w I i II lidze. W sezonie 1997/98 pomagał mu Aleksander Kich.[626,411,846] Od 1997 roku trenował też mężczyzn, z którymi w 2001 roku awansował do ekstraklasy. W 2004 roku awansowały z nim także kobiety.[1048,203,207]"
+        ],
+        [
+          "2000/01",
+          [
+            "Aleksander Kich"
+          ],
+          "Prowadził kobiety w pierwszym sezonie po powrocie do I ligi.[778,1049,781]"
+        ],
+        [
+          "2001/02",
+          [
+            "Kacper Kubisiak"
+          ],
+          "Objął drużynę kobiet na początku sezonu. Wygrała grupę północną I ligi.[1050,187]"
+        ],
+        [
+          "2019/20",
+          [
+            "Karol Skolimowski",
+            "Krystian Kreft",
+            "Bronisław Zygmanowski",
+            "Agnieszka Kaczmarek",
+            "Marta Krajewska"
+          ],
+          "Klub wymienił ich w sprawozdaniu. Krajewska pracowała z grupą „Sportowe Marzenia”. Koordynatorem sekcji był Ryszard Weisbrodt.[33]"
+        ],
+        [
+          "2022/23",
+          [
+            "Karol Skolimowski",
+            "Krystian Kreft",
+            "Bronisław Zygmanowski",
+            "Agnieszka Kaczmarek"
+          ],
+          "Weisbrodt nadal był koordynatorem.[36]"
+        ]
+      ]
+    ],
+    [
+      "Prezesi i kierownictwo klubu",
+      [
+        [
+          "1957",
+          [
+            "Jerzy Perko"
+          ],
+          "Pierwszy prezes Victorii, poprzedniczki Motławy. Wiceprezesami zostali Antoni Czarnowski i Henryk Dąbrowski.[1]"
+        ],
+        [
+          "1969–1970",
+          [
+            "Stanisław Chełstowski"
+          ],
+          "Pierwszy prezes MRKS, wybrany w lipcu 1969 roku. Sprawy sportowe powierzono Feliksowi Zawadzkiemu. W czerwcu 1970 roku Chełstowski nadal był prezesem.[1,1046]"
+        ],
+        [
+          "1980–1987",
+          [
+            "Aleksander Mielewczyk"
+          ],
+          "Gazeta dwa razy, w sierpniu 1980 i w lutym 1987 roku, przedstawiła go jako wiceprezesa urzędującego.[623,642]"
+        ],
+        [
+          "1991–1996",
+          [
+            "Włodzimierz Schmidt"
+          ],
+          "W styczniu 1991 roku był kierownikiem klubu, a w 1993 i 1996 roku prezesem. Jego nazwisko drukowano też jako Szmidt.[981,654,1047]"
+        ],
+        [
+          "1997",
+          [
+            "Stanisław Pszczółkowski"
+          ],
+          "Prezes klubu w maju 1997 roku.[325]"
+        ],
+        [
+          "2000–2002",
+          [
+            "Jerzy Zeuschner"
+          ],
+          "Prezes klubu w maju 2000 i w maju 2002 roku.[225,827]"
+        ],
+        [
+          "2004–2006",
+          [
+            "Ryszard Weisbrodt"
+          ],
+          "Wiceprezes klubu, a zarazem prezes okręgowego związku tenisa stołowego.[1051,1052]"
+        ],
+        [
+          "2009",
+          [
+            "Edward Ściubidło"
+          ],
+          "Wiceprezes klubu w maju 2009 roku.[816]"
+        ],
+        [
+          "2016",
+          [
+            "Jan Strawiński"
+          ],
+          "Wiceprezes klubu w marcu 2016 roku.[535]"
+        ]
+      ]
     ]
   ],
   "heads": [

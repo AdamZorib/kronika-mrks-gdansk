@@ -88,7 +88,7 @@ function tile(pic,alt,date){
 }
 function chapters(){
  return `<section class="wrap content">${section('15 rozdziałów','Kronika',D.intro)}
- <nav class="shortcuts" aria-label="Przekroje kroniki"><a href="#skrot">Historia w trzy minuty</a><a href="#sezony">Sezon po sezonie</a><a href="#mecze">Mecz po meczu</a><a href="#sklady">Kto grał w lidze</a><a href="#rekordy">Rekordy</a><a href="#kalendarium">Kalendarium</a><a href="#sale">Gdzie grała sekcja</a><a href="#poczatki">Kiedy powstała sekcja?</a><a href="#slowniczek">Słowniczek</a></nav>
+ <nav class="shortcuts" aria-label="Przekroje kroniki"><a href="#skrot">Historia w trzy minuty</a><a href="#sezony">Sezon po sezonie</a><a href="#mecze">Mecz po meczu</a><a href="#sklady">Kto grał w lidze</a><a href="#rekordy">Rekordy</a><a href="#kalendarium">Kalendarium</a><a href="#sale">Gdzie grała sekcja</a><a href="#poczatki">Kiedy powstała sekcja?</a><a href="#trenerzy">Trenerzy i prezesi</a><a href="#slowniczek">Słowniczek</a></nav>
  <div class="list">${D.chapters.map(({date,title},i)=>`<a href="#kronika/${i+1}"><b>${pad(i+1)}</b><span>${date}</span><h2>${esc(title)}</h2>${arrow}</a>`).join('')}</div>
  ${local?`<div class="cta">${download}</div>`:''}</section>`;
 }
@@ -197,6 +197,7 @@ uses('medale',D.medalLead,...D.medalNotes,...D.medals.map(m=>`[${m[7]}]`));
 uses('kalendarium',...D.calendar.map(c=>c[1]));
 uses('skrot',...D.short.map(c=>c[2]));
 uses('sezony',D.seasonNote,...D.seasons.flatMap(s=>[s[1],s[2]]));
+uses('trenerzy',...D.staff.flatMap(g=>g[1].map(t=>t[2])));
 uses('slowniczek',...D.terms.flatMap(g=>g[1].map(t=>t[1])));
 uses('sale',...D.places.map(p=>p[4]),...D.halls.map(h=>h[2]));
 uses('mecze',...D.matches.map(r=>`[${r[7].split(',').filter(n=>/^\d+$/.test(n))}]`));
@@ -412,6 +413,15 @@ function records(){
  ${quote('rekordy','Rekordy')}
  <a class="related" href="#mecze"><span class="meta">Wyniki i rywale</span>Mecz po meczu&nbsp;${arrow}</a></section>`;
 }
+// Trenerzy i kierownictwo klubu z `staff`: okres, nazwiska, zdania z przypisem.
+function staff(){
+ return `<section class="wrap content sources"><a class="back" href="#kronika">← Kronika</a>
+ ${section('Kto prowadził drużyny i klub','Trenerzy i prezesi','Podajemy lata, w których nazwisko pojawia się w gazetach i dokumentach. Ktoś mógł pełnić funkcję dłużej.')}
+ ${D.staff.map(([group,list])=>`<h2 class="gap">${esc(group)}</h2><dl class="glossary">${list.map(([when,who,text])=>`<div><dt><span class="meta">${esc(when)}</span>${who.map(personLink).join('<br>')}</dt><dd>${cite(text)}</dd></div>`).join('')}</dl>`).join('')}
+ <h2 class="gap">Kogo brakuje</h2><p class="note">Nie znaleźliśmy prezesa Motławy, prezesów MRKS z lat 1971–1990 i po 2002 roku ani trenerów drużyn z lat siedemdziesiątych i z lat 2006–2019. Nazwiska i daty można znaleźć na dyplomach, legitymacjach i pismach klubowych. <a class="more" href="#pytania">Zobacz, czego jeszcze szukamy&nbsp;${arrow}</a></p>
+ ${quote('trenerzy','Trenerzy i prezesi')}
+ <a class="related" href="#sale"><span class="meta">Od Ostrowia do Zaspy</span>Gdzie grała sekcja&nbsp;${arrow}</a></section>`;
+}
 // Słowniczek: hasła z `terms`, długość meczu ligowego z `formats`.
 function glossary(){
  return `<section class="wrap content sources"><a class="back" href="#kronika">← Kronika</a>
@@ -428,8 +438,8 @@ function leagueRecord(full){
  const w=rows.reduce((s,r)=>s+r[2],0),l=rows.reduce((s,r)=>s+r[3],0);
  return `<h2 class="gap">Bilans w lidze</h2>${scoreTable(['Sezon','Liga','Wygrane','Przegrane'],[...rows,...(rows.length>1?[['Razem','',w,l]]:[])],'Bilans ligowy')}<p class="note">Pojedynki singlowe w barwach MRKS. <a class="more" href="#sklady">Zobacz całą drużynę&nbsp;${arrow}</a></p>`;
 }
-const kinds={slowniczek:'Słowniczek',mecze:'Mecze',rekordy:'Rekordy',sklady:'Składy',archiwum:'Archiwum prasy',skrot:'Skrót',osoby:'Indeks osób',sezony:'Sezony',sale:'Sale',medale:'Medale',kalendarium:'Kalendarium',pytania:'Pytania',sezon:'Sezon',kronika:'Rozdział',ludzie:'Portret',zdjecia:'Fotografia',prasa:'Wycinki',poczatki:'Początki'};
-const titleOf=path=>{const [k,n]=path.split('/');return k==='kronika'?D.chapters[n-1].title:k==='ludzie'?names[n-1]:k==='zdjecia'?D.gallery[n-1].title:k==='prasa'?D.papers[n-1].title:k==='pytania'&&asked(n)?asked(n)[0]:({skrot:'Historia w trzy minuty',mecze:'Mecz po meczu',sklady:'Kto grał w lidze',rekordy:'Rekordy',slowniczek:'Słowniczek',sezony:'Sezon po sezonie',sale:'Gdzie grała sekcja',medale:'Medale i tytuły',kalendarium:'Kalendarium',pytania:'Czego jeszcze nie wiemy'})[k]||'Kiedy powstała sekcja?';};
+const kinds={trenerzy:'Trenerzy i prezesi',slowniczek:'Słowniczek',mecze:'Mecze',rekordy:'Rekordy',sklady:'Składy',archiwum:'Archiwum prasy',skrot:'Skrót',osoby:'Indeks osób',sezony:'Sezony',sale:'Sale',medale:'Medale',kalendarium:'Kalendarium',pytania:'Pytania',sezon:'Sezon',kronika:'Rozdział',ludzie:'Portret',zdjecia:'Fotografia',prasa:'Wycinki',poczatki:'Początki'};
+const titleOf=path=>{const [k,n]=path.split('/');return k==='kronika'?D.chapters[n-1].title:k==='ludzie'?names[n-1]:k==='zdjecia'?D.gallery[n-1].title:k==='prasa'?D.papers[n-1].title:k==='pytania'&&asked(n)?asked(n)[0]:({skrot:'Historia w trzy minuty',mecze:'Mecz po meczu',sklady:'Kto grał w lidze',rekordy:'Rekordy',trenerzy:'Trenerzy i prezesi',slowniczek:'Słowniczek',sezony:'Sezon po sezonie',sale:'Gdzie grała sekcja',medale:'Medale i tytuły',kalendarium:'Kalendarium',pytania:'Czego jeszcze nie wiemy'})[k]||'Kiedy powstała sekcja?';};
 const mentions=paths=>paths.map(p=>{const [k,n]=p.split('/');return `<a href="#${p}" title="${esc(titleOf(p))}">${k==='pytania'&&n?'Pytanie':kinds[k]+(n?' '+n:'')}</a>`;}).join('');
 // Zdania o osobie. Nazwiska odmieniamy, a rodzeństwo rozróżniamy po imieniu w akapicie.
 const L='a-ząćęłńóśźżA-ZĄĆĘŁŃÓŚŹŻ';
@@ -847,7 +857,7 @@ function questions(){
  ${D.questions.map(([q,,,mark,seek])=>`<h2 class="asks"><a href="#pytania/${mark}">${tidy(q)}&nbsp;${arrow}</a></h2>${para(seek)}`).join('')}</div></article>`;
 }
 const routes = {
- medale:[medals,human,D.people.length],kalendarium:[calendar],sezony:[seasons,seasons,2100],sezon:[seasons,season,2100],sale:[halls],mecze:[results,results,2100],sklady:[lineups],rekordy:[records],slowniczek:[glossary],osoby:[persons,human,D.people.length],pytania:[questions],skrot:[brief],apel:[()=>asked('motlawa-1965')?question(asked('motlawa-1965')):questions()],nowosci:[news],dzien:[()=>day(openDay()),day,1231],
+ medale:[medals,human,D.people.length],kalendarium:[calendar],sezony:[seasons,seasons,2100],sezon:[seasons,season,2100],sale:[halls],mecze:[results,results,2100],sklady:[lineups],rekordy:[records],slowniczek:[glossary],trenerzy:[staff],osoby:[persons,human,D.people.length],pytania:[questions],skrot:[brief],apel:[()=>asked('motlawa-1965')?question(asked('motlawa-1965')):questions()],nowosci:[news],dzien:[()=>day(openDay()),day,1231],
  start:[home],kronika:[chapters,chapter,D.chapters.length],ludzie:[people,person,D.photos.length],
  zdjecia:[gallery,gallery,views.length],prasa:[press,paper,D.papers.length],zrodla:[sources,sources,D.sources.length-1],
  archiwum:[pressArchive,archiveDetail,D.sources.length-1],roczniki:[issues],poczatki:[origins]
@@ -875,7 +885,7 @@ function route(){
  if(key&&k!==key&&key!=='tresc'&&key!=='gora'||id&&!body||!id&&!foe&&!ask&&/[^/]/.test(rest))main.insertAdjacentHTML('afterbegin','<p class="wrap lost">Nie ma strony o takim adresie. Skorzystaj z tej albo z wyszukiwarki.</p>');
  document.title=(foe?foe+' • ':'')+(k==='start'?'Od Motławy do MRKS • Tenis stołowy w Gdańsku':main.querySelector('h1').textContent+' • MRKS Gdańsk');
  nav.querySelectorAll('a').forEach(a=>{
-  const active=({poczatki:'kronika',skrot:'kronika',kalendarium:'kronika',sezony:'kronika',sezon:'kronika',mecze:'kronika',sklady:'kronika',rekordy:'kronika',slowniczek:'kronika',sale:'kronika',dzien:'kronika',pytania:'kronika',apel:'kronika',osoby:'ludzie',roczniki:'archiwum',prasa:'archiwum'})[k]||k;
+  const active=({poczatki:'kronika',skrot:'kronika',kalendarium:'kronika',sezony:'kronika',sezon:'kronika',mecze:'kronika',sklady:'kronika',rekordy:'kronika',slowniczek:'kronika',trenerzy:'kronika',sale:'kronika',dzien:'kronika',pytania:'kronika',apel:'kronika',osoby:'ludzie',roczniki:'archiwum',prasa:'archiwum'})[k]||k;
   if(a.hash==='#'+active) a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');
  });
  const was=history.state;leaving=false;
@@ -1126,6 +1136,7 @@ entry('mecze','Kronika','Mecz po meczu',D.matches.map(r=>`${squadName(r[2])}, ${
 [...rivals].map(([s,name])=>[s,name,D.matches.filter(r=>r[3]===name)]).sort((a,b)=>b[2].length-a[2].length).forEach(([s,name,rows])=>entry('mecze/'+s,'Rywal • '+games(rows.length),name,[`${name}: ${balance(rows)}`,...rows.map(r=>`${name} ${r[5]}, ${squadName(r[2])}, ${matchLine(r,true).join(', ')}`).reverse()],'MRKS mecze wyniki bilans'));
 entry('sklady','Kronika','Kto grał w lidze',D.lineups.map(r=>`${r[0]}, ${r[2]}, ${squadName(r[1])}: ${r[5].map(p=>p[0]).join(', ')}`),'składy drużyn i bilanse zawodników');
 entry('rekordy','Kronika','Rekordy',['Najdłuższe serie zwycięstw, najlepszy sezon w singlu, najwięcej wygranych i medali'],'rekord statystyki najlepszy najlepsza najwięcej seria ranking skuteczność');
+entry('trenerzy','Kronika','Trenerzy i prezesi',D.staff.flatMap(g=>g[1].map(([a,b,c])=>b.join(', ')+', '+a+'. '+c)),'trener prezes wiceprezes szkoleniowiec kierownik zarząd władze klubu');
 entry('slowniczek','Kronika','Słowniczek',[...D.terms.flatMap(g=>g[1].map(([a,b])=>a+'. '+b)),...D.formats.map(f=>f[1]+'. '+f[2])],'słownik hasła skróty pojęcia znaczenie co to zasady punktacja');
 entry('sale','Kronika','Gdzie grała sekcja',[...D.places.map(p=>`${p[3]}, ${p[2]}. ${p[4]}`),...D.halls.map(([a,b,c])=>`${b}, ${a}. ${c}`)],'mapa miejsca adres gdzie');
 entry('pytania','Kwerenda','Czego jeszcze nie wiemy',D.questions.map(q=>q[0]),'kontakt zgłoś wyślij oddać przekazać podarować udostępnić zdjęcie fotografia album dokument pamiątka dyplom skan wspomnienie adres mail email e-mail telefon');

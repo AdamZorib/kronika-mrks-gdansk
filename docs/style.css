@@ -438,6 +438,7 @@ dialog::backdrop{background:#031a24ca}
 .glossary{margin:18px 0 0;border-top:2px solid var(--ink)}
 .glossary>div{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:28px;padding:18px 0;border-bottom:1px solid var(--line);align-items:baseline}
 .glossary dt{font:700 25px/1.12 var(--title);text-wrap:balance}
+.glossary dt .meta{display:block;margin-bottom:6px}
 .glossary dd{margin:0;text-wrap:pretty}
 @media(max-width:700px){.glossary>div{grid-template-columns:1fr;gap:5px}}
 .feats{margin:18px 0 0}
