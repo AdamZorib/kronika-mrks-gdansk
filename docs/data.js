@@ -43,8 +43,10 @@ window.MRKS = {
       "body": [
         "Już w listopadzie 1969 roku w Malborku zawodnicy MRKS wygrali obie konkurencje seniorskie. Wśród kobiet zwyciężyła Magdalena Skuratowicz-Kucharska, wśród mężczyzn Ryszard Weisbrodt. Najlepszym juniorem był syn Magdaleny, Zbigniew. W maju tego roku gazeta przedstawiała go jako wicemistrza Polski młodzików i lidera ogólnopolskiej listy w tej kategorii.[264] Młodszy syn Magdaleny, Leszek, reprezentował MRKS od 1969 do 1973 roku. W tenisa stołowego grała też ich siostra Małgorzata.[47,48]",
         "W Malborku w 1969 roku grało 131 zawodniczek i zawodników. Grażyna Mioduszewska wystąpiła w trzech grupach. Wśród dziewcząt wygrała przed klubową koleżanką Teresą Zamielą, a wśród juniorek i seniorek zajęła trzecie miejsca. Janusz Bilik był drugi w turnieju seniorów. Wśród młodzików Jacek Mielewczyk, Leszek Kucharski i Tadeusz Klimkowski zajęli miejsca od drugiego do czwartego. Gazeta przekręciła wszystkie trzy nazwiska. Wydrukowała „Milewczyk”, „Kuchowski” i „Klimowski”.[47] W styczniu 1970 roku Kucharska jako jedyna reprezentowała tenis stołowy wśród kandydatów w plebiscycie „Dziennika Bałtyckiego” na najlepszych sportowców Wybrzeża.[257] W kwietniu Leszek zajął czwarte miejsce wśród młodzików w ogólnopolskich zawodach w Szczecinie.[638]",
-        "Magdalena Kucharska była trzykrotną indywidualną mistrzynią Polski z lat pięćdziesiątych. Zestawienie mistrzów podaje lata 1955, 1958 i 1959.[958] Pod koniec 1955 roku, jeszcze jako Skuratowicz, grała w kole Kolejarza przy gdańskim Przedsiębiorstwie Robót Drogowych.[308] W marcu 1957 roku reprezentowała Gedanię, która w drużynowych mistrzostwach Polski zajęła trzecie miejsce. Nie przegrała wtedy żadnej gry.[939] Jesienią 1958 roku wygrała ogólnopolski turniej w Lublinie, a w styczniu 1959 roku zdobyła dla Gedanii dwa tytuły mistrzyni Polski, w singlu i w mikście z Waldemarem Roslanem. Gazeta pisała już o niej Skuratowicz-Kucharska.[940,941,958] Kilkanaście dni później zwyciężyła w mistrzostwach Wybrzeża. Najlepszy wśród mężczyzn był Niedziałkowski, najpewniej ten sam, który w latach siedemdziesiątych grał w MRKS.[942] W lutym 1963 roku oboje grali w pierwszoligowym Starcie Gdynia i zdobyli po punkcie w wygranym 6:1 meczu z Drukarzem Warszawa.[964]",
-        "W styczniu 1965 roku M. Kucharska ze Startu Gdynia, najpewniej właśnie ona, wygrała mistrzostwa okręgu, a w czerwcu zdobyła z drużyną okręgu wicemistrzostwo Polski.[943,658] Jesienią Skuratowicz-Kucharska wywalczyła prawo startu w międzynarodowych mistrzostwach Polski w Krakowie.[944] Jej syn Leszek został później olimpijczykiem, a w 1987 roku w parze z Andrzejem Grubbą zdobył brąz mistrzostw świata.[47,48,26] W maju 1982 roku Magdalena, już jako trenerka, odebrała w gdańskim Ratuszu Głównomiejskim Złoty Krzyż Zasługi. W imieniu wyróżnionych działaczy, trenerów i sportowców dziękował Weisbrodt.[236] We wrześniu 1985 roku „Dziennik Bałtycki” zapisał ją jako zawodniczkę MRKS. Zajęła wtedy drugie miejsce w wojewódzkim turnieju seniorek.[1005] Rok później wygrała wojewódzki finał turnieju amatorów.[321]",
+        "Magdalena Kucharska była trzykrotną indywidualną mistrzynią Polski z lat pięćdziesiątych. Zestawienie mistrzów podaje lata 1955, 1958 i 1959.[958] Pod koniec 1955 roku, jeszcze jako Skuratowicz, grała w kole Kolejarza przy gdańskim Przedsiębiorstwie Robót Drogowych.[308] W marcu 1957 roku reprezentowała Gedanię, która w drużynowych mistrzostwach Polski zajęła trzecie miejsce. Nie przegrała wtedy żadnej gry.[939] Jesienią 1958 roku wygrała ogólnopolski turniej w Lublinie, a w styczniu 1959 roku zdobyła dla Gedanii dwa tytuły mistrzyni Polski, w singlu i w mikście z Waldemarem Roslanem. Gazeta pisała już o niej Skuratowicz-Kucharska.[940,941,958] Kilkanaście dni później zwyciężyła w mistrzostwach Wybrzeża. Najlepszy wśród mężczyzn był Niedziałkowski, najpewniej ten sam, który w latach siedemdziesiątych grał w MRKS.[942]",
+        "W grudniu 1959 roku Magdalena Skuratowicz-Kucharska nadal była w Gedanii. Liczyła, że jej klub będzie trzeci w drużynowych mistrzostwach Polski, za AZS Kraków i Zgrzebnymi Łódź.[1018] W maju 1960 roku pojechała do Warszawy z męską drużyną Gedanii, która walczyła o awans do II ligi. Gazeta zaznaczyła, że gra w niej „już od wielu lat”.[1019] W październiku PZTS wytypował ją na mistrzostwa świata w Chinach. Nie wiemy, czy pojechała.[1020] W listopadzie gazeta podała, że Gedania rozwiązała sekcję, a wszystkie zawodniczki przeszły do gdańskiego AZS. Kucharska wygrała też w Warszawie turniej o puchar „Przeglądu Sportowego”. W finale pokonała Ratzko z Krakowa 3:1.[1021] W styczniu 1961 roku Kucharska została w Toruniu wicemistrzynią Polski w deblu z Kwiatkowską i w mikście z Latuszkiewiczem.[1022]",
+        "W lutym 1963 roku Kucharska i Niedziałkowski grali w pierwszoligowym Starcie Gdynia. Zdobyli po punkcie w wygranym 6:1 meczu z Drukarzem Warszawa.[964] W styczniu 1965 roku M. Kucharska ze Startu Gdynia, najpewniej właśnie ona, wygrała mistrzostwa okręgu.[943] W marcu Kucharska i Niedziałkowski zdobyli punkty w meczu ligowym ze Startem Włocławek. Gdynianie zwyciężyli 6:5.[1023] W czerwcu Kucharska zdobyła z drużyną okręgu wicemistrzostwo Polski.[658] Jesienią Skuratowicz-Kucharska wywalczyła prawo startu w międzynarodowych mistrzostwach Polski w Krakowie.[944]",
+        "Syn Magdaleny, Leszek Kucharski, został później olimpijczykiem, a w 1987 roku w parze z Andrzejem Grubbą zdobył brąz mistrzostw świata.[47,48,26] W maju 1982 roku Magdalena Kucharska, już jako trenerka, odebrała w gdańskim Ratuszu Głównomiejskim Złoty Krzyż Zasługi. W imieniu wyróżnionych działaczy, trenerów i sportowców dziękował Weisbrodt.[236] We wrześniu 1985 roku „Dziennik Bałtycki” zapisał ją jako zawodniczkę MRKS. Zajęła wtedy drugie miejsce w wojewódzkim turnieju seniorek.[1005] Rok później wygrała wojewódzki finał turnieju amatorów.[321]",
         "W sezonie 1970/71 MRKS grał w II lidze i przyjmował rywali w sali Gdańskiej Stoczni Remontowej na Ostrowiu. W styczniu pokonał tam Energetyka Łódź 8:3. W lutym gazeta zapowiadała w tym samym miejscu mecz z Elektrykiem Toruń, ale jego wyniku nie znaleźliśmy. Na początku maja drużyna wygrała 10:1 z AZS Białystok.[258,259,260,261] W sierpniu „Głos Nowej Huty” wymienił MRKS wśród ośmiu zespołów, które miały zagrać w barażach o ekstraklasę.[614] We wrześniowym turnieju w Stalowej Woli grało jednak tylko sześć drużyn, bez MRKS. Dlaczego gdańszczan zabrakło, nie wiemy.[663] W następnym sezonie nadal byli w II lidze.[269,664]",
         "W marcu 1972 roku MRKS wygrał obie konkurencje na mistrzostwach okręgu seniorów w Lęborku. Mistrzynią została trzynastoletnia Teresa Zamiela, a drugie miejsce zajęła jej klubowa koleżanka, czternastoletnia Grażyna Mioduszewska. Wśród mężczyzn zwyciężył Bogdan Niedziałkowski.[267] Pod koniec kwietnia drużyna MRKS przegrała w sali stoczni remontowej mecz II ligi z Polonią Warszawa 4:7. Dwa punkty zdobył Niedziałkowski, po jednym Zamiela i Weisbrodt. Kobiety i mężczyźni grali więc w jednym zespole.[268,269] W tym samym roku Zamiela grała z Małgorzatą Urbańską w reprezentacji Polski na mistrzostwach Europy kadetek w Vejle. Lista PZTS podaje brązowy medal drużyny, a Urbańska wspominała czwarte miejsce.[887,888]",
         "Jesienią 1972 roku MRKS wygrał cztery mecze II ligi. Na początku października pokonał Hutnika Warszawa 9:2 i 10:1, a w listopadzie dwa razy po 8:3 AZS Białystok. Zimą i wiosną gazeta zapowiadała w Gdańsku mecze z Tęczą i Eltą z Łodzi oraz z Neptunem Starogard Gdański. Ich wyników nie znaleźliśmy. W czerwcu 1973 roku MRKS wygrał oba spotkania z Elektrykiem Poznań, 7:4 i 8:3.[277,283,274,278,279,281] Końcowej tabeli nie mamy. W maju „Nowiny Rzeszowskie” i „Nowiny Gliwickie” zaliczyły MRKS do mistrzów grup, którzy powalczą o I ligę. W czerwcowym turnieju zagrał jednak Start Włocławek, a awans wywalczyły Stal Stalowa Wola i AZS Gliwice.[665,666,701,882] W marcu 1973 roku Ryszard Weisbrodt znalazł się wśród dziesięciorga trenerów i wychowawców wyróżnionych w województwie przez Związek Młodzieży Socjalistycznej. Klubów gazeta nie wymieniła.[275]",
@@ -4804,6 +4806,30 @@ window.MRKS = {
     [
       "„Dziennik Bałtycki”, 21 IX 1962, nr 225, s. 3, Tabele wybrzeżowych pingpongistów.",
       "https://bibliotekacyfrowa.eu/Content/23121/PDF/24598-0001.pdf#page=3"
+    ],
+    [
+      "„Dziennik Bałtycki”, 1 XII 1959, nr 286, s. 4, Głosy i odgłosy, wypowiedź Magdaleny Skuratowicz-Kucharskiej.",
+      "https://bibliotekacyfrowa.eu/Content/14630/16493-0001.pdf#page=4"
+    ],
+    [
+      "„Dziennik Bałtycki”, 20 V 1960, nr 121, s. 4, Ping-pongiści Gedanii i Konradii wyjechali do Warszawy.",
+      "https://bibliotekacyfrowa.eu/Content/14362/16645-0001.pdf#page=4"
+    ],
+    [
+      "„Dziennik Bałtycki”, 14 X 1960, nr 247, s. 4, krótkie wiadomości sportowe, kandydaci na mistrzostwa świata.",
+      "https://bibliotekacyfrowa.eu/Content/14491/16776-0001.pdf#page=4"
+    ],
+    [
+      "„Dziennik Bałtycki”, 9 XI 1960, nr 269, s. 4, Skuratowicz-Kucharska gra w AZS.",
+      "https://bibliotekacyfrowa.eu/Content/14513/16799-0001.pdf#page=4"
+    ],
+    [
+      "„Dziennik Bałtycki”, 24 I 1961, nr 20, s. 4, W telegraficznym skrócie, mistrzostwa Polski w Toruniu.",
+      "https://bibliotekacyfrowa.eu/Content/20956/PDF/22718-0001.pdf#page=4"
+    ],
+    [
+      "„Dziennik Bałtycki”, 6 III 1965, nr 55, s. 1, Zwycięstwo gdyńskiego Startu.",
+      "https://bibliotekacyfrowa.eu/Content/25835/PDF/27242-0001.pdf"
     ]
   ],
   "extra39": [
@@ -12220,6 +12246,12 @@ window.MRKS = {
   "news": [
     [
       "2 I 2027",
+      "Magdalena Kucharska, zanim trafiła do MRKS",
+      "W 1960 roku grała w męskiej drużynie Gedanii, a gdy klub rozwiązał sekcję, przeszła do AZS. W styczniu 1961 roku zdobyła w Toruniu dwa wicemistrzostwa Polski. Dopisaliśmy też tabele okręgu z sezonu 1961/62. Victorii już w nich nie ma.[1019,1021,1022,1017]",
+      "kronika/4"
+    ],
+    [
+      "2 I 2027",
       "Victoria grała w tenisa stołowego w 1961 roku",
       "Znaleźliśmy tabelę klasy A z lutego 1961 roku. Jest w niej Victoria Gdańsk, czyli klub, który cztery lata później przyjął nazwę Motława. To najwcześniejszy ślad tenisa stołowego w klubie z Ostrowia. Szukamy nazwisk zawodników.[1008]",
       "poczatki"
@@ -15708,6 +15740,30 @@ window.MRKS = {
     "1017": [
       "Tabele okręgu za sezon 1961/62",
       "Końcowe tabele III ligi i dwóch grup klasy A w okręgu gdańskim. III ligę wygrała Polonia Gdańsk. Victorii nie ma w żadnej tabeli."
+    ],
+    "1018": [
+      "Kucharska o mistrzostwach Polski",
+      "Zawodniczka Gedanii mówiła o porażce w gdańskim turnieju i o styczniowym finale drużynowych mistrzostw Polski w Łodzi. Liczyła na trzecie miejsce."
+    ],
+    "1019": [
+      "Kucharska w męskiej drużynie",
+      "Konradia i Gedania pojechały do Warszawy walczyć o II ligę. W składzie Gedanii była Magdalena Skuratowicz-Kucharska, od lat grająca z mężczyznami."
+    ],
+    "1020": [
+      "Kandydaci na mistrzostwa świata",
+      "PZTS wytypował Magdalenę Skuratowicz-Kucharską i Jana Grubę na mistrzostwa świata w Chinach, planowane na kwiecień 1961 roku."
+    ],
+    "1021": [
+      "Skuratowicz-Kucharska gra w AZS",
+      "Gedania rozwiązała sekcję tenisa stołowego, a jej zawodniczki przeszły do gdańskiego AZS. Kucharska wygrała w Warszawie turniej o puchar „Przeglądu Sportowego”."
+    ],
+    "1022": [
+      "Mistrzostwa Polski w Toruniu",
+      "Kucharska zajęła drugie miejsca w deblu z Kwiatkowską i w mikście z Latuszkiewiczem."
+    ],
+    "1023": [
+      "Start Gdynia – Start Włocławek 6:5",
+      "Kucharska pokonała Naguszewską 2:0 i wygrała miksta. Punkt dla gdynian zdobył też Niedziałkowski."
     ]
   },
   "matches": [
@@ -29526,37 +29582,37 @@ window.MRKS = {
   "heads": [
     [
       4,
-      5,
+      7,
       "Druga liga na Ostrowiu"
     ],
     [
       4,
-      8,
+      10,
       "Dwa złota w Lublinie"
     ],
     [
       4,
-      11,
+      13,
       "Mecze z NRD i z AZS"
     ],
     [
       4,
-      17,
+      19,
       "Medale z 1975 roku"
     ],
     [
       4,
-      20,
+      22,
       "O wejście do I ligi"
     ],
     [
       4,
-      24,
+      26,
       "Osobne ligi kobiet i mężczyzn"
     ],
     [
       4,
-      33,
+      35,
       "Nowy skład, 1979–1981"
     ],
     [
