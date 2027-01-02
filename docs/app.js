@@ -1097,8 +1097,8 @@ function rank(r,ps){
 function snippet(line,ps){
  const flat=norm(line);
  const spots=ps.flatMap((p,k)=>[...flat.matchAll(new RegExp(p.loose,'g'))].map(m=>[m.index+m[0].length-m[1].length,m[1].length,k])).sort((a,b)=>a[0]-b[0]);
- // Okno zaczynamy tam, gdzie mieści się najwięcej różnych szukanych słów.
- const near=s=>new Set(spots.filter(x=>x[0]>=s[0]&&x[0]+x[1]<=s[0]+110).map(x=>x[2])).size;
+ // Okno zaczynamy tam, gdzie mieści się najwięcej różnych szukanych słów. Nazwisko waży trochę więcej niż rok.
+ const near=s=>[...new Map(spots.filter(x=>x[0]>=s[0]&&x[0]+x[1]<=s[0]+110).map(x=>[x[2],/\d/.test(flat.substr(x[0],x[1]))?1:1.1])).values()].reduce((a,b)=>a+b);
  const best=spots.reduce((a,b)=>near(b)>near(a)?b:a,spots[0]);
  let start=Math.max(0,best[0]-38);
  if(start)start=line.indexOf(' ',start)+1;
