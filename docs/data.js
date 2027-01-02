@@ -45,10 +45,10 @@ window.MRKS = {
         "W Malborku w 1969 roku grało 131 zawodniczek i zawodników. Grażyna Mioduszewska wystąpiła w trzech grupach. Wśród dziewcząt wygrała przed klubową koleżanką Teresą Zamielą, a wśród juniorek i seniorek zajęła trzecie miejsca. Janusz Bilik był drugi w turnieju seniorów. Wśród młodzików Jacek Mielewczyk, Leszek Kucharski i Tadeusz Klimkowski zajęli miejsca od drugiego do czwartego. Gazeta przekręciła wszystkie trzy nazwiska. Wydrukowała „Milewczyk”, „Kuchowski” i „Klimowski”.[47] W styczniu 1970 roku Kucharska jako jedyna reprezentowała tenis stołowy wśród kandydatów w plebiscycie „Dziennika Bałtyckiego” na najlepszych sportowców Wybrzeża.[257] W kwietniu Leszek zajął czwarte miejsce wśród młodzików w ogólnopolskich zawodach w Szczecinie.[638]",
         "Magdalena Kucharska była trzykrotną indywidualną mistrzynią Polski z lat pięćdziesiątych. Zestawienie mistrzów podaje lata 1955, 1958 i 1959.[958] Pod koniec 1955 roku, jeszcze jako Skuratowicz, grała w kole Kolejarza przy gdańskim Przedsiębiorstwie Robót Drogowych.[308] W marcu 1957 roku reprezentowała Gedanię, która w drużynowych mistrzostwach Polski zajęła trzecie miejsce. Nie przegrała wtedy żadnej gry.[939] Jesienią 1958 roku wygrała ogólnopolski turniej w Lublinie, a w styczniu 1959 roku zdobyła dla Gedanii dwa tytuły mistrzyni Polski, w singlu i w mikście z Waldemarem Roslanem. Gazeta pisała już o niej Skuratowicz-Kucharska.[940,941,958] Kilkanaście dni później zwyciężyła w mistrzostwach Wybrzeża. Najlepszy wśród mężczyzn był Niedziałkowski, najpewniej ten sam, który w latach siedemdziesiątych grał w MRKS.[942]",
         "W grudniu 1959 roku Magdalena Skuratowicz-Kucharska nadal była w Gedanii. Liczyła, że jej klub będzie trzeci w drużynowych mistrzostwach Polski, za AZS Kraków i Zgrzebnymi Łódź.[1018] W maju 1960 roku pojechała do Warszawy z męską drużyną Gedanii, która walczyła o awans do II ligi. Gazeta zaznaczyła, że gra w niej „już od wielu lat”.[1019] W październiku PZTS wytypował ją na mistrzostwa świata w Chinach. Nie wiemy, czy pojechała.[1020] W listopadzie gazeta podała, że Gedania rozwiązała sekcję, a wszystkie zawodniczki przeszły do gdańskiego AZS. Kucharska wygrała też w Warszawie turniej o puchar „Przeglądu Sportowego”. W finale pokonała Ratzko z Krakowa 3:1.[1021] W styczniu 1961 roku Kucharska została w Toruniu wicemistrzynią Polski w deblu z Kwiatkowską i w mikście z Latuszkiewiczem.[1022]",
-        "W lutym 1963 roku Kucharska i Niedziałkowski grali w pierwszoligowym Starcie Gdynia. Zdobyli po punkcie w wygranym 6:1 meczu z Drukarzem Warszawa.[964] W styczniu 1965 roku M. Kucharska ze Startu Gdynia, najpewniej właśnie ona, wygrała mistrzostwa okręgu.[943] W marcu Kucharska i Niedziałkowski zdobyli punkty w meczu ligowym ze Startem Włocławek. Gdynianie zwyciężyli 6:5.[1023] W czerwcu Kucharska zdobyła z drużyną okręgu wicemistrzostwo Polski.[658] Jesienią Skuratowicz-Kucharska wywalczyła prawo startu w międzynarodowych mistrzostwach Polski w Krakowie.[944]",
+        "W lutym 1963 roku Kucharska i Niedziałkowski grali w pierwszoligowym Starcie Gdynia. Zdobyli po punkcie w wygranym 6:1 meczu z Drukarzem Warszawa.[964] W styczniu 1965 roku M. Kucharska ze Startu Gdynia, najpewniej właśnie ona, wygrała mistrzostwa okręgu.[943] W marcu Kucharska i Niedziałkowski zdobyli punkty w meczu ligowym ze Startem Włocławek. Gdynianie zwyciężyli 6:5.[1023] W czerwcu Kucharska zdobyła z drużyną okręgu wicemistrzostwo Polski.[658] Jesienią Skuratowicz-Kucharska wywalczyła prawo startu w międzynarodowych mistrzostwach Polski w Krakowie.[944] W październiku 1968 roku nadal grała w Starcie.[1025]",
         "Syn Magdaleny, Leszek Kucharski, został później olimpijczykiem, a w 1987 roku w parze z Andrzejem Grubbą zdobył brąz mistrzostw świata.[47,48,26] W maju 1982 roku Magdalena Kucharska, już jako trenerka, odebrała w gdańskim Ratuszu Głównomiejskim Złoty Krzyż Zasługi. W imieniu wyróżnionych działaczy, trenerów i sportowców dziękował Weisbrodt.[236] We wrześniu 1985 roku „Dziennik Bałtycki” zapisał ją jako zawodniczkę MRKS. Zajęła wtedy drugie miejsce w wojewódzkim turnieju seniorek.[1005] Rok później wygrała wojewódzki finał turnieju amatorów.[321]",
         "W sezonie 1970/71 MRKS grał w II lidze i przyjmował rywali w sali Gdańskiej Stoczni Remontowej na Ostrowiu. W styczniu pokonał tam Energetyka Łódź 8:3. W lutym gazeta zapowiadała w tym samym miejscu mecz z Elektrykiem Toruń, ale jego wyniku nie znaleźliśmy. Na początku maja drużyna wygrała 10:1 z AZS Białystok.[258,259,260,261] W sierpniu „Głos Nowej Huty” wymienił MRKS wśród ośmiu zespołów, które miały zagrać w barażach o ekstraklasę.[614] We wrześniowym turnieju w Stalowej Woli grało jednak tylko sześć drużyn, bez MRKS. Dlaczego gdańszczan zabrakło, nie wiemy.[663] W następnym sezonie nadal byli w II lidze.[269,664]",
-        "W marcu 1972 roku MRKS wygrał obie konkurencje na mistrzostwach okręgu seniorów w Lęborku. Mistrzynią została trzynastoletnia Teresa Zamiela, a drugie miejsce zajęła jej klubowa koleżanka, czternastoletnia Grażyna Mioduszewska. Wśród mężczyzn zwyciężył Bogdan Niedziałkowski.[267] Pod koniec kwietnia drużyna MRKS przegrała w sali stoczni remontowej mecz II ligi z Polonią Warszawa 4:7. Dwa punkty zdobył Niedziałkowski, po jednym Zamiela i Weisbrodt. Kobiety i mężczyźni grali więc w jednym zespole.[268,269] W tym samym roku Zamiela grała z Małgorzatą Urbańską w reprezentacji Polski na mistrzostwach Europy kadetek w Vejle. Lista PZTS podaje brązowy medal drużyny, a Urbańska wspominała czwarte miejsce.[887,888]",
+        "W marcu 1972 roku MRKS wygrał obie konkurencje na mistrzostwach okręgu seniorów w Lęborku. Mistrzynią została trzynastoletnia Teresa Zamiela, a drugie miejsce zajęła jej klubowa koleżanka, czternastoletnia Grażyna Mioduszewska. Wśród mężczyzn zwyciężył Bogdan Niedziałkowski.[267] W 1966 roku był jeszcze zawodnikiem Startu Gdynia, a „Dziennik Bałtycki” nazwał go później byłym reprezentantem Polski.[1024,1027] Pod koniec kwietnia 1972 roku drużyna MRKS przegrała w sali stoczni remontowej mecz II ligi z Polonią Warszawa 4:7. Dwa punkty zdobył Niedziałkowski, po jednym Zamiela i Weisbrodt. Kobiety i mężczyźni grali więc w jednym zespole.[268,269] W tym samym roku Zamiela grała z Małgorzatą Urbańską w reprezentacji Polski na mistrzostwach Europy kadetek w Vejle. Lista PZTS podaje brązowy medal drużyny, a Urbańska wspominała czwarte miejsce.[887,888]",
         "Jesienią 1972 roku MRKS wygrał cztery mecze II ligi. Na początku października pokonał Hutnika Warszawa 9:2 i 10:1, a w listopadzie dwa razy po 8:3 AZS Białystok. Zimą i wiosną gazeta zapowiadała w Gdańsku mecze z Tęczą i Eltą z Łodzi oraz z Neptunem Starogard Gdański. Ich wyników nie znaleźliśmy. W czerwcu 1973 roku MRKS wygrał oba spotkania z Elektrykiem Poznań, 7:4 i 8:3.[277,283,274,278,279,281] Końcowej tabeli nie mamy. W maju „Nowiny Rzeszowskie” i „Nowiny Gliwickie” zaliczyły MRKS do mistrzów grup, którzy powalczą o I ligę. W czerwcowym turnieju zagrał jednak Start Włocławek, a awans wywalczyły Stal Stalowa Wola i AZS Gliwice.[665,666,701,882] W marcu 1973 roku Ryszard Weisbrodt znalazł się wśród dziesięciorga trenerów i wychowawców wyróżnionych w województwie przez Związek Młodzieży Socjalistycznej. Klubów gazeta nie wymieniła.[275]",
         "Pod koniec czerwca 1973 roku juniorki i juniorzy MRKS zdobyli w Lublinie drużynowe mistrzostwo Polski. Turniej zaczął się w czwartek 28 czerwca rano, w sali gimnastycznej Szkoły Podstawowej nr 18 przy alei Długosza.[713] Startowało 35 drużyn. W meczu o pierwsze miejsce juniorki wygrały 3:1 z Siarką Tarnobrzeg, w której grały siostry Ewa i Bożena Olek. Juniorzy pokonali w swoim finale Karpaty Krosno 5:2. Wyniki podały „Nowiny Rzeszowskie”. Wymieniły zawodników obu pokonanych drużyn, ale nie gdańszczan.[688] Miesiąc wcześniej, na mistrzostwach Polski w Gliwicach, Tadeusz Klimkowski zajął drugie miejsce w singlu młodzików. Finał przegrał 11:21 i 19:21 ze Stefanem Dryszlem z miejscowego AZS. Debla Dryszel wygrał w parze z Leszkiem Kucharskim, którego gazeta zapisała już jako zawodnika AZS Gdańsk.[702]",
         "W lipcu w hali Wandy w Nowej Hucie odbyły się finały tenisa stołowego III Ogólnopolskiej Spartakiady Młodzieży. Grażyna Mioduszewska wygrała singla dziewcząt. W finale pokonała 2:1 Ewę Olek.[612,662,689] Jacek Mielewczyk i Tadeusz Klimkowski przegrali finał debla 1:2, a ostatniego seta 21:23. W mikście Mielewczyk i Teresa Zamiela zajęli drugie miejsce, po finale przegranym 1:2. „Gazeta Krakowska” pomyliła nazwisko gdańszczanki, podał je „Głos Nowej Huty”. Cała czwórka występowała jako reprezentacja Gdańska, bez nazw klubów.[612,662] Na pierwszej stronie tego samego numeru „Głosu Nowej Huty” jest zdjęcie gdańskiego debla w czasie gry.[613]",
@@ -62,7 +62,7 @@ window.MRKS = {
         "W kwietniu 1975 roku tenisistki MRKS zdobyły drużynowe wicemistrzostwo Polski. W turnieju grało 28 drużyn. Gdańszczanki wyprzedziła tylko Spójnia Warszawa, a trzecie miejsce zajęło Zagłębie Lubin, w którym grały Alicja Skrzypicka i Danuta Mania. Składu MRKS gazety nie podały.[382,383,453,454,458] Grano najpewniej w Lubinie. W sobotę 12 kwietnia „Dziennik Łódzki” zapowiadał zawody na „dziś i jutro w Lubinie” i wymieniał pięć łódzkich drużyn.[615] Lubin podał też „Dziennik Bałtycki”, a „Echo Krakowa” dostało wiadomość o turnieju z Wrocławia.[382,470] „Gazeta Krakowska” i „Nowiny Rzeszowskie” wydrukowały Lublin.[454,458] Rok później w Słupsku tytuł odebrał Spójni ROW Rybnik. W relacji z tego turnieju „Nowiny” wymieniły AZS Gdańsk, a o MRKS nie wspomniały.[455]",
         "Jeszcze w kwietniu 1975 roku w Gliwicach Teresa Zamiela z MRKS i piętnastoletnia Jolanta Szatko z krakowskiej Wandy zdobyły brązowy medal mistrzostw Polski seniorek w deblu.[435,436,444] Prasa zapowiadała te zawody na 25–27 kwietnia. Wiesław Pięta, autor książek o tenisie stołowym, wspominał sześć stołów marki Tajfun i pełne trybuny.[449,450,451]",
         "W maju 1975 roku Zamiela zdobyła w Gdyni dwa tytuły mistrzyni Polski juniorek. W czwartek 29 maja w sali Startu wygrała finał singla 2:0, a w deblu zwyciężyła razem z Szatko.[436,437,438] W lipcu obie znalazły się w składzie reprezentacji Polski na mistrzostwa Europy juniorów w Zagrzebiu.[439]",
-        "Sezon 1975/76 drużyna MRKS zaczęła w II lidze od dziesięciu zwycięstw w dziesięciu meczach. W grudniu 1975 roku wyprzedzała Odrę Wrocław i Stal Stocznię Szczecin.[502,503] 6 i 7 marca 1976 roku grała w Szczecinie dwa mecze z drugą w tabeli Stalą. Pierwszy przegrała 8:9, drugi wygrała 9:8 i zachowała cztery punkty przewagi.[504]",
+        "Sezon 1975/76 drużyna MRKS zaczęła w II lidze od dziesięciu zwycięstw w dziesięciu meczach. W grudniu 1975 roku wyprzedzała Odrę Wrocław i Stal Stocznię Szczecin.[502,503] W tym samym miesiącu w hali MRKS odbył się wojewódzki finał turnieju o puchar Rady Głównej Federacji Socjalistycznych Związków Młodzieży Polskiej. W eliminacjach grało trzy tysiące osób, w finale 65. Wśród seniorów wygrał Janusz Bilik.[1026] 6 i 7 marca 1976 roku drużyna MRKS grała w Szczecinie dwa mecze z drugą w tabeli Stalą. Pierwszy przegrała 8:9, drugi wygrała 9:8 i zachowała cztery punkty przewagi.[504]",
         "W maju 1976 roku we Włocławku mistrzowie grup II ligi walczyli o wejście do I ligi. MRKS przegrał z GKS Jastrzębie 1:17 i ze Startem Włocławek 2:16. Awansowali obaj rywale.[468] Rybnickie „Nowiny” zapowiedziały wtedy, że od nowego sezonu drużyny męskie i żeńskie będą grać w I i II lidze osobno.[440]",
         "Juniorom poszło lepiej. Na mistrzostwach Polski w Łomży drużyna MRKS zajęła drugie miejsce, za Startem Włocławek, a przed Siemianowiczanką. „Echo Krakowa” napisało o tym 3 czerwca, ale nazwisk gdańszczan nie podało.[469]",
         "Klimkowski po latach wspominał dwa starty w mistrzostwach Europy juniorów, w austriackim Mödling w 1976 roku i we francuskim Vichy rok później. Najtrudniej było mu wytrzymać napięcie w ćwierćfinałach, kiedy do medalu brakowało jednego zwycięstwa.[8] We wrześniu 1977 roku „Dziennik Bałtycki” napisał, że Klimkowski i Jacek Mielewczyk wzmocnili AZS WSWF Gdańsk, późniejszy AZS AWF. Obaj należeli do kadry narodowej juniorów.[528] W sezonie 1978/79 akademicy, których trenował Giersz, zostali drużynowymi mistrzami Polski.[339]",
@@ -108,7 +108,8 @@ window.MRKS = {
         "W maju 1984 roku w sali klubu odbyły się drużynowe mistrzostwa okręgu z udziałem 42 zespołów. MRKS wygrał wśród juniorek młodszych i juniorów młodszych, a wśród juniorów był drugi.[251,252] W połowie miesiąca 96 osób grało tam o indywidualne mistrzostwo okręgu. Ewa Kobylarz wygrała singla juniorek i miksta z R. Zientarą. W młodszej kategorii debla wygrały Katarzyna Mielewczyk i Izabela Kotarba, a wśród chłopców Grzegorz Rutkowski i Krzysztof Piński. Mielewczyk i Rutkowski byli też najlepsi w mikście.[999]",
         "Jesienią 1984 roku mężczyźni rozpoczęli walkę o II ligę od wyjazdowego zwycięstwa 10:5 nad Gwiazdą Bydgoszcz.[11,14,15] W Bydgoszczy Jacek Mielewczyk wygrał cztery single, a Jacek Maksoń i Krzysztof Piński po dwa. Po trzech kolejkach tylko MRKS miał w strefie pomorskiej komplet punktów. W kwietniu 1985 roku skończył ligę międzywojewódzką na drugim miejscu. Wygrała druga drużyna AZS AWF Gdańsk i to ona zapewniła sobie udział w barażach o II ligę.[15,217,253]",
         "Kobiety zaczęły sezon 1984/85 w II lidze od dwóch derbów z AZS AWF. Oba mecze przegrały 1:9, a punkty dla MRKS zdobyła Małgorzata Kattan.[216] W listopadzie przegrały ze Spółdzielcą Koszalin 2:8, a w rewanżu zremisowały 5:5.[691] W czerwcu 1985 roku MRKS był na liście sześciu drużyn zgłoszonych do barażu o ligę międzywojewódzką kobiet w Słupsku. Gazeta nie podała, który to zespół. Prawdopodobnie ten, który wygrał wtedy gdańską ligę okręgową, 18:2 w punktach. Wyniku barażu nie znaleźliśmy. Mężczyźni zajęli w lidze okręgowej trzecie miejsce w swojej grupie.[692,1002]",
-        "We wrześniu 1984 roku Katarzyna Mielewczyk wygrała wojewódzki turniej klasyfikacyjny juniorek młodszych, a Izabela Kotarba była druga. Te same miejsca zajęły potem w turnieju makroregionu „Pomorze”, w którym grało 128 zawodniczek i zawodników.[214,215] W mistrzostwach województwa seniorów na 1985 rok debla wygrali Jacek Mielewczyk i Maksoń.[218] W marcu Mielewczyk zwyciężył w strefowym turnieju seniorów w Gdańsku, a Kobylarz była czwarta wśród seniorek.[1001] W tym samym miesiącu MRKS miał trzech juniorów w pierwszej czwórce turnieju klasyfikacyjnego. Zwyciężył Andrzej Truszczyński, trzeci był Grzegorz Rutkowski, a czwarty Piński. Juniorki młodsze wygrały drużynowo wojewódzką spartakiadę.[219,220]",
+        "We wrześniu 1984 roku Katarzyna Mielewczyk wygrała wojewódzki turniej klasyfikacyjny juniorek młodszych, a Izabela Kotarba była druga. Te same miejsca zajęły potem w turnieju makroregionu „Pomorze”, w którym grało 128 zawodniczek i zawodników.[214,215] W grudniu w turnieju klasyfikacyjnym grało 120 osób. Kotarba wygrała wśród juniorek młodszych i była trzecia wśród juniorek, a w grupie juniorów zwyciężył Piński.[1029] W marcu 1985 roku MRKS miał trzech juniorów w pierwszej czwórce turnieju klasyfikacyjnego. Zwyciężył Andrzej Truszczyński, trzeci był Grzegorz Rutkowski, a czwarty Piński. Juniorki młodsze wygrały drużynowo wojewódzką spartakiadę.[219,220]",
+        "We wrześniu 1984 roku Jacek Mielewczyk zajął drugie miejsce w pierwszym w sezonie wojewódzkim turnieju klasyfikacyjnym seniorów. Wśród kobiet druga była Małgorzata Kattan, a trzecia Ewa Kobylarz.[1028] W mistrzostwach województwa seniorów na 1985 rok debla wygrali Jacek Mielewczyk i Maksoń.[218] W styczniu 1985 roku w Gdańsku Mielewczyk był drugi w eliminacjach mistrzostw Polski dla makroregionu pomorskiego. Dwaj najlepsi zdobywali prawo startu w finałach w Gorzowie. Jacek Mielewczyk był też drugi w deblu z Maksoniem i w mikście z M. Kucharską.[1030] W marcu Mielewczyk zwyciężył w strefowym turnieju seniorów w Gdańsku, a Kobylarz była czwarta wśród seniorek.[1001]",
         "W lutym 1985 roku stoczniowe ognisko TKKF „Wyspa” zaprosiło amatorów na Grand Prix Gdańska. Zapowiedź w „Dzienniku Bałtyckim” wymieniała już dwanaście stołów w hali na Zaspie.[49] W lipcu w „specjalistycznej hali MRKS”, jak nazwała ją gazeta, spotkały się reprezentacje okręgów Gdańska i Rostocku. Kobiety z Gdańska przegrały 7:11, a mężczyźni wygrali 12:6. W turnieju indywidualnym Magdalena Kucharska-Skuratowicz zajęła trzecie miejsce wśród kobiet. Wśród mężczyzn drugi był Andrzej Truszczyński, piąty Piński, a szósty Rutkowski.[1003,1004]",
         "W maju tenisistki pojechały do Płocka na turniej trzech drużyn II ligi, ale Spółdzielca z Koszalina nie przyjechał. W sobotę po pierwszym secie meczu z WLKS Płock kierownik gdańszczanek przerwał grę. Nie zgadzał się na zmianę kolejności spotkań i powiedział, że zespół zagra dopiero w niedzielę. Sędzia przekonywał go przez pół godziny, a potem przyznał gospodyniom walkower. „Dziennik Bałtycki” przedrukował ostrą depeszę PAP „bez naszego komentarza”.[211]",
         "Jesienią 1985 roku drużyna przegrała dwa ligowe mecze z AZS AWF, 4:6 i 3:7. Gazeta umieściła je w III lidze. Kattan zdobyła w nich cztery punkty, a Ewa Kobylarz trzy.[221] We wrześniu Jacek Mielewczyk wygrał wojewódzki turniej klasyfikacyjny seniorów, a Kucharska-Skuratowicz była druga wśród seniorek.[1005] W strefowym turnieju juniorów dwa pierwsze miejsca zajęli Rutkowski i Truszczyński.[1006] Pod koniec miesiąca w sali MRKS Katarzyna Mielewczyk, Piński i Piotr Sikora byli drudzy w swoich kategoriach turnieju wojewódzkiego.[1007]",
@@ -4830,6 +4831,34 @@ window.MRKS = {
     [
       "„Dziennik Bałtycki”, 6 III 1965, nr 55, s. 1, Zwycięstwo gdyńskiego Startu.",
       "https://bibliotekacyfrowa.eu/Content/25835/PDF/27242-0001.pdf"
+    ],
+    [
+      "„Dziennik Bałtycki”, 17 XI 1966, nr 273, s. 2, turniej tenisa stołowego, awans zawodników Startu Gdynia.",
+      "https://bibliotekacyfrowa.eu/Content/26662/28282-0001.pdf#page=2"
+    ],
+    [
+      "„Dziennik Bałtycki”, 22 X 1968, nr 251, s. 2, mecz ligowy Startu Gdynia ze Startem Włocławek.",
+      "https://bibliotekacyfrowa.eu/Content/29016/30122-0001.pdf#page=2"
+    ],
+    [
+      "„Dziennik Bałtycki”, 22 XII 1975, nr 284, s. 6, turniej tenisa stołowego o puchar RG FSZMP.",
+      "https://bibliotekacyfrowa.eu/Content/38761/38794-0001.pdf#page=6"
+    ],
+    [
+      "„Dziennik Bałtycki”, 6 XII 1976, nr 277, s. 6, mistrzostwa Gdyni szkół podstawowych w tenisie stołowym.",
+      "https://bibliotekacyfrowa.eu/Content/42385/outimg-0001.pdf#page=6"
+    ],
+    [
+      "„Dziennik Bałtycki”, 4 IX 1984, nr 209, s. 2, turniej klasyfikacyjny seniorek i seniorów w tenisie stołowym.",
+      "https://bibliotekacyfrowa.eu/Content/46942/outimg-0001.pdf#page=2"
+    ],
+    [
+      "„Dziennik Bałtycki”, 8–9 XII 1984, nr 290, s. 2, turniej klasyfikacyjny juniorów w tenisie stołowym.",
+      "https://bibliotekacyfrowa.eu/Content/47137/outimg-0001.pdf#page=2"
+    ],
+    [
+      "„Dziennik Bałtycki”, 9 I 1985, nr 7, s. 2, Ruch przy stołach tenisowych.",
+      "https://bibliotekacyfrowa.eu/Content/46664/outimg-0001.pdf#page=2"
     ]
   ],
   "extra39": [
@@ -12246,6 +12275,12 @@ window.MRKS = {
   "news": [
     [
       "2 I 2027",
+      "Jacek Mielewczyk w eliminacjach mistrzostw Polski",
+      "W styczniu 1985 roku zajął w nich trzy drugie miejsca. Dopisaliśmy też turnieje z września i grudnia 1984 roku oraz finał z grudnia 1975 roku, w którym wygrał Janusz Bilik.[1030,1028,1029,1026]",
+      "kronika/5"
+    ],
+    [
+      "2 I 2027",
       "Magdalena Kucharska, zanim trafiła do MRKS",
       "W 1960 roku grała w męskiej drużynie Gedanii, a gdy klub rozwiązał sekcję, przeszła do AZS. W styczniu 1961 roku zdobyła w Toruniu dwa wicemistrzostwa Polski. Dopisaliśmy też tabele okręgu z sezonu 1961/62. Victorii już w nich nie ma.[1019,1021,1022,1017]",
       "kronika/4"
@@ -15764,6 +15799,34 @@ window.MRKS = {
     "1023": [
       "Start Gdynia – Start Włocławek 6:5",
       "Kucharska pokonała Naguszewską 2:0 i wygrała miksta. Punkt dla gdynian zdobył też Niedziałkowski."
+    ],
+    "1024": [
+      "Bogdan Niedziałkowski w Starcie",
+      "Zawodnicy Startu Gdynia zajęli czołowe miejsca i awansowali do ogólnopolskiego turnieju w Rzeszowie. Wśród nich byli Magdalena Kucharska i Bogdan Niedziałkowski."
+    ],
+    "1025": [
+      "Kucharska w Starcie Gdynia",
+      "Start Gdynia przegrał mecz I ligi ze Startem Włocławek 3:6. Jeden z punktów zdobyła para Kucharska i Stępień."
+    ],
+    "1026": [
+      "Bilik wygrywa w hali MRKS",
+      "Wojewódzki finał turnieju o puchar młodzieżowej federacji. Startowało 65 osób, a wśród seniorów wygrał Janusz Bilik."
+    ],
+    "1027": [
+      "Syn Bogdana Niedziałkowskiego",
+      "Zbigniew Niedziałkowski został mistrzem Gdyni szkół podstawowych. Jego ojca gazeta nazwała jednym z najlepszych tenisistów stołowych Wybrzeża i byłym reprezentantem Polski."
+    ],
+    "1028": [
+      "Pierwszy turniej sezonu 1984/85",
+      "Jacek Mielewczyk był drugi wśród seniorów, a Maksoń czwarty. Małgorzata Kattan i Ewa Kobylarz zajęły drugie i trzecie miejsce wśród seniorek."
+    ],
+    "1029": [
+      "Juniorzy MRKS na podium",
+      "W turnieju grało 120 osób. Kotarba wygrała wśród juniorek młodszych, a Piński wśród juniorów."
+    ],
+    "1030": [
+      "Eliminacje mistrzostw Polski",
+      "Jacek Mielewczyk był drugi w singlu, w deblu z Maksoniem i w mikście z M. Kucharską. W gdańskich eliminacjach startowali zawodnicy z Pomorza."
     ]
   },
   "matches": [
@@ -29632,17 +29695,17 @@ window.MRKS = {
     ],
     [
       5,
-      26,
+      27,
       "Turnieje w nowej hali"
     ],
     [
       5,
-      33,
+      34,
       "Smykowska, Kich i druga liga"
     ],
     [
       5,
-      46,
+      47,
       "Kich i Piński po latach"
     ],
     [
