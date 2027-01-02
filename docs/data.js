@@ -5,10 +5,10 @@ window.MRKS = {
       "title": "Od Victorii do Motławy",
       "body": [
         "Stoczniowy klub, z którego wyrósł MRKS, miał siedzibę przy ulicy Na Ostrowiu 1. Od 1984 roku sekcja gra przy Meissnera 1 na Zaspie, w hali urządzonej z pomocą Gdańskiej Stoczni Remontowej.[2,14]",
-        "W 1953 roku przy stoczni powstało Koło Sportowe „Kolejarz-Ostrów”. Jego radzie przewodniczył inżynier Jerzy Perko. Cztery lata później, 25 lutego 1957 roku, 21 członków koła przyjęło statut Klubu Sportowego „Victoria”. Pierwszym prezesem został Perko, a wiceprezesami Antoni Czarnowski i Henryk Dąbrowski.[1] Nowa nazwa nie przyjęła się od razu. W styczniu 1958 roku „Dziennik Bałtycki” zapowiedział towarzyski mecz hokeistów Kolejarza Ostrów ze Stocznią Północną.[965]",
+        "W 1953 roku przy stoczni powstało Koło Sportowe „Kolejarz-Ostrów”. Jego radzie przewodniczył inżynier Jerzy Perko. Cztery lata później, 25 lutego 1957 roku, 21 członków koła przyjęło statut Klubu Sportowego „Victoria”. Pierwszym prezesem został Perko, a wiceprezesami Antoni Czarnowski i Henryk Dąbrowski.[1] Nowa nazwa nie przyjęła się od razu. W styczniu 1958 roku „Dziennik Bałtycki” zapowiedział towarzyski mecz hokeistów Kolejarza Ostrów ze Stocznią Północną.[965] W kwietniu pod tą samą nazwą podał mecz piłkarzy z Gedanią w klasie B.[1012]",
         "Najstarszy wynik drużyny z Ostrowia, jaki znaleźliśmy, pochodzi z boksu. W listopadzie 1955 roku w świetlicy Stoczni Remontowej Kolejarz-Ostrów wygrał ze Stalą Gdańsk 12:8 w meczu klasy B. „Głos Wybrzeża” podał wyniki wszystkich walk. Za najładniejszą uznał zwycięstwo Madejskiego z Kolejarza nad Piernickim.[307]",
         "W niedzielę 21 lutego 1965 roku na godz. 10 zwołano walne zebranie Victorii w klubie „Akwen” przy Wałach Piastowskich 24. Członkowie wybrali nową nazwę. Od 1 maja wszyscy zawodnicy Victorii reprezentowali już Motławę. Siedziba pozostała na Ostrowiu. Na czele klubu stanął Stanisław Arasimowicz.[1,2,73]",
-        "Najwcześniejszy ślad tenisa stołowego w klubie z Ostrowia pochodzi z 25 lutego 1961 roku. „Dziennik Bałtycki” wydrukował wtedy końcową tabelę klasy A. Victoria Gdańsk zajęła ósme miejsce wśród dziesięciu drużyn. W dziewięciu meczach zdobyła cztery punkty i wygrała 12 z 54 gier. Pierwsze były rezerwy Konradii, drugą była Wisła Tczew. Nazwisk zawodników gazeta nie podała.[1008] Nie dopisała też, że chodzi o klub stoczniowy, ale tak samo nazywała jego piłkarzy.[72] Wiosną 1961 roku wymieniała Victorię Gdańsk także wśród kajakarzy i łuczników.[1009,1010] Innego klubu o tej nazwie w mieście nie znaleźliśmy.",
+        "Najwcześniejszy ślad tenisa stołowego w klubie z Ostrowia pochodzi z 25 lutego 1961 roku. „Dziennik Bałtycki” wydrukował wtedy końcową tabelę klasy A. Victoria Gdańsk zajęła ósme miejsce wśród dziesięciu drużyn. W dziewięciu meczach zdobyła cztery punkty i wygrała 12 z 54 gier. Pierwsze były rezerwy Konradii, drugą była Wisła Tczew. Nazwisk zawodników gazeta nie podała.[1008] Rozgrywki trwały już w grudniu 1960 roku. Mecz kończył się, gdy drużyna wygrała sześć gier, albo remisem 5:5.[1013] Z bilansu wynika więc, że Victoria dwa razy wygrała 6:0 i siedem razy przegrała 0:6. Nie wiemy, ile z tych wyników to walkowery. Gazeta nie dopisała, że chodzi o klub stoczniowy, ale tak samo nazywała jego piłkarzy.[72] Wiosną 1961 roku wymieniała Victorię Gdańsk także wśród kajakarzy i łuczników.[1009,1010] Innego klubu o tej nazwie w mieście nie znaleźliśmy.",
         "Nie wiemy, kiedy ta drużyna zaczęła grać ani jak długo istniała. W tabeli klasy wojewódzkiej z grudnia 1953 roku jest sześć drużyn, ale koła z Ostrowia wśród nich nie ma.[306] Między 1957 a 1961 rokiem liczba sekcji w województwie spadła ze 129 do 15.[690] Pod koniec 1961 roku w III lidze okręgu grało dwanaście drużyn. Tyle samo było ich w klasie okręgowej w styczniu 1964 roku. Victorii nie ma w żadnej z tych tabel.[714,656] W sezonie 1965/66 Motława miała drużynę juniorów. Dokładnej daty powołania sekcji nie znamy.[1,3,62]"
       ]
     },
@@ -4736,6 +4736,14 @@ window.MRKS = {
     [
       "„Dziennik Bałtycki”, 24–27 XII 1987, nr 300, s. 2, Przy stołach pingpongowych.",
       "https://bibliotekacyfrowa.eu/dlibra/publication/edition/50124"
+    ],
+    [
+      "„Dziennik Bałtycki”, 20–21 IV 1958, nr 93, s. 2, zapowiedź meczu Gedania – Kolejarz Ostrów.",
+      "https://bibliotekacyfrowa.eu/Content/12964/15712-0001.pdf#page=2"
+    ],
+    [
+      "„Dziennik Bałtycki”, 9 XII 1960, nr 295, s. 3, mecze klasy A w tenisie stołowym.",
+      "https://bibliotekacyfrowa.eu/Content/14543/16826-0001.pdf#page=3"
     ]
   ],
   "extra39": [
@@ -4749,7 +4757,7 @@ window.MRKS = {
     ],
     [
       "25 lutego 1961",
-      "„Dziennik Bałtycki” wydrukował końcową tabelę klasy A w tenisie stołowym. Victoria Gdańsk była ósma wśród dziesięciu drużyn. Zdobyła cztery punkty w dziewięciu meczach i miała w grach bilans 12:42. To najwcześniejszy znany nam ślad tenisa stołowego w klubie z Ostrowia. Nazwisk zawodników gazeta nie podała.[1008]"
+      "„Dziennik Bałtycki” wydrukował końcową tabelę klasy A w tenisie stołowym. Victoria Gdańsk była ósma wśród dziesięciu drużyn. Zdobyła cztery punkty w dziewięciu meczach i miała w grach bilans 12:42, czyli dwa zwycięstwa 6:0 i siedem porażek 0:6. To najwcześniejszy znany nam ślad tenisa stołowego w klubie z Ostrowia. Nazwisk zawodników gazeta nie podała.[1008]"
     ],
     [
       "9 września 1961",
@@ -12613,8 +12621,13 @@ window.MRKS = {
         ],
         [
           "1959",
-          46,
-          "3–5, 9–11, 15–17, 21–23, 27–29, 33, 35, 39–41, 45–47, 51–53, 57–59, 63–65, 69–71, 76–77, 81–83, 87–89, 93–95"
+          225,
+          "2–11, 13–33, 35–74, 76–130, 205–228, 230–251, 253–266, 270–306, 309–310"
+        ],
+        [
+          "1960",
+          226,
+          "2–16, 18–55, 57–77, 79–92, 94–130, 205–232, 234–267, 271–308, 310"
         ],
         [
           "1961",
@@ -13604,8 +13617,14 @@ window.MRKS = {
       ]
     ]
   ],
-  "seasonNote": "Tabela zaczyna się od Motławy. Wcześniej, w sezonie 1960/61, Victoria zajęła ósme miejsce w klasie A.[1008] Jeszcze w pierwszej połowie lat siedemdziesiątych w jednej drużynie mogli grać kobiety i mężczyźni. W listopadzie 1967 roku w lidze międzywojewódzkiej, w której grała też Motława, punkt dla Wisły Tczew zdobyła para Padarewska i Janusz. W kwietniu 1972 roku w drugoligowej drużynie MRKS punktowała Teresa Zamiela. W ekstraklasie zespół tworzyło trzech zawodników i jedna zawodniczka, a od jesieni 1975 roku czterech mężczyzn i dwie kobiety. W maju 1976 roku „Nowiny” zapowiedziały, że od nowego sezonu drużyny męskie i żeńskie będą grać w I i II lidze osobno. Wyniki z lat 1965–1976 wpisujemy w kolumnie mężczyzn także wtedy, gdy skład był mieszany.[262,269,440,456]",
+  "seasonNote": "Jeszcze w pierwszej połowie lat siedemdziesiątych w jednej drużynie mogli grać kobiety i mężczyźni. W listopadzie 1967 roku w lidze międzywojewódzkiej, w której grała też Motława, punkt dla Wisły Tczew zdobyła para Padarewska i Janusz. W kwietniu 1972 roku w drugoligowej drużynie MRKS punktowała Teresa Zamiela. W ekstraklasie zespół tworzyło trzech zawodników i jedna zawodniczka, a od jesieni 1975 roku czterech mężczyzn i dwie kobiety. W maju 1976 roku „Nowiny” zapowiedziały, że od nowego sezonu drużyny męskie i żeńskie będą grać w I i II lidze osobno. Wyniki z lat 1960–1976 wpisujemy w kolumnie mężczyzn także wtedy, gdy skład był mieszany.[262,269,440,456]",
   "seasons": [
+    [
+      "1960/61",
+      "",
+      "klasa A|Victoria, poprzedniczka Motławy. 8. miejsce wśród dziesięciu drużyn.[1008]",
+      1
+    ],
     [
       "1965/66",
       "",
@@ -15601,6 +15620,14 @@ window.MRKS = {
     "1011": [
       "Szóste miejsce po pierwszej rundzie",
       "Tabela II ligi mężczyzn z końca 1987 roku. MRKS był szósty wśród ośmiu drużyn, z punktami 4:9. Prowadziła Spójnia Warszawa."
+    ],
+    "1012": [
+      "Piłkarze Kolejarza Ostrów",
+      "W niedzielę 20 kwietnia 1958 roku o 9 Gedania miała zagrać z Kolejarzem Ostrów na boisku Włókniarza w Oliwie. Był to mecz klasy B. Statut Victorii przyjęto ponad rok wcześniej."
+    ],
+    "1013": [
+      "Klasa A w grudniu 1960 roku",
+      "Wisła Tczew zremisowała z Konradią 5:5, a druga drużyna Konradii pokonała Zatokę Puck 6:2. W tych rozgrywkach grała też Victoria Gdańsk."
     ]
   },
   "matches": [

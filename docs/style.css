@@ -471,7 +471,7 @@ summary:hover{color:var(--brick)}
 @media print{.games .win{background:none;color:var(--ink)}}
 @media print{.quote,.filters,.back,.shortcuts,.letters,.dl,.brief .more{display:none}}
 @media(max-width:740px){th{overflow-wrap:normal}.board+.table td:nth-child(n+3){white-space:nowrap}}
-@media(max-width:420px){.btn{white-space:normal;max-width:100%}sup{white-space:normal}}
+@media(max-width:420px){.years td{font-size:15px;letter-spacing:-.01em}.years :is(th,td){padding-inline:4px}.btn{white-space:normal;max-width:100%}sup{white-space:normal}}
 @media(pointer:coarse),(max-width:740px){footer a,.back,.dl{padding-block:6px}}
 @media(max-width:740px){.seasons td:nth-child(n+4){white-space:nowrap}}
 @media(max-width:420px){.seasons :is(td,th){padding-inline:3px;font-size:14px}}
@@ -492,7 +492,7 @@ summary:hover{color:var(--brick)}
 .years .none,.years .gapRow td{color:var(--muted);font-size:16px}
 .years tr.gapRow:nth-child(n) :is(th,td){background:#efe8d6;padding-block:8px}
 .years .gapRow th{font-size:18px;white-space:normal}
-@media(max-width:740px){.years th[scope=row]{width:84px;font-size:19px}.years :is(th,td){padding-inline:6px}.years td{font-size:16px}.years .gapRow th{font-size:16px}.tier{font-size:12px;padding:5px 6px;white-space:normal}}
+@media(max-width:740px){.years th[scope=row]{width:84px;font-size:19px}.years :is(th,td){padding-inline:6px}.years td{font-size:16px}.years .gapRow th{font-size:16px}.years sup::before{content:"\200b"}.tier{font-size:12px;padding:5px 6px;white-space:normal}}
 .ranges>p{max-width:760px;margin-bottom:22px}
 .ranges>div>div{display:block;font:500 15px/1.6 var(--mono)}
 @media(max-width:740px){.told section{grid-template-columns:1fr;padding:20px 0}}

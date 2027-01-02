@@ -66,7 +66,7 @@ function home(){
  <div class="cards">${[1,3,5].map(n=>viewCard(view(n))).join('')}</div></section>
  <section class="wrap lists"><div class="shelf"><h2>Sprawdź wynik lub nazwisko</h2></div>
  <div class="list">
-  ${[['medale',D.medals.length,'1973–2026','Medale i tytuły'],['sezony',D.seasons.length,'1965–2026','Sezon po sezonie'],['mecze',D.matches.length,'Wyniki i rywale','Mecz po meczu'],['sklady',new Set(D.lineups.flatMap(r=>r[5].map(p=>p[0]))).size,'Składy od 2013 roku','Kto grał w lidze'],['kalendarium',D.calendar.length,'1953–2026','Kalendarium'],['osoby',D.people.length,'od A do Z','Indeks osób'],['sale',D.halls.length,'od Ostrowia do Zaspy','Gdzie grała sekcja'],['pytania',D.questions.length,'Pomóż w kwerendzie','Czego jeszcze nie wiemy'],['nowosci',D.news.length,'Zmiany z '+D.news[0][0],'Co nowego w kronice']]
+  ${[['medale',D.medals.length,'1973–2026','Medale i tytuły'],['sezony',D.seasons.length,'1960–2026','Sezon po sezonie'],['mecze',D.matches.length,'Wyniki i rywale','Mecz po meczu'],['sklady',new Set(D.lineups.flatMap(r=>r[5].map(p=>p[0]))).size,'Składy od 2013 roku','Kto grał w lidze'],['kalendarium',D.calendar.length,'1953–2026','Kalendarium'],['osoby',D.people.length,'od A do Z','Indeks osób'],['sale',D.halls.length,'od Ostrowia do Zaspy','Gdzie grała sekcja'],['pytania',D.questions.length,'Pomóż w kwerendzie','Czego jeszcze nie wiemy'],['nowosci',D.news.length,'Zmiany z '+D.news[0][0],'Co nowego w kronice']]
    .map(([k,n,t,h])=>`<a href="#${k}"><b>${n}</b><span>${t}</span><h2>${h}</h2>${arrow}</a>`).join('')}
  </div></section>
  <aside class="call"><div class="wrap"><div><div class="meta">Kwerenda prasowa &nbsp; / &nbsp; 1953–${lastScan}</div><h2>${checked.toLocaleString('pl-PL')} przejrzanych numerów gazet i biuletynów</h2></div><a class="btn" href="#roczniki">Zobacz wykaz numerów ${arrow}</a></div></aside>`;
@@ -98,7 +98,7 @@ function brief(){
  <div class="prose brief">${D.short.map(([when,title,text,path,pic])=>`<h2><span class="meta">${esc(when)}</span>${esc(title)}</h2>${para(text)}${pic&&view(pic)?figure(view(pic)):''}<p><a class="more" href="#${path}">Rozdział ${path.split('/')[1]}. ${esc(D.chapters[path.split('/')[1]-1].title)} ${arrow}</a></p>`).join('')}</div>
  ${quote('skrot','Historia w trzy minuty')}
  <a class="related" href="#medale"><span class="meta">${D.medals.length} miejsc na podium</span>Medale i tytuły ${arrow}</a>
- <a class="related" href="#sezony"><span class="meta">1965–2026</span>Sezon po sezonie ${arrow}</a></article>`;
+ <a class="related" href="#sezony"><span class="meta">1960–2026</span>Sezon po sezonie ${arrow}</a></article>`;
 }
 function table(data,cap,refs,kind=''){
  return `<div class="table ${kind}" tabindex="0"><table><caption>${cite(cap+refs)}</caption><thead><tr>${data[0].map(t=>`<th scope="col">${esc(t)}</th>`).join('')}</tr></thead><tbody>${data.slice(1).map(row=>'<tr>'+row.map(t=>`<td>${cite(t)}</td>`).join('')+'</tr>').join('')}</tbody></table></div>`;
@@ -308,7 +308,7 @@ function matchList(rows,byRival,chosen){
 function results(chosen){
  const all=D.matches;
  return `<section class="wrap content sources"><a class="back" href="#kronika">← Kronika</a>
- ${section(D.seasons[0][0]+' – '+D.seasons[D.seasons.length-1][0],'Mecz po meczu',D.matchNote)}
+ ${section(D.matches[0][0]+' – '+D.seasons[D.seasons.length-1][0],'Mecz po meczu',D.matchNote)}
  <div class="filters" role="group" aria-label="Drużyna">${gameTeams.map(([k,t])=>`<button type="button" data-squad="${k}" aria-pressed="${!k}">${t}</button>`).join('')}</div>
  <div class="filters" role="group" aria-label="Układ listy">${[['','Według sezonów'],['r','Według rywali']].map(([k,t])=>`<button type="button" data-by="${k}" aria-pressed="${!k}">${t}</button>`).join('')}</div>
  <p class="meta" id="count" role="status">Mecze • ${all.length} • ${balance(all)}</p>
@@ -537,7 +537,7 @@ function levelChart(tall,chosen){
  const years=[...known.keys()],first=Math.min(...years),count=Math.max(...years)-first+1;
  const state=[0,1].map(t=>Array.from({length:count},(_,i)=>standing(known.get(first+i),t)));
  const depth=Math.max(3,...state.flat().map(s=>s.kind==='level'?s.level+1:0));
- const step=tall?14:13.2,lane=tall?(depth>3?25:31):30,start=tall?142:150;
+ const step=tall?14:12.2,lane=tall?(depth>3?25:31):30,start=tall?142:150;
  const width=(depth+1)*lane+6,panel=tall?width+12:width+46,offset=tall?54:36;
  const at=i=>start+(i+.5)*step;
  const across=(t,n)=>offset+t*panel+(n+.5)*lane+(n===depth?6:0);
@@ -587,7 +587,7 @@ function levelChart(tall,chosen){
  const cursor=known.has(chosen)?chosen:years[0];
  for(const y of years){
   const i=y-first,name=known.get(y)[0];
-  const says=[0,1].map(t=>{const s=state[t][i];return `${['Kobiety','Mężczyźni'][t]}: ${s.kind==='gap'?'brak danych':s.kind==='level'?`${s.league}, ${s.level+1}. szczebel. ${s.text}`:s.kind==='open'?`liga nieznana. ${s.text}`:s.text}`.trim();});
+  const says=[0,1].map(t=>{const s=state[t][i];return `${['Kobiety','Mężczyźni'][t]}: ${s.kind==='gap'?'brak danych':s.kind==='level'?`${s.league}, ${s.level+1}. szczebel. ${s.text}`:s.kind==='open'?`${s.league||'liga nieznana'}. ${s.text}`:s.text}`.trim();});
   links+=`<a href="#sezony/${y}" data-year="${y}" tabindex="${y===cursor?0:-1}" ${y===chosen?'aria-current="true"':''} aria-label="${esc(`Sezon ${name}. ${says.join(' ')}`)}">${box(i,1,tall?2:offset-4,tall?W-4:2*panel-34,'hit')}</a>`;
  }
  return `<svg class="${tall?'tall':'wide'}" viewBox="0 0 ${+(W+(tall||inside?0:82)).toFixed(1)} ${+(H+(tall&&!inside?78:0)).toFixed(1)}" role="group" aria-label="Wykres szczebli rozgrywek" aria-describedby="wykres-opis">
@@ -601,7 +601,7 @@ function levelFigure(chosen){
  <p id="wykres-opis">${tidy(`W najwyższej lidze kobiety grały w sezonach ${top(0)}, a mężczyźni w sezonach ${top(1)}. Od sezonu 1993/94 zmieniają się nazwy, bo nad I ligą jest już ekstraklasa.`)}</p>
  <svg width="0" height="0" class="defs" aria-hidden="true"><pattern id="lukaK" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V6" class="hatch"/></pattern></svg>
  <div class="plot">${levelChart(false,chosen)}${levelChart(true,chosen)}<div class="tip" hidden></div></div>
- <figcaption><ul>${key('gap','nie znamy ligi ani miejsca')}${key('open','drużyna grała, ligi nie znamy')}${key('none','bez drużyny seniorów w lidze okręgowej')}</ul>
+ <figcaption><ul>${key('gap','nie znamy ligi ani miejsca')}${key('open','klasa A albo nieznana liga')}${key('none','bez drużyny seniorów w lidze okręgowej')}</ul>
  <p class="hint">Wybierz sezon, a przejdziesz do wiersza w tabeli.<span> Na klawiaturze zmieniasz sezon strzałkami.</span></p>
  <p class="hint">${tidy('W marcu 1993 roku „Dziennik Bałtycki” pisał o walce o mistrzostwo Polski w I lidze, a w kwietniu 1994 roku już o ekstraklasie.')}</p></figcaption></figure>`;
 }
