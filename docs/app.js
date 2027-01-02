@@ -761,7 +761,7 @@ main.addEventListener('submit',e=>{if(e.target.matches('.seek'))e.preventDefault
 // Mapa: linia brzegu i kolej z OpenStreetMap, punkty w kolejności listy pod rysunkiem.
 function placesMap(){
  const {size:[w,h],water,rail}=D.map,names=[[516,36,'Zatoka Gdańska','sea'],[600,222,'Nowy Port'],[100,255,'Zaspa'],[175,560,'Wrzeszcz'],[588,660,'Ostrów'],[392,846,'Śródmieście']];
- return `<figure class="places" aria-labelledby="mapa-tytul"><h2 id="mapa-tytul">Miejsca na mapie</h2>
+ return `<figure class="sitemap" aria-labelledby="mapa-tytul"><h2 id="mapa-tytul">Miejsca na mapie</h2>
  <div class="cols"><svg viewBox="0 0 ${w} ${h}" role="img" aria-label="Mapa Gdańska od Zaspy i Nowego Portu po Śródmieście. Sześć ponumerowanych punktów opisuje lista pod rysunkiem.">
  <path class="water" fill-rule="evenodd" d="${water}"/><path class="rail" d="${rail}"/>
  ${names.map(([x,y,t,c])=>`<text x="${x}" y="${y}"${c?` class="${c}"`:''}>${t}</text>`).join('')}
