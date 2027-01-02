@@ -170,7 +170,7 @@ window.MRKS = {
         "Wiosną 1989 roku amatorzy nadal spotykali się na Zaspie. Na początku kwietnia odbył się tam pierwszy turniej Grand Prix Gdańska.[338] Pod koniec maja „Wyspa” zapraszała na szósty turniej Grand Prix, ostatni przed wakacjami.[213]",
         "W połowie grudnia 1989 roku zawodnicy „Wyspy” przywieźli z mistrzostw Polski amatorów w Jastrzębiu pięć medali. Złote zdobyli Magdalena Kucharska w singlu i Eugeniusz Górecki wśród oldbojów. Tomasz Syczyło był drugi w deblu z Wojciechem Bubieniem z Warszawy. Brązowe medale zdobyli Sławomir Borkowski w singlu i Krzysztof Zgłobicki w deblu z Markiem Andrzejczakiem z Gdyni.[1105]",
         "Na początku maja 1990 roku w hali MRKS odbyły się drużynowe mistrzostwa Polski amatorów. Z jedenastu drużyn wygrał Gdańsk, złożony z zawodników stoczniowego ogniska TKKF „Wyspa”. Grali w nim między innymi Zbigniew Kucharski, Jacek Maksoń, Sławomir Borkowski i Eugeniusz Górecki. Turniej indywidualny kobiet wygrała Magdalena Kucharska. Na widowni był Leszek Kucharski. Gazeta napisała, że zawzięcie dopingował „brata i mamę”.[385] Rok później we Wrocławiu „Wyspa” znów zdobyła mistrzostwo. Gdańską ekipą kierował wtedy Stanisław Pszczółkowski, przewodniczący stoczniowej „Solidarności”. Tak samo nazywał się prezes MRKS z 1997 roku.[388,325]",
-        "W listopadzie 1990 roku po dziesięciu turniejach Grand Prix Gdańska amatorów prowadził Eugeniusz Górecki, a drugi był Michał Górecki. Gazeta napisała, że ojciec i syn są też najlepsi w deblu. Dziesiąty turniej wygrał Michał.[1065] Na niedzielę 18 listopada ognisko „Wyspa” zapowiedziało w hali MRKS szósty ogólnopolski turniej Grand Prix. Wspierała je Gdańska Stocznia Remontowa.[1066] We wrześniu 1992 roku jeden z turniejów Grand Prix Gdańska wygrał Jacek Maksoń przed Eugeniuszem Góreckim. Drużynowo najlepsza była „Wyspa”.[1092]",
+        "W listopadzie 1990 roku po dziesięciu turniejach Grand Prix Gdańska amatorów prowadził Eugeniusz Górecki, a drugi był Michał Górecki. Gazeta napisała, że ojciec i syn są też najlepsi w deblu. Dziesiąty turniej wygrał Michał.[1065] Na niedzielę 18 listopada ognisko „Wyspa” zapowiedziało w hali MRKS szósty ogólnopolski turniej Grand Prix. Wspierała je Gdańska Stocznia Remontowa.[1066] Cały cykl z 1991 roku wygrał Michał Górecki przed Krzysztofem Zgłobickim, a drużynowo „Wyspa”. W szesnastu turniejach zagrało 98 osób.[1156] We wrześniu 1992 roku jeden z turniejów Grand Prix Gdańska wygrał Jacek Maksoń przed Eugeniuszem Góreckim. Drużynowo najlepsza była „Wyspa”.[1092]",
         "W grudniu 1990 roku Zbigniew Kucharski, brat Leszka, wygrał w Warszawie singla w mistrzostwach Polski amatorów. Jacek Maksoń był trzeci, a w deblu z Borkowskim drugi. Gąsiorowski zajął w deblu trzecie miejsce z Markiem Przybyłowiczem z Warszawy. Górecki był drugi wśród oldbojów.[1106]",
         "W lutym 1991 roku gazeta opisała gdański turniej z cyklu Grand Prix Polski amatorów. Zagrało 48 osób, a wśród nich pięciu radzieckich marynarzy. Trzy pierwsze miejsca zajęli gospodarze z „Wyspy”: Krzysztof Zgłobicki, Jacek Gąsiorowski i Sławomir Borkowski.[1123]",
         "Jesienią 1990 roku tenisistki grały w strefie pomorskiej II ligi. W pierwszym turnieju, w Elblągu, przegrały z Mlexerem 2:4.[519] W drugim uległy rezerwom AZS AWF 0:6 i Mlexerowi 1:5. W tabeli gazeta wymieniła je na trzecim miejscu, za obiema tymi drużynami.[520] W październiku Jacek Mielewczyk i Krzysztof Piński pokazali tenis stołowy na otwarciu sportowego roku szkolnego w Szkole Podstawowej nr 92 na Zaspie.[519] W 1998 roku Mielewczyk został dyrektorem gdańskiego zespołu szkół nr 26, w którym działała Gdańska Szkoła Floretu. Prowadził też klub UKS Atena. Zmarł 8 maja 2016 roku.[537]",
@@ -5410,6 +5410,22 @@ window.MRKS = {
     [
       "„Dziennik Bałtycki”, 4 II 1991, nr 29, s. 8, Marzenia „dziadka”.",
       "https://bibliotekacyfrowa.eu/Content/52577/55641.pdf#page=8"
+    ],
+    [
+      "„Dziennik Bałtycki”, 6 IV 1968, nr 83, s. 2, spartakiada gdańskich zakładów pracy.",
+      "https://bibliotekacyfrowa.eu/Content/28815/30443-0001.pdf#page=2"
+    ],
+    [
+      "„Dziennik Bałtycki”, 12–13 III 1972, nr 61, s. 2, zapowiedź mistrzostw okręgu juniorów i młodzików.",
+      "https://bibliotekacyfrowa.eu/Content/33336/36013-0001.pdf#page=2"
+    ],
+    [
+      "„Dziennik Bałtycki”, 4–5 III 1973, nr 54, s. 2, zapowiedź miejskiej spartakiady młodzieży.",
+      "https://bibliotekacyfrowa.eu/Content/36461/36263-0001.pdf#page=2"
+    ],
+    [
+      "„Dziennik Bałtycki”, 17 I 1992, nr 14, s. 2, Tenis stołowy wciąż popularny u amatorów.",
+      "https://bibliotekacyfrowa.eu/Content/54082/56121.pdf#page=2"
     ]
   ],
   "extra39": [
@@ -12867,7 +12883,7 @@ window.MRKS = {
     [
       "1966–1973",
       "Sala stoczni na Ostrowiu",
-      "Na 13 lutego 1966 roku zapowiedziano w Gdańskiej Stoczni Remontowej mistrzostwa okręgu juniorów.[235] W sierpniu miał się tam odbyć okręgowy turniej o puchary dyrektora i rady zakładowej.[51] We wrześniu 1968 roku „Dziennik Bałtycki” zapowiadał turniej klasyfikacyjny w sali ZKS Motława. Nie podał adresu.[402] MRKS rozgrywał na Ostrowiu mecze II ligi co najmniej od stycznia 1971 do czerwca 1973 roku.[258,280]\nW zapowiedziach „Dziennika Bałtyckiego” sala ma kilka nazw. Pojawia się jako „sala GSR Ostrów”, „sala MRKS” i „sala na Ostrowiu”. Rozstrzyga zapis z 1 października 1972 roku: „sala MRKS Gdańsk na Ostrowiu (Gdańskiej Remontowej)”.[258,276,274,279] W listopadzie tego roku gazeta podała też adres, Na Ostrowiu 1. Zapowiadała tam turniej drużyn szkolnych, organizowany przez MRKS i miejski komitet kultury fizycznej.[282]",
+      "Na 13 lutego 1966 roku zapowiedziano w Gdańskiej Stoczni Remontowej mistrzostwa okręgu juniorów.[235] W sierpniu miał się tam odbyć okręgowy turniej o puchary dyrektora i rady zakładowej.[51] Na początku kwietnia 1968 roku w „sali stoczniowej Gdańsk-Ostrów, ul. na Ostrowiu 1” zapowiedziano turniej najlepszych drużyn związkowych i ognisk TKKF, część spartakiady zakładów pracy.[1153] We wrześniu 1968 roku „Dziennik Bałtycki” zapowiadał turniej klasyfikacyjny w sali ZKS Motława. Nie podał adresu.[402] MRKS rozgrywał na Ostrowiu mecze II ligi co najmniej od stycznia 1971 do czerwca 1973 roku.[258,280]\nW zapowiedziach „Dziennika Bałtyckiego” sala ma kilka nazw. Pojawia się jako „sala GSR Ostrów”, „sala MRKS” i „sala na Ostrowiu”. Rozstrzyga zapis z 1 października 1972 roku: „sala MRKS Gdańsk na Ostrowiu (Gdańskiej Remontowej)”.[258,276,274,279] W listopadzie tego roku gazeta znów podała adres, Na Ostrowiu 1. Zapowiadała tam turniej drużyn szkolnych, organizowany przez MRKS i miejski komitet kultury fizycznej.[282] W marcu 1972 roku przeniesiono do tej sali z Konradii mistrzostwa okręgu juniorów i młodzików, a w marcu 1973 roku miała tam grać miejska spartakiada młodzieży.[1154,1155]",
       1
     ],
     [
@@ -12896,6 +12912,12 @@ window.MRKS = {
     ]
   ],
   "news": [
+    [
+      "2 I 2027",
+      "Sala na Ostrowiu w 1968 roku",
+      "Gazeta podała jej adres już w kwietniu 1968 roku, przy turnieju spartakiady zakładów pracy.",
+      "sale"
+    ],
     [
       "2 I 2027",
       "Kiedy Kucharska i Niedziałkowski grali w Starcie",
@@ -17052,6 +17074,22 @@ window.MRKS = {
     "1152": [
       "„Dziadek” chce na mistrzostwa świata",
       "Emerytowany wykładowca matematyki od lat grał w turniejach amatorów. Wyjazd miał opłacić syn."
+    ],
+    "1153": [
+      "Turniej w sali stoczniowej na Ostrowiu",
+      "Przy okazji spartakiady zakładów pracy gazeta podała dokładny adres sali: ul. na Ostrowiu 1."
+    ],
+    "1154": [
+      "Mistrzostwa okręgu w sali stoczni",
+      "Juniorzy i młodzicy mieli grać w Konradii. Gazeta uprzedziła o zmianie na salę Stoczni Remontowej."
+    ],
+    "1155": [
+      "Miejska spartakiada na Ostrowiu",
+      "Zawody młodzieży w tenisie stołowym miały się zacząć o godzinie 16."
+    ],
+    "1156": [
+      "Michał Górecki wygrywa Grand Prix Gdańska",
+      "Cykl z 1991 roku miał szesnaście turniejów. Organizowało go ognisko TKKF „Bałtyk”."
     ]
   },
   "matches": [
