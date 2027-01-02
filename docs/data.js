@@ -111,9 +111,9 @@ window.MRKS = {
         "Na początku czerwca 1984 roku w hali przy Meissnera odbył się strefowy turniej juniorów o finały XI Ogólnopolskiej Spartakiady Młodzieży. Awans dawały dwa pierwsze miejsca. Izabela Kotarba była druga w singlu juniorek młodszych. Wśród juniorów młodszych Krzysztof Piński zajął drugie miejsce w singlu, w deblu z Grzegorzem Rutkowskim i z drużyną MRKS. W singlu wyprzedził go Andrzej Truszczyński, wtedy jeszcze zawodnik MKS Gdynia.[1034]",
         "W czerwcu 1984 roku Magdalena Kucharska została w Helsinkach mistrzynią świata weteranek. W finale singla w swojej kategorii wiekowej pokonała Francuzkę 2:0, a w deblu ze Szwedką była trzecia.[1035]",
         "W czerwcu 1984 roku, podczas Dni Morza, reprezentacja Gdańska grała u siebie z Rostockiem. Mężczyźni wygrali 12:6, a kobiety przegrały 3:7. W turnieju indywidualnym Jacek Mielewczyk, Jacek Maksoń i Zbigniew Matuszak zajęli trzy pierwsze miejsca. Małgorzata Kattan była druga wśród kobiet.[1035]",
-        "Jesienią 1984 roku mężczyźni rozpoczęli walkę o II ligę od wyjazdowego zwycięstwa 10:5 nad Gwiazdą Bydgoszcz.[11,14,15] W Bydgoszczy Jacek Mielewczyk wygrał cztery single, a Jacek Maksoń i Krzysztof Piński po dwa. Po trzech kolejkach tylko MRKS miał w strefie pomorskiej komplet punktów. W kwietniu 1985 roku skończył ligę międzywojewódzką na drugim miejscu. Wygrała druga drużyna AZS AWF Gdańsk i to ona zapewniła sobie udział w barażach o II ligę.[15,217,253]",
+        "Jesienią 1984 roku mężczyźni rozpoczęli walkę o II ligę od wyjazdowego zwycięstwa 10:5 nad Gwiazdą Bydgoszcz.[11,14,15] W Bydgoszczy Jacek Mielewczyk wygrał cztery single, a Jacek Maksoń i Krzysztof Piński po dwa. Po trzech kolejkach tylko MRKS miał w strefie pomorskiej komplet punktów. Na półmetku, w lutym 1985 roku, był drugi wśród dziesięciu drużyn z dorobkiem 15:3.[1044] W kwietniu 1985 roku skończył ligę międzywojewódzką na drugim miejscu. Wygrała druga drużyna AZS AWF Gdańsk i to ona zapewniła sobie udział w barażach o II ligę.[15,217,253]",
         "Kobiety zaczęły sezon 1984/85 w II lidze od dwóch derbów z AZS AWF. Oba mecze przegrały 1:9, a punkty dla MRKS zdobyła Małgorzata Kattan.[216] Budowlanym Poznań uległy 1:9 i 2:8. W listopadzie przegrały ze Spółdzielcą Koszalin 2:8, a w rewanżu zremisowały 5:5. Po tych sześciu meczach miały jeden punkt i ostatnie miejsce w tabeli.[691,1039] W grudniu w gdańskiej lidze okręgowej męska drużyna MRKS prowadziła w tabeli dwunastu zespołów, a kobieca była trzecia wśród sześciu.[1040] W czerwcu 1985 roku MRKS był na liście sześciu drużyn zgłoszonych do barażu o ligę międzywojewódzką kobiet w Słupsku. Gazeta nie podała, który to zespół. Prawdopodobnie ten, który wygrał wtedy gdańską ligę okręgową, 18:2 w punktach. Wyniku barażu nie znaleźliśmy. Mężczyźni zajęli w lidze okręgowej trzecie miejsce w swojej grupie.[692,1002]",
-        "We wrześniu 1984 roku Katarzyna Mielewczyk wygrała wojewódzki turniej klasyfikacyjny juniorek młodszych, a Izabela Kotarba była druga. Te same miejsca zajęły potem w turnieju makroregionu „Pomorze”, w którym grało 128 zawodniczek i zawodników.[214,215] W grudniu w turnieju klasyfikacyjnym grało 120 osób. Kotarba wygrała wśród juniorek młodszych i była trzecia wśród juniorek, a w grupie juniorów zwyciężył Piński.[1029] W marcu 1985 roku MRKS miał trzech juniorów w pierwszej czwórce turnieju klasyfikacyjnego. Zwyciężył Andrzej Truszczyński, trzeci był Grzegorz Rutkowski, a czwarty Piński. Juniorki młodsze wygrały drużynowo wojewódzką spartakiadę.[219,220]",
+        "We wrześniu 1984 roku Katarzyna Mielewczyk wygrała wojewódzki turniej klasyfikacyjny juniorek młodszych, a Izabela Kotarba była druga. Te same miejsca zajęły potem w turnieju makroregionu „Pomorze”, w którym grało 128 zawodniczek i zawodników.[214,215] W grudniu w turnieju klasyfikacyjnym grało 120 osób. Kotarba wygrała wśród juniorek młodszych i była trzecia wśród juniorek, a w grupie juniorów zwyciężył Piński.[1029] W marcu 1985 roku MRKS miał trzech juniorów w pierwszej czwórce turnieju klasyfikacyjnego. Zwyciężył Andrzej Truszczyński, trzeci był Grzegorz Rutkowski, a czwarty Piński. Juniorki młodsze wygrały drużynowo wojewódzką spartakiadę.[219,220] W drużynowych mistrzostwach okręgu juniorzy MRKS zajęli drugie miejsce, za AZS AWF.[1045]",
         "We wrześniu 1984 roku Jacek Mielewczyk zajął drugie miejsce w pierwszym w sezonie wojewódzkim turnieju klasyfikacyjnym seniorów. Wśród kobiet druga była Małgorzata Kattan, a trzecia Ewa Kobylarz.[1028] W mistrzostwach województwa seniorów na 1985 rok debla wygrali Jacek Mielewczyk i Maksoń.[218] W styczniu 1985 roku w Gdańsku Mielewczyk był drugi w eliminacjach mistrzostw Polski dla makroregionu pomorskiego. Dwaj najlepsi zdobywali prawo startu w finałach w Gorzowie. Jacek Mielewczyk był też drugi w deblu z Maksoniem i w mikście z M. Kucharską.[1030] W marcu Mielewczyk zwyciężył w strefowym turnieju seniorów w Gdańsku, a Kobylarz była czwarta wśród seniorek.[1001]",
         "W lutym 1985 roku stoczniowe ognisko TKKF „Wyspa” zaprosiło amatorów na Grand Prix Gdańska. Zapowiedź w „Dzienniku Bałtyckim” wymieniała już dwanaście stołów w hali na Zaspie.[49] W lipcu w „specjalistycznej hali MRKS”, jak nazwała ją gazeta, spotkały się reprezentacje okręgów Gdańska i Rostocku. Kobiety z Gdańska przegrały 7:11, a mężczyźni wygrali 12:6. W turnieju indywidualnym Magdalena Kucharska-Skuratowicz zajęła trzecie miejsce wśród kobiet. Wśród mężczyzn drugi był Andrzej Truszczyński, piąty Piński, a szósty Rutkowski.[1003,1004]",
         "W maju 1985 roku tenisistki pojechały do Płocka na turniej trzech drużyn II ligi, ale Spółdzielca z Koszalina nie przyjechał. W sobotę po pierwszym secie meczu z WLKS Płock kierownik gdańszczanek przerwał grę. Nie zgadzał się na zmianę kolejności spotkań i powiedział, że zespół zagra dopiero w niedzielę. Sędzia przekonywał go przez pół godziny, a potem przyznał gospodyniom walkower. „Dziennik Bałtycki” przedrukował ostrą depeszę PAP „bez naszego komentarza”.[211]",
@@ -132,7 +132,7 @@ window.MRKS = {
         "W listopadzie 1989 roku D. Kich wygrał w hali MRKS strefowy turniej juniorów młodszych, a P. Szapski był trzeci wśród juniorów.[1038] W tym samym miesiącu P. Niewczas wygrał tam turniej wojewódzki.[517]",
         "Na początku marca 1990 roku „Dziennik Bałtycki” podał wyniki mistrzostw Wybrzeża seniorów w hali MRKS. Całe podium singla zajęli gospodarze: Krzysztof Piński, Andrzej Truszczyński i Piotr Szapski. Debla wygrali Robert Sak i Dariusz Kich przed Dariuszem Redzimskim i Truszczyńskim. Małgorzata Kich była druga w singlu i w mikście z Redzimskim. Debla wygrała z Iloną Gajkowską, wtedy zawodniczką Agro-Kociewia Starogard.[1041]",
         "W połowie marca 1990 roku D. Kich zwyciężył w strefowym turnieju juniorów.[518] Na początku maja 1990 roku „Dziennik Bałtycki” podał, że Dariusz Kich zdobył w Koszalinie brązowy medal Ogólnopolskiej Spartakiady Młodzieży wśród juniorów młodszych.[384]",
-        "Na początku maja 1990 roku w hali MRKS odbyły się drużynowe mistrzostwa Polski amatorów. Z jedenastu drużyn wygrał Gdańsk, złożony z zawodników stoczniowego ogniska TKKF „Wyspa”. Grali w nim między innymi Zbigniew Kucharski, Jacek Maksoń, Sławomir Borkowski i Eugeniusz Górecki. Na widowni był Leszek Kucharski. Gazeta napisała, że zawzięcie dopingował „brata i mamę”.[385] Rok później we Wrocławiu „Wyspa” znów zdobyła mistrzostwo. Gdańską ekipą kierował wtedy Stanisław Pszczółkowski, przewodniczący stoczniowej „Solidarności”. Tak samo nazywał się prezes MRKS z 1997 roku.[388,325]",
+        "Na początku maja 1990 roku w hali MRKS odbyły się drużynowe mistrzostwa Polski amatorów. Z jedenastu drużyn wygrał Gdańsk, złożony z zawodników stoczniowego ogniska TKKF „Wyspa”. Grali w nim między innymi Zbigniew Kucharski, Jacek Maksoń, Sławomir Borkowski i Eugeniusz Górecki. Turniej indywidualny kobiet wygrała M. Kucharska. Na widowni był Leszek Kucharski. Gazeta napisała, że zawzięcie dopingował „brata i mamę”.[385] Rok później we Wrocławiu „Wyspa” znów zdobyła mistrzostwo. Gdańską ekipą kierował wtedy Stanisław Pszczółkowski, przewodniczący stoczniowej „Solidarności”. Tak samo nazywał się prezes MRKS z 1997 roku.[388,325]",
         "Pod koniec marca 1990 roku MRKS przegrał w II lidze ze Stalą Stocznią Szczecin 3:10 i z Wartą Gorzów 7:10. W kwietniu pokonał w Gdańsku Pogoń Lębork 10:5, a z Mlexerem Elbląg wygrał 10:1. Zebrał 12 punktów, tyle samo co rezerwy AZS AWF. Obie gdańskie drużyny, Pogoń i Mlexer trafiły do grupy spadkowej.[705,706] Na 12 maja w Oliwie zapowiedziano dwa kolejne spotkania MRKS. Gdańszczanie pokonali Pogoń Lębork 10:6 i AZS AWF II Gdańsk 10:5. Przed ostatnim turniejem prowadzili w grupie spadkowej z szesnastoma punktami.[386,428]",
         "Na środę 6 czerwca 1990 roku klub zaprosił na Zaspę uczennice i uczniów szkół podstawowych z całego Trójmiasta. Wystarczyło przyjść z legitymacją, rakietką i strojem sportowym. Nagrody dla finalistek i finalistów ufundował Andrzej Grubba.[396]",
         "Jesienią 1990 roku tenisistki grały w strefie pomorskiej II ligi. W pierwszym turnieju, w Elblągu, przegrały z Mlexerem 2:4.[519] W drugim uległy rezerwom AZS AWF 0:6 i Mlexerowi 1:5. W tabeli gazeta wymieniła je na trzecim miejscu, za obiema tymi drużynami.[520] W październiku Jacek Mielewczyk i Krzysztof Piński pokazali tenis stołowy na otwarciu sportowego roku szkolnego w Szkole Podstawowej nr 92 na Zaspie.[519] W 1998 roku Mielewczyk został dyrektorem gdańskiego zespołu szkół nr 26, w którym działała Gdańska Szkoła Floretu. Prowadził też klub UKS Atena. Zmarł 8 maja 2016 roku.[537]",
@@ -4913,6 +4913,22 @@ window.MRKS = {
     [
       "„Dziennik Bałtycki”, 3–4 III 1990, nr 53, s. 3, Mistrzowie Wybrzeża.",
       "https://bibliotekacyfrowa.eu/Content/52169/54960.pdf#page=3"
+    ],
+    [
+      "ITTF, komunikat ze zjazdu w Osace w 2001 roku o setach do 11 punktów, Sportcal.",
+      "https://www.sportcal.com/pressreleases/table-tennis-new-scoring-rules-will-make-better-tv/"
+    ],
+    [
+      "Wikipedia, Para table tennis, klasy zawodników, odczyt 2 stycznia 2027.",
+      "https://en.wikipedia.org/wiki/Para_table_tennis"
+    ],
+    [
+      "„Dziennik Bałtycki”, 13 II 1985, nr 37, s. 2, tabele strefy pomorskiej o wejście do II ligi tenisa stołowego.",
+      "https://bibliotekacyfrowa.eu/Content/46694/outimg-0001.pdf#page=2"
+    ],
+    [
+      "„Dziennik Bałtycki”, 13 III 1985, nr 60, s. 2, drużynowe mistrzostwa okręgu juniorek i juniorów w tenisie stołowym.",
+      "https://bibliotekacyfrowa.eu/Content/48259/outimg-0001.pdf#page=2"
     ]
   ],
   "extra39": [
@@ -15944,6 +15960,14 @@ window.MRKS = {
     "1041": [
       "Mistrzostwa Wybrzeża w hali MRKS",
       "Krzysztof Piński wygrał singla przed Andrzejem Truszczyńskim i Piotrem Szapskim. Debla wygrali Robert Sak i Dariusz Kich, a wśród kobiet Małgorzata Kich z Iloną Gajkowską."
+    ],
+    "1044": [
+      "MRKS drugi na półmetku",
+      "Tabele walki o II ligę w strefie pomorskiej po pierwszej rundzie. Mężczyźni MRKS mieli 15:3 w punktach. Prowadziły rezerwy AZS AWF, 18:0."
+    ],
+    "1045": [
+      "Drużynowe mistrzostwa okręgu",
+      "MRKS był drugi za AZS AWF. Gazeta dwa razy napisała „wśród juniorek”, ale drugi raz chodziło o juniorów."
     ]
   },
   "matches": [
@@ -29835,6 +29859,130 @@ window.MRKS = {
     "water": "M1302 894l-50 -9l-8 -10l-1 -4l-2 0l0 -2l-4 2l-7 -3l-4 3l-8 -4l-1 1l-3 0l-1 -2l-3 -1l-15 -2l-2 2l-5 -1l0 -3l-7 -2l-3 0l0 4l-4 0l-2 -5l-9 0l-16 -6l-6 1l1 -2l-2 1l-4 -2l-3 0l0 5l-3 1l-1 -3l1 -5l-4 -2l-13 -1l0 1l-3 0l0 -2l-11 -1l-4 3l-24 0l-3 -3l-7 -1l-1 3l-8 2l-5 -3l-3 2l-9 1l0 5l-3 0l0 -5l-3 -1l1 -3l-2 0l-7 3l1 1l-14 4l-2 -3l-25 6l-6 1l-2 -2l-2 3l-5 -1l-9 4l-1 -7l-2 -3l-5 -1l-1 -5l-8 0l-5 -5l-7 2l-1 5l-2 0l-2 -3l2 -2l-2 -3l-7 1l-4 3l3 9l-8 6l5 2l8 0l2 2l1 3l-8 2l5 6l1 8l-11 -13l-3 -1l-45 8l-50 -2l-19 -6l-2 2l-8 17l-3 -5l8 -16l-3 -5l-5 -4l0 -2l-38 -37l-29 -20l-22 -19l-14 -8l-3 2l-1 7l17 24l2 6l2 20l-6 26l1 1l-5 10l-7 7l-9 5l-4 1l-1 3l-22 29l-7 7l6 43l-5 0l-7 -33l-7 -4l-4 7l-10 25l-6 -2l15 -39l5 -38l32 -20l3 0l4 2l6 -1l11 -7l-2 -1l4 -2l7 -18l-2 -20l-22 -36l-8 -9l-2 0l-5 -8l-10 6l-2 -3l8 -7l-8 5l-2 -3l8 -6l-1 -2l-8 -7l-3 13l-3 1l-6 -4l6 -12l-12 -13l-40 -13l1 -2l-2 -1l-2 4l-6 4l-10 -17l-2 1l10 18l-5 3l-14 -23l-23 -20l-2 2l1 25l0 2l-4 0l-3 -42l-6 -3l1 -4l-3 -1l-3 9l-3 -1l3 -13l-4 -1l2 -9l-4 13l-4 -1l4 -20l-16 -82l7 -1l7 -29l1 -2l3 1l0 -3l-2 -1l16 -26l8 -9l20 -16l2 -1l3 2l-2 -3l2 -1l75 -23l7 -6l44 -55l43 -55l13 -21l-1 -5l18 -25l-5 0l2 -1l5 -1l12 -14l-2 -5l5 3l4 -5l27 -37l10 -25l1 -8l-7 -28l-8 -7l-8 -4l-35 -6l-79 -21l-25 -46l-2 -1l-13 12l-16 11l-33 15l-1 -4l-7 3l-3 -7l44 -21l9 -6l8 -10l8 -14l-4 -11l-3 0l-1 -11l-1 0l0 10l-6 6l-15 12l-12 7l-28 3l-38 -1l-19 -2l-48 -12l-40 -17l-38 -21l-34 -21l-95 -67l-26 -21l-91 -79l-88 -84l0 -136l1952 0l0 883l-825 0l-3 -1l-12 1l-14 -13l-4 -6l-2 -9l6 -15l7 -9l4 -1l49 44l62 -70l-9 -7l-5 6l-38 -33l34 -38l-40 -36l-103 117l-6 -5l-55 -82l3 -2l1 2l0 -1l2 -1l1 1l2 -3l0 1l0 -1l4 -1l-1 -1l2 -1l1 1l2 -3l1 2l2 -3l0 1l0 -1l4 -1l-1 -1l3 0l0 -1l2 -2l1 1l-1 -1l4 -1l-1 0l4 -1l-1 -1l2 -1l1 1l0 -2l3 0l7 -6l1 1l0 -1l23 -11l-4 -6l-70 40l-15 -35l2 -2l-2 -5l-2 1l-4 -9l-6 -20l2 -2l0 -1l23 -7l-1 -3l-6 1l1 3l-18 5l0 -2l-3 0l-8 -28l-43 13l-2 -5l92 -26l-1 -3l-30 9l0 2l-6 1l-55 15l-7 -13l-2 0l1 3l-4 7l-19 5l-1 -2l-20 6l-7 -23l40 -17l2 5l20 -8l2 2l4 11l2 1l1 -2l-6 -12l2 -1l-1 -2l19 -10l1 -9l-5 -5l99 -43l27 -30l35 24l-1 3l12 7l-6 -5l3 -2l-1 -2l10 6l0 2l1 -1l5 3l0 2l1 -2l5 3l-3 4l1 1l6 -8l-4 3l-5 -3l0 -2l-1 1l-5 -3l0 -2l-1 2l-8 -5l-2 -3l1 -2l7 4l1 -1l-1 1l-12 -8l-1 2l-33 -19l25 -28l61 37l-5 5l0 2l6 -6l7 4l35 30l-1 1l6 4l1 -2l-40 -34l-72 -43l-74 31l1 3l3 -2l0 -1l30 -13l12 11l-24 26l-6 4l-107 46l-12 3l-59 -28l-5 -1l-14 2l-4 -3l-95 -75l-30 -18l-14 -7l-60 -33l-17 -12l-19 -18l-12 -33l-3 -2l-4 1l-1 5l3 0l1 2l22 58l5 35l48 12l0 5l10 2l-10 -1l-1 4l-33 -3l-5 4l0 3l14 21l9 8l12 6l92 22l21 6l-1 4l17 20l0 17l5 8l5 4l-19 43l3 4l16 5l3 -1l1 6l-7 15l8 21l-3 3l-11 2l-3 10l-6 0l-6 -4l-9 9l-4 -1l-5 -9l-5 -5l-15 -3l1 2l-1 1l-6 -5l-28 43l-1 8l27 111l-15 5l-27 -95l-6 -1l-11 16l-3 9l-47 66l-6 39l5 42l4 14l2 -1l-1 3l5 21l0 2l26 104l8 8l-1 1l-4 -3l-1 1l2 2l2 22l-6 60l41 33l53 51l2 4l-2 2l3 3l1 1l2 -3l19 11l8 2l19 4l14 -1l15 -5l19 -9l10 -15l2 2l10 -6l0 -3l3 -2l10 -6l6 -2l49 -8l31 1l43 9l18 -2l10 2l1 -2l0 2l61 18l42 11l28 -2l32 -9l20 0l38 13l22 12l13 2l5 2l0 2l3 2l12 5l45 24l37 15l14 1l13 0l21 -7l24 -15l14 -10l14 -6l24 -1l27 1l55 11l2 0l2 -3l35 0l3 3l-2 13l-26 -8l-2 2l-3 9l16 5l16 6l1 -1l4 1l0 10l-10 2l-17 -8l0 2l15 15l19 4l7 0l1 -2l-4 -17l2 -1l10 19l1 2l2 -2zM805 264l-11 -9l-8 -2l-14 15l1 3l12 2l5 -2l5 2l1 6l6 10l10 -10l-1 -2l7 -4l4 1l12 -2l1 -2l-6 -10l-4 -3l0 -5l4 -3l4 -12l-26 -11l-5 7l15 9l1 3l-5 7l-2 1l1 3l-2 8l-5 0zM823 286l1 -8l-8 2l-2 4l4 3l4 1l1 -2zM802 257l5 5l1 -8l2 -1l-1 -1l2 -4l5 -4l-6 -3l0 2l-8 -4l2 -1l-4 -4l-2 6l1 1l-4 8l-1 -1l-4 6l7 1l-1 -2l8 3l-2 1zM604 522l-7 13l-18 42l-12 -6l28 -65l-1 -1l-16 5l-5 -8l0 -2l23 -7l-1 -2l-24 7l-4 -5l5 -3l26 -9l-28 8l-6 -14l-33 22l-13 19l-7 17l27 20l-3 3l-27 -19l-4 16l-2 22l32 5l-1 8l-31 -4l1 9l10 4l11 17l4 0l-2 27l11 16l-1 1l16 20l25 12l0 3l3 -1l6 2l3 -5l40 19l3 2l-1 4l33 15l8 -72l-7 -3l3 -5l4 1l-42 -163l-16 4l29 109l-23 6l-4 -13l-6 12l-17 -9l22 -52l-5 -16l-3 -6l0 -2l-3 2zM648 868l-10 7l-10 8l-4 30l7 2l2 -2l18 -27l7 -7l4 -1l-1 -2l17 -13l0 -3l-7 3l-17 3l-2 1l3 5l-2 1l-5 -5z",
     "rail": "M-190 -334l77 418l26 78l12 24l89 116l134 134l39 29l195 117l15 11l96 134l8 26l2 37l-5 61l-11 59l2 22l14 52l0 14l-6 39M429 1228l10 -32l34 -88l22 -70l4 -22l1 -34l-12 -46l-2 -20l8 -57l6 -62l0 -33l-5 -27l-8 -15l-64 -87l-42 -49l-23 -55l-4 -22l0 -34l5 -27l14 -35l149 -248l16 -33M431 1225l9 -30l34 -87l22 -70l5 -27l0 -32l-12 -43l-3 -20l9 -58l7 -65l-2 -38l-5 -22l-7 -12l-78 -111l-16 -18l-18 -13l-198 -118l-27 -20l-134 -134l-93 -121l-10 -20l-27 -80l-77 -420M-537 826l120 49l33 6l32 -1l26 -6l24 -9l76 -44l55 -26l23 -18l16 -21l19 -42l9 -25l4 -25l0 -23l-2 -22l-22 -64l-1 -17l2 -19l7 -24l24 -41l8 -24l3 -26l-4 -51l4 -19l12 -21l19 -15l16 -4l16 0l18 4l15 8l128 126l29 23l34 23M779 488l4 25l39 115l38 93l22 64l50 83l16 46l4 18l-1 16l-7 16l-35 32l-40 60l-30 24M503 771l-1 -20l-10 -30l-85 -119l-35 -38l-12 -28l-5 -29l1 -42l12 -40l20 -35l34 -45l21 -33l11 -20l12 -33M500 1025l5 -44l-4 -18l-11 -29l-2 -20l14 -85l1 -65l-5 -27l-9 -19l-42 -55l-43 -63l-12 -13l-198 -119l-58 -44l-124 -127l-76 -96l-17 -30l-23 -59l-6 -23l-20 -95l-59 -328M498 752l-3 -17l-7 -14l-80 -112l-13 -14l-17 -15l-199 -117l-29 -21l-132 -133l-94 -122l-10 -21l-30 -87l-76 -413M820 622l39 95l25 70l50 84l15 45l4 17l-2 16l-7 15l-33 30l-37 57l-25 23M-554 819l135 56l31 6l31 0l29 -5l26 -11l77 -44l53 -25l23 -18l17 -21l19 -41l8 -24l5 -25l1 -24l-3 -25l-21 -63l-1 -19l2 -18l6 -21l24 -43l9 -23l2 -25l-3 -53l3 -19l12 -21l20 -14l15 -4l14 -1l15 3l14 8l19 16l52 57l20 16l45 46l25 19l24 12"
   },
+  "terms": [
+    [
+      "Mecz i set",
+      [
+        [
+          "Dwa i pół punktu",
+          "Za wygranego singla zawodnik dostaje w relacjach punkt, a za wygranego debla każdy z partnerów dostaje pół. W marcu 1994 roku tenisistki MRKS pokonały Mlexer Elbląg 10:3. Anna Smykowska zdobyła 3,5 punktu, Daria Dzierzbicka i Anna Wojewnik po 2,5, a Małgorzata Lindner 1,5. Razem daje to dziesięć.[342]"
+        ],
+        [
+          "Set do 21 i do 11",
+          "Do końca sierpnia 2001 roku set wygrywało się 21 punktami, a serwis przechodził na rywala co pięć piłek. Od 1 września 2001 roku gra się do 11 i serwuje po dwa razy. W obu wersjach trzeba mieć dwa punkty przewagi.[1042] Stąd w kronice wyniki 24:22 z 1997 roku i 11:2 z 2010 roku.[416,108]"
+        ],
+        [
+          "Walkower",
+          "Zwycięstwo przyznane bez gry albo po przerwaniu meczu. W maju 1985 roku tenisistki MRKS przegrały tak w Płocku, gdy kierownik drużyny nie zgodził się na zmianę kolejności spotkań.[211]"
+        ]
+      ]
+    ],
+    [
+      "Ligi i turnieje",
+      [
+        [
+          "Liga międzywojewódzka",
+          "Szczebel między II ligą a ligą okręgową. Motława wygrała ją w sezonie 1968/69 i awansowała do II ligi.[1,3] W lidze okręgowej spotykały się drużyny z okręgu gdańskiego."
+        ],
+        [
+          "Baraż",
+          "Mecz, dwumecz albo turniej po sezonie, w którym drużyny walczą o awans lub utrzymanie. Liczba szczebli się zmieniała. Wiosną 1994 roku tenisistki MRKS przeszły dwa turnieje i odpadły dopiero w finale.[345,349,625]"
+        ],
+        [
+          "Turniej klasyfikacyjny",
+          "Zawody indywidualne, z których najlepsi jadą szczebel wyżej. Z turnieju wojewódzkiego awansowało się do strefowego, a z niego do ogólnopolskiego.[517,1038]"
+        ],
+        [
+          "Strefa i makroregion",
+          "Kilka sąsiednich województw ze wspólnymi eliminacjami. W turnieju strefowym na Zaspie w 1989 roku grali między innymi zawodnicy z Gdańska, Lęborka, Bydgoszczy, Torunia i Chełmna.[1038]"
+        ],
+        [
+          "Spartakiada i Olimpiada Młodzieży",
+          "Ogólnopolskie zawody młodzieży w wielu sportach. Dariusz Kich zdobywał medale Ogólnopolskiej Spartakiady Młodzieży w 1990 i 1991 roku. W maju 1995 roku w Brzegu Dolnym zawodnicy MRKS grali już na Ogólnopolskiej Olimpiadzie Młodzieży.[384,397,891]"
+        ]
+      ]
+    ],
+    [
+      "Wiek i klasy",
+      [
+        [
+          "Żak, młodzik, kadet, junior",
+          "Kolejne kategorie wiekowe, od najmłodszej. Po juniorach są młodzieżowcy, a potem seniorzy. Granice wieku ustala regulamin PZTS. Dawniej używano też nazwy „junior młodszy”. Za sezon 1989/90 Dariusz Kich był na krajowej liście juniorów młodszych, a rok później na liście kadetów.[933,934]"
+        ],
+        [
+          "Klasa 10",
+          "W sporcie paralimpijskim tenisiści stołowi grają w jedenastu klasach. W klasach od 1 do 5 grają na wózkach, od 6 do 10 na stojąco, a w klasie 11 startują osoby z niepełnosprawnością intelektualną.[1043] Natalia Partyka jest mistrzynią świata w klasie 10.[905]"
+        ]
+      ]
+    ],
+    [
+      "Skróty",
+      [
+        [
+          "PZTS",
+          "Polski Związek Tenisa Stołowego. Jego hala stoi przy Meissnera, po drugiej stronie ulicy niż hala MRKS.[20] Zawody w województwie prowadzi związek okręgowy, dziś Pomorski Związek Tenisa Stołowego.[601]"
+        ],
+        [
+          "TKKF",
+          "Towarzystwo Krzewienia Kultury Fizycznej. Jego ogniska organizowały sport dla amatorów. W kronice najczęściej pojawia się „Wyspa”, ognisko przy Gdańskiej Stoczni Remontowej.[385]"
+        ],
+        [
+          "WKKF",
+          "Wojewódzki Komitet Kultury Fizycznej. Wydawał „Biuletyn Urzędowy”, w którym szukamy śladów klubu z lat pięćdziesiątych i sześćdziesiątych."
+        ]
+      ]
+    ]
+  ],
+  "formats": [
+    [
+      "8:3",
+      "Jedenaście gier",
+      "Liga międzywojewódzka i II liga od 1967 do 1975 roku.",
+      "1973/74"
+    ],
+    [
+      "11:7",
+      "Osiemnaście gier",
+      "II liga mężczyzn od 1976 do 1981 roku. Mecz mógł się skończyć remisem 9:9.",
+      "1976/77"
+    ],
+    [
+      "6:4",
+      "Dziesięć gier",
+      "Ligi kobiet od 1979 do 1986 roku. Remis oznaczał 5:5.",
+      "1981/82"
+    ],
+    [
+      "10:8",
+      "Do dziesięciu wygranych",
+      "Mężczyźni grali tak od 1984 do 1994 roku, kobiety od 1986. Przy stanie 9:9 mecz kończył się remisem.",
+      "1987/88"
+    ],
+    [
+      "8:6",
+      "Do ośmiu wygranych",
+      "Od 1994 roku II liga i I liga kobiet, w II lidze jeszcze w sezonie 2008/09. Remis oznaczał 7:7.",
+      "1994/95"
+    ],
+    [
+      "7:3",
+      "Znów dziesięć gier",
+      "I liga mężczyzn od 1997 roku, kobiet najpóźniej od 2000, a II liga najpóźniej od 2014. Tak gra się do dziś.",
+      "2025/26"
+    ],
+    [
+      "4:3",
+      "Do czterech wygranych",
+      "Ekstraklasa mężczyzn od 2001 do 2006 roku i mecze Pucharu Polski.",
+      "2003/04"
+    ],
+    [
+      "3:2",
+      "Do trzech wygranych",
+      "Ekstraklasa kobiet, we wszystkich trzech sezonach MRKS.",
+      "2004/05"
+    ]
+  ],
   "heads": [
     [
       4,

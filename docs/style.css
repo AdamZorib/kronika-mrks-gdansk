@@ -435,6 +435,11 @@ dialog::backdrop{background:#031a24ca}
 .sitemap li p{font-size:17px;line-height:1.42;margin:0}
 .sitemap figcaption{margin-top:14px}
 .sitemap figcaption a{text-decoration:underline}
+.glossary{margin:18px 0 0;border-top:2px solid var(--ink)}
+.glossary>div{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:28px;padding:18px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.glossary dt{font:700 25px/1.12 var(--title);text-wrap:balance}
+.glossary dd{margin:0;text-wrap:pretty}
+@media(max-width:700px){.glossary>div{grid-template-columns:1fr;gap:5px}}
 .feats{margin:18px 0 0}
 .feats b{font-size:clamp(54px,6vw,84px);line-height:.9;font-weight:800}
 .feats li{align-items:center}
